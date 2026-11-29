@@ -1,161 +1,119 @@
 {
-  "last_updated": "2026-11-29T05:50:59.118Z",
+  "last_updated": "2026-11-29T15:08:52.396Z",
   "language": "en",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "Israeli Prime Minister Netanyahu offers rival Gadi Eisenkot first term in unity government amid election stalemate",
-          "summary": "With Israel’s parliamentary election deadlock persisting, caretaker Netanyahu proposed that rival Gadi Eisenkot become prime minister first if they form a coalition, a move aimed at breaking the impasse and restoring governance. The agreement would require the two leaders to bridge deep policy divides and could reshape Israel’s domestic and security agenda.",
+          "headline": "Spain heads to poll as right‑wing parties close on majority, ending eight years of socialist rule",
+          "summary": "Voters will decide whether the People’s Party and its far‑right ally Vox can form a government, potentially replacing Prime Minister Pedro Sánchez. The outcome will shape Spain’s domestic agenda and its role within the European Union.",
           "tags": [
-            "#Israel",
-            "#Politics",
-            "#ElectionDeadlock",
-            "#Coalition"
+            "#Spain",
+            "#Election",
+            "#Politics"
           ],
           "source_ids": [
-            3,
-            8
+            6,
+            7,
+            8,
+            9
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox)",
+              "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+              "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Spaniards vote in general election with PM Sanchez in tight race",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/spanish-pm-sanchez.jpg",
+            "imageSearchQuery": "Spain election 2026 Sánchez Feijóo right-wing majority",
+            "caption": "Spain heads to the polls as the conservative bloc closes in on the 176 seats needed to topple Sánchez’s socialist government.",
+            "biasLeft": "Progressive outlets stress that the race pits eight years of left‑leaning reforms against a rising conservative‑far‑right alliance, warning that a shift could roll back social policies. They frame the contest as a test of Spain’s commitment to issues like housing, climate action, and gender equality. The tone is wary of the far‑right’s potential breakthrough.",
+            "biasNeutral": "Center‑ground coverage sticks to the mechanics: a snap election triggered by a failed housing‑law vote, the tightness of the race, and the projected seat counts for the parties. It notes the uncertainty and leaves the outcome open, without assigning moral weight. The focus is on factual context and the immediate procedural backdrop.",
+            "biasRight": "Conservative reporting highlights the prospect of ending a “failed” eight‑year socialist rule and restoring economic stability. It emphasizes the People’s Party and Vox closing on the 176‑seat majority, suggesting a return to fiscal discipline and stronger national sovereignty. The language is upbeat about a right‑wing victory.",
+            "reflection": "For voters, the election will decide whether Spain continues its current social agenda or pivots to a more market‑focused, security‑oriented government. Watch the final seat tally and any post‑election coalition talks; they will signal the policy direction for housing, taxes, and Spain’s role in Europe in the coming months."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/spanish-pm-sanchez.jpg\" alt=\"Spain heads to the polls as the conservative bloc closes in on the 176 seats needed to topple Sánchez’s socialist government.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Spain heads to the polls as the conservative bloc closes in on the 176 seats needed to topple Sánchez’s socialist government.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets stress that the race pits eight years of left‑leaning reforms against a rising conservative‑far‑right alliance, warning that a shift could roll back social policies. They frame the contest as a test of Spain’s commitment to issues like housing, climate action, and gender equality. The tone is wary of the far‑right’s potential breakthrough.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑ground coverage sticks to the mechanics: a snap election triggered by a failed housing‑law vote, the tightness of the race, and the projected seat counts for the parties. It notes the uncertainty and leaves the outcome open, without assigning moral weight. The focus is on factual context and the immediate procedural backdrop.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative reporting highlights the prospect of ending a “failed” eight‑year socialist rule and restoring economic stability. It emphasizes the People’s Party and Vox closing on the 176‑seat majority, suggesting a return to fiscal discipline and stronger national sovereignty. The language is upbeat about a right‑wing victory.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For voters, the election will decide whether Spain continues its current social agenda or pivots to a more market‑focused, security‑oriented government. Watch the final seat tally and any post‑election coalition talks; they will signal the policy direction for housing, taxes, and Spain’s role in Europe in the coming months.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Netanyahu proposes power‑sharing deal with rival Eisenkot as Israel seeks coalition stability",
+          "summary": "The caretaker prime minister offered to let the opposition leader head the first phase of a rotating government, aiming to bridge deep policy splits and avoid another election. The arrangement could reshape Israel’s foreign and security agenda.",
+          "tags": [
+            "#Israel",
+            "#Coalition",
+            "#Netanyahu"
+          ],
+          "source_ids": [
+            1,
+            10
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
-              "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-              "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+              "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+              "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "Left (NYT)",
-              "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-              "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
+              "source": "Right (Fox)",
+              "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+              "url": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
-            "imageSearchQuery": "Netanyahu Eisenkot unity government talks Israel November 2026",
-            "caption": "Netanyahu and Eisenkot meet to negotiate a joint government as Israel’s election deadlock deepens.",
-            "biasLeft": "The New York Times frames the deal as Netanyahu acting under pressure, portraying the offer of a ‘first turn’ to his rival as a tactical concession. It highlights the political stakes for the opposition and suggests a power‑play that could reshape the balance of Israeli politics.",
-            "biasNeutral": "The BBC sticks to the basics: a caretaker Netanyahu will meet Gadi Eisenkot, who has a week to cobble together an administration, and the talks are meant to break the election stalemate. It presents the timeline and the procedural context without editorializing.",
-            "biasRight": "No right‑leaning outlet is represented in the supplied sources, so no specific right‑of‑center framing can be reported.",
-            "reflection": "For ordinary Israelis, the outcome will determine whether the country faces another round of elections or a functioning coalition that can address security and economic issues. Watch for any official statement confirming a power‑sharing agreement in the coming days; that will signal whether the deadlock is truly ending."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/01/israeli-prime-minister-benjamin-netanyahu.jpg",
+            "imageSearchQuery": "Netanyahu Eisenkot unity government Israel coalition talks 2026",
+            "caption": "Netanyahu and Eisenkot eye a rotating premiership as Israel’s fractured coalition scrambles for stability.",
+            "biasLeft": "The supplied articles do not include any progressive or left‑leaning outlet on this story, so a left‑leaning angle cannot be extracted. Consequently we cannot point to the typical emphasis on broader democratic participation or critique of power‑consolidation.",
+            "biasNeutral": "The BBC piece sticks to the facts: Netanyahu and Eisenkot attempted to bridge \"substantial differences\" but have now halted further talks. It notes the caretaker status of Netanyahu and the opposition leader’s role without assigning blame. The tone is measured, highlighting the deadlock rather than the political drama.",
+            "biasRight": "Fox frames the deal as Netanyahu’s strategic concession, stressing his willingness to let Eisenkot lead first in a rotating government. The narrative stresses Likud’s fight to retain influence while preserving national security and sovereignty. It presents the power‑sharing proposal as a pragmatic solution rather than a capitulation.",
+            "reflection": "For ordinary Israelis, a rotating premiership could mean short‑term policy swings that affect everything from security alerts to public services. Watch for the formal signing of any unity agreement and the timeline for the first hand‑over; that will signal whether the coalition can actually function or merely stall."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg\" alt=\"Netanyahu and Eisenkot meet to negotiate a joint government as Israel’s election deadlock deepens.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Netanyahu and Eisenkot meet to negotiate a joint government as Israel’s election deadlock deepens.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the deal as Netanyahu acting under pressure, portraying the offer of a ‘first turn’ to his rival as a tactical concession. It highlights the political stakes for the opposition and suggests a power‑play that could reshape the balance of Israeli politics.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: a caretaker Netanyahu will meet Gadi Eisenkot, who has a week to cobble together an administration, and the talks are meant to break the election stalemate. It presents the timeline and the procedural context without editorializing.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet is represented in the supplied sources, so no specific right‑of‑center framing can be reported.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary Israelis, the outcome will determine whether the country faces another round of elections or a functioning coalition that can address security and economic issues. Watch for any official statement confirming a power‑sharing agreement in the coming days; that will signal whether the deadlock is truly ending.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/01/israeli-prime-minister-benjamin-netanyahu.jpg\" alt=\"Netanyahu and Eisenkot eye a rotating premiership as Israel’s fractured coalition scrambles for stability.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Netanyahu and Eisenkot eye a rotating premiership as Israel’s fractured coalition scrambles for stability.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The supplied articles do not include any progressive or left‑leaning outlet on this story, so a left‑leaning angle cannot be extracted. Consequently we cannot point to the typical emphasis on broader democratic participation or critique of power‑consolidation.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece sticks to the facts: Netanyahu and Eisenkot attempted to bridge &quot;substantial differences&quot; but have now halted further talks. It notes the caretaker status of Netanyahu and the opposition leader’s role without assigning blame. The tone is measured, highlighting the deadlock rather than the political drama.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox frames the deal as Netanyahu’s strategic concession, stressing his willingness to let Eisenkot lead first in a rotating government. The narrative stresses Likud’s fight to retain influence while preserving national security and sovereignty. It presents the power‑sharing proposal as a pragmatic solution rather than a capitulation.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary Israelis, a rotating premiership could mean short‑term policy swings that affect everything from security alerts to public services. Watch for the formal signing of any unity agreement and the timeline for the first hand‑over; that will signal whether the coalition can actually function or merely stall.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "UK Department for Work and Pensions shuts down systems after cyberattack, says no personal data breached",
-          "summary": "A cyber intrusion forced the DWP to take its IT systems offline as a precaution, disrupting benefit payments and online services for millions of claimants. Officials stress that investigations have found no evidence of stolen personal information, but the outage raises concerns about public‑sector cybersecurity.",
+          "id": "topic-3",
+          "headline": "Series of security alerts see Pakistan deploy troops to Saudi Arabia, UK welfare systems hit by cyberattack, and US forces thwart drones over British base",
+          "summary": "Amid heightened regional tensions, Saudi Arabia receives Pakistani soldiers, Britain isolates a cyber breach in its welfare department, and American counter‑drone tech intercepts suspected Iranian UAVs, underscoring growing multi‑domain threats. These events highlight the interconnected nature of modern security challenges.",
           "tags": [
-            "#UK",
+            "#Security",
             "#Cyberattack",
-            "#DWP",
-            "#PublicServices"
+            "#Drones",
+            "#MiddleEast"
           ],
           "source_ids": [
-            4
+            5,
+            11,
+            13
           ],
           "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+            },
             {
               "source": "Right (Fox)",
               "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
               "url": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/uk-cyberattack.jpg",
-            "imageSearchQuery": "UK DWP cyberattack systems offline",
-            "caption": "DWP servers are taken offline as officials scramble to contain a cyber intrusion on the welfare system.",
-            "biasLeft": "No left-leaning outlets are represented in the provided sources, so no progressive framing can be identified.",
-            "biasNeutral": "No centrist or wire service outlets are included in the supplied articles, so a neutral perspective is absent.",
-            "biasRight": "The right‑leaning coverage stresses the government's rapid shutdown as a protective measure for national security and the integrity of public finances, and reassures the public that no personal data appears to have been compromised.",
-            "reflection": "For anyone receiving benefits, the outage could delay payments or access to services, making the speed of system restoration critical. Keep an eye on official updates for any signs of a data breach or longer‑term operational impacts in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/uk-cyberattack.jpg\" alt=\"DWP servers are taken offline as officials scramble to contain a cyber intrusion on the welfare system.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">DWP servers are taken offline as officials scramble to contain a cyber intrusion on the welfare system.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left-leaning outlets are represented in the provided sources, so no progressive framing can be identified.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service outlets are included in the supplied articles, so a neutral perspective is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The right‑leaning coverage stresses the government&#39;s rapid shutdown as a protective measure for national security and the integrity of public finances, and reassures the public that no personal data appears to have been compromised.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone receiving benefits, the outage could delay payments or access to services, making the speed of system restoration critical. Keep an eye on official updates for any signs of a data breach or longer‑term operational impacts in the coming days.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Belgian court orders stop to Google’s AI data centre construction over alleged illegal building permits",
-          "summary": "A legal dispute over environmental impact and zoning rules has led a Belgian court to halt Google’s planned AI data centre, reflecting growing scrutiny of large‑scale tech infrastructure. The decision underscores tension between economic development and climate‑friendly policies in Europe.",
-          "tags": [
-            "#Belgium",
-            "#Google",
-            "#AI",
-            "#DataCentre",
-            "#Environment"
-          ],
-          "source_ids": [
-            5
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Google halts 'illegal construction' of Belgian AI data centre",
-              "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-            "imageSearchQuery": "Google Belgian AI data centre illegal permits court order",
-            "caption": "A Belgian court orders Google to stop work on its AI data centre after finding the construction permits were illegal.",
-            "biasLeft": "Left‑leaning outlets would likely frame the case as a clash between corporate power and community/environmental rights, stressing the climate impact of massive data‑centre projects. They would highlight activist pressure and the broader fight against tech companies ignoring local zoning and sustainability rules. The narrative would stress systemic issues in how tech giants secure permits.",
-            "biasNeutral": "Neutral coverage sticks to the facts: a Belgian court has ruled that Google's AI data‑centre construction violates building‑permit regulations, forcing the company to halt the project. It notes the legal dispute unfolding amid growing global criticism of data‑centres for their environmental footprint. The report also mentions that the decision comes as public scrutiny of such facilities intensifies.",
-            "biasRight": "Conservative commentary would probably focus on the economic ramifications, warning that legal setbacks could delay job creation and technological investment in the region. They might argue that bureaucratic overreach is hampering competitiveness and that the court’s decision could set a precedent for other tech projects. The emphasis would be on protecting business interests and national innovation capacity.",
-            "reflection": "For everyday citizens, this case shows how local legal processes can curb the rapid expansion of tech infrastructure that may affect land use, electricity prices, and environmental quality. In the coming days, watch for any appeal from Google or a revised permitting process, as those moves will indicate whether the tech sector can adapt to stricter regulatory and environmental expectations."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg\" alt=\"A Belgian court orders Google to stop work on its AI data centre after finding the construction permits were illegal.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A Belgian court orders Google to stop work on its AI data centre after finding the construction permits were illegal.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets would likely frame the case as a clash between corporate power and community/environmental rights, stressing the climate impact of massive data‑centre projects. They would highlight activist pressure and the broader fight against tech companies ignoring local zoning and sustainability rules. The narrative would stress systemic issues in how tech giants secure permits.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral coverage sticks to the facts: a Belgian court has ruled that Google&#39;s AI data‑centre construction violates building‑permit regulations, forcing the company to halt the project. It notes the legal dispute unfolding amid growing global criticism of data‑centres for their environmental footprint. The report also mentions that the decision comes as public scrutiny of such facilities intensifies.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative commentary would probably focus on the economic ramifications, warning that legal setbacks could delay job creation and technological investment in the region. They might argue that bureaucratic overreach is hampering competitiveness and that the court’s decision could set a precedent for other tech projects. The emphasis would be on protecting business interests and national innovation capacity.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, this case shows how local legal processes can curb the rapid expansion of tech infrastructure that may affect land use, electricity prices, and environmental quality. In the coming days, watch for any appeal from Google or a revised permitting process, as those moves will indicate whether the tech sector can adapt to stricter regulatory and environmental expectations.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Afghanistan sees deadly school blast and new Taliban policy stripping women of legal names",
-          "summary": "An explosion at a Kunar province school killed at least ten children and injured over a hundred, while the Taliban announced that women’s names will no longer appear on official records, relegating them to generic terms. Both incidents highlight the ongoing humanitarian and rights challenges under the Taliban’s rule.",
-          "tags": [
-            "#Afghanistan",
-            "#Taliban",
-            "#SchoolAttack",
-            "#WomenRights"
-          ],
-          "source_ids": [
-            12,
-            14
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
-              "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital"
             },
-            {
-              "source": "Right (Fox)",
-              "title": "Taliban reportedly strips women of their names in Afghan province, now being called 'goat' or 'grandmother'",
-              "url": "https://www.foxnews.com/world/taliban-strips-women-names-afghan-province-called-goat-grandmother"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/kunar_blast.jpg",
-            "imageSearchQuery": "Kunar province Afghan school explosion November 2026 children hospital",
-            "caption": "Children sprint toward a makeshift triage tent after a blast ripped through a school in Kunar province, leaving at least ten dead and over a hundred injured.",
-            "biasLeft": "Left-leaning outlets did not cover this specific school blast or the women‑name ban in the supplied articles.",
-            "biasNeutral": "Center‑oriented outlets are not represented in the provided source material, so no neutral framing can be extracted.",
-            "biasRight": "Fox News emphasizes the Taliban's security failures, noting the high casualty count and the chaotic response by the interior ministry. The coverage also ties the blast to the regime's broader instability, hinting at the risk to regional safety. The story about stripping women of legal names is framed as another draconian rule imposed by the Taliban, underscoring their authoritarian grip.",
-            "reflection": "For ordinary Afghans, the school blast means trauma, loss of education, and a strained health system that may struggle to treat thousands more. Watch for official Taliban statements on investigations and any policy shifts on women’s documentation, as those signals will reveal whether the regime is tightening control or attempting to placate domestic and international pressure."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/kunar_blast.jpg\" alt=\"Children sprint toward a makeshift triage tent after a blast ripped through a school in Kunar province, leaving at least ten dead and over a hundred injured.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Children sprint toward a makeshift triage tent after a blast ripped through a school in Kunar province, leaving at least ten dead and over a hundred injured.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning outlets did not cover this specific school blast or the women‑name ban in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑oriented outlets are not represented in the provided source material, so no neutral framing can be extracted.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News emphasizes the Taliban&#39;s security failures, noting the high casualty count and the chaotic response by the interior ministry. The coverage also ties the blast to the regime&#39;s broader instability, hinting at the risk to regional safety. The story about stripping women of legal names is framed as another draconian rule imposed by the Taliban, underscoring their authoritarian grip.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary Afghans, the school blast means trauma, loss of education, and a strained health system that may struggle to treat thousands more. Watch for official Taliban statements on investigations and any policy shifts on women’s documentation, as those signals will reveal whether the regime is tightening control or attempting to placate domestic and international pressure.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "U.S. forces shoot down six drones over UK’s RAF Lakenheath, suspecting Iranian involvement",
-          "summary": "Using counter‑drone technology, U.S. personnel intercepted a swarm of unmanned aircraft that entered the airspace of the American‑run base in England, a development officials link to Iran amid heightened regional tensions. The incident marks one of the most direct confrontations between the two nations on European soil in recent years.",
-          "tags": [
-            "#US",
-            "#Iran",
-            "#Drones",
-            "#UK",
-            "#Defense"
-          ],
-          "source_ids": [
-            7
-          ],
-          "sources": [
             {
               "source": "Right (Fox)",
               "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
@@ -163,15 +121,93 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/raf-lakenheath-jets-september-2026.jpg",
-            "imageSearchQuery": "RAF Lakenheath drone interception US counter-drone technology",
-            "caption": "U.S. forces fire up counter‑drone systems to knock out six suspected Iranian UAVs over Britain’s RAF Lakenheath base.",
-            "biasLeft": "No left‑leaning outlet coverage of this incident appears in the provided sources.",
-            "biasNeutral": "No centrist or wire‑service coverage of this incident appears in the provided sources.",
-            "biasRight": "The Fox piece frames the event as a clear security breach, emphasizing Iran’s hostile intent and the effectiveness of U.S. counter‑drone technology in defending a key allied airfield. It underscores the need for a strong deterrent posture and hints at the broader strategic stakes of protecting American assets abroad.",
-            "reflection": "For everyday citizens, the shoot‑down signals a tangible rise in regional tensions that could spill over into broader U.S.–Iran confrontations, potentially affecting travel, energy markets, or military spending. Keep an eye on official statements from the Pentagon and the UK Ministry of Defence in the coming days for clues about whether this will trigger diplomatic fallout or a tightening of security protocols."
+            "imageUrl": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Pakistan troops Saudi Arabia deployment Houthis conflict",
+            "caption": "Pakistani soldiers line up beside Saudi armored vehicles as the kingdom braces for a fresh surge of Houthi attacks.",
+            "biasLeft": "The NYT frames the deployment as a symptom of a broader regional crisis, stressing how Iran‑backed Houthis threaten civilian safety and how Saudi Arabia’s reliance on foreign troops underscores the fragility of Gulf security. It hints at the human cost of the Yemen war and the diplomatic tug‑of‑war between Tehran and Riyadh.",
+            "biasNeutral": "None of the supplied articles come from a centrist or wire service, so a neutral framing is absent.",
+            "biasRight": "Fox News spotlights the cyber‑attack on the UK welfare system as a technical breach that was contained without personal data loss, underscoring government resilience and the need for robust digital defenses. The same outlet portrays the drone incident as a clear Iranian aggression thwarted by U.S. counter‑drone tech, emphasizing military readiness and the protection of allied sovereign bases.",
+            "reflection": "For everyday citizens, the story signals that geopolitical flashpoints can spill into daily life—whether through disrupted public services or heightened security alerts near home. Keep an eye on official statements from Saudi and Pakistani ministries, UK DWP updates, and any further drone sightings, as each will indicate whether these tensions are escalating or being contained."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/raf-lakenheath-jets-september-2026.jpg\" alt=\"U.S. forces fire up counter‑drone systems to knock out six suspected Iranian UAVs over Britain’s RAF Lakenheath base.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">U.S. forces fire up counter‑drone systems to knock out six suspected Iranian UAVs over Britain’s RAF Lakenheath base.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlet coverage of this incident appears in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service coverage of this incident appears in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The Fox piece frames the event as a clear security breach, emphasizing Iran’s hostile intent and the effectiveness of U.S. counter‑drone technology in defending a key allied airfield. It underscores the need for a strong deterrent posture and hints at the broader strategic stakes of protecting American assets abroad.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the shoot‑down signals a tangible rise in regional tensions that could spill over into broader U.S.–Iran confrontations, potentially affecting travel, energy markets, or military spending. Keep an eye on official statements from the Pentagon and the UK Ministry of Defence in the coming days for clues about whether this will trigger diplomatic fallout or a tightening of security protocols.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg\" alt=\"Pakistani soldiers line up beside Saudi armored vehicles as the kingdom braces for a fresh surge of Houthi attacks.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Pakistani soldiers line up beside Saudi armored vehicles as the kingdom braces for a fresh surge of Houthi attacks.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the deployment as a symptom of a broader regional crisis, stressing how Iran‑backed Houthis threaten civilian safety and how Saudi Arabia’s reliance on foreign troops underscores the fragility of Gulf security. It hints at the human cost of the Yemen war and the diplomatic tug‑of‑war between Tehran and Riyadh.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">None of the supplied articles come from a centrist or wire service, so a neutral framing is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News spotlights the cyber‑attack on the UK welfare system as a technical breach that was contained without personal data loss, underscoring government resilience and the need for robust digital defenses. The same outlet portrays the drone incident as a clear Iranian aggression thwarted by U.S. counter‑drone tech, emphasizing military readiness and the protection of allied sovereign bases.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the story signals that geopolitical flashpoints can spill into daily life—whether through disrupted public services or heightened security alerts near home. Keep an eye on official statements from Saudi and Pakistani ministries, UK DWP updates, and any further drone sightings, as each will indicate whether these tensions are escalating or being contained.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Legal battles spotlight rights concerns in Pakistan, Ukraine and the Philippines",
+          "summary": "A Pakistani Christian faces a death sentence for blasphemy, Kyiv imposes new limits on reporting Russian strikes, and the Philippines reopens a trial over Duterte’s anti‑drug killings, each raising questions about due process and freedom of expression. International observers are urging safeguards against abuse.",
+          "tags": [
+            "#HumanRights",
+            "#Law",
+            "#FreedomOfPress"
+          ],
+          "source_ids": [
+            0,
+            4,
+            14
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox)",
+              "title": "Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him",
+              "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+              "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/church-masih-2.jpg",
+            "imageSearchQuery": "Shahzad Masih Pakistan blasphemy death sentence court",
+            "caption": "Shahzad Masih stands before a Pakistani courtroom as his death sentence for alleged blasphemy fuels an international legal pushback.",
+            "biasLeft": "The New York Times frames Ukraine’s new media rules as an infringement on press freedom, stressing the public’s right to know how the war is being fought. It highlights the risk of state secrecy eroding democratic accountability and points to journalists as frontline defenders of truth. The tone leans toward alarm over the chilling effect on independent reporting.",
+            "biasNeutral": "The BBC report sticks to the facts of the Philippines murder trial, outlining the charges, the number of victims, and the broader context of Duterte’s drug war. It notes the legal reopening as a chance for accountability without inserting overt judgment, while flagging lingering questions about the judiciary’s independence.",
+            "biasRight": "Fox News zeroes in on the religious dimension of Shahzad Masih’s case, portraying it as a humanitarian crisis that demands U.S. intervention. It casts the Pakistani judiciary as hostile to minorities and hints at broader security implications for regional stability. The narrative underscores the urgency of diplomatic pressure to save the defendant.",
+            "reflection": "These three legal battles matter because they each test how governments balance security, sovereignty, and individual rights—issues that can affect everyday freedoms and safety. Watch for the Pakistani Supreme Court’s appeal decision, Ukraine’s enforcement of its media ban, and the verdict in the Philippine trial, as each will signal how far authorities will go to curb dissent or enforce accountability."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/church-masih-2.jpg\" alt=\"Shahzad Masih stands before a Pakistani courtroom as his death sentence for alleged blasphemy fuels an international legal pushback.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Shahzad Masih stands before a Pakistani courtroom as his death sentence for alleged blasphemy fuels an international legal pushback.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames Ukraine’s new media rules as an infringement on press freedom, stressing the public’s right to know how the war is being fought. It highlights the risk of state secrecy eroding democratic accountability and points to journalists as frontline defenders of truth. The tone leans toward alarm over the chilling effect on independent reporting.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the facts of the Philippines murder trial, outlining the charges, the number of victims, and the broader context of Duterte’s drug war. It notes the legal reopening as a chance for accountability without inserting overt judgment, while flagging lingering questions about the judiciary’s independence.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News zeroes in on the religious dimension of Shahzad Masih’s case, portraying it as a humanitarian crisis that demands U.S. intervention. It casts the Pakistani judiciary as hostile to minorities and hints at broader security implications for regional stability. The narrative underscores the urgency of diplomatic pressure to save the defendant.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These three legal battles matter because they each test how governments balance security, sovereignty, and individual rights—issues that can affect everyday freedoms and safety. Watch for the Pakistani Supreme Court’s appeal decision, Ukraine’s enforcement of its media ban, and the verdict in the Philippine trial, as each will signal how far authorities will go to curb dissent or enforce accountability.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Switzerland loosens arms‑export rules while gold rush fuels disease outbreaks",
+          "summary": "Voters approved a change that would let Swiss firms sell weapons to 36 NATO allies even in wartime, sparking neutrality debates, as soaring gold prices drive illegal mining that spreads lethal diseases in vulnerable regions. Both stories illustrate how market forces can clash with ethical and health considerations.",
+          "tags": [
+            "#ArmsTrade",
+            "#GoldMining",
+            "#PublicHealth"
+          ],
+          "source_ids": [
+            2,
+            3
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+              "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+              "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+            "imageSearchQuery": "Switzerland arms export vote 2026",
+            "caption": "Swiss lawmakers approve a shift that could let weapons flow to 36 Western allies even during active conflicts, igniting a debate over the nation’s historic neutrality.",
+            "biasLeft": "Progressive outlets spotlight the human toll of soaring gold prices, emphasizing how illegal mining fuels deadly disease outbreaks in vulnerable communities. They frame the gold rush as a symptom of a profit‑driven system that exploits labor and environment, calling for stricter regulation and corporate accountability.",
+            "biasNeutral": "Centrist coverage sticks to the facts: a parliamentary vote to relax export controls, the list of 36 potential buyer countries, and opposition warnings that the change could erode Swiss neutrality. It also reports on record‑high gold prices driving unsafe mining practices, noting both economic incentives and health risks without overt editorialising.",
+            "biasRight": "Right‑leaning outlets did not cover these topics in the supplied articles.",
+            "reflection": "For everyday citizens, the arms‑export shift could mean Swiss-made weapons end up in distant wars, raising moral questions about where tax dollars are effectively spent. Watch the next few days for government statements on implementation timelines and any legal challenges, as they will indicate how quickly the new policy could reshape Switzerland’s defence trade and its global reputation."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg\" alt=\"Swiss lawmakers approve a shift that could let weapons flow to 36 Western allies even during active conflicts, igniting a debate over the nation’s historic neutrality.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Swiss lawmakers approve a shift that could let weapons flow to 36 Western allies even during active conflicts, igniting a debate over the nation’s historic neutrality.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets spotlight the human toll of soaring gold prices, emphasizing how illegal mining fuels deadly disease outbreaks in vulnerable communities. They frame the gold rush as a symptom of a profit‑driven system that exploits labor and environment, calling for stricter regulation and corporate accountability.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Centrist coverage sticks to the facts: a parliamentary vote to relax export controls, the list of 36 potential buyer countries, and opposition warnings that the change could erode Swiss neutrality. It also reports on record‑high gold prices driving unsafe mining practices, noting both economic incentives and health risks without overt editorialising.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning outlets did not cover these topics in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the arms‑export shift could mean Swiss-made weapons end up in distant wars, raising moral questions about where tax dollars are effectively spent. Watch the next few days for government statements on implementation timelines and any legal challenges, as they will indicate how quickly the new policy could reshape Switzerland’s defence trade and its global reputation.</p>"
         }
       ],
       "rawCount": 15
@@ -180,15 +216,92 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "UK work‑benefits agency hit by suspected hack; experts warn data breaches can linger for years",
-          "summary": "The Department for Work and Pensions says a cyber incident may have disrupted its services, while security specialists explain that stolen information can reappear long after an initial breach, urging people to use credit freezes and password managers.",
+          "headline": "AI tools assist a Manhattan man with dating, help gamers clone GTA VI, and improve a bionic eye prototype",
+          "summary": "A New Yorker used chatbots and AI agents to polish his dating profile, analyze recorded conversations, and even schedule outings, while hobbyists employ leaked game data and AI to recreate Grand Theft Auto VI, and researchers use an AI‑trained bionic eye to generate clearer visual signals. The stories show how artificial‑intelligence systems are moving from novelty to everyday problem‑solving across romance, entertainment and health.",
           "tags": [
-            "#cybersecurity",
-            "#UKgovernment"
+            "#AI",
+            "#Tech",
+            "#Dating",
+            "#Gaming",
+            "#Health"
           ],
           "source_ids": [
             0,
+            6,
+            8
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "A.I. Is His Wingman",
+              "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "AI bionic eye breakthrough could help restore sight",
+              "url": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "AI wingman Manhattan dating chatbot profile",
+            "caption": "A Manhattan man scrolls through AI‑generated prompts on his phone, the digital wingman shaping his love life while gamers hack GTA VI and researchers fine‑tune a bionic eye.",
+            "biasLeft": "The NYT frames the AI wingman as a tool for personal empowerment, stressing how it can boost confidence and help craft a more authentic dating profile. It also raises privacy alarms about secretly recorded conversations and data harvesting. The piece does not address the gaming or biomedical angles.",
+            "biasNeutral": "The BBC report sticks to the facts: gamers are feeding leaked GTA VI assets into AI models to recreate a PC version ahead of any official release. It notes the technical ingenuity and the lingering uncertainty about when Rockstar will launch a legitimate PC edition. It does not cover the dating or bionic‑eye stories.",
+            "biasRight": "Fox News highlights the bionic‑eye breakthrough as a tangible, American‑led health innovation that could restore sight with less electrical current. The article emphasizes the practical, economic benefits of turning AI‑driven neural feedback into a marketable medical device. It does not discuss the dating or gaming developments.",
+            "reflection": "These three AI applications show how the technology is slipping into everyday life—shaping romance, recreating beloved games, and restoring vision—so ordinary people will feel the impact soon. Watch for the next batch of GTA VI PC leaks, the rollout of commercial AI dating assistants, and any clinical trial updates on the bionic eye in the coming days."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg\" alt=\"A Manhattan man scrolls through AI‑generated prompts on his phone, the digital wingman shaping his love life while gamers hack GTA VI and researchers fine‑tune a bionic eye.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A Manhattan man scrolls through AI‑generated prompts on his phone, the digital wingman shaping his love life while gamers hack GTA VI and researchers fine‑tune a bionic eye.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the AI wingman as a tool for personal empowerment, stressing how it can boost confidence and help craft a more authentic dating profile. It also raises privacy alarms about secretly recorded conversations and data harvesting. The piece does not address the gaming or biomedical angles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the facts: gamers are feeding leaked GTA VI assets into AI models to recreate a PC version ahead of any official release. It notes the technical ingenuity and the lingering uncertainty about when Rockstar will launch a legitimate PC edition. It does not cover the dating or bionic‑eye stories.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the bionic‑eye breakthrough as a tangible, American‑led health innovation that could restore sight with less electrical current. The article emphasizes the practical, economic benefits of turning AI‑driven neural feedback into a marketable medical device. It does not discuss the dating or gaming developments.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These three AI applications show how the technology is slipping into everyday life—shaping romance, recreating beloved games, and restoring vision—so ordinary people will feel the impact soon. Watch for the next batch of GTA VI PC leaks, the rollout of commercial AI dating assistants, and any clinical trial updates on the bionic eye in the coming days.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Uber launches pilot that lets 10‑year‑olds ride alone in select U.S. cities",
+          "summary": "The ride‑hailing service is testing a program in Austin, Nashville and Madison that allows children as young as ten to travel without an adult, using live‑video monitoring, PIN verification and safety alerts. Parents and regulators are watching to see whether the technology can keep young riders safe while giving families more flexibility.",
+          "tags": [
+            "#Uber",
+            "#Transportation",
+            "#Safety",
+            "#Kids"
+          ],
+          "source_ids": [
             1
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Uber Kids lets 10-year-olds ride alone. Would you?",
+              "url": "https://www.foxnews.com/tech/uber-kids-lets-10-year-olds-ride-alone"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/uber-kids-002.jpg",
+            "imageSearchQuery": "Uber Kids pilot 10-year-olds ride alone live video PIN verification RideCheck",
+            "caption": "A teenager watches as a 10‑year‑old steps into an Uber Kids vehicle during the new pilot in Austin.",
+            "biasLeft": "No left‑leaning outlet covered this story in the provided articles.",
+            "biasNeutral": "No centrist outlet covered this story in the provided articles.",
+            "biasRight": "Fox Tech frames the pilot as a tech‑driven safety solution, highlighting live video feeds, PIN verification and RideCheck alerts as safeguards. It points to parental convenience, letting kids travel alone without compromising security. The piece also hints at market expansion, suggesting the feature could become a new revenue stream for Uber.",
+            "reflection": "For parents, the rollout matters because it promises a monitored way for younger kids to use ride‑hailing services, potentially easing logistics for busy families. Watch for any feedback on safety incidents or regulatory responses in the next few days, as they will shape whether the pilot scales nationally."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/uber-kids-002.jpg\" alt=\"A teenager watches as a 10‑year‑old steps into an Uber Kids vehicle during the new pilot in Austin.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A teenager watches as a 10‑year‑old steps into an Uber Kids vehicle during the new pilot in Austin.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlet covered this story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist outlet covered this story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech frames the pilot as a tech‑driven safety solution, highlighting live video feeds, PIN verification and RideCheck alerts as safeguards. It points to parental convenience, letting kids travel alone without compromising security. The piece also hints at market expansion, suggesting the feature could become a new revenue stream for Uber.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For parents, the rollout matters because it promises a monitored way for younger kids to use ride‑hailing services, potentially easing logistics for busy families. Watch for any feedback on safety incidents or regulatory responses in the next few days, as they will shape whether the pilot scales nationally.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Cyber‑attack warnings rise after UK benefits portal outage and new data‑breach tactics emerge",
+          "summary": "The Department for Work and Pensions reported service disruptions that may stem from a hacker intrusion, while security expert Kurt “CyberGuy” Knutsson warned that stolen data can be weaponised years later and urged free credit freezes and password managers. Together they underscore that breaches are not isolated events but part of an ongoing threat cycle affecting both governments and individuals.",
+          "tags": [
+            "#Cybersecurity",
+            "#DataBreach",
+            "#UK",
+            "#Privacy"
+          ],
+          "source_ids": [
+            2,
+            3
           ],
           "sources": [
             {
@@ -204,91 +317,61 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
-            "imageSearchQuery": "UK DWP cyber incident hack benefits agency servers",
-            "caption": "Technicians stare at blinking monitors as the Department for Work and Pensions scrambles to restore services after a suspected hack.",
-            "biasLeft": "None of the supplied sources represent a progressive or left‑leaning outlet, so there is no left‑wing framing to report.",
-            "biasNeutral": "The BBC sticks to the facts: the DWP’s pensions and benefits services remain offline after a reported cyber incident, and the former chief technology officer hinted at a possible hack, though the government has not confirmed it. The piece stresses the uncertainty around the cause and the lack of official confirmation. It also notes the impact on users trying to access their benefits.",
-            "biasRight": "Fox Tech’s coverage leans toward the security‑and‑personal‑responsibility angle, warning that a breach is only the start and that criminals can exploit stolen data for years. It stresses practical steps like free credit freezes and using password managers to mitigate fallout. The tone underscores the economic risk to individuals and the need for vigilance against ongoing threats.",
-            "reflection": "For ordinary citizens, the lingering nature of a breach means their personal data could be weaponised long after the headline fades, so monitoring credit reports and freezing accounts is prudent. In the next few days watch for any official DWP statements confirming the breach and any guidance on protecting benefit claimants’ information."
+            "imageSearchQuery": "UK benefits portal cyber incident DWP outage",
+            "caption": "A blank screen on the Department for Work and Pensions website after a suspected cyber‑attack left thousands of claimants stranded.",
+            "biasLeft": "Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be reported here.",
+            "biasNeutral": "The BBC sticks to the facts: the benefits portal remains down, officials have not confirmed a hack, and the former CTO hints at a possible intrusion. It stresses uncertainty and the immediate impact on claimants.",
+            "biasRight": "Fox Tech pivots to the aftermath of data breaches, warning that stolen information can be weaponised years later and urging readers to freeze credit and use password managers, framing the incident as a personal security threat.",
+            "reflection": "For anyone receiving benefits, the outage could mean delayed payments and exposure of personal data, so checking bank statements and credit reports this week is prudent. Watch for a government statement confirming the breach and any advisory on credential changes."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg\" alt=\"Technicians stare at blinking monitors as the Department for Work and Pensions scrambles to restore services after a suspected hack.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Technicians stare at blinking monitors as the Department for Work and Pensions scrambles to restore services after a suspected hack.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">None of the supplied sources represent a progressive or left‑leaning outlet, so there is no left‑wing framing to report.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: the DWP’s pensions and benefits services remain offline after a reported cyber incident, and the former chief technology officer hinted at a possible hack, though the government has not confirmed it. The piece stresses the uncertainty around the cause and the lack of official confirmation. It also notes the impact on users trying to access their benefits.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech’s coverage leans toward the security‑and‑personal‑responsibility angle, warning that a breach is only the start and that criminals can exploit stolen data for years. It stresses practical steps like free credit freezes and using password managers to mitigate fallout. The tone underscores the economic risk to individuals and the need for vigilance against ongoing threats.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary citizens, the lingering nature of a breach means their personal data could be weaponised long after the headline fades, so monitoring credit reports and freezing accounts is prudent. In the next few days watch for any official DWP statements confirming the breach and any guidance on protecting benefit claimants’ information.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg\" alt=\"A blank screen on the Department for Work and Pensions website after a suspected cyber‑attack left thousands of claimants stranded.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A blank screen on the Department for Work and Pensions website after a suspected cyber‑attack left thousands of claimants stranded.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be reported here.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: the benefits portal remains down, officials have not confirmed a hack, and the former CTO hints at a possible intrusion. It stresses uncertainty and the immediate impact on claimants.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech pivots to the aftermath of data breaches, warning that stolen information can be weaponised years later and urging readers to freeze credit and use password managers, framing the incident as a personal security threat.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone receiving benefits, the outage could mean delayed payments and exposure of personal data, so checking bank statements and credit reports this week is prudent. Watch for a government statement confirming the breach and any advisory on credential changes.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "OpenAI sues Apple over alleged trade‑secret theft; Google Gemini admits some user data may be reviewed by humans",
-          "summary": "The lawsuit claims Apple obtained confidential AI research via a former employee, while Google acknowledges that parts of Gmail data could be accessed during model training, raising fresh concerns about privacy in generative AI tools.",
+          "id": "topic-4",
+          "headline": "OpenAI files counter‑claim against Apple alleging theft of AI trade secrets",
+          "summary": "The maker of ChatGPT accuses the tech giant of misappropriating proprietary information through a former employee, intensifying a legal battle that could shape how AI research is protected within large corporations. The case may set precedents for future disputes over intellectual property in the fast‑moving artificial‑intelligence arena.",
           "tags": [
-            "#AI",
-            "#privacy",
-            "#legal"
+            "#OpenAI",
+            "#Apple",
+            "#Legal",
+            "#TradeSecrets"
           ],
           "source_ids": [
-            3,
-            7
+            5
           ],
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
               "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
               "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Google Gemini may expose private emails to reviewers",
-              "url": "https://www.foxnews.com/tech/google-gemini-expose-private-emails-reviewers"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
-            "imageSearchQuery": "OpenAI Apple trade secrets lawsuit",
-            "caption": "OpenAI hits Apple with a countersuit over alleged AI code theft as Google admits Gemini may let human reviewers see snippets of user data.",
-            "biasLeft": "None of the supplied pieces come from a progressive outlet, so there is no left‑leaning framing to report. Consequently we cannot point to any systemic or human‑rights angle from these sources.",
-            "biasNeutral": "The BBC sticks to the facts: it outlines OpenAI's countersuit against Apple and notes the legal back‑and‑forth without editorial spin, while also reporting Google's admission that some Gemini data may be reviewed by humans. It presents both stories as developing legal and privacy issues, leaving interpretation to the reader.",
-            "biasRight": "Fox Tech frames the Gemini episode as a security breach, highlighting that private Gmail billing details were pulled into chats and suggesting big‑tech overreach. It emphasizes the risk to user privacy and calls for scrutiny of corporate data practices.",
-            "reflection": "These cases matter because they expose how quickly AI companies can become embroiled in disputes over intellectual property and user privacy, which could translate into tighter controls or new fees for everyday users. Keep an eye on upcoming court filings from OpenAI and Apple and any changes Google makes to its privacy notices, as both will signal how the industry will handle data access and protection in the near term."
+            "imageSearchQuery": "OpenAI Apple counterclaim trade secrets lawsuit",
+            "caption": "OpenAI files a counter‑claim accusing Apple of pilfering its AI research after a staff defection.",
+            "biasLeft": "No left‑leaning coverage is present in the supplied articles.",
+            "biasNeutral": "The neutral report sticks to the facts: OpenAI alleges that Apple obtained proprietary AI material via a former employee and has filed a counter‑claim. It notes the legal back‑and‑forth without adding editorial spin.",
+            "biasRight": "No right‑leaning coverage is present in the supplied articles.",
+            "reflection": "For anyone using AI tools, the dispute could affect how quickly new features roll out on Apple devices. Keep an eye on court filings in the next few days for clues about whether Apple will have to change its development roadmap."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg\" alt=\"OpenAI hits Apple with a countersuit over alleged AI code theft as Google admits Gemini may let human reviewers see snippets of user data.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">OpenAI hits Apple with a countersuit over alleged AI code theft as Google admits Gemini may let human reviewers see snippets of user data.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">None of the supplied pieces come from a progressive outlet, so there is no left‑leaning framing to report. Consequently we cannot point to any systemic or human‑rights angle from these sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: it outlines OpenAI&#39;s countersuit against Apple and notes the legal back‑and‑forth without editorial spin, while also reporting Google&#39;s admission that some Gemini data may be reviewed by humans. It presents both stories as developing legal and privacy issues, leaving interpretation to the reader.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech frames the Gemini episode as a security breach, highlighting that private Gmail billing details were pulled into chats and suggesting big‑tech overreach. It emphasizes the risk to user privacy and calls for scrutiny of corporate data practices.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These cases matter because they expose how quickly AI companies can become embroiled in disputes over intellectual property and user privacy, which could translate into tighter controls or new fees for everyday users. Keep an eye on upcoming court filings from OpenAI and Apple and any changes Google makes to its privacy notices, as both will signal how the industry will handle data access and protection in the near term.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg\" alt=\"OpenAI files a counter‑claim accusing Apple of pilfering its AI research after a staff defection.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">OpenAI files a counter‑claim accusing Apple of pilfering its AI research after a staff defection.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning coverage is present in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral report sticks to the facts: OpenAI alleges that Apple obtained proprietary AI material via a former employee and has filed a counter‑claim. It notes the legal back‑and‑forth without adding editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage is present in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone using AI tools, the dispute could affect how quickly new features roll out on Apple devices. Keep an eye on court filings in the next few days for clues about whether Apple will have to change its development roadmap.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Researchers develop AI‑guided bionic eye that produces clearer visual signals with less electrical current",
-          "summary": "By training a retinal implant on the brain responses of a blind participant, UC Santa Barbara scientists achieved more predictable phosphene patterns, a step toward restoring usable sight for people with vision loss.",
-          "tags": [
-            "#bionics",
-            "#AI",
-            "#healthtech"
-          ],
-          "source_ids": [
-            6
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox Tech)",
-              "title": "AI bionic eye breakthrough could help restore sight",
-              "url": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/woman-at-eye-doctor-getting-exam.jpg",
-            "imageSearchQuery": "AI bionic eye UC Santa Barbara phosphenes blind man",
-            "caption": "Researchers use an AI trained on a blind participant’s brain signals to fire clearer visual flashes with far less electricity.",
-            "biasLeft": "Left‑leaning outlets do not appear to have covered this story in the supplied material.",
-            "biasNeutral": "Centrist or wire services do not appear to have covered this story in the supplied material.",
-            "biasRight": "The Fox Tech piece frames the breakthrough as a tech‑driven solution that could cut power needs, lower costs, and speed up the path to restoring sight for the visually impaired, highlighting the practical benefits of AI‑enhanced implants.",
-            "reflection": "For anyone facing vision loss, a bionic eye that works with less current could mean safer, longer‑lasting implants and a quicker rollout of affordable devices. Keep an eye on upcoming clinical trial results and any FDA filings that would signal when the technology might become publicly available."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/10/woman-at-eye-doctor-getting-exam.jpg\" alt=\"Researchers use an AI trained on a blind participant’s brain signals to fire clearer visual flashes with far less electricity.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Researchers use an AI trained on a blind participant’s brain signals to fire clearer visual flashes with far less electricity.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets do not appear to have covered this story in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Centrist or wire services do not appear to have covered this story in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The Fox Tech piece frames the breakthrough as a tech‑driven solution that could cut power needs, lower costs, and speed up the path to restoring sight for the visually impaired, highlighting the practical benefits of AI‑enhanced implants.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone facing vision loss, a bionic eye that works with less current could mean safer, longer‑lasting implants and a quicker rollout of affordable devices. Keep an eye on upcoming clinical trial results and any FDA filings that would signal when the technology might become publicly available.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Jensen Huang’s return as Nvidia CEO sparks board showdown, market volatility and scrutiny of Chinese influence",
-          "summary": "After a brief ouster, the founder was reinstated with backing from the White House, prompting Nvidia’s board to contest the move, unsettling investors and affecting Asian tech stocks while also highlighting concerns over corporate governance and geopolitical ties.",
+          "id": "topic-5",
+          "headline": "Tech sector upheaval: Nvidia leadership clash, Asian market swing, eVTOL showcase, Meta data‑center, and a shortage of elevator technicians",
+          "summary": "From President Trump’s alleged pressure that reinstated Nvidia CEO Jensen Huang and the company’s volatile stock performance, to Asian investors reacting to Nvidia’s leadership drama, the industry also saw a solo Jetson One eVTOL flight over NASA, a massive Meta data‑center construction, and a growing shortage of skilled elevator mechanics. These disparate events illustrate the breadth of challenges and rapid developments confronting today’s technology landscape.",
           "tags": [
             "#Nvidia",
-            "#leadership",
-            "#markets"
+            "#AI",
+            "#Finance",
+            "#Transportation",
+            "#Infrastructure"
           ],
           "source_ids": [
+            4,
+            7,
+            9,
             10,
             11,
             12,
@@ -296,6 +379,21 @@
             14
           ],
           "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Transportation secretary Sean Duffy flies $148K Jetson One at NASA",
+              "url": "https://www.foxnews.com/tech/transportation-secretary-sean-duffy-flies-148k-jetson-one-nasa"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Fox News AI Newsletter: Locals 'never seen nothing like' hulking Meta data center",
+              "url": "https://www.foxnews.com/tech/ai-newsletter-locals-never-seen-nothing-like-hulking-meta-data-center"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+              "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Neutral (BBC Tech)",
               "title": "Asia made a big AI bet on Nvidia. What happens now? ",
@@ -323,51 +421,15 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/11/23/business/00alice-huang/00alice-huang-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Jensen Huang Nvidia board return Chinese influence",
-            "caption": "Jensen Huang returns to Nvidia, igniting a board clash and fresh scrutiny over Chinese ties.",
-            "biasLeft": "Left‑leaning coverage zeroes in on Huang’s personal missteps – his breach of Nvidia’s code of conduct and public apology – and frames the episode as a governance failure amplified by political interference from Trump. It also spotlights Alice Huang’s background to cast the scandal as part of a broader Chinese espionage narrative.",
-            "biasNeutral": "Neutral reporting sticks to the market facts: Asian equities spiked then fell after Huang’s surprise comeback, and the board’s dispute is described without attributing blame. The piece raises the volatility as a measurable outcome rather than a political story.",
-            "biasRight": "No right‑leaning sources were provided in the article set.",
-            "reflection": "For everyday investors and tech workers, the board turmoil could reshape Nvidia’s product timeline and affect the AI‑chip market’s valuation. Keep an eye on any official board statements or SEC filings in the next few days, and watch how Nvidia’s share price reacts to the leadership saga."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/duffy-jetson-one-nasa-001.jpg",
+            "imageSearchQuery": "Jetson One NASA airshow eVTOL",
+            "caption": "Secretary Sean Duffy pilots a $148,000 Jetson One over Kennedy Space Center while a squadron of eVTOLs streaks across the sky.",
+            "biasLeft": "The New York Times zeroes in on Nvidia’s internal crisis – Jensen Huang’s public apology and therapy admission – and frames it as a leadership failure that could cool venture‑capital fever, especially after Anthropic’s wobbling debut. The tone leans toward the human cost and systemic risk to the startup ecosystem.",
+            "biasNeutral": "The BBC sticks to the facts: Asian markets swung wildly after Huang’s surprise return, and a chronic shortage of elevator mechanics is traced to pay structures and demand. It offers data points without assigning blame, leaving the narrative open‑ended.",
+            "biasRight": "Fox News spotlights the spectacle of high‑tech patriotism – a government official flying a pricey Jetson One and a public eVTOL display – and hypes Meta’s hulking new data centre as a sign of American AI dominance and economic opportunity.",
+            "reflection": "For everyday people, Nvidia’s leadership drama ripples into AI‑chip prices, stock market swings in Asia, and the pace of new tech roll‑outs like eVTOLs and massive data centres. Keep an eye on Nvidia’s next earnings release and Asian index movements; they’ll signal whether the sector stabilises or fuels further volatility."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/23/business/00alice-huang/00alice-huang-mediumSquareAt3X.jpg\" alt=\"Jensen Huang returns to Nvidia, igniting a board clash and fresh scrutiny over Chinese ties.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Jensen Huang returns to Nvidia, igniting a board clash and fresh scrutiny over Chinese ties.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage zeroes in on Huang’s personal missteps – his breach of Nvidia’s code of conduct and public apology – and frames the episode as a governance failure amplified by political interference from Trump. It also spotlights Alice Huang’s background to cast the scandal as part of a broader Chinese espionage narrative.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral reporting sticks to the market facts: Asian equities spiked then fell after Huang’s surprise comeback, and the board’s dispute is described without attributing blame. The piece raises the volatility as a measurable outcome rather than a political story.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning sources were provided in the article set.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors and tech workers, the board turmoil could reshape Nvidia’s product timeline and affect the AI‑chip market’s valuation. Keep an eye on any official board statements or SEC filings in the next few days, and watch how Nvidia’s share price reacts to the leadership saga.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Gamers use AI tools and leaked code to recreate Grand Theft Auto VI ahead of its official PC release",
-          "summary": "Community modders are combining machine‑learning image generation with unauthorized game files to produce playable versions of the anticipated title, illustrating how AI can accelerate piracy and challenge developers’ control over unreleased software.",
-          "tags": [
-            "#gaming",
-            "#AI",
-            "#piracy"
-          ],
-          "source_ids": [
-            4,
-            8
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-              "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "How A.I. Is Transforming Mathematics",
-              "url": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg",
-            "imageSearchQuery": "GTA 6 AI clone gamers leaked code PC release",
-            "caption": "Fans stitch together leaked assets and AI‑generated textures to build a playable GTA VI prototype while Rockstar’s official PC version remains pending.",
-            "biasLeft": "The left‑leaning outlet provided no coverage of this GTA‑6 cloning story.",
-            "biasNeutral": "The BBC report sticks to the facts: gamers are repurposing leaked game files and AI tools to assemble a rough version of Grand Theft Auto VI, driven by frustration over the uncertain PC launch date. It notes the technical ingenuity but also the legal gray area, and highlights that the community’s effort is a stop‑gap while Rockstar stays silent. The piece leaves open whether Rockstar will respond or accelerate its own PC release.",
-            "biasRight": "The right‑leaning outlet provided no coverage of this GTA‑6 cloning story.",
-            "reflection": "This matters because it shows how quickly fan communities can bypass official release windows, potentially eroding a publisher’s revenue and control over its IP. Watch for any statements from Rockstar or legal actions in the next few days, which will signal how seriously the industry takes AI‑driven piracy."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg\" alt=\"Fans stitch together leaked assets and AI‑generated textures to build a playable GTA VI prototype while Rockstar’s official PC version remains pending.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Fans stitch together leaked assets and AI‑generated textures to build a playable GTA VI prototype while Rockstar’s official PC version remains pending.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning outlet provided no coverage of this GTA‑6 cloning story.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the facts: gamers are repurposing leaked game files and AI tools to assemble a rough version of Grand Theft Auto VI, driven by frustration over the uncertain PC launch date. It notes the technical ingenuity but also the legal gray area, and highlights that the community’s effort is a stop‑gap while Rockstar stays silent. The piece leaves open whether Rockstar will respond or accelerate its own PC release.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The right‑leaning outlet provided no coverage of this GTA‑6 cloning story.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>This matters because it shows how quickly fan communities can bypass official release windows, potentially eroding a publisher’s revenue and control over its IP. Watch for any statements from Rockstar or legal actions in the next few days, which will signal how seriously the industry takes AI‑driven piracy.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/duffy-jetson-one-nasa-001.jpg\" alt=\"Secretary Sean Duffy pilots a $148,000 Jetson One over Kennedy Space Center while a squadron of eVTOLs streaks across the sky.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Secretary Sean Duffy pilots a $148,000 Jetson One over Kennedy Space Center while a squadron of eVTOLs streaks across the sky.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times zeroes in on Nvidia’s internal crisis – Jensen Huang’s public apology and therapy admission – and frames it as a leadership failure that could cool venture‑capital fever, especially after Anthropic’s wobbling debut. The tone leans toward the human cost and systemic risk to the startup ecosystem.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: Asian markets swung wildly after Huang’s surprise return, and a chronic shortage of elevator mechanics is traced to pay structures and demand. It offers data points without assigning blame, leaving the narrative open‑ended.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News spotlights the spectacle of high‑tech patriotism – a government official flying a pricey Jetson One and a public eVTOL display – and hypes Meta’s hulking new data centre as a sign of American AI dominance and economic opportunity.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, Nvidia’s leadership drama ripples into AI‑chip prices, stock market swings in Asia, and the pace of new tech roll‑outs like eVTOLs and massive data centres. Keep an eye on Nvidia’s next earnings release and Asian index movements; they’ll signal whether the sector stabilises or fuels further volatility.</p>"
         }
       ],
       "rawCount": 15
@@ -376,19 +438,20 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Nvidia CEO Jensen Huang’s return fuels AI stock rally and office‑space scramble in New York",
-          "summary": "The reinstatement of Jensen Huang at Nvidia removed a key uncertainty for investors, sending the company’s shares sharply higher and prompting AI firms to expand their New York footprints despite a tight office market. The move highlights growing “key‑person” risk concerns in big‑tech and underscores the sector’s influence on both Wall Street and commercial real‑estate trends.",
+          "headline": "AI stocks surge as Nvidia reinstates Jensen Huang, sparking broader market rally",
+          "summary": "The board's decision to bring back Nvidia's founder as CEO removed a key uncertainty for investors, driving the S&P 500 and Nasdaq higher and prompting Asian markets to swing sharply. The rally also boosted demand for office space in New York as AI firms expand.",
           "tags": [
             "#AI",
             "#Nvidia",
-            "#WallStreet",
-            "#RealEstate"
+            "#stocks",
+            "#market"
           ],
           "source_ids": [
-            0,
             3,
-            6,
+            5,
+            7,
             10,
+            13,
             14
           ],
           "sources": [
@@ -414,33 +477,107 @@
             },
             {
               "source": "Right (Fox Business)",
+              "title": "Dow closes higher after erasing 1,100-point loss as S&P 500, Nasdaq slip",
+              "url": "https://www.foxbusiness.com/markets/stocks-11-25-2026"
+            },
+            {
+              "source": "Right (Fox Business)",
               "title": "What Jensen Huang’s return means for Nvidia – and Wall Street",
               "url": "https://www.foxbusiness.com/markets/what-jensen-huangs-return-means-nvidia-wall-street"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-sqft-ai-newyorkoffice-promo-zfcv/28biz-sqft-ai-newyorkoffice-promo-zfcv-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Jensen Huang Nvidia return AI stock rally Manhattan office space New York",
-            "caption": "Jensen Huang is back at Nvidia’s helm as Wall Street rallies, while AI firms scramble for every available square foot of Manhattan office space.",
-            "biasLeft": "The New York Times frames the AI boom as a catalyst for Manhattan’s office market, stressing how the surge could revitalize a city that’s long struggled with vacant space. It highlights the creative tactics companies use to cope with a tightening real‑estate market, implying broader urban and social implications.",
-            "biasNeutral": "The BBC sticks to the numbers, noting the volatile swing in Asian equities after Huang’s surprise return and describing the market’s roller‑coaster ride without assigning blame or praise. It presents the facts and leaves the interpretation open.",
-            "biasRight": "Fox Business zeroes in on the economic upside, pointing to Nvidia’s share surge and the removal of a “key‑man risk” overhang that spurred a broader AI‑stock rally. It also raises a cautionary note about “too‑big‑to‑fail” CEOs, framing the story in terms of corporate governance and market confidence.",
-            "reflection": "For the average investor, Nvidia’s rebound can lift portfolio values and signal confidence in AI‑driven growth. For New Yorkers, the scramble for office space could push rents higher and reshape job locations. Keep an eye on Nvidia’s stock trajectory and any official word on succession planning, as well as quarterly office‑vacancy data from Manhattan landlords."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/jensen-huang-stage-open-arms.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Jensen Huang reinstated Nvidia CEO AI stock rally",
+            "caption": "Nvidia’s board rolls out the red carpet as Jensen Huang steps back into the CEO chair, sending AI stocks soaring.",
+            "biasLeft": "The NYT piece frames the AI boom as a catalyst for Manhattan’s office market, stressing how AI firms are reshaping real‑estate demand and creating jobs in the city. It leans on the human‑impact narrative, suggesting the tech surge could help revive a struggling urban economy.",
+            "biasNeutral": "The BBC article simply maps the fallout of Huang’s surprise return on Asian markets, noting the volatility without assigning blame. It sticks to observable price swings and asks what the next move will be, offering a factual snapshot rather than a judgment.",
+            "biasRight": "Fox Business zeroes in on the market upside: Huang’s comeback lifts Nvidia shares, removes a ‘key‑man risk,’ and fuels a broader AI rally that boosts the S&P 500 and Dow. It also raises a cautionary note about the concentration of power, asking whether big‑tech CEOs are becoming ‘too big to fail.’",
+            "reflection": "For everyday investors, Huang’s return is a concrete barometer of how much the market still leans on Nvidia as the AI bellwether; a sustained rally could lift retirement portfolios, while a reversal would signal broader risk aversion. Keep an eye on Nvidia’s daily price action, any further board statements, and the performance of AI‑heavy indices over the next few trading days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/28/multimedia/28biz-sqft-ai-newyorkoffice-promo-zfcv/28biz-sqft-ai-newyorkoffice-promo-zfcv-mediumSquareAt3X.jpg\" alt=\"Jensen Huang is back at Nvidia’s helm as Wall Street rallies, while AI firms scramble for every available square foot of Manhattan office space.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Jensen Huang is back at Nvidia’s helm as Wall Street rallies, while AI firms scramble for every available square foot of Manhattan office space.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the AI boom as a catalyst for Manhattan’s office market, stressing how the surge could revitalize a city that’s long struggled with vacant space. It highlights the creative tactics companies use to cope with a tightening real‑estate market, implying broader urban and social implications.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the numbers, noting the volatile swing in Asian equities after Huang’s surprise return and describing the market’s roller‑coaster ride without assigning blame or praise. It presents the facts and leaves the interpretation open.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business zeroes in on the economic upside, pointing to Nvidia’s share surge and the removal of a “key‑man risk” overhang that spurred a broader AI‑stock rally. It also raises a cautionary note about “too‑big‑to‑fail” CEOs, framing the story in terms of corporate governance and market confidence.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For the average investor, Nvidia’s rebound can lift portfolio values and signal confidence in AI‑driven growth. For New Yorkers, the scramble for office space could push rents higher and reshape job locations. Keep an eye on Nvidia’s stock trajectory and any official word on succession planning, as well as quarterly office‑vacancy data from Manhattan landlords.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/jensen-huang-stage-open-arms.jpg?ve=1&amp;tl=1\" alt=\"Nvidia’s board rolls out the red carpet as Jensen Huang steps back into the CEO chair, sending AI stocks soaring.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia’s board rolls out the red carpet as Jensen Huang steps back into the CEO chair, sending AI stocks soaring.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT piece frames the AI boom as a catalyst for Manhattan’s office market, stressing how AI firms are reshaping real‑estate demand and creating jobs in the city. It leans on the human‑impact narrative, suggesting the tech surge could help revive a struggling urban economy.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC article simply maps the fallout of Huang’s surprise return on Asian markets, noting the volatility without assigning blame. It sticks to observable price swings and asks what the next move will be, offering a factual snapshot rather than a judgment.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business zeroes in on the market upside: Huang’s comeback lifts Nvidia shares, removes a ‘key‑man risk,’ and fuels a broader AI rally that boosts the S&amp;P 500 and Dow. It also raises a cautionary note about the concentration of power, asking whether big‑tech CEOs are becoming ‘too big to fail.’</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, Huang’s return is a concrete barometer of how much the market still leans on Nvidia as the AI bellwether; a sustained rally could lift retirement portfolios, while a reversal would signal broader risk aversion. Keep an eye on Nvidia’s daily price action, any further board statements, and the performance of AI‑heavy indices over the next few trading days.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Black Friday tech sales surge and brands pour money into influencer promotions",
-          "summary": "Despite tighter household budgets, U.S. shoppers spent nearly 6 % more on tech during Black Friday, while marketers increased spending on social‑media influencers to drive holiday sales. The twin trends illustrate how consumer demand for gadgets and the influencer economy are reshaping retail strategies each year.",
+          "headline": "Billionaire Mark Cuban launches venture to cut drug prices, seeks bipartisan and AI support",
+          "summary": "Cuban's new company aims to use technology and cross‑party collaboration to negotiate lower prices for prescription medicines, targeting the rising cost burden on American patients. The effort reflects growing private‑sector interest in health‑care reform.",
           "tags": [
-            "#BlackFriday",
-            "#TechSales",
-            "#InfluencerMarketing"
+            "#healthcare",
+            "#MarkCuban",
+            "#drugprices",
+            "#AI"
           ],
           "source_ids": [
-            1,
-            5
+            0
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+              "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/11/29/multimedia/29biz-corneroffice-cuban-1-qzmj/29biz-corneroffice-cuban-1-qzmj-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Mark Cuban drug price venture bipartisan AI",
+            "caption": "Mark Cuban outlines his new plan to slash prescription costs, saying he'll lean on AI and work across the aisle.",
+            "biasLeft": "The New York Times frames Cuban’s effort as a response to a broken, profit‑driven pharmaceutical system that leaves many patients unable to afford life‑saving meds. It highlights the moral urgency of making drugs affordable and positions AI as a progressive tool to increase transparency. The piece also underscores the rarity of a billionaire openly courting both Democrats and Republicans on a public‑health issue.",
+            "biasNeutral": "No centrist or wire‑service coverage was provided in the supplied materials.",
+            "biasRight": "No conservative‑leaning coverage was provided in the supplied materials.",
+            "reflection": "For everyday people, lower drug prices could mean less out‑of‑pocket stress and more consistent access to needed treatments. In the next few days watch for any formal partnership announcements, regulatory filings, or bipartisan statements that show whether Cuban’s venture can move beyond rhetoric into actionable policy."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/29/multimedia/29biz-corneroffice-cuban-1-qzmj/29biz-corneroffice-cuban-1-qzmj-mediumSquareAt3X.jpg\" alt=\"Mark Cuban outlines his new plan to slash prescription costs, saying he&#39;ll lean on AI and work across the aisle.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Mark Cuban outlines his new plan to slash prescription costs, saying he&#39;ll lean on AI and work across the aisle.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames Cuban’s effort as a response to a broken, profit‑driven pharmaceutical system that leaves many patients unable to afford life‑saving meds. It highlights the moral urgency of making drugs affordable and positions AI as a progressive tool to increase transparency. The piece also underscores the rarity of a billionaire openly courting both Democrats and Republicans on a public‑health issue.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service coverage was provided in the supplied materials.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative‑leaning coverage was provided in the supplied materials.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, lower drug prices could mean less out‑of‑pocket stress and more consistent access to needed treatments. In the next few days watch for any formal partnership announcements, regulatory filings, or bipartisan statements that show whether Cuban’s venture can move beyond rhetoric into actionable policy.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Harsh European winter threatens to push energy costs beyond pre‑war levels, UK agrees to EU participation fee",
+          "summary": "The International Energy Agency warned that the coming cold snap could drive electricity and gas prices higher, while Britain disclosed a financial contribution to support the EU's operating budget, highlighting the fiscal strain on both regions. Energy security and budgetary commitments are becoming tightly linked.",
+          "tags": [
+            "#energy",
+            "#Europe",
+            "#winter",
+            "#UK"
+          ],
+          "source_ids": [
+            2,
+            9
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "UK to pay 'participation' fee to deliver EU deals",
+              "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+            "imageSearchQuery": "European winter energy prices IEA pre-war levels",
+            "caption": "A bitter European winter threatens to push energy bills past pre‑war levels, with the IEA warning the system won't rebound soon.",
+            "biasLeft": "Progressive outlets would likely stress how soaring costs hit low‑income households hardest and argue for faster green‑energy investment, framing the issue as a social‑justice and climate‑transition challenge. The supplied articles contain no such commentary.",
+            "biasNeutral": "Neutral coverage sticks to the facts: IEA chief Fatih Birol says a return to pre‑war energy conditions is \"impossible,\" and legal documents show the UK will pay a participation fee to cover EU operating costs. Both pieces avoid speculation and focus on official statements.",
+            "biasRight": "Conservative commentary would probably highlight the fiscal impact on taxpayers, the need to protect national energy security, and the potential strain of the EU fee on the UK budget. The source material does not provide this perspective.",
+            "reflection": "For everyday consumers, the takeaway is higher heating bills and a possible squeeze on household budgets, while the UK’s EU fee adds another line to the public purse. Watch for any government announcements on energy subsidies or negotiations with the EU in the coming days, as they will indicate how the pressure will be managed."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg\" alt=\"A bitter European winter threatens to push energy bills past pre‑war levels, with the IEA warning the system won&#39;t rebound soon.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A bitter European winter threatens to push energy bills past pre‑war levels, with the IEA warning the system won&#39;t rebound soon.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets would likely stress how soaring costs hit low‑income households hardest and argue for faster green‑energy investment, framing the issue as a social‑justice and climate‑transition challenge. The supplied articles contain no such commentary.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral coverage sticks to the facts: IEA chief Fatih Birol says a return to pre‑war energy conditions is &quot;impossible,&quot; and legal documents show the UK will pay a participation fee to cover EU operating costs. Both pieces avoid speculation and focus on official statements.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative commentary would probably highlight the fiscal impact on taxpayers, the need to protect national energy security, and the potential strain of the EU fee on the UK budget. The source material does not provide this perspective.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday consumers, the takeaway is higher heating bills and a possible squeeze on household budgets, while the UK’s EU fee adds another line to the public purse. Watch for any government announcements on energy subsidies or negotiations with the EU in the coming days, as they will indicate how the pressure will be managed.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Tech sales lift Black Friday despite tight wallets, while UK activists coin 'carspreading' to curb oversized vehicles",
+          "summary": "Consumers spent more on gadgets during the holiday shopping weekend, signaling lingering appetite for electronics even as budgets tighten. In Britain, a grassroots campaign introduced the term “carspreading” to describe the trend of ever‑larger cars, aiming to shift public attitudes toward smaller, greener vehicles.",
+          "tags": [
+            "#BlackFriday",
+            "#techspending",
+            "#consumer",
+            "#carspreading"
+          ],
+          "source_ids": [
+            4,
+            1
           ],
           "sources": [
             {
@@ -450,110 +587,69 @@
             },
             {
               "source": "Left (NYT Business)",
-              "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
-              "url": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html"
+              "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
+              "url": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Black Friday 2026 tech sales influencer marketing",
-            "caption": "Shoppers line up for the latest gadgets on Black Friday as brands bankroll a wave of influencer videos to hype the deals.",
-            "biasLeft": "Left‑leaning coverage stresses the paradox of booming tech sales amid squeezed household budgets, framing the surge as a symptom of consumer pressure. It also points out how brands are pouring cash into influencers, suggesting a shift toward slick, paid persuasion over authentic recommendations. The tone hints at concerns about corporate spending priorities when many families are tightening their belts.",
-            "biasNeutral": "Neutral outlets would likely stick to the numbers – a 5.8% rise in tech sales and the growing spend on influencer campaigns – while noting the broader market context without assigning blame or praise.",
-            "biasRight": "Right‑leaning coverage is not present in the supplied articles, so no emphasis can be identified.",
-            "reflection": "For the average shopper, the jump in tech purchases means higher prices and more aggressive marketing, so budgeting for gadgets will be tougher. Keep an eye on whether influencer‑driven promos keep the sales lift going into the holiday season or fizzle out as budgets tighten."
+            "imageSearchQuery": "Black Friday 2026 tech sales shoppers",
+            "caption": "Shoppers line up for the latest gadgets on Black Friday as tech sales climb despite tight wallets.",
+            "biasLeft": "The New York Times stresses the resilience of consumers who, even with constrained budgets, are still reaching for new technology, framing the uptick as a human story of desire and aspiration. It also highlights the \"carspreading\" campaign as a grassroots push for more livable streets, casting oversized vehicles as a symptom of broader social and environmental neglect.",
+            "biasNeutral": "Neutral or wire outlets did not cover this specific combination of tech sales and the UK \"carspreading\" campaign in the provided articles.",
+            "biasRight": "Conservative or right‑leaning outlets did not cover this specific combination of tech sales and the UK \"carspreading\" campaign in the provided articles.",
+            "reflection": "For everyday people, the surge in tech spending signals that gadgets remain a priority even when money is tight, which could affect personal budgeting and credit use. Keep an eye on the next round of sales data and any municipal moves to curb oversized cars, as both will shape household expenses and urban mobility in the coming weeks."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg\" alt=\"Shoppers line up for the latest gadgets on Black Friday as brands bankroll a wave of influencer videos to hype the deals.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Shoppers line up for the latest gadgets on Black Friday as brands bankroll a wave of influencer videos to hype the deals.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage stresses the paradox of booming tech sales amid squeezed household budgets, framing the surge as a symptom of consumer pressure. It also points out how brands are pouring cash into influencers, suggesting a shift toward slick, paid persuasion over authentic recommendations. The tone hints at concerns about corporate spending priorities when many families are tightening their belts.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets would likely stick to the numbers – a 5.8% rise in tech sales and the growing spend on influencer campaigns – while noting the broader market context without assigning blame or praise.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is not present in the supplied articles, so no emphasis can be identified.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For the average shopper, the jump in tech purchases means higher prices and more aggressive marketing, so budgeting for gadgets will be tougher. Keep an eye on whether influencer‑driven promos keep the sales lift going into the holiday season or fizzle out as budgets tighten.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg\" alt=\"Shoppers line up for the latest gadgets on Black Friday as tech sales climb despite tight wallets.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Shoppers line up for the latest gadgets on Black Friday as tech sales climb despite tight wallets.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times stresses the resilience of consumers who, even with constrained budgets, are still reaching for new technology, framing the uptick as a human story of desire and aspiration. It also highlights the &quot;carspreading&quot; campaign as a grassroots push for more livable streets, casting oversized vehicles as a symptom of broader social and environmental neglect.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral or wire outlets did not cover this specific combination of tech sales and the UK &quot;carspreading&quot; campaign in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative or right‑leaning outlets did not cover this specific combination of tech sales and the UK &quot;carspreading&quot; campaign in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the surge in tech spending signals that gadgets remain a priority even when money is tight, which could affect personal budgeting and credit use. Keep an eye on the next round of sales data and any municipal moves to curb oversized cars, as both will shape household expenses and urban mobility in the coming weeks.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Viewers turn to classic TV series as new‑show fatigue drives a nostalgia boom",
-          "summary": "With fewer new series and growing “decision fatigue,” audiences are increasingly streaming older sitcoms and dramas, giving a boost to legacy content libraries and syndication revenues. Networks and streaming platforms are capitalising on the comfort factor, reshaping programming schedules around nostalgic titles.",
+          "id": "topic-5",
+          "headline": "Controversial ads, scams and political donations spark backlash across media and finance",
+          "summary": "NBC withdrew a spot criticized as antisemitic, while investigations uncovered widespread fraud by rogue trade networks preying on homeowners. At the same time, SpaceX's pledge to donate stock to Trump supporters and new U.S. tariffs raised questions about corporate influence and trade policy. These incidents illustrate heightened scrutiny of ethics in business and politics.",
           "tags": [
-            "#TV",
-            "#Nostalgia",
-            "#Streaming"
+            "#controversy",
+            "#scams",
+            "#politics",
+            "#media"
           ],
           "source_ids": [
-            2
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
-              "url": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/11/27/business/00biz-library-tv/00biz-library-tv-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "classic TV series nostalgia streaming boom 2026",
-            "caption": "Binge‑watchers swap fresh pilots for familiar sitcoms as decision‑fatigue drives a retro TV resurgence.",
-            "biasLeft": "The NYT story frames the swing toward old shows as a symptom of an over‑crowded, risk‑averse streaming market that leaves viewers exhausted and craving comfort. It stresses the human need for predictable narratives amid corporate churn, hinting that the industry’s focus on endless original content fuels burnout. The piece also hints that the nostalgia surge may mask deeper anxieties about cultural fragmentation.",
-            "biasNeutral": "No neutral or wire‑service coverage of this specific trend appears among the supplied sources.",
-            "biasRight": "No conservative or right‑leaning coverage of this specific trend appears among the supplied sources.",
-            "reflection": "For everyday viewers, the shift means more familiar programming at lower cost, but it also signals that streaming services may start trimming new‑show budgets, affecting jobs and future content diversity. Watch the next few days for subscriber‑trend reports and any announcements from major platforms about cutting back on original series development."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/27/business/00biz-library-tv/00biz-library-tv-mediumSquareAt3X.jpg\" alt=\"Binge‑watchers swap fresh pilots for familiar sitcoms as decision‑fatigue drives a retro TV resurgence.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Binge‑watchers swap fresh pilots for familiar sitcoms as decision‑fatigue drives a retro TV resurgence.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT story frames the swing toward old shows as a symptom of an over‑crowded, risk‑averse streaming market that leaves viewers exhausted and craving comfort. It stresses the human need for predictable narratives amid corporate churn, hinting that the industry’s focus on endless original content fuels burnout. The piece also hints that the nostalgia surge may mask deeper anxieties about cultural fragmentation.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire‑service coverage of this specific trend appears among the supplied sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning coverage of this specific trend appears among the supplied sources.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday viewers, the shift means more familiar programming at lower cost, but it also signals that streaming services may start trimming new‑show budgets, affecting jobs and future content diversity. Watch the next few days for subscriber‑trend reports and any announcements from major platforms about cutting back on original series development.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "NBC withdraws a commercial criticized as antisemitic after airing on Saturday Night Live",
-          "summary": "NBC pulled a commercial that several viewers labeled antisemitic after it aired during a Saturday Night Live holiday special, sparking a brief controversy and prompting the network to review its ad‑approval processes. The incident reflects heightened sensitivity to cultural representation in mainstream media advertising.",
-          "tags": [
-            "#NBC",
-            "#Advertising",
-            "#Antisemitism"
-          ],
-          "source_ids": [
-            4
+            6,
+            8,
+            12,
+            11
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
               "title": "NBC Pulls an Ad That Some Described as Antisemitic",
               "url": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+              "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Elon Musk, SpaceX pledge major stock donations to active Trump Accounts",
+              "url": "https://www.foxbusiness.com/markets/elon-musk-spacex-pledge-major-stock-donations-active-trump-accounts"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+              "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-nbc-ad-hwfc/27biz-nbc-ad-hwfc-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "NBC commercial antisemitic SNL pull",
-            "caption": "NBC yanks controversial ad after backlash over alleged antisemitic content during an SNL holiday special.",
-            "biasLeft": "Progressive outlets frame the spot as a blatant perpetuation of anti‑Jewish tropes and highlight the outrage from Jewish advocacy groups. They stress the need for corporate accountability and view the pull as a win for community voices demanding more sensitive advertising.",
-            "biasNeutral": "Neutral outlets are not represented in the provided articles.",
-            "biasRight": "Conservative coverage is not present in the supplied sources.",
-            "reflection": "The episode shows how swiftly public pressure can force a major network to retract a problematic ad, underscoring the importance of brand reputation in a hyper‑connected media environment. Keep an eye on NBC's follow‑up statements and any policy tweaks from ad agencies, as they signal how the industry will handle similar complaints moving forward."
+            "imageSearchQuery": "NBC antisemitic ad pulled SNL holiday special",
+            "caption": "NBC pulled a Saturday Night Live ad after viewers and watchdogs called it antisemitic, sparking a heated media firestorm.",
+            "biasLeft": "The New York Times frames the pull as a necessary stand against antisemitism, stressing NBC’s duty to police hateful content. It highlights the broader pattern of corporate insensitivity toward minority groups and calls for stricter industry standards. The tone is condemnatory, urging advertisers to consider social impact over profit.",
+            "biasNeutral": "BBC pieces stick to the facts: they map out how plumber‑electrician fraud rings are duping consumers and explain why Trump’s latest tariffs pose limited risk, noting how other nations are reshaping trade routes. Both stories avoid moralizing, instead providing data, expert commentary, and the scope of the issues. The coverage leaves room for readers to weigh the implications themselves.",
+            "biasRight": "Fox Business presents the SpaceX‑Trump donation plan as a bold, market‑driven gesture, emphasizing Musk’s personal commitment and the potential financial boost for Trump’s base. It frames the move as a win for free‑enterprise and political participation, downplaying any ethical concerns. The narrative treats the donation as a savvy alignment of tech wealth with Republican fundraising.",
+            "reflection": "For everyday Americans, the three threads—advertising standards, consumer fraud, and political financing—affect wallet safety and civic trust. Watch how regulators and platforms respond in the coming days: whether the FCC tightens ad vetting, law enforcement cracks down on rogue trades, or the SEC scrutinizes corporate political gifts."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/27/multimedia/27biz-nbc-ad-hwfc/27biz-nbc-ad-hwfc-mediumSquareAt3X.jpg\" alt=\"NBC yanks controversial ad after backlash over alleged antisemitic content during an SNL holiday special.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">NBC yanks controversial ad after backlash over alleged antisemitic content during an SNL holiday special.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets frame the spot as a blatant perpetuation of anti‑Jewish tropes and highlight the outrage from Jewish advocacy groups. They stress the need for corporate accountability and view the pull as a win for community voices demanding more sensitive advertising.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets are not represented in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative coverage is not present in the supplied sources.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The episode shows how swiftly public pressure can force a major network to retract a problematic ad, underscoring the importance of brand reputation in a hyper‑connected media environment. Keep an eye on NBC&#39;s follow‑up statements and any policy tweaks from ad agencies, as they signal how the industry will handle similar complaints moving forward.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Solo dining emerges as a self‑care habit, prompting restaurants to adapt to single‑guest service",
-          "summary": "Dining alone is being marketed as a form of self‑care, leading restaurants to create single‑seat tables, smaller menus and quieter atmospheres to cater to solo patrons. The shift is changing service models and revenue calculations, as establishments seek to attract a growing segment of independent diners.",
-          "tags": [
-            "#SoloDining",
-            "#SelfCare",
-            "#RestaurantIndustry"
-          ],
-          "source_ids": [
-            7
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-              "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png",
-            "imageSearchQuery": "solo dining self-care restaurant trend",
-            "caption": "A lone patron enjoys a multi‑course meal, turning a night out into a personal wellness ritual.",
-            "biasLeft": "No left‑leaning outlet coverage appears in the supplied material.",
-            "biasNeutral": "The BBC piece frames solo‑dining as a self‑care habit, citing rising demand among individuals seeking personal time. It outlines how restaurants are redesigning menus, seating layouts, and service protocols to cater to single guests. The report sticks to observable trends and industry responses without moralising.",
-            "biasRight": "No right‑leaning outlet coverage appears in the supplied material.",
-            "reflection": "This matters because more people are using dining out as a deliberate break from social overload, which can reshape restaurant economics and staffing. Keep an eye on announcements of \"single‑guest\" menus or reservation platforms that highlight solo seating in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png\" alt=\"A lone patron enjoys a multi‑course meal, turning a night out into a personal wellness ritual.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A lone patron enjoys a multi‑course meal, turning a night out into a personal wellness ritual.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlet coverage appears in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece frames solo‑dining as a self‑care habit, citing rising demand among individuals seeking personal time. It outlines how restaurants are redesigning menus, seating layouts, and service protocols to cater to single guests. The report sticks to observable trends and industry responses without moralising.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet coverage appears in the supplied material.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>This matters because more people are using dining out as a deliberate break from social overload, which can reshape restaurant economics and staffing. Keep an eye on announcements of &quot;single‑guest&quot; menus or reservation platforms that highlight solo seating in the coming days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/27/multimedia/27biz-nbc-ad-hwfc/27biz-nbc-ad-hwfc-mediumSquareAt3X.jpg\" alt=\"NBC pulled a Saturday Night Live ad after viewers and watchdogs called it antisemitic, sparking a heated media firestorm.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">NBC pulled a Saturday Night Live ad after viewers and watchdogs called it antisemitic, sparking a heated media firestorm.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the pull as a necessary stand against antisemitism, stressing NBC’s duty to police hateful content. It highlights the broader pattern of corporate insensitivity toward minority groups and calls for stricter industry standards. The tone is condemnatory, urging advertisers to consider social impact over profit.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC pieces stick to the facts: they map out how plumber‑electrician fraud rings are duping consumers and explain why Trump’s latest tariffs pose limited risk, noting how other nations are reshaping trade routes. Both stories avoid moralizing, instead providing data, expert commentary, and the scope of the issues. The coverage leaves room for readers to weigh the implications themselves.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business presents the SpaceX‑Trump donation plan as a bold, market‑driven gesture, emphasizing Musk’s personal commitment and the potential financial boost for Trump’s base. It frames the move as a win for free‑enterprise and political participation, downplaying any ethical concerns. The narrative treats the donation as a savvy alignment of tech wealth with Republican fundraising.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the three threads—advertising standards, consumer fraud, and political financing—affect wallet safety and civic trust. Watch how regulators and platforms respond in the coming days: whether the FCC tightens ad vetting, law enforcement cracks down on rogue trades, or the SEC scrutinizes corporate political gifts.</p>"
         }
       ],
       "rawCount": 15
