@@ -1,108 +1,30 @@
 {
-  "last_updated": "2026-12-04T18:45:25.742Z",
+  "last_updated": "2026-12-05T02:16:04.979Z",
   "language": "en",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "US sees high‑profile legal case, tech defence and overseas troop plans in a single week",
-          "summary": "Former national‑security adviser John Bolton was sentenced to six months for mishandling classified material, while President Trump publicly backed Nvidia’s CEO after a congressional hearing. At the same time, the Pentagon announced a risky troop‑deployment plan for Gaza and two soldiers died in a vehicle accident in Jordan.",
+          "headline": "Russia faces criticism over forced recruitment, disputed diplomatic leaks and a nuclear‑facility blast",
+          "summary": "Kazakhstan and Kyrgyzstan have asked Moscow to send back citizens who were enlisted into the Russian army under false pretenses, while Western governments denounce Russian claims of a fabricated France‑UK call and a bogus transcript; separately, an explosion at a Russian nuclear research site raised safety concerns but officials say there is no immediate threat.",
           "tags": [
-            "#USPolitics",
-            "#Legal",
-            "#Defense",
-            "#Military"
+            "#Russia",
+            "#diplomacy",
+            "#security"
           ],
           "source_ids": [
             0,
-            2,
-            11,
-            13
+            9,
+            13,
+            10
           ],
           "sources": [
             {
-              "source": "Neutral (BBC)",
-              "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "source": "Right (Fox)",
-              "title": "Two US Army soldiers killed in deadly noncombat vehicle rollover while deployed in Jordan",
-              "url": "https://www.foxnews.com/world/two-us-army-soldiers-killed-deadly-noncombat-vehicle-rollover-deployed-jordan"
+              "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses: report",
+              "url": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report"
             },
-            {
-              "source": "Right (Fox)",
-              "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
-              "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/israeli-convoy.jpg",
-            "imageSearchQuery": "U.S. troops Gaza deployment 500 troops Trump plan",
-            "caption": "U.S. forces readying for a potential 500‑troop deployment to Gaza under the Trump administration's plan.",
-            "biasLeft": "Left‑leaning outlets are not represented in the provided articles.",
-            "biasNeutral": "The BBC pieces stick to the headline facts: John Bolton received a six‑month sentence for mishandling classified material, and President Trump publicly defended Nvidia CEO Jensen Huang, calling chips \"the most powerful weapon\". The tone is descriptive, with no editorial spin.",
-            "biasRight": "Fox News frames the Gaza deployment as a bold, risky security move, highlighting the urgency of sending up to 500 troops and warning of the mission's danger. It also underscores the human cost of overseas operations, noting the vehicle rollover deaths in Jordan, and presents the troop plan as a decisive American response.",
-            "reflection": "These three stories intersect on national security: a high‑profile legal case shows how the government polices leaks, the chip debate ties technology to military power, and the troop plan hints at deeper U.S. involvement in Middle‑East conflicts. Watch for any congressional hearings on the Gaza deployment and further statements from the White House on chip policy, as they will signal how Washington balances security, industry, and accountability."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/10/israeli-convoy.jpg\" alt=\"U.S. forces readying for a potential 500‑troop deployment to Gaza under the Trump administration&#39;s plan.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">U.S. forces readying for a potential 500‑troop deployment to Gaza under the Trump administration&#39;s plan.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces stick to the headline facts: John Bolton received a six‑month sentence for mishandling classified material, and President Trump publicly defended Nvidia CEO Jensen Huang, calling chips &quot;the most powerful weapon&quot;. The tone is descriptive, with no editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News frames the Gaza deployment as a bold, risky security move, highlighting the urgency of sending up to 500 troops and warning of the mission&#39;s danger. It also underscores the human cost of overseas operations, noting the vehicle rollover deaths in Jordan, and presents the troop plan as a decisive American response.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These three stories intersect on national security: a high‑profile legal case shows how the government polices leaks, the chip debate ties technology to military power, and the troop plan hints at deeper U.S. involvement in Middle‑East conflicts. Watch for any congressional hearings on the Gaza deployment and further statements from the White House on chip policy, as they will signal how Washington balances security, industry, and accountability.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Fire at Russia’s Sarov nuclear research center kills five, officials say radiation levels are normal",
-          "summary": "An emergency‑service fire broke out at the Sarov facility, which develops Russia’s nuclear weapons, killing five workers. Authorities emphasized that there is no radiological danger to nearby populations.",
-          "tags": [
-            "#Russia",
-            "#Nuclear",
-            "#Accident"
-          ],
-          "source_ids": [
-            3,
-            4
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Five killed in explosion at Russian nuclear centre, officials say",
-              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Five people killed during fire at Russia's main nuclear weapons research center",
-              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-            "imageSearchQuery": "Sarov nuclear research center fire Russia explosion",
-            "caption": "Smoke rises from the Sarov nuclear weapons lab as emergency crews battle a blaze that claimed five lives.",
-            "biasLeft": "No left‑leaning outlet covered this incident in the provided sources.",
-            "biasNeutral": "The BBC sticks to the basics: five dead, the fire at Russia's top nuclear weapons research site, and officials assuring the public there is no radiation threat. It frames the event as a tragic accident without speculation.",
-            "biasRight": "Fox News highlights the same facts but underscores the role of Russia's Emergency Ministry, reiterating that radiation levels are normal and there is no imminent danger, subtly reinforcing a narrative of state control and security competence.",
-            "reflection": "For ordinary people, the incident raises questions about the safety of Russia's nuclear infrastructure and any ripple effects on regional security. Watch for official updates on radiation monitoring and any diplomatic reactions in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg\" alt=\"Smoke rises from the Sarov nuclear weapons lab as emergency crews battle a blaze that claimed five lives.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Smoke rises from the Sarov nuclear weapons lab as emergency crews battle a blaze that claimed five lives.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlet covered this incident in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: five dead, the fire at Russia&#39;s top nuclear weapons research site, and officials assuring the public there is no radiation threat. It frames the event as a tragic accident without speculation.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the same facts but underscores the role of Russia&#39;s Emergency Ministry, reiterating that radiation levels are normal and there is no imminent danger, subtly reinforcing a narrative of state control and security competence.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary people, the incident raises questions about the safety of Russia&#39;s nuclear infrastructure and any ripple effects on regional security. Watch for official updates on radiation monitoring and any diplomatic reactions in the coming days.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Moscow cites a fabricated UK‑France phone call to allege anti‑Russia plotting, both allies reject the claim",
-          "summary": "Russian officials released a transcript they say proves a secret conversation between British and French leaders, but the UK and France called it a ‘new low’ and a hoax. The episode adds tension to already strained diplomatic ties over Ukraine.",
-          "tags": [
-            "#Russia",
-            "#Diplomacy",
-            "#Disinformation"
-          ],
-          "source_ids": [
-            1,
-            8
-          ],
-          "sources": [
             {
               "source": "Neutral (BBC)",
               "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -112,34 +34,122 @@
               "source": "Left (NYT)",
               "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
               "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Five killed in explosion at Russian nuclear centre, officials say",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
-            "imageSearchQuery": "Moscow fabricated UK France phone call ambassadors summoned",
-            "caption": "Russian officials allege a leaked call between Britain’s foreign secretary and France’s president, a claim both governments flatly reject.",
-            "biasLeft": "The New York Times frames the transcript as implausible and widely discredited, portraying it as a Kremlin ploy to derail European coordination on Ukraine. It highlights the political motive behind the fake evidence, suggesting Moscow is trying to sow distrust among its adversaries. The coverage leans toward exposing Russian disinformation tactics.",
-            "biasNeutral": "The BBC reports the basic facts: Moscow said a call took place, the UK and France denied it, and both summoned Russian ambassadors. It labels the claim a \"new low\" without delving into deeper analysis, sticking to statements from the involved governments. The tone is factual and balanced.",
-            "biasRight": "No right‑leaning source covering this specific incident was provided in the supplied articles.",
-            "reflection": "For everyday readers, the episode shows how quickly false narratives can be weaponized in high‑stakes diplomacy, potentially straining relations and prompting reciprocal diplomatic moves. In the coming days watch for any further diplomatic actions—such as additional summons, expulsions, or public statements—that could signal an escalation of tensions."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+            "imageSearchQuery": "Russia nuclear facility blast recruitment Kazakhstan Kyrgyzstan",
+            "caption": "Smoke billows from a Russian weapons research complex after an explosion that killed five, as neighboring states protest Moscow's forced enlistment of their citizens.",
+            "biasLeft": "The New York Times frames the leaked transcript as a flimsy pretext Moscow is using to shut Europe out of Ukraine talks, stressing the Kremlin's willingness to fabricate evidence to further its geopolitical aims. It casts the episode as part of a broader pattern of Russian disinformation that threatens diplomatic norms and civilian safety.",
+            "biasNeutral": "The BBC sticks to the facts: it reports the UK and France’s formal condemnations of Russia’s alleged leak, notes the summoning of ambassadors, and relays officials’ reassurance that the nuclear site poses no ongoing threat. The coverage is careful to present statements from all sides without overt judgment.",
+            "biasRight": "Fox News highlights the recruitment scandal as a violation of the sovereignty of Kazakhstan and Kyrgyzstan, emphasizing that Moscow lured young men with false civilian job promises and then pressed them into the Russian military. The piece underscores the security and moral implications of such deception for the region.",
+            "reflection": "For ordinary people, these three flashpoints signal heightened instability on Russia’s borders—forced conscription could spark unrest in Central Asia, diplomatic rows raise the risk of further sanctions, and a blast at a nuclear weapons site fuels safety anxieties. Watch for any new statements from Kazakhstan, Kyrgyzstan, or Western capitals, and for updates on the cause of the nuclear facility explosion in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg\" alt=\"Russian officials allege a leaked call between Britain’s foreign secretary and France’s president, a claim both governments flatly reject.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Russian officials allege a leaked call between Britain’s foreign secretary and France’s president, a claim both governments flatly reject.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the transcript as implausible and widely discredited, portraying it as a Kremlin ploy to derail European coordination on Ukraine. It highlights the political motive behind the fake evidence, suggesting Moscow is trying to sow distrust among its adversaries. The coverage leans toward exposing Russian disinformation tactics.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC reports the basic facts: Moscow said a call took place, the UK and France denied it, and both summoned Russian ambassadors. It labels the claim a &quot;new low&quot; without delving into deeper analysis, sticking to statements from the involved governments. The tone is factual and balanced.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source covering this specific incident was provided in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday readers, the episode shows how quickly false narratives can be weaponized in high‑stakes diplomacy, potentially straining relations and prompting reciprocal diplomatic moves. In the coming days watch for any further diplomatic actions—such as additional summons, expulsions, or public statements—that could signal an escalation of tensions.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg\" alt=\"Smoke billows from a Russian weapons research complex after an explosion that killed five, as neighboring states protest Moscow&#39;s forced enlistment of their citizens.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Smoke billows from a Russian weapons research complex after an explosion that killed five, as neighboring states protest Moscow&#39;s forced enlistment of their citizens.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the leaked transcript as a flimsy pretext Moscow is using to shut Europe out of Ukraine talks, stressing the Kremlin&#39;s willingness to fabricate evidence to further its geopolitical aims. It casts the episode as part of a broader pattern of Russian disinformation that threatens diplomatic norms and civilian safety.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: it reports the UK and France’s formal condemnations of Russia’s alleged leak, notes the summoning of ambassadors, and relays officials’ reassurance that the nuclear site poses no ongoing threat. The coverage is careful to present statements from all sides without overt judgment.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the recruitment scandal as a violation of the sovereignty of Kazakhstan and Kyrgyzstan, emphasizing that Moscow lured young men with false civilian job promises and then pressed them into the Russian military. The piece underscores the security and moral implications of such deception for the region.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary people, these three flashpoints signal heightened instability on Russia’s borders—forced conscription could spark unrest in Central Asia, diplomatic rows raise the risk of further sanctions, and a blast at a nuclear weapons site fuels safety anxieties. Watch for any new statements from Kazakhstan, Kyrgyzstan, or Western capitals, and for updates on the cause of the nuclear facility explosion in the coming days.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "US sees a fighter jet crash in the Gulf and a former adviser jailed as political tensions rise",
+          "summary": "An F‑16 went down near the Strait of Hormuz and the pilot was rescued by a drone‑powered rescue boat, while former national‑security adviser John Bolton received a six‑month sentence for mishandling classified material; President Trump also publicly defended Nvidia’s CEO amid a congressional hearing, underscoring domestic political friction.",
+          "tags": [
+            "#USA",
+            "#military",
+            "#politics"
+          ],
+          "source_ids": [
+            1,
+            4,
+            5
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox)",
+              "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+              "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/f-16c-fighting-falcon-nevada-test-training-range.jpg",
+            "imageSearchQuery": "F-16 crash Strait of Hormuz drone rescue boat",
+            "caption": "A U.S. F‑16 plunges into the Gulf and a drone‑powered rescue boat hauls the pilot to safety.",
+            "biasLeft": "Left‑leaning outlets did not cover this specific set of events in the supplied articles.",
+            "biasNeutral": "The BBC sticks to the facts: it reports Bolton's six‑month sentence for mishandling classified material and notes Trump’s public defense of Nvidia’s CEO after a congressional grilling. The coverage avoids editorializing, instead highlighting the legal outcome and the president’s rhetoric about technology as a weapon.",
+            "biasRight": "Fox emphasizes the security angle, foregrounding the jet’s crash near a strategic chokepoint and the high‑tech drone boat that rescued the pilot. The piece hints at unknown causes, framing the incident as a potential threat to U.S. operational readiness in the Gulf.",
+            "reflection": "For everyday citizens, the jet crash underscores lingering volatility in a region that fuels global oil markets, while Bolton’s jail signals the administration’s tightening grip on classified information. Watch for any official statements on the crash’s cause and any further legal actions against former officials in the coming days."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/f-16c-fighting-falcon-nevada-test-training-range.jpg\" alt=\"A U.S. F‑16 plunges into the Gulf and a drone‑powered rescue boat hauls the pilot to safety.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A U.S. F‑16 plunges into the Gulf and a drone‑powered rescue boat hauls the pilot to safety.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this specific set of events in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: it reports Bolton&#39;s six‑month sentence for mishandling classified material and notes Trump’s public defense of Nvidia’s CEO after a congressional grilling. The coverage avoids editorializing, instead highlighting the legal outcome and the president’s rhetoric about technology as a weapon.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox emphasizes the security angle, foregrounding the jet’s crash near a strategic chokepoint and the high‑tech drone boat that rescued the pilot. The piece hints at unknown causes, framing the incident as a potential threat to U.S. operational readiness in the Gulf.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the jet crash underscores lingering volatility in a region that fuels global oil markets, while Bolton’s jail signals the administration’s tightening grip on classified information. Watch for any official statements on the crash’s cause and any further legal actions against former officials in the coming days.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Anti‑Castro actions over Havana include leaflet drops and a low‑flyer jet",
+          "summary": "A Canadian pilot scattered pamphlets calling for the overthrow of Cuba’s government and delivered supplies over Havana, and a separate aircraft bearing a Cuban flag skimmed the capital’s airspace, prompting officials to label the flights a provocation.",
+          "tags": [
+            "#Cuba",
+            "#activism",
+            "#aviation"
+          ],
+          "source_ids": [
+            2,
+            8
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+              "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+              "url": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "leaflet drop Havana Canadian pilot low‑fly jet Cuban flag",
+            "caption": "A small plane streaks over Havana, scattering anti‑Castro leaflets while a separate jet buzzes the city with a painted Cuban flag.",
+            "biasLeft": "The New York Times frames the incident as a symbolic act of resistance, linking the leaflet drop to growing U.S. pressure on the island and portraying the pilot as a pro‑democracy actor delivering “supplies” like satellite phones. It emphasizes the human‑rights angle and the hope of “overthrow,” casting the Cuban regime as vulnerable.",
+            "biasNeutral": "No centrist or wire service coverage appears in the supplied articles, so a neutral perspective is absent.",
+            "biasRight": "Fox News spotlights the low‑flying jet as a hostile provocation, stressing Cuban sovereignty and security concerns. It underscores the government’s condemnation and hints at broader anti‑Cuban sentiment, framing the event as a reckless stunt rather than a liberation effort.",
+            "reflection": "For ordinary Cubans and observers, the dual actions signal a fresh wave of external pressure that could tighten daily life or spark crackdowns. Watch for official Cuban responses—tightened security measures, arrests, or diplomatic complaints—in the coming days, which will reveal how seriously Havana takes these symbolic incursions."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg\" alt=\"A small plane streaks over Havana, scattering anti‑Castro leaflets while a separate jet buzzes the city with a painted Cuban flag.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A small plane streaks over Havana, scattering anti‑Castro leaflets while a separate jet buzzes the city with a painted Cuban flag.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the incident as a symbolic act of resistance, linking the leaflet drop to growing U.S. pressure on the island and portraying the pilot as a pro‑democracy actor delivering “supplies” like satellite phones. It emphasizes the human‑rights angle and the hope of “overthrow,” casting the Cuban regime as vulnerable.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service coverage appears in the supplied articles, so a neutral perspective is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News spotlights the low‑flying jet as a hostile provocation, stressing Cuban sovereignty and security concerns. It underscores the government’s condemnation and hints at broader anti‑Cuban sentiment, framing the event as a reckless stunt rather than a liberation effort.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary Cubans and observers, the dual actions signal a fresh wave of external pressure that could tighten daily life or spark crackdowns. Watch for official Cuban responses—tightened security measures, arrests, or diplomatic complaints—in the coming days, which will reveal how seriously Havana takes these symbolic incursions.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Israel’s former chief of staff seeks new coalition as army strikes militants in southern Syria",
-          "summary": "Gadi Eisenkot, a former military chief, is campaigning to form a government that could replace Prime Minister Netanyahu, while the Israeli Defence Forces reported killing armed militants across the border in Syria’s southern governorate. Both moves reflect the country’s volatile political and security landscape.",
+          "headline": "Joint raids and political maneuvers reshape security in Haiti and Israel",
+          "summary": "Salvadoran troops reportedly joined Haitian forces in an overnight assault on a gang‑controlled coastal complex, while in Israel former chief Gadi Eisenkot pushes for a new governing coalition and the military reports killing armed militants in southern Syria, reflecting shifting power dynamics in the region.",
           "tags": [
+            "#Haiti",
             "#Israel",
-            "#Politics",
-            "#Syria",
-            "#Security"
+            "#security"
           ],
           "source_ids": [
-            5,
-            7
+            3,
+            11,
+            12
           ],
           "sources": [
+            {
+              "source": "Right (Fox)",
+              "title": "Nayib Bukele says Salvadoran troops, Haitian forces stormed coastal gang stronghold in sea raid",
+              "url": "https://www.foxnews.com/world/nayib-bukele-salvadoran-troops-haitian-forces-stormed-coastal-gang-stronghold-sea-raid"
+            },
             {
               "source": "Left (NYT)",
               "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
@@ -152,42 +162,35 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-israel-politics-01-gbpv/04int-israel-politics-01-gbpv-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Gadi Eisenkot coalition talks Israel ultra-Orthodox",
-            "caption": "Former chief of staff Gadi Eisenkot canvasses an ultra‑Orthodox party as he pushes to replace Netanyahu and form a new government.",
-            "biasLeft": "The NYT frames Eisenkot’s push as a challenge to Netanyahu’s right‑wing dominance, emphasizing the political calculus of courting ultra‑Orthodox voters. It also notes the lingering tension in southern Syria, hinting at broader regional instability tied to Israel’s military presence. The language leans toward viewing the coalition move as a chance for change in Israel’s policy direction.",
-            "biasNeutral": "No centrist or wire service coverage is present in the supplied articles.",
-            "biasRight": "No conservative or right‑leaning coverage is present in the supplied articles.",
-            "reflection": "For everyday Israelis and observers, Eisenkot’s coalition drive could reshape budget allocations, military policy, and the handling of occupied Syrian territory. Watch how quickly he secures the ultra‑Orthodox bloc and whether Netanyahu’s camp can stall the transition in the coming week."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/el-salvador-armoured-vehicle-haiti.jpg",
+            "imageSearchQuery": "Salvadoran troops Haiti gang raid Carrefour power plant",
+            "caption": "Salvadoran soldiers and Haitian forces storm a coastal power plant in the gang‑held Carrefour district.",
+            "biasLeft": "The New York Times pieces foreground the political turbulence in Israel, stressing how Eisenkot’s bid to replace Netanyahu hinges on ultra‑Orthodox support and what that means for democratic norms. The report on the Syrian strike frames the operation as part of a lingering, destabilising conflict that raises civilian safety concerns. Both articles lean into the human‑rights and institutional ramifications of security moves.",
+            "biasNeutral": "No centrist or wire service coverage appears among the supplied articles.",
+            "biasRight": "Fox News highlights the joint Haitian‑Salvadoran raid as a decisive security action, underscoring the need to wrest control of critical infrastructure from gangs and restore order. The tone stresses sovereignty, regional cooperation and the economic benefits of a stable power supply. It presents the operation as a bold, results‑driven response to lawlessness.",
+            "reflection": "For ordinary citizens, the Haitian raid could mean safer streets and reliable electricity, while Israel’s pending government reshuffle may affect everything from foreign policy to social services. Watch the Haitian security briefings for any sign of sustained gang pushback and monitor Israel’s coalition talks for the emergence of a new cabinet that could shift the country's strategic direction."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/04/multimedia/04int-israel-politics-01-gbpv/04int-israel-politics-01-gbpv-mediumSquareAt3X.jpg\" alt=\"Former chief of staff Gadi Eisenkot canvasses an ultra‑Orthodox party as he pushes to replace Netanyahu and form a new government.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Former chief of staff Gadi Eisenkot canvasses an ultra‑Orthodox party as he pushes to replace Netanyahu and form a new government.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames Eisenkot’s push as a challenge to Netanyahu’s right‑wing dominance, emphasizing the political calculus of courting ultra‑Orthodox voters. It also notes the lingering tension in southern Syria, hinting at broader regional instability tied to Israel’s military presence. The language leans toward viewing the coalition move as a chance for change in Israel’s policy direction.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service coverage is present in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning coverage is present in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Israelis and observers, Eisenkot’s coalition drive could reshape budget allocations, military policy, and the handling of occupied Syrian territory. Watch how quickly he secures the ultra‑Orthodox bloc and whether Netanyahu’s camp can stall the transition in the coming week.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/el-salvador-armoured-vehicle-haiti.jpg\" alt=\"Salvadoran soldiers and Haitian forces storm a coastal power plant in the gang‑held Carrefour district.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Salvadoran soldiers and Haitian forces storm a coastal power plant in the gang‑held Carrefour district.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times pieces foreground the political turbulence in Israel, stressing how Eisenkot’s bid to replace Netanyahu hinges on ultra‑Orthodox support and what that means for democratic norms. The report on the Syrian strike frames the operation as part of a lingering, destabilising conflict that raises civilian safety concerns. Both articles lean into the human‑rights and institutional ramifications of security moves.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service coverage appears among the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the joint Haitian‑Salvadoran raid as a decisive security action, underscoring the need to wrest control of critical infrastructure from gangs and restore order. The tone stresses sovereignty, regional cooperation and the economic benefits of a stable power supply. It presents the operation as a bold, results‑driven response to lawlessness.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary citizens, the Haitian raid could mean safer streets and reliable electricity, while Israel’s pending government reshuffle may affect everything from foreign policy to social services. Watch the Haitian security briefings for any sign of sustained gang pushback and monitor Israel’s coalition talks for the emergence of a new cabinet that could shift the country&#39;s strategic direction.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Cuba leaflets, Black Sea shipping squeeze, Hong Kong murder, Chinese robot rules and Nepal flood deaths underscore worldwide unrest",
-          "summary": "A small aircraft scattered anti‑Cuban pamphlets over Havana as tensions with the United States rise, while attacks on Black Sea vessels choke vital grain shipments for both Ukraine and Russia. Meanwhile, a high‑profile murder case shocked Hong Kong, China moved to regulate emotional‑AI robots, and Nepal declared thousands of flood victims dead as winter approaches.",
+          "headline": "Drone warfare in Africa, Black Sea shipping threats and a high‑profile Hong Kong murder highlight global turmoil",
+          "summary": "Experts warn that drone strikes have caused thousands of deaths across Africa, especially in Sudan, while attacks on Black Sea vessels are choking food exports from Ukraine and Russia; separately, the murder of Hong Kong socialite Abby Choi, whose ex‑husband’s family was implicated, has drawn intense public attention.",
           "tags": [
-            "#Cuba",
+            "#Africa",
             "#BlackSea",
-            "#FoodSecurity",
-            "#HongKong",
-            "#China",
-            "#Robotics",
-            "#Nepal",
-            "#Disaster"
+            "#HongKong"
           ],
           "source_ids": [
             6,
-            9,
-            10,
-            12,
-            14
+            14,
+            7
           ],
           "sources": [
             {
-              "source": "Left (NYT)",
-              "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
-              "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
+              "source": "Right (Fox)",
+              "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
+              "url": "https://www.foxnews.com/world/terrifying-ghost-drone-strikes-changing-face-war-africa"
             },
             {
               "source": "Left (NYT)",
@@ -196,30 +199,20 @@
             },
             {
               "source": "Neutral (BBC)",
-              "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-              "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "China targets humanoid-robot romance with proposed 'one-click' emotional shutoff standard",
-              "url": "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
-              "url": "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter"
+              "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+              "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Cuba leaflet plane Havana 2026 protest flyers",
-            "caption": "A small plane scatters anti‑government leaflets over Havana as dissent flares across the globe.",
-            "biasLeft": "The New York Times frames the Cuban leaflet drop as a direct challenge to a repressive regime, underscoring U.S. efforts to foment democratic change and the symbolism of grassroots resistance. In its Black Sea piece, the outlet stresses the human cost of the shipping blockade, warning that food shortages will hit the most vulnerable in Ukraine and Russia.",
-            "biasNeutral": "The BBC sticks to the facts: it reports the convictions of Abby Choi's ex‑husband and in‑laws, notes the shock in Hong Kong, and refrains from editorializing about motive or broader political implications.",
-            "biasRight": "Fox News highlights China’s proposed robot standards as a consumer‑protection measure, casting the “one‑click” emotional shut‑off as a safeguard against unhealthy dependence. Its Nepal story zeroes in on the staggering death toll, the number of missing Americans, and the looming humanitarian crisis as winter approaches, implying a need for swift aid and accountability.",
-            "reflection": "These flashes of unrest illustrate how political friction, supply‑chain strain, tech regulation, and climate disaster can converge on everyday lives—from the price of staple foods to the safety of new household robots. In the coming days watch for U.S. policy shifts on Cuba, any de‑escalation moves in the Black Sea, the rollout of China’s robot rule, and international relief efforts for Nepal’s flood survivors."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/drone-military-show-bamoko.jpg",
+            "imageSearchQuery": "drone warfare Africa, Black Sea cargo ships, Hong Kong murder",
+            "caption": "From silent drones over Sudan to abandoned vessels in the Black Sea and a billionaire’s gruesome death in Hong Kong, turmoil reverberates worldwide.",
+            "biasLeft": "The New York Times frames the Black Sea crisis as a humanitarian disaster, stressing that the blockage jeopardizes global food supplies and widens famine risk. Its language spotlights ordinary farmers and consumers, casting the conflict in terms of human suffering rather than pure geopolitics.",
+            "biasNeutral": "The BBC sticks to the facts, outlining the wealth‑driven motives and the brutal killing of Abby Choi without overt editorializing. It situates the case within Hong Kong’s high‑profile crime landscape, noting the public’s shock.",
+            "biasRight": "Fox News underscores the security dimension, highlighting that ‘ghost’ drones have already caused roughly 9,000 deaths in Africa, especially in the Sudan clash. The piece warns that unchecked unmanned warfare threatens national sovereignty and destabilizes the continent’s economies.",
+            "reflection": "For everyday people, the surge in African drone attacks could drive up commodity prices and fuel refugee flows, while the Black Sea bottleneck may push food costs higher worldwide. Watch for any diplomatic moves to reopen the Black Sea lanes and for international pressure on drone proliferation in Sudan over the next few days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg\" alt=\"A small plane scatters anti‑government leaflets over Havana as dissent flares across the globe.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A small plane scatters anti‑government leaflets over Havana as dissent flares across the globe.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the Cuban leaflet drop as a direct challenge to a repressive regime, underscoring U.S. efforts to foment democratic change and the symbolism of grassroots resistance. In its Black Sea piece, the outlet stresses the human cost of the shipping blockade, warning that food shortages will hit the most vulnerable in Ukraine and Russia.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: it reports the convictions of Abby Choi&#39;s ex‑husband and in‑laws, notes the shock in Hong Kong, and refrains from editorializing about motive or broader political implications.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights China’s proposed robot standards as a consumer‑protection measure, casting the “one‑click” emotional shut‑off as a safeguard against unhealthy dependence. Its Nepal story zeroes in on the staggering death toll, the number of missing Americans, and the looming humanitarian crisis as winter approaches, implying a need for swift aid and accountability.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These flashes of unrest illustrate how political friction, supply‑chain strain, tech regulation, and climate disaster can converge on everyday lives—from the price of staple foods to the safety of new household robots. In the coming days watch for U.S. policy shifts on Cuba, any de‑escalation moves in the Black Sea, the rollout of China’s robot rule, and international relief efforts for Nepal’s flood survivors.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/drone-military-show-bamoko.jpg\" alt=\"From silent drones over Sudan to abandoned vessels in the Black Sea and a billionaire’s gruesome death in Hong Kong, turmoil reverberates worldwide.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">From silent drones over Sudan to abandoned vessels in the Black Sea and a billionaire’s gruesome death in Hong Kong, turmoil reverberates worldwide.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the Black Sea crisis as a humanitarian disaster, stressing that the blockage jeopardizes global food supplies and widens famine risk. Its language spotlights ordinary farmers and consumers, casting the conflict in terms of human suffering rather than pure geopolitics.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts, outlining the wealth‑driven motives and the brutal killing of Abby Choi without overt editorializing. It situates the case within Hong Kong’s high‑profile crime landscape, noting the public’s shock.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News underscores the security dimension, highlighting that ‘ghost’ drones have already caused roughly 9,000 deaths in Africa, especially in the Sudan clash. The piece warns that unchecked unmanned warfare threatens national sovereignty and destabilizes the continent’s economies.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the surge in African drone attacks could drive up commodity prices and fuel refugee flows, while the Black Sea bottleneck may push food costs higher worldwide. Watch for any diplomatic moves to reopen the Black Sea lanes and for international pressure on drone proliferation in Sudan over the next few days.</p>"
         }
       ],
       "rawCount": 15
@@ -228,21 +221,38 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "U.S. markets and lawmakers react to growing AI security worries, targeting Nvidia and crypto",
-          "summary": "Investors pushed Nvidia shares and broader indexes lower as Senate hearings questioned the company’s chip exports to China, while concerns over AI‑enabled encryption drove Bitcoin to a two‑year low. The developments highlight mounting regulatory pressure and volatility for tech firms tied to advanced AI hardware.",
+          "headline": "Nvidia CEO faces intense congressional grilling over chip smuggling, internal controls and market fallout",
+          "summary": "Jensen Huang spent days answering U.S. lawmakers about alleged AI‑chip shipments to China, material weaknesses in Nvidia’s reporting, and the broader security implications. The scrutiny has rattled investors, sending Nvidia shares sharply lower and raising questions about the company’s governance.",
           "tags": [
-            "#AIRegulation",
             "#Nvidia",
-            "#Crypto",
-            "#MarketVolatility"
+            "#AI",
+            "#Congress",
+            "#NationalSecurity"
           ],
           "source_ids": [
             0,
-            6,
-            10,
-            9
+            1,
+            2,
+            4,
+            11,
+            6
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "The biggest revelations of Jensen Huang's week in Washington",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
+            },
             {
               "source": "Neutral (BBC Tech)",
               "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -254,70 +264,132 @@
               "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "Left (NYT Tech)",
-              "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-              "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Bitcoin hits two-year low over AI encryption fears",
-              "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+              "source": "Right (Fox Tech)",
+              "title": "Fox News AI Newsletter: Top moments from bruising Nvidia hearing",
+              "url": "https://www.foxnews.com/tech/ai-newsletter-top-moments-nvidia-hearing"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-            "imageSearchQuery": "Nvidia shares tumble Senate AI chip smuggling hearing",
-            "caption": "Wall Street reels as Nvidia’s stock slides amid a Senate grilling over AI chip exports to China.",
-            "biasLeft": "The New York Times frames the episode as a warning about unchecked corporate power, stressing that lawmakers will keep pressing Nvidia on its national‑security footprint. It highlights the need for tighter oversight and systemic safeguards against tech firms influencing policy. The tone suggests a broader critique of how profit‑driven AI development can clash with public interest.",
-            "biasNeutral": "BBC Tech reports the hard numbers: Nvidia’s share price fell sharply and broader US indexes dropped, linking the dip to lingering AI‑security worries. It also details the Senate hearing, noting Jensen Huang’s answers about alleged chip smuggling and the fallout for crypto markets. The coverage sticks to factual description and leaves the implications open‑ended.",
-            "biasRight": "No right‑leaning outlets are represented among the supplied articles.",
-            "reflection": "For investors and everyday savers, Nvidia’s tumble can shave value off equity portfolios and signal volatility in AI‑related stocks. Watch for any new regulatory moves or further congressional hearings, as those could trigger fresh market swings and affect crypto prices tied to AI‑driven encryption concerns."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+            "imageSearchQuery": "Jensen Huang Senate hearing chip smuggling China",
+            "caption": "Nvidia CEO Jensen Huang testifies before the Senate as lawmakers grill him on alleged AI‑chip smuggling to China and internal control failures.",
+            "biasLeft": "The New York Times frames the hearing as a warning sign, stressing that Nvidia’s future now hinges on relentless congressional scrutiny and its role in national security. It highlights the company’s own admission of “material weaknesses” in communications and controls, painting the lapses as systemic governance failures. The tone is that tighter oversight is overdue and essential.",
+            "biasNeutral": "BBC coverage sticks to the facts: Huang was questioned for hours in public and private sessions, and the episode coincided with a sharp drop in Nvidia’s share price and broader AI‑related market weakness. It reports the specific allegations of chip smuggling without injecting editorial judgment. The piece also notes the broader market fallout, linking the hearing to investor anxiety.",
+            "biasRight": "Fox’s brief recap treats the hearing as a set of “top moments,” emphasizing the rapid pace of AI innovation and the opportunities it creates, while downplaying the political drama. The newsletter points to the economic upside of AI chips rather than the security controversy. It suggests that despite the grilling, the sector’s growth prospects remain strong.",
+            "reflection": "For investors and tech workers, the saga matters because it could trigger tighter export controls, fines, or even supply‑chain disruptions that affect product availability and stock performance. The next few days should be watched for any SEC filings, new sanctions, or further congressional actions that could reshape Nvidia’s operating environment."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg\" alt=\"Wall Street reels as Nvidia’s stock slides amid a Senate grilling over AI chip exports to China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Wall Street reels as Nvidia’s stock slides amid a Senate grilling over AI chip exports to China.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the episode as a warning about unchecked corporate power, stressing that lawmakers will keep pressing Nvidia on its national‑security footprint. It highlights the need for tighter oversight and systemic safeguards against tech firms influencing policy. The tone suggests a broader critique of how profit‑driven AI development can clash with public interest.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC Tech reports the hard numbers: Nvidia’s share price fell sharply and broader US indexes dropped, linking the dip to lingering AI‑security worries. It also details the Senate hearing, noting Jensen Huang’s answers about alleged chip smuggling and the fallout for crypto markets. The coverage sticks to factual description and leaves the implications open‑ended.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlets are represented among the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For investors and everyday savers, Nvidia’s tumble can shave value off equity portfolios and signal volatility in AI‑related stocks. Watch for any new regulatory moves or further congressional hearings, as those could trigger fresh market swings and affect crypto prices tied to AI‑driven encryption concerns.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg\" alt=\"Nvidia CEO Jensen Huang testifies before the Senate as lawmakers grill him on alleged AI‑chip smuggling to China and internal control failures.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia CEO Jensen Huang testifies before the Senate as lawmakers grill him on alleged AI‑chip smuggling to China and internal control failures.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the hearing as a warning sign, stressing that Nvidia’s future now hinges on relentless congressional scrutiny and its role in national security. It highlights the company’s own admission of “material weaknesses” in communications and controls, painting the lapses as systemic governance failures. The tone is that tighter oversight is overdue and essential.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC coverage sticks to the facts: Huang was questioned for hours in public and private sessions, and the episode coincided with a sharp drop in Nvidia’s share price and broader AI‑related market weakness. It reports the specific allegations of chip smuggling without injecting editorial judgment. The piece also notes the broader market fallout, linking the hearing to investor anxiety.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox’s brief recap treats the hearing as a set of “top moments,” emphasizing the rapid pace of AI innovation and the opportunities it creates, while downplaying the political drama. The newsletter points to the economic upside of AI chips rather than the security controversy. It suggests that despite the grilling, the sector’s growth prospects remain strong.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For investors and tech workers, the saga matters because it could trigger tighter export controls, fines, or even supply‑chain disruptions that affect product availability and stock performance. The next few days should be watched for any SEC filings, new sanctions, or further congressional actions that could reshape Nvidia’s operating environment.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Tech CEOs sign the Dumfries House Principles on responsible, human‑centred AI",
-          "summary": "After a meeting with the British monarch, leading technology firms agreed to ten rules aimed at ensuring AI systems respect human rights and transparency. The pledge seeks to shape industry standards before governments impose formal regulations.",
+          "headline": "Former President Donald Trump tours TSMC’s Arizona fab, highlighting U.S. chip ambition",
+          "summary": "Trump’s visit to Taiwan Semiconductor Manufacturing’s new plant in Phoenix underscored political support for domestic semiconductor production amid rising U.S.-China tensions. The tour aimed to showcase job creation and the strategic importance of advanced chip manufacturing.",
           "tags": [
-            "#AIPrinciples",
-            "#TechIndustry",
-            "#Ethics",
-            "#UK"
+            "#Trump",
+            "#TSMC",
+            "#ChipManufacturing",
+            "#USChina"
           ],
           "source_ids": [
-            1
+            5
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+              "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Donald Trump TSMC Arizona fab visit 2026",
+            "caption": "Former President Donald Trump tours TSMC’s Arizona semiconductor plant, underscoring the U.S. push for domestic chip production.",
+            "biasLeft": "The NYT frames the trip as a political stunt that highlights the administration’s mixed track record on technology policy, emphasizing concerns about labor standards and the reliance on a Taiwanese firm for national security. It also notes the symbolic nature of the visit amid ongoing trade tensions with China.",
+            "biasNeutral": "No centrist outlet was cited in the supplied material, so a neutral framing is not represented here.",
+            "biasRight": "No conservative outlet was provided in the source list, so a right‑leaning perspective is absent.",
+            "reflection": "For everyday Americans, the visit signals whether the U.S. will actually invest in reshoring chip manufacturing—a sector that affects everything from smartphones to cars. Watch for any follow‑up policy announcements or funding bills in the coming days that could translate the headline tour into concrete subsidies or tax incentives."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg\" alt=\"Former President Donald Trump tours TSMC’s Arizona semiconductor plant, underscoring the U.S. push for domestic chip production.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Former President Donald Trump tours TSMC’s Arizona semiconductor plant, underscoring the U.S. push for domestic chip production.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the trip as a political stunt that highlights the administration’s mixed track record on technology policy, emphasizing concerns about labor standards and the reliance on a Taiwanese firm for national security. It also notes the symbolic nature of the visit amid ongoing trade tensions with China.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist outlet was cited in the supplied material, so a neutral framing is not represented here.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative outlet was provided in the source list, so a right‑leaning perspective is absent.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the visit signals whether the U.S. will actually invest in reshoring chip manufacturing—a sector that affects everything from smartphones to cars. Watch for any follow‑up policy announcements or funding bills in the coming days that could translate the headline tour into concrete subsidies or tax incentives.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Serve Robotics’ new model teaches delivery bots to navigate crowded sidewalks safely",
+          "summary": "The company’s Shared‑Space Foundation Model lets autonomous couriers learn polite movement patterns, cutting travel time by 20% in busy pedestrian zones. Faster, more courteous bots could expand last‑mile delivery services without disrupting foot traffic.",
+          "tags": [
+            "#DeliveryRobots",
+            "#SidewalkEtiquette",
+            "#Automation"
+          ],
+          "source_ids": [
+            3
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Delivery robots are learning sidewalk manners",
+              "url": "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/serve-robotics-sidewalk-delivery-robot-people-1.jpg",
+            "imageSearchQuery": "Serve Robotics delivery robot sidewalk crowd navigation",
+            "caption": "A Serve Robotics delivery bot weaves through a busy sidewalk, testing its new shared‑space model.",
+            "biasLeft": "No left‑leaning outlets are represented in the provided sources, so no progressive framing can be reported.",
+            "biasNeutral": "No centrist or wire‑service articles are included, so a neutral perspective is absent from the source set.",
+            "biasRight": "The Fox Tech piece highlights the Shared‑Space Foundation Model’s ability to cut travel time by about 20% in crowded foot traffic, underscoring the economic upside and the technology’s promise to keep pedestrians safe while boosting last‑mile delivery efficiency.",
+            "reflection": "For everyday consumers, faster, safer sidewalk bots could mean quicker deliveries and fewer obstacles on busy streets. In the coming days, watch for pilot roll‑outs or city permits that signal whether municipalities are ready to integrate these robots into public walkways."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/serve-robotics-sidewalk-delivery-robot-people-1.jpg\" alt=\"A Serve Robotics delivery bot weaves through a busy sidewalk, testing its new shared‑space model.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A Serve Robotics delivery bot weaves through a busy sidewalk, testing its new shared‑space model.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlets are represented in the provided sources, so no progressive framing can be reported.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service articles are included, so a neutral perspective is absent from the source set.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The Fox Tech piece highlights the Shared‑Space Foundation Model’s ability to cut travel time by about 20% in crowded foot traffic, underscoring the economic upside and the technology’s promise to keep pedestrians safe while boosting last‑mile delivery efficiency.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday consumers, faster, safer sidewalk bots could mean quicker deliveries and fewer obstacles on busy streets. In the coming days, watch for pilot roll‑outs or city permits that signal whether municipalities are ready to integrate these robots into public walkways.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Industry leaders present AI governance roadmap, echoed by Bill Gates’ congressional letter",
+          "summary": "Tech CEOs met with the British monarch to endorse ten responsible‑AI principles, while Gates urged U.S. lawmakers to adopt a seven‑step framework for oversight. Both initiatives aim to curb risks while preserving innovation in a rapidly expanding field.",
+          "tags": [
+            "#AIpolicy",
+            "#Regulation",
+            "#IndustryGuidelines",
+            "#BillGates"
+          ],
+          "source_ids": [
+            7,
+            10
           ],
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
               "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
               "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
+              "url": "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-            "imageSearchQuery": "Dumfries House Principles tech CEOs AI meeting King",
-            "caption": "Tech leaders gather at Dumfries House, pledging a human‑centred AI roadmap under ten new rules.",
-            "biasLeft": "Left‑leaning coverage is not present in the provided articles.",
-            "biasNeutral": "The neutral report sticks to the basics: ten responsibility‑focused rules were signed after a meeting with the King, emphasizing human‑centred design and accountability. It notes the broad industry consensus without taking a moral stance. The piece also flags that the principles are voluntary, leaving enforcement open.",
-            "biasRight": "Right‑leaning coverage is not present in the provided articles.",
-            "reflection": "For everyday users, these principles could shape how their data is handled and whether AI tools feel trustworthy. Watch for any follow‑up announcements from the signatories—especially any concrete guidelines or audits—that would show the principles moving from paper to practice."
+            "imageSearchQuery": "Dumfries House AI governance meeting King Charles tech CEOs",
+            "caption": "Industry CEOs gather at Dumfries House with the King to unveil ten AI responsibility principles.",
+            "biasLeft": "Left‑leaning coverage is not present among the supplied articles.",
+            "biasNeutral": "The BBC piece reports that tech giants pledged ten “Dumfries House Principles” aimed at responsible, human‑centred AI after a summit with the King. It stresses the collaborative tone and the concrete rule set, while noting the symbolic involvement of the monarchy.",
+            "biasRight": "Fox News focuses on Bill Gates’ open letter to Congress, where he outlines a seven‑step plan to curb AI risks. The coverage frames the warning as a call for urgent legislative action and underscores potential threats to security and economic stability.",
+            "reflection": "For everyday users, the emerging rule‑books could shape how AI products behave in their wallets and phones, from privacy safeguards to bias checks. Keep an eye on whether governments adopt the proposed guidelines or Gates’ recommendations in the coming weeks."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg\" alt=\"Tech leaders gather at Dumfries House, pledging a human‑centred AI roadmap under ten new rules.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Tech leaders gather at Dumfries House, pledging a human‑centred AI roadmap under ten new rules.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage is not present in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral report sticks to the basics: ten responsibility‑focused rules were signed after a meeting with the King, emphasizing human‑centred design and accountability. It notes the broad industry consensus without taking a moral stance. The piece also flags that the principles are voluntary, leaving enforcement open.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is not present in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, these principles could shape how their data is handled and whether AI tools feel trustworthy. Watch for any follow‑up announcements from the signatories—especially any concrete guidelines or audits—that would show the principles moving from paper to practice.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg\" alt=\"Industry CEOs gather at Dumfries House with the King to unveil ten AI responsibility principles.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Industry CEOs gather at Dumfries House with the King to unveil ten AI responsibility principles.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage is not present among the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece reports that tech giants pledged ten “Dumfries House Principles” aimed at responsible, human‑centred AI after a summit with the King. It stresses the collaborative tone and the concrete rule set, while noting the symbolic involvement of the monarchy.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News focuses on Bill Gates’ open letter to Congress, where he outlines a seven‑step plan to curb AI risks. The coverage frames the warning as a call for urgent legislative action and underscores potential threats to security and economic stability.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, the emerging rule‑books could shape how AI products behave in their wallets and phones, from privacy safeguards to bias checks. Keep an eye on whether governments adopt the proposed guidelines or Gates’ recommendations in the coming weeks.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Data breaches at Boston Scientific and College Board expose personal information of hundreds of thousands",
-          "summary": "Hackers accessed Social Security numbers and health records at the medical‑device maker and later breached the College Board, compromising student names and emails. The incidents raise fresh concerns about the security of sensitive data held by educational and healthcare institutions.",
+          "id": "topic-5",
+          "headline": "Series of data‑privacy incidents expose personal information of millions",
+          "summary": "A hack at Boston Scientific leaked health records for over 100,000 patients, while data brokers harvest holiday shopping habits and new AI wearables record everyday conversations, raising fresh concerns about consumer security. Experts warn that inadequate safeguards leave sensitive data vulnerable to misuse.",
           "tags": [
-            "#DataBreach",
-            "#Privacy",
-            "#Healthcare",
-            "#Education"
+            "#DataPrivacy",
+            "#SecurityBreach",
+            "#ConsumerData"
           ],
           "source_ids": [
-            3,
+            9,
+            13,
             14
           ],
           "sources": [
@@ -327,101 +399,26 @@
               "url": "https://www.foxnews.com/tech/medical-device-giant-exposes-sensitive-personal-data"
             },
             {
-              "source": "Right (Fox Tech)",
-              "title": "College Board data breach puts students at risk",
-              "url": "https://www.foxnews.com/tech/college-board-data-breach-puts-students-risk"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/carecloud-data-breach-1.jpg",
-            "imageSearchQuery": "Boston Scientific cloud data breach vishing social security health records",
-            "caption": "Hackers slipped through a phone‑based scam to pry into Boston Scientific’s cloud, spilling SSNs and medical info for over 100,000 people.",
-            "biasLeft": "Progressive outlets do not appear in the provided articles.",
-            "biasNeutral": "Center‑leaning outlets do not appear in the provided articles.",
-            "biasRight": "Fox Tech highlights the technical method—vishing—to show how social engineering can bypass corporate defenses, underscoring the need for stronger security spending. It also notes the operational fallout for College Board, like password resets and a suspended aid service, framing the breaches as costly disruptions to users and institutions. The tone suggests that while the incidents are serious, they are manageable with proper investment in cybersecurity.",
-            "reflection": "For anyone with a Social Security number or college‑aid application, the breach means extra vigilance: monitor credit reports, change passwords, and watch for phishing emails. In the coming days watch for official notices from Boston Scientific and College Board about remediation steps and any potential class‑action lawsuits."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/04/carecloud-data-breach-1.jpg\" alt=\"Hackers slipped through a phone‑based scam to pry into Boston Scientific’s cloud, spilling SSNs and medical info for over 100,000 people.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers slipped through a phone‑based scam to pry into Boston Scientific’s cloud, spilling SSNs and medical info for over 100,000 people.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets do not appear in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑leaning outlets do not appear in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech highlights the technical method—vishing—to show how social engineering can bypass corporate defenses, underscoring the need for stronger security spending. It also notes the operational fallout for College Board, like password resets and a suspended aid service, framing the breaches as costly disruptions to users and institutions. The tone suggests that while the incidents are serious, they are manageable with proper investment in cybersecurity.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone with a Social Security number or college‑aid application, the breach means extra vigilance: monitor credit reports, change passwords, and watch for phishing emails. In the coming days watch for official notices from Boston Scientific and College Board about remediation steps and any potential class‑action lawsuits.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "TSMC’s new Arizona plant draws U.S. political attention amid China‑U.S. chip rivalry",
-          "summary": "President Trump’s planned visit to Taiwan Semiconductor Manufacturing’s U.S. fab underscores the strategic importance of domestic chip production as tensions over technology transfers to China intensify. The move also ties into investigations of Chinese‑linked financing behind data‑center projects tied to Nvidia.",
-          "tags": [
-            "#Semiconductors",
-            "#TSMC",
-            "#USChina",
-            "#SupplyChain"
-          ],
-          "source_ids": [
-            4,
-            2
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
-              "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-              "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "TSMC Arizona plant Trump visit AI chip rivalry",
-            "caption": "President Trump stands beside a TSMC production line at the new Arizona fab, a flashpoint in the US‑China chip war.",
-            "biasLeft": "The left‑leaning piece frames the Arizona plant as a flashpoint in the global AI contest, stressing how the U.S. scramble for advanced chips fuels geopolitical tension with China. It highlights the systemic stakes—who controls the silicon supply chain and how that shapes power dynamics. The language leans toward caution, warning that the rush could deepen tech inequality between nations.",
-            "biasNeutral": "No centrist or wire‑service coverage of this specific story appears in the supplied articles.",
-            "biasRight": "No conservative‑leaning coverage of this specific story appears in the supplied articles.",
-            "reflection": "For everyday Americans, the plant affects jobs, local economies, and the price of devices that rely on AI chips. In the next few days watch for any official statements on export controls or funding that could signal how the U.S. will leverage the fab to counter China’s semiconductor push."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg\" alt=\"President Trump stands beside a TSMC production line at the new Arizona fab, a flashpoint in the US‑China chip war.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">President Trump stands beside a TSMC production line at the new Arizona fab, a flashpoint in the US‑China chip war.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning piece frames the Arizona plant as a flashpoint in the global AI contest, stressing how the U.S. scramble for advanced chips fuels geopolitical tension with China. It highlights the systemic stakes—who controls the silicon supply chain and how that shapes power dynamics. The language leans toward caution, warning that the rush could deepen tech inequality between nations.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service coverage of this specific story appears in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative‑leaning coverage of this specific story appears in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the plant affects jobs, local economies, and the price of devices that rely on AI chips. In the next few days watch for any official statements on export controls or funding that could signal how the U.S. will leverage the fab to counter China’s semiconductor push.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "New AI‑powered consumer gadgets spark privacy and safety debates",
-          "summary": "Apple’s latest Watch and Amazon’s new bracelet record and summarise everyday conversations, while AI‑driven dating advice and loot‑box regulations raise questions about consent and child protection. Regulators and consumer groups are urging clearer safeguards as AI becomes embedded in everyday products.",
-          "tags": [
-            "#ConsumerAI",
-            "#Privacy",
-            "#TechEthics",
-            "#Gaming"
-          ],
-          "source_ids": [
-            11,
-            7,
-            8
-          ],
-          "sources": [
-            {
               "source": "Left (NYT Tech)",
               "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
               "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html"
             },
             {
-              "source": "Left (NYT Tech)",
-              "title": "Can A.I. Help You Get a Second Date?",
-              "url": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Game companies told to do more to protect children from loot boxes",
-              "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss"
+              "source": "Right (Fox Tech)",
+              "title": "Holiday shopping data and how to delete it before year's end",
+              "url": "https://www.foxnews.com/tech/holiday-shopping-data-delete-before-years-end"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/04/podcasts/04hardfork-ai-wingman/04hardfork-ai-wingman-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "AI-powered wearable recorder Apple Watch Amazon bracelet privacy",
-            "caption": "A sleek smartwatch and a discreet bracelet quietly capture ambient conversation, turning everyday chatter into searchable notes.",
-            "biasLeft": "Progressive outlets frame the gadgets as a breach of personal consent, highlighting how they make bystanders uncomfortable and erode trust in public spaces. They stress the need for clear opt‑out mechanisms and stronger privacy regulations before such tech rolls out broadly.",
-            "biasNeutral": "Center‑leaning coverage sticks to the facts: the devices exist, they use AI to transcribe speech, and governments are already debating how to protect vulnerable users, as seen in the separate loot‑box debate. Reporters note the lack of legislative solutions and call for more data on real‑world impacts.",
-            "biasRight": "No right‑leaning outlets covered this specific topic in the provided sources.",
-            "reflection": "For everyday users, the question is whether a device that records strangers without their knowledge is acceptable in daily life. Keep an eye on product launch announcements and any emerging privacy‑policy proposals in the next few days, as they will shape how—or if—these wearables become mainstream."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/carecloud-data-breach-1.jpg",
+            "imageSearchQuery": "Boston Scientific cloud hack vishing SSN health data breach",
+            "caption": "Hackers slipped past Boston Scientific's cloud defenses via a phone scam, spilling the Social Security numbers and medical records of over 100,000 patients.",
+            "biasLeft": "The left‑leaning source did not address the Boston Scientific breach.",
+            "biasNeutral": "No neutral or wire service article was provided for this story.",
+            "biasRight": "Right‑leaning coverage frames the incident as a security failure that puts millions at risk of identity theft and medical fraud, underscoring the financial cost to consumers and firms. It also warns that data‑broker practices around holiday shopping compound the threat, urging people to opt out now. The tone stresses personal responsibility and the need for stronger corporate safeguards.",
+            "reflection": "For anyone with a credit card or health insurance, the breach means a heightened chance of fraud, so monitoring credit reports and freezing accounts is prudent. Keep an eye on announcements from Boston Scientific and regulators over the next few days for remediation steps and potential class‑action lawsuits."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/04/podcasts/04hardfork-ai-wingman/04hardfork-ai-wingman-mediumSquareAt3X.jpg\" alt=\"A sleek smartwatch and a discreet bracelet quietly capture ambient conversation, turning everyday chatter into searchable notes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A sleek smartwatch and a discreet bracelet quietly capture ambient conversation, turning everyday chatter into searchable notes.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets frame the gadgets as a breach of personal consent, highlighting how they make bystanders uncomfortable and erode trust in public spaces. They stress the need for clear opt‑out mechanisms and stronger privacy regulations before such tech rolls out broadly.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑leaning coverage sticks to the facts: the devices exist, they use AI to transcribe speech, and governments are already debating how to protect vulnerable users, as seen in the separate loot‑box debate. Reporters note the lack of legislative solutions and call for more data on real‑world impacts.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlets covered this specific topic in the provided sources.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, the question is whether a device that records strangers without their knowledge is acceptable in daily life. Keep an eye on product launch announcements and any emerging privacy‑policy proposals in the next few days, as they will shape how—or if—these wearables become mainstream.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/04/carecloud-data-breach-1.jpg\" alt=\"Hackers slipped past Boston Scientific&#39;s cloud defenses via a phone scam, spilling the Social Security numbers and medical records of over 100,000 patients.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers slipped past Boston Scientific&#39;s cloud defenses via a phone scam, spilling the Social Security numbers and medical records of over 100,000 patients.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning source did not address the Boston Scientific breach.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire service article was provided for this story.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage frames the incident as a security failure that puts millions at risk of identity theft and medical fraud, underscoring the financial cost to consumers and firms. It also warns that data‑broker practices around holiday shopping compound the threat, urging people to opt out now. The tone stresses personal responsibility and the need for stronger corporate safeguards.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone with a credit card or health insurance, the breach means a heightened chance of fraud, so monitoring credit reports and freezing accounts is prudent. Keep an eye on announcements from Boston Scientific and regulators over the next few days for remediation steps and potential class‑action lawsuits.</p>"
         }
       ],
       "rawCount": 15
@@ -430,20 +427,17 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Nvidia’s stock plunge and congressional hearings highlight mounting AI market uncertainty",
-          "summary": "Investors were spooked by Nvidia’s share fall and a prolonged spy scandal involving a former employee, while the CEO faced extensive questioning in Washington; the turbulence has shaken confidence in the broader tech sector.",
+          "headline": "Nvidia shares slide as CEO Jensen Huang faces congressional grilling and internal turmoil",
+          "summary": "After a tense hearing in Congress and a brief resignation, Nvidia’s chief executive Jensen Huang returned to his post, prompting a sharp drop in the company’s stock and raising doubts about its near‑term growth outlook. Investors are watching how the leadership saga could affect the firm’s AI chip expansion plans.",
           "tags": [
             "#Nvidia",
             "#AI",
-            "#stockmarket",
-            "#regulation"
+            "#Congress"
           ],
           "source_ids": [
-            0,
+            1,
             2,
-            4,
-            9,
-            12
+            13
           ],
           "sources": [
             {
@@ -452,19 +446,9 @@
               "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "Left (NYT Business)",
-              "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
-              "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal"
-            },
-            {
-              "source": "Left (NYT Business)",
-              "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
-              "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
-            },
-            {
               "source": "Neutral (BBC Business)",
-              "title": "The biggest revelations of Jensen Huang's week in Washington",
-              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
             },
             {
               "source": "Right (Fox Business)",
@@ -473,141 +457,148 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-            "imageSearchQuery": "Nvidia stock plunge congressional hearing Jensen Huang Washington",
-            "caption": "Nvidia CEO Jensen Huang faces a Capitol hearing as the chipmaker’s shares tumble amid growing AI market doubts.",
-            "biasLeft": "The New York Times pieces foreground the human side of the scandal, spotlighting Alice Huang and the alleged espionage as a symptom of unchecked corporate power. They also tie the stock drop to broader labor market weakness, suggesting the AI boom may be masking deeper employment concerns. The tone is skeptical of the hype surrounding AI and its distributional effects.",
-            "biasNeutral": "BBC Business reports stick to the numbers: Nvidia’s share price slid, dragging the broader market lower, and lawmakers grilled the CEO for hours. The coverage lists the concrete issues—AI hype, regulatory scrutiny, and market volatility—without overt editorializing. It also notes that investors are nervous about the sustainability of AI‑driven growth.",
-            "biasRight": "Fox Business frames the episode as a temporary hiccup, emphasizing CFO Colette Kress’s reassurance that Nvidia’s 75% growth target remains intact. The story highlights the company’s resilience and its role in bolstering U.S. tech leadership. It downplays the hearings, presenting them as routine oversight rather than a crisis.",
-            "reflection": "For everyday investors and workers, Nvidia’s wobble signals that AI‑driven valuations can be volatile, so diversification remains key. Watch the next few days for any updated guidance from Nvidia’s management and the outcome of the congressional hearings, as both will shape market sentiment and potential policy moves."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/adc837ba-nvidia-ai-tech-trade-show-01.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Nvidia Jensen Huang congressional grilling stock slide",
+            "caption": "Nvidia shares dip as CEO Jensen Huang endures a tough congressional hearing and internal shake‑up.",
+            "biasLeft": "None of the supplied sources are from progressive outlets, so there is no left‑leaning framing to report.",
+            "biasNeutral": "The BBC pieces stick to the facts – share prices fell, investors are nervous about AI hype, and the hearing added political pressure. They note the broader market slide and quote President Trump’s defence without editorializing.",
+            "biasRight": "Fox Business frames the episode as a temporary blip, stressing that Nvidia’s growth trajectory remains solid and that the company will keep delivering massive economic returns. It portrays the CEO’s hearing as a political stunt while underscoring the firm’s role as a strategic asset for U.S. tech dominance.",
+            "reflection": "Nvidia’s stock moves ripple through the tech sector and affect the cost and availability of AI tools many people rely on. Keep an eye on any further congressional statements or the company’s upcoming earnings guidance, as those will signal whether the share‑price dip is short‑lived or a longer‑term correction."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg\" alt=\"Nvidia CEO Jensen Huang faces a Capitol hearing as the chipmaker’s shares tumble amid growing AI market doubts.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia CEO Jensen Huang faces a Capitol hearing as the chipmaker’s shares tumble amid growing AI market doubts.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times pieces foreground the human side of the scandal, spotlighting Alice Huang and the alleged espionage as a symptom of unchecked corporate power. They also tie the stock drop to broader labor market weakness, suggesting the AI boom may be masking deeper employment concerns. The tone is skeptical of the hype surrounding AI and its distributional effects.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC Business reports stick to the numbers: Nvidia’s share price slid, dragging the broader market lower, and lawmakers grilled the CEO for hours. The coverage lists the concrete issues—AI hype, regulatory scrutiny, and market volatility—without overt editorializing. It also notes that investors are nervous about the sustainability of AI‑driven growth.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business frames the episode as a temporary hiccup, emphasizing CFO Colette Kress’s reassurance that Nvidia’s 75% growth target remains intact. The story highlights the company’s resilience and its role in bolstering U.S. tech leadership. It downplays the hearings, presenting them as routine oversight rather than a crisis.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors and workers, Nvidia’s wobble signals that AI‑driven valuations can be volatile, so diversification remains key. Watch the next few days for any updated guidance from Nvidia’s management and the outcome of the congressional hearings, as both will shape market sentiment and potential policy moves.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/adc837ba-nvidia-ai-tech-trade-show-01.jpg?ve=1&amp;tl=1\" alt=\"Nvidia shares dip as CEO Jensen Huang endures a tough congressional hearing and internal shake‑up.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia shares dip as CEO Jensen Huang endures a tough congressional hearing and internal shake‑up.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">None of the supplied sources are from progressive outlets, so there is no left‑leaning framing to report.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces stick to the facts – share prices fell, investors are nervous about AI hype, and the hearing added political pressure. They note the broader market slide and quote President Trump’s defence without editorializing.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business frames the episode as a temporary blip, stressing that Nvidia’s growth trajectory remains solid and that the company will keep delivering massive economic returns. It portrays the CEO’s hearing as a political stunt while underscoring the firm’s role as a strategic asset for U.S. tech dominance.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>Nvidia’s stock moves ripple through the tech sector and affect the cost and availability of AI tools many people rely on. Keep an eye on any further congressional statements or the company’s upcoming earnings guidance, as those will signal whether the share‑price dip is short‑lived or a longer‑term correction.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Former ECB chief Christine Lagarde appointed head of World Economic Forum",
-          "summary": "Lagarde, who is set to leave the European Central Bank, will take over the Davos‑based forum in March, positioning her to shape global economic dialogue amid post‑pandemic recovery.",
+          "headline": "US stock exchanges launch 24‑hour trading as November ends on modest gains",
+          "summary": "Five major U.S. exchanges, including Nasdaq, began continuous trading on Sunday, aiming to accommodate global investors and reduce after‑hours volatility. The move comes as the Dow and other indexes closed the month slightly higher despite earlier setbacks in tech stocks.",
           "tags": [
-            "#ChristineLagarde",
-            "#WEF",
-            "#economy"
-          ],
-          "source_ids": [
-            1
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
-              "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/02/multimedia/00biz-lagarde-wef-zkbm/00biz-lagarde-wef-zkbm-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Christine Lagarde World Economic Forum appointment",
-            "caption": "Lagarde steps into the Davos helm as the new face of the World Economic Forum.",
-            "biasLeft": "The coverage highlights Lagarde’s transition as a chance to steer global economic governance toward more inclusive policies, underscoring her reputation for championing climate finance and social equity. It also notes the symbolic weight of a woman leading a traditionally male‑dominated forum, framing it as progress for gender parity in high‑level decision‑making.",
-            "biasNeutral": "No centrist or wire‑service article was provided, so a neutral perspective is absent from the source set.",
-            "biasRight": "No conservative or right‑leaning outlet is represented among the supplied articles, so a right‑leaning angle is absent.",
-            "reflection": "For ordinary citizens, Lagarde’s new role could shape the agenda of the annual Davos meeting, influencing discussions that affect taxes, regulation, and climate policies they live under. Watch for the first Davos agenda release and any statements about fiscal reforms or trade rules, as those will signal the forum’s upcoming priorities."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/02/multimedia/00biz-lagarde-wef-zkbm/00biz-lagarde-wef-zkbm-mediumSquareAt3X.jpg\" alt=\"Lagarde steps into the Davos helm as the new face of the World Economic Forum.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Lagarde steps into the Davos helm as the new face of the World Economic Forum.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The coverage highlights Lagarde’s transition as a chance to steer global economic governance toward more inclusive policies, underscoring her reputation for championing climate finance and social equity. It also notes the symbolic weight of a woman leading a traditionally male‑dominated forum, framing it as progress for gender parity in high‑level decision‑making.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service article was provided, so a neutral perspective is absent from the source set.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning outlet is represented among the supplied articles, so a right‑leaning angle is absent.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary citizens, Lagarde’s new role could shape the agenda of the annual Davos meeting, influencing discussions that affect taxes, regulation, and climate policies they live under. Watch for the first Davos agenda release and any statements about fiscal reforms or trade rules, as those will signal the forum’s upcoming priorities.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "U.S. economy shed 6,000 jobs in November, far below analysts’ expectations",
-          "summary": "The unexpected loss, revealed ahead of the Federal Reserve’s rate decision, raises concerns about lingering weakness in the labor market and could influence monetary policy.",
-          "tags": [
-            "#USjobs",
-            "#labormarket",
-            "#Fed"
-          ],
-          "source_ids": [
-            6
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
-            "imageSearchQuery": "US November 2023 jobs report decline",
-            "caption": "U.S. job market shrank by 6,000 in November, far short of the 90,000 jobs analysts had forecast.",
-            "biasLeft": "Left‑leaning outlets are not represented in the supplied material, so no progressive framing can be identified.",
-            "biasNeutral": "Neutral coverage points out the unexpected drop of 6,000 jobs versus a forecast of 90,000, underscoring the surprise ahead of the Federal Reserve’s upcoming rate decision. It sticks to the core numbers and the timing of the report, without injecting editorial spin.",
-            "biasRight": "Conservative outlets are not included in the provided sources, so no right‑leaning angle can be described.",
-            "reflection": "For everyday Americans, a slip in payrolls hints that the labor market may be cooling, which could temper wage growth and household spending. Watch the Fed’s policy statement and the next weekly jobs report for clues on whether interest rates will stay high or be eased."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg\" alt=\"U.S. job market shrank by 6,000 in November, far short of the 90,000 jobs analysts had forecast.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">U.S. job market shrank by 6,000 in November, far short of the 90,000 jobs analysts had forecast.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied material, so no progressive framing can be identified.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral coverage points out the unexpected drop of 6,000 jobs versus a forecast of 90,000, underscoring the surprise ahead of the Federal Reserve’s upcoming rate decision. It sticks to the core numbers and the timing of the report, without injecting editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative outlets are not included in the provided sources, so no right‑leaning angle can be described.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, a slip in payrolls hints that the labor market may be cooling, which could temper wage growth and household spending. Watch the Fed’s policy statement and the next weekly jobs report for clues on whether interest rates will stay high or be eased.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Five U.S. exchanges will begin 24‑hour trading starting Sunday",
-          "summary": "The new all‑night session, including the Nasdaq, aims to give investors continuous access to markets and could reshape trading rhythms for both domestic and overseas participants.",
-          "tags": [
-            "#stocktrading",
-            "#24hour",
+            "#USMarkets",
+            "#TradingHours",
             "#Nasdaq"
           ],
           "source_ids": [
-            7
+            9,
+            14
           ],
           "sources": [
             {
               "source": "Neutral (BBC Business)",
               "title": "Wall Street to launch all-night share trading",
               "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Stocks wrap up negative November on a positive note",
+              "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
-            "imageSearchQuery": "US stock exchanges 24 hour trading Nasdaq launch Sunday",
-            "caption": "Wall Street lights stay on as five U.S. exchanges roll out round‑the‑clock trading on Sunday.",
-            "biasLeft": "No progressive/left‑leaning coverage is present in the provided sources.",
-            "biasNeutral": "The neutral outlet reports the basic facts: five U.S. exchanges, including the tech‑heavy Nasdaq, will begin 24‑hour trading on Sunday, emphasizing the operational change without editorializing.",
-            "biasRight": "No conservative/right‑leaning coverage is present in the provided sources.",
-            "reflection": "For investors and everyday traders it means you can buy or sell stocks at any hour, which could tighten the link between news cycles and price moves and raise short‑term volatility. Watch the opening weekend’s trading volume and any system hiccups as the first practical signal of how the new schedule is working."
+            "imageSearchQuery": "US stock exchanges 24-hour trading launch November",
+            "caption": "Wall Street rolls out round‑the‑clock trading as month‑end gains hint at a steadier market.",
+            "biasLeft": "The provided sources contain no left‑leaning coverage of this topic.",
+            "biasNeutral": "The BBC sticks to the basics: five U.S. exchanges, including Nasdaq, will start 24‑hour trading on Sunday. It reports the operational change without adding commentary on its economic or social implications.",
+            "biasRight": "Fox Business ties the story to market performance, noting the Dow closed above 50,800 despite a generally weak November. The piece frames the new trading hours as a sign of resilience and optimism for the economy.",
+            "reflection": "For everyday investors, 24‑hour trading means price swings can happen while they’re not at their desks, affecting both risk and opportunity. Keep an eye on the opening levels and early‑morning volatility on Sunday as a barometer for how the market will react in the days ahead."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg\" alt=\"Wall Street lights stay on as five U.S. exchanges roll out round‑the‑clock trading on Sunday.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Wall Street lights stay on as five U.S. exchanges roll out round‑the‑clock trading on Sunday.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No progressive/left‑leaning coverage is present in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral outlet reports the basic facts: five U.S. exchanges, including the tech‑heavy Nasdaq, will begin 24‑hour trading on Sunday, emphasizing the operational change without editorializing.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative/right‑leaning coverage is present in the provided sources.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For investors and everyday traders it means you can buy or sell stocks at any hour, which could tighten the link between news cycles and price moves and raise short‑term volatility. Watch the opening weekend’s trading volume and any system hiccups as the first practical signal of how the new schedule is working.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg\" alt=\"Wall Street rolls out round‑the‑clock trading as month‑end gains hint at a steadier market.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Wall Street rolls out round‑the‑clock trading as month‑end gains hint at a steadier market.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The provided sources contain no left‑leaning coverage of this topic.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: five U.S. exchanges, including Nasdaq, will start 24‑hour trading on Sunday. It reports the operational change without adding commentary on its economic or social implications.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business ties the story to market performance, noting the Dow closed above 50,800 despite a generally weak November. The piece frames the new trading hours as a sign of resilience and optimism for the economy.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, 24‑hour trading means price swings can happen while they’re not at their desks, affecting both risk and opportunity. Keep an eye on the opening levels and early‑morning volatility on Sunday as a barometer for how the market will react in the days ahead.</p>"
         },
         {
-          "id": "topic-5",
-          "headline": "Warren Buffett’s 90/10 rule urges investors to keep most assets in low‑cost S&P 500 funds",
-          "summary": "In his final letter, Buffett recommended allocating 90 % of cash to a broad index fund and 10 % to government bonds, arguing the simple approach outperforms expensive managers.",
+          "id": "topic-3",
+          "headline": "Bitcoin drops below $50,000 after NSA warns of quantum‑computing threats to encryption",
+          "summary": "The National Security Agency’s advisory urging a shift to post‑quantum cryptography sent Bitcoin tumbling, reviving concerns that future quantum computers could undermine current crypto security. Traders are reassessing risk exposure as the digital‑currency market grapples with potential technical vulnerabilities.",
           "tags": [
-            "#WarrenBuffett",
-            "#investing",
-            "#S&P500"
+            "#Bitcoin",
+            "#QuantumComputing",
+            "#NSA"
           ],
           "source_ids": [
-            10,
-            11
+            3
           ],
           "sources": [
             {
               "source": "Right (Fox Business)",
-              "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
-              "url": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "The advice Warren Buffett left shareholders in his final letter",
-              "url": "https://www.foxbusiness.com/markets/advice-warren-buffett-left-shareholders-his-final-letter"
+              "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+              "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/warren-buffett.png?ve=1&tl=1",
-            "imageSearchQuery": "Warren Buffett 90/10 rule S&P 500 index fund",
-            "caption": "Buffett’s will steers everyday investors toward a 90% S&P 500, 10% Treasury split.",
-            "biasLeft": "Left‑leaning outlets did not cover this story in the provided articles.",
-            "biasNeutral": "Neutral outlets did not cover this story in the provided articles.",
-            "biasRight": "Fox Business frames the 90/10 rule as a commonsense, low‑cost strategy that outperforms high‑fee managers. It underscores Buffett’s authority and the economic logic of minimizing expenses while staying fully invested. The piece also hints that the split protects investors from volatility by anchoring a modest bond allocation.",
-            "reflection": "For most people, the rule offers a simple blueprint that avoids costly advisory fees and reduces portfolio complexity. Watch for any shifts in Treasury yields or S&P 500 performance, as they will affect how the 90/10 balance feels in practice over the next few days."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Bitcoin $50,000 drop NSA quantum computing warning",
+            "caption": "Bitcoin slips under $50,000 as the NSA flags quantum‑computing risks to current encryption.",
+            "biasLeft": "Left‑leaning outlets did not cover this story in the provided material.",
+            "biasNeutral": "Center‑oriented outlets did not cover this story in the provided material.",
+            "biasRight": "Fox Business frames the dip as a market reaction to a national‑security alert, stressing the potential economic fallout and the need for crypto firms to adopt post‑quantum cryptography. The piece links the price slide directly to the NSA’s warning, suggesting that regulatory pressure could reshape the industry. It also hints that investors may see heightened volatility until new security standards are in place.",
+            "reflection": "For everyday investors, the dip signals that security scares can quickly erode confidence in digital assets, so monitoring any official guidance on cryptographic upgrades is prudent. Watch for announcements from major exchanges about post‑quantum migration plans; those moves will likely stabilize price momentum in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/warren-buffett.png?ve=1&amp;tl=1\" alt=\"Buffett’s will steers everyday investors toward a 90% S&amp;P 500, 10% Treasury split.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Buffett’s will steers everyday investors toward a 90% S&amp;P 500, 10% Treasury split.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets did not cover this story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business frames the 90/10 rule as a commonsense, low‑cost strategy that outperforms high‑fee managers. It underscores Buffett’s authority and the economic logic of minimizing expenses while staying fully invested. The piece also hints that the split protects investors from volatility by anchoring a modest bond allocation.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For most people, the rule offers a simple blueprint that avoids costly advisory fees and reduces portfolio complexity. Watch for any shifts in Treasury yields or S&amp;P 500 performance, as they will affect how the 90/10 balance feels in practice over the next few days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&amp;tl=1\" alt=\"Bitcoin slips under $50,000 as the NSA flags quantum‑computing risks to current encryption.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Bitcoin slips under $50,000 as the NSA flags quantum‑computing risks to current encryption.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this story in the provided material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑oriented outlets did not cover this story in the provided material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business frames the dip as a market reaction to a national‑security alert, stressing the potential economic fallout and the need for crypto firms to adopt post‑quantum cryptography. The piece links the price slide directly to the NSA’s warning, suggesting that regulatory pressure could reshape the industry. It also hints that investors may see heightened volatility until new security standards are in place.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, the dip signals that security scares can quickly erode confidence in digital assets, so monitoring any official guidance on cryptographic upgrades is prudent. Watch for announcements from major exchanges about post‑quantum migration plans; those moves will likely stabilize price momentum in the coming days.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "US job losses surprise economists while UK growth outlook is revised upward amid inflation worries",
+          "summary": "November saw the U.S. labor market shed 6,000 jobs, far below expectations, adding uncertainty to the Federal Reserve’s rate decision, while the OECD lifted its forecast for UK growth despite lingering inflation and energy‑price risks. Both figures highlight the uneven recovery facing advanced economies.",
+          "tags": [
+            "#Jobs",
+            "#UKGrowth",
+            "#OECD",
+            "#Fed"
+          ],
+          "source_ids": [
+            8,
+            10
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+              "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+            "imageSearchQuery": "US November 2023 job losses 6,000 OECD UK growth outlook upgrade inflation risks",
+            "caption": "A surprise drop of 6,000 US jobs in November shocks forecasters while the UK’s growth outlook gets a modest upgrade amid lingering inflation worries.",
+            "biasLeft": "Progressive outlets would likely zero in on the human cost of the unexpected US job loss, framing it as evidence that the Fed’s tight‑money stance is hurting ordinary workers. They would also stress the OECD’s warning about higher energy bills and volatile weather as a symptom of an unsustainable, fossil‑fuel‑dependent economy. The narrative would call for more aggressive fiscal support and climate‑friendly policies to protect vulnerable households.",
+            "biasNeutral": "Center‑leaning coverage would stick to the headline numbers – 6,000 fewer jobs than expected in the US and an OECD‑adjusted UK growth forecast that now sits slightly higher but still flags inflation risks. Reporters would note the contrast between the surprise employment dip and the upbeat UK outlook, while pointing out the caveats of higher energy costs and weather volatility. They would also flag the pending Fed rate decision as a key variable for the US data.",
+            "biasRight": "Conservative outlets would likely downplay the US job dip, calling it a statistical blip that doesn’t undermine overall labor‑market strength. They would highlight the OECD’s upgrade as proof that the UK economy is resilient despite inflation pressures, using it to argue against premature policy tightening. The emphasis would be on maintaining confidence in market‑driven growth and warning against over‑reactive regulation.",
+            "reflection": "For everyday people, the US job loss could mean tighter hiring and slower wage growth, while the UK’s upgraded outlook may buoy consumer confidence and business investment. Watch the Fed’s upcoming rate decision and the next OECD briefing for clues on whether these trends will solidify or reverse in the near term."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg\" alt=\"A surprise drop of 6,000 US jobs in November shocks forecasters while the UK’s growth outlook gets a modest upgrade amid lingering inflation worries.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A surprise drop of 6,000 US jobs in November shocks forecasters while the UK’s growth outlook gets a modest upgrade amid lingering inflation worries.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets would likely zero in on the human cost of the unexpected US job loss, framing it as evidence that the Fed’s tight‑money stance is hurting ordinary workers. They would also stress the OECD’s warning about higher energy bills and volatile weather as a symptom of an unsustainable, fossil‑fuel‑dependent economy. The narrative would call for more aggressive fiscal support and climate‑friendly policies to protect vulnerable households.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑leaning coverage would stick to the headline numbers – 6,000 fewer jobs than expected in the US and an OECD‑adjusted UK growth forecast that now sits slightly higher but still flags inflation risks. Reporters would note the contrast between the surprise employment dip and the upbeat UK outlook, while pointing out the caveats of higher energy costs and weather volatility. They would also flag the pending Fed rate decision as a key variable for the US data.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative outlets would likely downplay the US job dip, calling it a statistical blip that doesn’t undermine overall labor‑market strength. They would highlight the OECD’s upgrade as proof that the UK economy is resilient despite inflation pressures, using it to argue against premature policy tightening. The emphasis would be on maintaining confidence in market‑driven growth and warning against over‑reactive regulation.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the US job loss could mean tighter hiring and slower wage growth, while the UK’s upgraded outlook may buoy consumer confidence and business investment. Watch the Fed’s upcoming rate decision and the next OECD briefing for clues on whether these trends will solidify or reverse in the near term.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Armed insurgents seize hostages at a copper‑gold mine in Pakistan’s Balochistan province",
+          "summary": "Gunmen stormed a large mining complex in Balochistan, taking workers hostage and prompting a security‑service rescue operation, underscoring the volatile security environment that threatens foreign investment in the region’s mineral sector. Companies fear disruptions as the province remains a focal point for both resources and unrest.",
+          "tags": [
+            "#Pakistan",
+            "#Mining",
+            "#Security"
+          ],
+          "source_ids": [
+            0
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Balochistan copper gold mine hostage insurgents Pakistan",
+            "caption": "Armed insurgents storm a copper‑gold mine in Balochistan, taking workers hostage as security forces prepare a rescue.",
+            "biasLeft": "The left‑leaning coverage frames the attack as a symptom of chronic neglect and exploitation in Balochistan, stressing how the province’s communities bear the brunt of security lapses and corporate extractive practices. It highlights the human cost to miners and calls for stronger state protection and corporate responsibility. The language leans toward systemic inequities rather than merely a criminal incident.",
+            "biasNeutral": "No neutral or wire‑service article was provided among the sources, so a center‑ground perspective is absent.",
+            "biasRight": "No conservative or right‑leaning article was supplied, so that viewpoint is not represented here.",
+            "reflection": "For investors and consumers, the incident flags heightened geopolitical risk for Pakistan’s mineral sector, which could ripple into global copper and gold prices. Watch for official updates on the hostage situation and any statements from the mining company, as those will shape the next round of security protocols and market reactions."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg\" alt=\"Armed insurgents storm a copper‑gold mine in Balochistan, taking workers hostage as security forces prepare a rescue.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Armed insurgents storm a copper‑gold mine in Balochistan, taking workers hostage as security forces prepare a rescue.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning coverage frames the attack as a symptom of chronic neglect and exploitation in Balochistan, stressing how the province’s communities bear the brunt of security lapses and corporate extractive practices. It highlights the human cost to miners and calls for stronger state protection and corporate responsibility. The language leans toward systemic inequities rather than merely a criminal incident.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire‑service article was provided among the sources, so a center‑ground perspective is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning article was supplied, so that viewpoint is not represented here.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For investors and consumers, the incident flags heightened geopolitical risk for Pakistan’s mineral sector, which could ripple into global copper and gold prices. Watch for official updates on the hostage situation and any statements from the mining company, as those will shape the next round of security protocols and market reactions.</p>"
         }
       ],
       "rawCount": 15
