@@ -1,62 +1,34 @@
 {
-  "last_updated": "2026-12-05T21:43:50.869Z",
+  "last_updated": "2026-12-06T02:59:09.252Z",
   "language": "en",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "U.S. military carries out first execution by firing squad since 1961, killing Fort Hood shooter",
-          "summary": "The execution of the 2022 Fort Hood mass‑shooter marks the first U.S. military death penalty carried out by firing squad in over six decades, concluding a lengthy legal battle and reigniting debate over capital punishment in the armed forces.",
-          "tags": [
-            "#USMilitary",
-            "#CapitalPunishment"
-          ],
-          "source_ids": [
-            0
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "US military executes Fort Hood attacker by firing squad",
-              "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-            "imageSearchQuery": "Fort Hood shooter execution firing squad 2024",
-            "caption": "U.S. soldiers stand by as a firing squad carries out the first military execution since 1961, putting an end to the legal saga over the Fort Hood attacker.",
-            "biasLeft": "Left‑leaning coverage is absent from the provided articles.",
-            "biasNeutral": "The BBC sticks to the headline fact: the U.S. military performed its first firing‑squad execution since 1961. It highlights that the execution followed a protracted legal battle, giving the story a procedural focus without editorializing. The piece refrains from moral judgment, presenting the event as a straightforward development in a high‑profile case.",
-            "biasRight": "Right‑leaning coverage is absent from the provided articles.",
-            "reflection": "For everyday Americans, this shows how the military is willing to revive an old form of capital punishment when faced with a high‑profile terrorist case, signalling a possible shift in how such crimes are handled. Watch for any official statements about future use of firing squads or legislative moves that could broaden or restrict the practice."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg\" alt=\"U.S. soldiers stand by as a firing squad carries out the first military execution since 1961, putting an end to the legal saga over the Fort Hood attacker.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">U.S. soldiers stand by as a firing squad carries out the first military execution since 1961, putting an end to the legal saga over the Fort Hood attacker.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage is absent from the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the headline fact: the U.S. military performed its first firing‑squad execution since 1961. It highlights that the execution followed a protracted legal battle, giving the story a procedural focus without editorializing. The piece refrains from moral judgment, presenting the event as a straightforward development in a high‑profile case.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is absent from the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, this shows how the military is willing to revive an old form of capital punishment when faced with a high‑profile terrorist case, signalling a possible shift in how such crimes are handled. Watch for any official statements about future use of firing squads or legislative moves that could broaden or restrict the practice.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Militant assault on Pakistan's Reko Diq mine leaves eight dead and dozens hostage",
-          "summary": "Armed insurgents attacked the Canadian‑backed Reko Diq gold project in Balochistan, killing eight people—including three foreign workers—and seizing around two dozen hostages, raising concerns about security for foreign investment in the region.",
+          "headline": "Militants assault Reko Diq gold mine in Pakistan, killing three foreign workers and holding dozens hostage",
+          "summary": "Armed attackers stormed the Canadian‑backed Reko Diq mining project in Balochistan, killing eight people including three foreign nationals and seizing around two dozen employees. The incident highlights the region’s security challenges and threatens foreign investment in Pakistan’s mineral sector.",
           "tags": [
             "#Pakistan",
-            "#Mining",
-            "#HostageCrisis"
+            "#MiningAttack",
+            "#HostageCrisis",
+            "#Security"
           ],
           "source_ids": [
+            1,
             2,
-            3,
             7
           ],
           "sources": [
             {
-              "source": "Left (NYT)",
-              "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
-            },
-            {
               "source": "Neutral (BBC)",
               "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
               "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
             },
             {
               "source": "Right (Fox)",
@@ -65,27 +37,28 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Reko Diq mine attack Pakistan militants hostages",
-            "caption": "Armed militants storm the Reko Diq gold project in Balochistan, leaving eight dead and dozens of workers held hostage.",
-            "biasLeft": "The NYT foregrounds the human toll, noting that insurgents killed eight hostages, including three foreigners, and emphasizes the project's joint ownership with a Canadian firm to hint at broader corporate‑community dynamics. Language leans toward victims and systemic insecurity in the region.",
-            "biasNeutral": "The BBC sticks to the core facts: eight dead, three foreign nationals among them, and dozens more captured at the Balochistan mining site. It provides a straightforward account without editorializing, focusing on the immediate details of the attack.",
-            "biasRight": "Fox News highlights the economic and security implications, stressing that the Reko Diq gold mine is Canadian‑operated and that the assault threatens foreign investment and regional stability. The narrative frames the event as a blow to sovereignty and business interests.",
-            "reflection": "For ordinary people, the incident signals that global supply chains for minerals like gold can be disrupted by local unrest, potentially affecting prices and investment. In the coming days, watch for official updates on the hostage situation and any statements from the Canadian company or Pakistani authorities about security measures."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+            "imageSearchQuery": "Reko Diq mine attack Balochistan militants hostage foreign workers",
+            "caption": "Armed militants storm the Reko Diq gold mine in Balochistan, leaving three foreign workers dead and dozens of staff held hostage.",
+            "biasLeft": "The New York Times frames the incident as an insurgent‑led massacre, stressing the killing of eight hostages, three of them foreigners, and noting the project’s partial Canadian ownership. It foregrounds the human toll and portrays the attackers as part of a broader rebellion against foreign exploitation. The language leans toward a critique of the mining venture’s role in the region.",
+            "biasNeutral": "The BBC sticks to the core facts: three foreign nationals were among eight people killed and dozens more were taken hostage at the Reko Diq site. It does not mention the mine’s Canadian ownership, focusing purely on the casualty figures and hostage situation. The report leaves broader political context largely out of view.",
+            "biasRight": "Fox News highlights the involvement of Barrick Mining, describing the mine as Canadian‑operated and underscoring the security breach that endangered a major foreign investment. The story stresses the economic impact and the need for a strong security response to protect sovereign interests. It frames the attack as a threat to both regional stability and international business.",
+            "reflection": "For anyone with ties to the mining sector or foreign investment, the attack signals heightened risk for overseas projects in volatile regions. Watch for official statements from Barrick and Pakistani security forces in the next few days, as they will indicate whether hostages are being released and how security will be tightened."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg\" alt=\"Armed militants storm the Reko Diq gold project in Balochistan, leaving eight dead and dozens of workers held hostage.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Armed militants storm the Reko Diq gold project in Balochistan, leaving eight dead and dozens of workers held hostage.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT foregrounds the human toll, noting that insurgents killed eight hostages, including three foreigners, and emphasizes the project&#39;s joint ownership with a Canadian firm to hint at broader corporate‑community dynamics. Language leans toward victims and systemic insecurity in the region.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the core facts: eight dead, three foreign nationals among them, and dozens more captured at the Balochistan mining site. It provides a straightforward account without editorializing, focusing on the immediate details of the attack.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the economic and security implications, stressing that the Reko Diq gold mine is Canadian‑operated and that the assault threatens foreign investment and regional stability. The narrative frames the event as a blow to sovereignty and business interests.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary people, the incident signals that global supply chains for minerals like gold can be disrupted by local unrest, potentially affecting prices and investment. In the coming days, watch for official updates on the hostage situation and any statements from the Canadian company or Pakistani authorities about security measures.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png\" alt=\"Armed militants storm the Reko Diq gold mine in Balochistan, leaving three foreign workers dead and dozens of staff held hostage.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Armed militants storm the Reko Diq gold mine in Balochistan, leaving three foreign workers dead and dozens of staff held hostage.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the incident as an insurgent‑led massacre, stressing the killing of eight hostages, three of them foreigners, and noting the project’s partial Canadian ownership. It foregrounds the human toll and portrays the attackers as part of a broader rebellion against foreign exploitation. The language leans toward a critique of the mining venture’s role in the region.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the core facts: three foreign nationals were among eight people killed and dozens more were taken hostage at the Reko Diq site. It does not mention the mine’s Canadian ownership, focusing purely on the casualty figures and hostage situation. The report leaves broader political context largely out of view.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the involvement of Barrick Mining, describing the mine as Canadian‑operated and underscoring the security breach that endangered a major foreign investment. The story stresses the economic impact and the need for a strong security response to protect sovereign interests. It frames the attack as a threat to both regional stability and international business.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone with ties to the mining sector or foreign investment, the attack signals heightened risk for overseas projects in volatile regions. Watch for official statements from Barrick and Pakistani security forces in the next few days, as they will indicate whether hostages are being released and how security will be tightened.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "U.S. pilot rescued after F‑16 crashes near Strait of Hormuz, cause still unknown",
-          "summary": "A U.S. fighter jet went down in the strategic Strait of Hormuz; the pilot survived thanks to a rescue drone boat, while officials continue investigating the incident amid heightened regional tensions.",
+          "id": "topic-2",
+          "headline": "U.S. fighter pilot rescued by autonomous drone boat after F‑16 crashes near the Strait of Hormuz",
+          "summary": "An American F‑16 went down in the strategic waterway and the pilot was saved by a Saronic Corsair unmanned rescue vessel, while officials said the cause of the crash remains unclear. The event underscores rising tensions in the region and the growing role of autonomous technology in military operations.",
           "tags": [
-            "#USAirForce",
             "#StraitOfHormuz",
-            "#AviationSafety"
+            "#USAirForce",
+            "#DroneRescue",
+            "#MiddleEastTensions"
           ],
           "source_ids": [
-            5,
+            6,
             14
           ],
           "sources": [
@@ -101,27 +74,58 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-            "imageSearchQuery": "F-16 crash Strait of Hormuz pilot rescue drone boat",
-            "caption": "A U.S. F‑16 pilot is pulled from the water after his jet went down near the strategic Strait of Hormuz.",
-            "biasLeft": "Left‑leaning outlets are not represented in the provided sources, so no progressive framing is available.",
-            "biasNeutral": "The BBC sticks to the basics: a U.S. fighter jet crashed, the pilot was rescued, and former President Trump said the pilot is \"in great shape\" while acknowledging that the cause remains unknown. It emphasizes the uncertainty and the human‑interest angle without speculation.",
-            "biasRight": "Fox News highlights the rescue by a Saronic Corsair drone boat, underscoring the technology's role and the quick response. It also notes the lack of a clear cause, framing the incident within a security‑focused narrative about U.S. presence near a geopolitically sensitive chokepoint.",
-            "reflection": "For everyday citizens, the story matters because it underscores how volatile the Hormuz corridor is and how quickly a routine training flight can become a headline. Watch for any official investigation results or statements about air‑space safety in the region over the next few days."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/f-16c-fighting-falcon-nevada-test-training-range.jpg",
+            "imageSearchQuery": "F-16 crash Strait of Hormuz drone rescue boat",
+            "caption": "A U.S. pilot is pulled from the water by an autonomous Saronic Corsair drone boat after his F-16 went down in the Strait of Hormuz.",
+            "biasLeft": "No left‑leaning source was provided for this story, so no progressive framing can be identified.",
+            "biasNeutral": "The BBC report sticks to the basics: a fighter jet went down, the pilot was rescued, and former President Trump said the pilot is \"in great shape\" while acknowledging that the cause of the crash is still unknown. It avoids speculation and focuses on the immediate facts.",
+            "biasRight": "Fox News emphasizes the high‑tech rescue, noting that a Saronic Corsair drone boat saved the pilot, and underscores that officials have not yet determined why the aircraft fell. The tone leans toward highlighting U.S. military capability and the swift response to a security incident.",
+            "reflection": "For everyday Americans, the incident shows how autonomous systems are already being used to protect service members, which could affect future military procurement and safety protocols. In the coming days watch for any official investigation results that might reveal technical flaws or geopolitical tensions in the strategically vital Strait of Hormuz."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg\" alt=\"A U.S. F‑16 pilot is pulled from the water after his jet went down near the strategic Strait of Hormuz.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A U.S. F‑16 pilot is pulled from the water after his jet went down near the strategic Strait of Hormuz.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the provided sources, so no progressive framing is available.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: a U.S. fighter jet crashed, the pilot was rescued, and former President Trump said the pilot is &quot;in great shape&quot; while acknowledging that the cause remains unknown. It emphasizes the uncertainty and the human‑interest angle without speculation.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the rescue by a Saronic Corsair drone boat, underscoring the technology&#39;s role and the quick response. It also notes the lack of a clear cause, framing the incident within a security‑focused narrative about U.S. presence near a geopolitically sensitive chokepoint.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the story matters because it underscores how volatile the Hormuz corridor is and how quickly a routine training flight can become a headline. Watch for any official investigation results or statements about air‑space safety in the region over the next few days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/f-16c-fighting-falcon-nevada-test-training-range.jpg\" alt=\"A U.S. pilot is pulled from the water by an autonomous Saronic Corsair drone boat after his F-16 went down in the Strait of Hormuz.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A U.S. pilot is pulled from the water by an autonomous Saronic Corsair drone boat after his F-16 went down in the Strait of Hormuz.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning source was provided for this story, so no progressive framing can be identified.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the basics: a fighter jet went down, the pilot was rescued, and former President Trump said the pilot is &quot;in great shape&quot; while acknowledging that the cause of the crash is still unknown. It avoids speculation and focuses on the immediate facts.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News emphasizes the high‑tech rescue, noting that a Saronic Corsair drone boat saved the pilot, and underscores that officials have not yet determined why the aircraft fell. The tone leans toward highlighting U.S. military capability and the swift response to a security incident.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the incident shows how autonomous systems are already being used to protect service members, which could affect future military procurement and safety protocols. In the coming days watch for any official investigation results that might reveal technical flaws or geopolitical tensions in the strategically vital Strait of Hormuz.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "U.S. military carries out first execution by firing squad since 1961, killing Fort Hood shooter",
+          "summary": "After a prolonged legal battle, the Department of Defense executed the man convicted of killing 13 people at the 2023 Fort Hood mass shooting, marking the first firing‑squad execution in six decades. The case revives debate over capital punishment in the military justice system.",
+          "tags": [
+            "#FortHood",
+            "#MilitaryJustice",
+            "#CapitalPunishment"
+          ],
+          "source_ids": [
+            3
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "US military executes Fort Hood attacker by firing squad",
+              "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+            "imageSearchQuery": "Fort Hood shooter execution firing squad 2024",
+            "caption": "A firing squad carries out the U.S. military's first execution since 1961, ending the death‑row saga of the Fort Hood attacker.",
+            "biasLeft": "No left‑leaning outlet coverage is present in the supplied source.",
+            "biasNeutral": "The article reports that the U.S. military executed the Fort Hood shooter by firing squad, marking the first such execution since 1961. It notes the decades‑long legal battle surrounding the case and sticks to factual details without editorial commentary. The piece situates the event within the broader historical context of military capital punishment.",
+            "biasRight": "No right‑leaning outlet coverage is present in the supplied source.",
+            "reflection": "The revival of firing‑squad executions raises questions about military discipline and public opinion, which could affect future policy decisions. Watch for official statements or legal moves in the next few days that might signal whether this method will be used again."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg\" alt=\"A firing squad carries out the U.S. military&#39;s first execution since 1961, ending the death‑row saga of the Fort Hood attacker.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A firing squad carries out the U.S. military&#39;s first execution since 1961, ending the death‑row saga of the Fort Hood attacker.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlet coverage is present in the supplied source.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The article reports that the U.S. military executed the Fort Hood shooter by firing squad, marking the first such execution since 1961. It notes the decades‑long legal battle surrounding the case and sticks to factual details without editorial commentary. The piece situates the event within the broader historical context of military capital punishment.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet coverage is present in the supplied source.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The revival of firing‑squad executions raises questions about military discipline and public opinion, which could affect future policy decisions. Watch for official statements or legal moves in the next few days that might signal whether this method will be used again.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Video shows Hamas fighters operating from a Gaza aid warehouse",
-          "summary": "Footage released by the Israeli defense forces depicts Hamas militants using a World Central Kitchen aid storage site as a combat base, fueling criticism of humanitarian aid being exploited in the ongoing conflict.",
+          "headline": "Video shows Hamas fighters operating from a World Central Kitchen aid warehouse in Gaza",
+          "summary": "Footage released by the Israeli Defence Forces depicts militants using a humanitarian aid depot as a weapons storage and command site, prompting international criticism of aid misuse amid the ongoing Gaza conflict. The revelation adds pressure on aid organizations to safeguard supplies from militarization.",
           "tags": [
             "#Gaza",
             "#Hamas",
-            "#HumanitarianAid"
+            "#HumanitarianAid",
+            "#WarCrimes"
           ],
           "source_ids": [
-            4
+            5
           ],
           "sources": [
             {
@@ -132,45 +136,45 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/08/gaza-hamas-aid-truck-1024.jpg",
-            "imageSearchQuery": "Hamas fighters Gaza aid warehouse GoPro video",
-            "caption": "GoPro footage shows Hamas gunmen holed up inside a World Central Kitchen aid depot in Gaza.",
-            "biasLeft": "Absent; no progressive/left-leaning outlet covered this specific video in the supplied material.",
-            "biasNeutral": "Absent; no centrist or wire service article was provided for this story.",
-            "biasRight": "Fox highlights that Hamas is exploiting humanitarian supplies as a combat base, labeling the fighters as \"terrorists\" and framing the incident as a security breach that endangers aid efforts. The piece stresses the UN pressure on Israel and suggests the footage validates Israeli claims about Hamas's tactics, implying a need for tighter security measures.",
-            "reflection": "The video raises concerns about the potential misuse of aid, which could sway public opinion on sending humanitarian relief to Gaza. In the next few days, watch for official Israeli or U.N. statements that either confirm the footage's authenticity or dispute it, as those reactions will shape policy on aid distribution and security protocols."
+            "imageSearchQuery": "Hamas fighters World Central Kitchen warehouse Gaza GoPro footage",
+            "caption": "GoPro footage shows Hamas militants using a World Central Kitchen aid warehouse as a combat base in Gaza, according to the IDF.",
+            "biasLeft": "Left‑leaning outlets did not cover this specific story in the articles provided.",
+            "biasNeutral": "Centrist or wire services did not cover this specific story in the articles provided.",
+            "biasRight": "Conservative coverage frames the video as proof that Hamas exploits humanitarian aid for military purposes, emphasizing security risks and the need for tighter control of aid deliveries. It underscores Israel's claim that aid corridors are being weaponized, bolstering arguments for continued military pressure. The tone stresses the threat to Israeli sovereignty and the urgency of counter‑terrorism measures.",
+            "reflection": "For ordinary people, the footage fuels debate over how humanitarian aid is safeguarded in conflict zones, affecting public opinion on aid policy and security. In the coming days, watch for official responses from the UN and aid organizations that could reshape access rules or trigger new diplomatic pressure on Israel and Hamas."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/08/gaza-hamas-aid-truck-1024.jpg\" alt=\"GoPro footage shows Hamas gunmen holed up inside a World Central Kitchen aid depot in Gaza.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">GoPro footage shows Hamas gunmen holed up inside a World Central Kitchen aid depot in Gaza.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Absent; no progressive/left-leaning outlet covered this specific video in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Absent; no centrist or wire service article was provided for this story.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox highlights that Hamas is exploiting humanitarian supplies as a combat base, labeling the fighters as &quot;terrorists&quot; and framing the incident as a security breach that endangers aid efforts. The piece stresses the UN pressure on Israel and suggests the footage validates Israeli claims about Hamas&#39;s tactics, implying a need for tighter security measures.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The video raises concerns about the potential misuse of aid, which could sway public opinion on sending humanitarian relief to Gaza. In the next few days, watch for official Israeli or U.N. statements that either confirm the footage&#39;s authenticity or dispute it, as those reactions will shape policy on aid distribution and security protocols.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/08/gaza-hamas-aid-truck-1024.jpg\" alt=\"GoPro footage shows Hamas militants using a World Central Kitchen aid warehouse as a combat base in Gaza, according to the IDF.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">GoPro footage shows Hamas militants using a World Central Kitchen aid warehouse as a combat base in Gaza, according to the IDF.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this specific story in the articles provided.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Centrist or wire services did not cover this specific story in the articles provided.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative coverage frames the video as proof that Hamas exploits humanitarian aid for military purposes, emphasizing security risks and the need for tighter control of aid deliveries. It underscores Israel&#39;s claim that aid corridors are being weaponized, bolstering arguments for continued military pressure. The tone stresses the threat to Israeli sovereignty and the urgency of counter‑terrorism measures.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary people, the footage fuels debate over how humanitarian aid is safeguarded in conflict zones, affecting public opinion on aid policy and security. In the coming days, watch for official responses from the UN and aid organizations that could reshape access rules or trigger new diplomatic pressure on Israel and Hamas.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "MI6 chief warns that intertwining conflicts could destabilize global peace",
-          "summary": "Britain’s foreign intelligence chief cautioned that wars in Ukraine, the Middle East and elsewhere are increasingly overlapping, with Russia and Iran posing the most acute threats, signalling a potentially volatile period for international security.",
+          "headline": "Saudi coalition launches air and missile counter‑attacks after Houthi drones target Riyadh and a pier on Farasan Island",
+          "summary": "Following a barrage of Houthi‑launched drones and a ballistic missile that struck a strategic pier, Saudi Arabia’s air defenses shot down several threats and responded with decisive strikes against the rebel group. The escalation raises concerns about a broader regional conflict involving Iran’s proxy forces.",
           "tags": [
-            "#MI6",
-            "#GlobalSecurity",
-            "#Russia",
-            "#Iran"
+            "#SaudiArabia",
+            "#Houthis",
+            "#Iran",
+            "#MiddleEastConflict"
           ],
           "source_ids": [
-            6
+            8
           ],
           "sources": [
             {
-              "source": "Left (NYT)",
-              "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-              "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
+              "source": "Right (Fox)",
+              "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
+              "url": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "MI6 chief warning Russia Iran intertwining conflicts",
-            "caption": "MI6 chief warns that overlapping wars in Russia and Iran could tip global stability into chaos.",
-            "biasLeft": "The New York Times frames the warning as a symptom of broader geopolitical tension, underscoring the human cost of rival powers colliding. It leans on language that stresses urgency and the moral imperative to address the root causes of conflict, hinting at systemic failures in diplomacy.",
-            "biasNeutral": "No centrist or wire service coverage of this specific warning was provided in the supplied material.",
-            "biasRight": "No conservative/right‑leaning outlet coverage of this specific warning was provided in the supplied material.",
-            "reflection": "For everyday citizens, the chief’s alarm signals that escalating disputes between Russia and Iran could spill over into economic shocks or security alerts at home. In the coming days, watch for any official statements from the UK government or NATO about coordinated responses or new sanctions."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/yemen-houthis.jpg",
+            "imageSearchQuery": "Saudi coalition air strike Houthi drones Riyadh Farasan Island pier",
+            "caption": "Saudi air defenses scramble as Houthi drones head for Riyadh and a missile slams into the Farasan Island pier.",
+            "biasLeft": "Left-leaning outlets did not cover this specific incident in the supplied material, so no progressive framing can be identified.",
+            "biasNeutral": "Center‑oriented wires are absent from the provided sources, so no neutral balance or question‑raising is present here.",
+            "biasRight": "Conservative coverage frames the response as a decisive, sovereign defence against Iranian‑backed terrorism, stressing the threat to national security and the need to protect vital economic infrastructure like the Farasan pier. It also highlights the coalition’s ability to intercept drones and retaliate swiftly, portraying Saudi Arabia as a stabilising force in the region.",
+            "reflection": "For everyday citizens, the incident signals that the Red Sea corridor—crucial for oil shipments and tourism—could face renewed disruptions. Watch for follow‑up statements on whether the coalition will expand air operations or tighten maritime security in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg\" alt=\"MI6 chief warns that overlapping wars in Russia and Iran could tip global stability into chaos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">MI6 chief warns that overlapping wars in Russia and Iran could tip global stability into chaos.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the warning as a symptom of broader geopolitical tension, underscoring the human cost of rival powers colliding. It leans on language that stresses urgency and the moral imperative to address the root causes of conflict, hinting at systemic failures in diplomacy.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service coverage of this specific warning was provided in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative/right‑leaning outlet coverage of this specific warning was provided in the supplied material.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the chief’s alarm signals that escalating disputes between Russia and Iran could spill over into economic shocks or security alerts at home. In the coming days, watch for any official statements from the UK government or NATO about coordinated responses or new sanctions.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/09/yemen-houthis.jpg\" alt=\"Saudi air defenses scramble as Houthi drones head for Riyadh and a missile slams into the Farasan Island pier.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Saudi air defenses scramble as Houthi drones head for Riyadh and a missile slams into the Farasan Island pier.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning outlets did not cover this specific incident in the supplied material, so no progressive framing can be identified.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑oriented wires are absent from the provided sources, so no neutral balance or question‑raising is present here.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative coverage frames the response as a decisive, sovereign defence against Iranian‑backed terrorism, stressing the threat to national security and the need to protect vital economic infrastructure like the Farasan pier. It also highlights the coalition’s ability to intercept drones and retaliate swiftly, portraying Saudi Arabia as a stabilising force in the region.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the incident signals that the Red Sea corridor—crucial for oil shipments and tourism—could face renewed disruptions. Watch for follow‑up statements on whether the coalition will expand air operations or tighten maritime security in the coming days.</p>"
         }
       ],
       "rawCount": 15
@@ -178,19 +182,19 @@
     "TECH_FRONTIER": {
       "items": [
         {
-          "id": "topic-1",
-          "headline": "US and UK officials raise alarms over AI security flaws and existential risks",
-          "summary": "OpenAI and Anthropic disclosed encryption vulnerabilities to the NSA, while Britain’s MI6 chief warned that AI could speed the development of chemical, biological or autonomous weapons. Investor Jaan Tallinn added that without strong regulation, AI could pose a threat to human survival within years.",
+          "id": "ai-safety",
+          "headline": "AI firms and security officials warn that unchecked artificial intelligence could expose critical systems and even threaten human survival",
+          "summary": "OpenAI and Anthropic reported encryption weaknesses to the NSA, while the UK’s MI6 chief warned AI could speed the creation of chemical, biological or autonomous weapons. Investor Jaan Tallinn added that without decisive regulation, AI could lead to human extinction, prompting calls for urgent policy action.",
           "tags": [
             "#AI",
             "#security",
             "#policy"
           ],
           "source_ids": [
-            0,
             1,
-            4,
-            6
+            2,
+            5,
+            7
           ],
           "sources": [
             {
@@ -215,30 +219,31 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/blaise-metreweli-mi6-doha-forum.jpg",
-            "imageSearchQuery": "Blaise Metreweli MI6 AI risk warning",
-            "caption": "MI6 chief Blaise Metreweli warns that unchecked AI could unleash weapons‑grade threats.",
-            "biasLeft": "No progressive or left‑leaning outlets are represented in the supplied sources, so a left‑bias perspective is absent.",
-            "biasNeutral": "BBC reports stick to the facts: OpenAI and Anthropic alerted the NSA to encryption weaknesses, and investor Jaan Tallinn warns governments they risk human extinction without regulation. The coverage emphasizes concrete disclosures and the urgency of policy action without overt editorializing.",
-            "biasRight": "Fox News frames the AI danger as a national‑security emergency, stressing that the technology could accelerate the development of chemical, biological or autonomous weapons and calling for crisis hotlines with China to manage the threat.",
-            "reflection": "The story matters because AI flaws could compromise everyday digital security and even national defense, affecting everything from banking apps to public safety. In the coming days watch for official statements from the US and UK on tighter encryption standards or new emergency communication channels with foreign powers."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+            "imageSearchQuery": "Jaan Tallinn AI extinction warning interview 2026",
+            "caption": "Investor Jaan Tallinn warns that unchecked AI could push humanity toward extinction within years.",
+            "biasLeft": "Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be reported.",
+            "biasNeutral": "The BBC pieces stick to the facts: OpenAI and Anthropic discovered encryption flaws and alerted the NSA, while investor Jaan Tallinn stresses that governments must keep AI under human control or face extinction. They highlight the technical vulnerability and the existential timeline without partisan spin.",
+            "biasRight": "Fox News frames the threat as a national‑security emergency, quoting MI6 chief Blaise Metreweli on AI accelerating chemical, biological and autonomous weapons development and urging crisis hotlines with China. The emphasis is on geopolitical risk and the need for rapid governmental response.",
+            "reflection": "For everyday citizens, this matters because a breach in encryption could expose personal data, and an AI arms race could destabilise global security. Watch for any new US or UK regulatory announcements, hotlines, or encryption guidance in the coming days as officials react to these warnings."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/blaise-metreweli-mi6-doha-forum.jpg\" alt=\"MI6 chief Blaise Metreweli warns that unchecked AI could unleash weapons‑grade threats.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">MI6 chief Blaise Metreweli warns that unchecked AI could unleash weapons‑grade threats.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No progressive or left‑leaning outlets are represented in the supplied sources, so a left‑bias perspective is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC reports stick to the facts: OpenAI and Anthropic alerted the NSA to encryption weaknesses, and investor Jaan Tallinn warns governments they risk human extinction without regulation. The coverage emphasizes concrete disclosures and the urgency of policy action without overt editorializing.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News frames the AI danger as a national‑security emergency, stressing that the technology could accelerate the development of chemical, biological or autonomous weapons and calling for crisis hotlines with China to manage the threat.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The story matters because AI flaws could compromise everyday digital security and even national defense, affecting everything from banking apps to public safety. In the coming days watch for official statements from the US and UK on tighter encryption standards or new emergency communication channels with foreign powers.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg\" alt=\"Investor Jaan Tallinn warns that unchecked AI could push humanity toward extinction within years.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Investor Jaan Tallinn warns that unchecked AI could push humanity toward extinction within years.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be reported.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces stick to the facts: OpenAI and Anthropic discovered encryption flaws and alerted the NSA, while investor Jaan Tallinn stresses that governments must keep AI under human control or face extinction. They highlight the technical vulnerability and the existential timeline without partisan spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News frames the threat as a national‑security emergency, quoting MI6 chief Blaise Metreweli on AI accelerating chemical, biological and autonomous weapons development and urging crisis hotlines with China. The emphasis is on geopolitical risk and the need for rapid governmental response.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, this matters because a breach in encryption could expose personal data, and an AI arms race could destabilise global security. Watch for any new US or UK regulatory announcements, hotlines, or encryption guidance in the coming days as officials react to these warnings.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "U.S. lawmakers intensify scrutiny of Nvidia CEO Jensen Huang after hours of questioning",
-          "summary": "Congress members grilled Nvidia’s chief on export controls, national‑security implications and the company’s ties to China, sparking a broader bipartisan push for tighter chip regulation. The hearings also prompted a wave of reactions in China, highlighting the geopolitical stakes of advanced semiconductor technology.",
+          "id": "chip-geopolitics",
+          "headline": "US lawmakers intensify scrutiny of Nvidia and semiconductor exports amid China tensions",
+          "summary": "Congressional hearings on Nvidia’s role in national security have spurred bipartisan efforts to tighten chip export controls to China, a move echoed in Chinese media after Jensen Huang’s grilling. President Trump’s visit to TSMC’s Arizona plant and investigations into data‑center links underscore the growing tech rivalry between the United States and Beijing.",
           "tags": [
+            "#semiconductors",
+            "#China",
             "#Nvidia",
-            "#chips",
-            "#Congress"
+            "#USpolicy"
           ],
           "source_ids": [
-            5,
-            8,
+            6,
             9,
-            12
+            11,
+            13
           ],
           "sources": [
             {
@@ -247,43 +252,43 @@
               "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
             },
             {
-              "source": "Neutral (BBC Tech)",
-              "title": "The biggest revelations of Jensen Huang's week in Washington",
-              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "source": "Left (NYT Tech)",
               "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
               "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
             },
             {
-              "source": "Right (Fox Tech)",
-              "title": "Fox News AI Newsletter: Top moments from bruising Nvidia hearing",
-              "url": "https://www.foxnews.com/tech/ai-newsletter-top-moments-nvidia-hearing"
+              "source": "Left (NYT Tech)",
+              "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+              "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+              "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-            "imageSearchQuery": "Jensen Huang congressional hearing Washington AI chip export scrutiny",
-            "caption": "Nvidia CEO Jensen Huang faces a marathon of questions from Capitol Hill lawmakers.",
-            "biasLeft": "Left‑leaning coverage stresses a racial undertone noted by Chinese commentators and frames the grilling as part of a growing bipartisan push for stricter export controls on advanced chips. It also points to national‑security anxieties, suggesting Huang’s testimony fell short of reassuring lawmakers.",
-            "biasNeutral": "Center outlets simply catalog the sheer amount of time Huang spent under questioning, noting both public and private sessions and listing the most consequential moments. The tone stays factual, avoiding interpretation beyond the procedural details.",
-            "biasRight": "Conservative reporting highlights the hearing as a moment that underscores the economic stakes of AI leadership and the need to protect U.S. technological sovereignty. It frames the scrutiny as a test of how well the industry can balance growth with security concerns.",
-            "reflection": "For everyday Americans, the outcome will affect everything from the price of AI‑powered devices to the availability of high‑pay tech jobs. Watch for any legislative proposal in the next few days that tightens export rules on cutting‑edge chips."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Jensen Huang congressional hearing Nvidia China export controls",
+            "caption": "Jensen Huang endures a pointed grilling on the Senate floor as lawmakers probe Nvidia's role in China‑linked chip exports.",
+            "biasLeft": "Progressive coverage frames the hearing as part of a broader struggle over racial bias and U.S.‑China power dynamics, highlighting Chinese commentators’ outrage and the moral weight of tighter export controls. It leans into systemic concerns, suggesting the crackdown could curb corporate overreach and protect vulnerable tech workers abroad.",
+            "biasNeutral": "Neutral outlets would stick to the basics: Huang testified before a bipartisan committee, lawmakers said Nvidia’s advanced chips pose a national‑security risk, and the hearing could shape future export policy. They would note the lack of a final decision and quote both sides without editorial spin.",
+            "biasRight": "No right‑leaning articles are present in the provided sources, so a conservative angle cannot be identified here.",
+            "reflection": "The scrutiny matters because any new export restrictions could choke Nvidia’s revenue streams and ripple through the tech jobs and consumer products that rely on its GPUs. Watch for any official statement from the Commerce Department or a vote on export licensing rules in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg\" alt=\"Nvidia CEO Jensen Huang faces a marathon of questions from Capitol Hill lawmakers.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia CEO Jensen Huang faces a marathon of questions from Capitol Hill lawmakers.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage stresses a racial undertone noted by Chinese commentators and frames the grilling as part of a growing bipartisan push for stricter export controls on advanced chips. It also points to national‑security anxieties, suggesting Huang’s testimony fell short of reassuring lawmakers.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center outlets simply catalog the sheer amount of time Huang spent under questioning, noting both public and private sessions and listing the most consequential moments. The tone stays factual, avoiding interpretation beyond the procedural details.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative reporting highlights the hearing as a moment that underscores the economic stakes of AI leadership and the need to protect U.S. technological sovereignty. It frames the scrutiny as a test of how well the industry can balance growth with security concerns.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the outcome will affect everything from the price of AI‑powered devices to the availability of high‑pay tech jobs. Watch for any legislative proposal in the next few days that tightens export rules on cutting‑edge chips.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg\" alt=\"Jensen Huang endures a pointed grilling on the Senate floor as lawmakers probe Nvidia&#39;s role in China‑linked chip exports.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Jensen Huang endures a pointed grilling on the Senate floor as lawmakers probe Nvidia&#39;s role in China‑linked chip exports.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive coverage frames the hearing as part of a broader struggle over racial bias and U.S.‑China power dynamics, highlighting Chinese commentators’ outrage and the moral weight of tighter export controls. It leans into systemic concerns, suggesting the crackdown could curb corporate overreach and protect vulnerable tech workers abroad.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets would stick to the basics: Huang testified before a bipartisan committee, lawmakers said Nvidia’s advanced chips pose a national‑security risk, and the hearing could shape future export policy. They would note the lack of a final decision and quote both sides without editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning articles are present in the provided sources, so a conservative angle cannot be identified here.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The scrutiny matters because any new export restrictions could choke Nvidia’s revenue streams and ripple through the tech jobs and consumer products that rely on its GPUs. Watch for any official statement from the Commerce Department or a vote on export licensing rules in the coming days.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "New robots aim to protect seniors and navigate crowded sidewalks",
-          "summary": "Students at the University at Buffalo unveiled Pebble, a fall‑detection robot that alerts caregivers without requiring wearables, while delivery‑robot firm Serve Robotics reported its AI model improves crowd navigation speed by 20 %. Both projects illustrate how robotics are moving into everyday, safety‑critical roles.",
+          "id": "service-robots",
+          "headline": "New robots aim to protect seniors and navigate crowded sidewalks without wearables",
+          "summary": "Students at the University at Buffalo unveiled Pebble, a fall‑detection robot that listens for impacts and alerts caregivers without needing a smartwatch. Meanwhile, Serve Robotics’ Shared‑Space Foundation Model enables delivery bots to move 20% faster through pedestrian traffic, showing practical strides in autonomous assistance.",
           "tags": [
-            "#robots",
+            "#robotics",
             "#seniorcare",
             "#delivery"
           ],
           "source_ids": [
-            3,
+            4,
             10
           ],
           "sources": [
@@ -300,73 +305,87 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Fall-detection-robot-could-help-seniors-living-alone.jpg",
-            "imageSearchQuery": "fall detection robot seniors",
-            "caption": "A Buffalo‑built Pebble robot watches over an elderly resident, listening for a tumble while autonomous delivery bots zip past on crowded sidewalks.",
-            "biasLeft": "Progressive outlets did not cover this specific story, so no left‑leaning framing is present in the source material.",
-            "biasNeutral": "Centrist or wire services did not report on these robots, so neutral coverage is absent from the provided articles.",
-            "biasRight": "Right‑leaning coverage highlights the practical safety benefits for seniors without the need for wearables, framing the tech as a cost‑saving, independence‑preserving solution. It also underscores the economic upside of delivery robots that can navigate crowds 20% faster, promising efficiency gains for businesses and consumers. The tone stresses American innovation and market potential rather than regulatory hurdles.",
-            "reflection": "For everyday people, a fall‑detecting robot could mean quicker emergency help for seniors living alone, while smarter delivery bots may ease sidewalk congestion and speed up last‑mile logistics. In the coming days, watch for pilot rollout announcements or city permitting decisions that signal how quickly these tools will move from labs to neighborhoods."
+            "imageSearchQuery": "Pebble fall detection robot seniors Buffalo university",
+            "caption": "A Buffalo‑built Pebble robot listens for a tumble and instantly alerts a caregiver, while nearby delivery bots weave through pedestrians with new sidewalk‑sharing software.",
+            "biasLeft": "Left‑leaning outlets did not cover this specific story in the provided articles.",
+            "biasNeutral": "Center‑oriented outlets did not cover this specific story in the provided articles.",
+            "biasRight": "The right‑leaning pieces stress how the robots boost personal safety and independence without costly wearables, framing the tech as a market‑ready solution that could cut healthcare expenses. They also highlight the economic upside of faster, crowd‑savvy delivery bots, presenting the innovation as a competitive edge for U.S. firms. Security benefits—prompt alerts for falls and smoother sidewalk traffic—are portrayed as practical, community‑level improvements.",
+            "reflection": "For seniors living alone, a robot that can detect falls and call for help without a smartwatch could mean quicker assistance and greater peace of mind. In the next few days watch for pilot deployments, partnership announcements with senior‑care providers, or any regulatory clearance that would move these prototypes toward real‑world use."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Fall-detection-robot-could-help-seniors-living-alone.jpg\" alt=\"A Buffalo‑built Pebble robot watches over an elderly resident, listening for a tumble while autonomous delivery bots zip past on crowded sidewalks.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A Buffalo‑built Pebble robot watches over an elderly resident, listening for a tumble while autonomous delivery bots zip past on crowded sidewalks.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets did not cover this specific story, so no left‑leaning framing is present in the source material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Centrist or wire services did not report on these robots, so neutral coverage is absent from the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage highlights the practical safety benefits for seniors without the need for wearables, framing the tech as a cost‑saving, independence‑preserving solution. It also underscores the economic upside of delivery robots that can navigate crowds 20% faster, promising efficiency gains for businesses and consumers. The tone stresses American innovation and market potential rather than regulatory hurdles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, a fall‑detecting robot could mean quicker emergency help for seniors living alone, while smarter delivery bots may ease sidewalk congestion and speed up last‑mile logistics. In the coming days, watch for pilot rollout announcements or city permitting decisions that signal how quickly these tools will move from labs to neighborhoods.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Fall-detection-robot-could-help-seniors-living-alone.jpg\" alt=\"A Buffalo‑built Pebble robot listens for a tumble and instantly alerts a caregiver, while nearby delivery bots weave through pedestrians with new sidewalk‑sharing software.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A Buffalo‑built Pebble robot listens for a tumble and instantly alerts a caregiver, while nearby delivery bots weave through pedestrians with new sidewalk‑sharing software.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this specific story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑oriented outlets did not cover this specific story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The right‑leaning pieces stress how the robots boost personal safety and independence without costly wearables, framing the tech as a market‑ready solution that could cut healthcare expenses. They also highlight the economic upside of faster, crowd‑savvy delivery bots, presenting the innovation as a competitive edge for U.S. firms. Security benefits—prompt alerts for falls and smoother sidewalk traffic—are portrayed as practical, community‑level improvements.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For seniors living alone, a robot that can detect falls and call for help without a smartwatch could mean quicker assistance and greater peace of mind. In the next few days watch for pilot deployments, partnership announcements with senior‑care providers, or any regulatory clearance that would move these prototypes toward real‑world use.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Seven subtle signs that could indicate identity theft",
-          "summary": "Experts highlight overlooked clues—such as unexpected utility welcome letters, unfamiliar medical claims or IRS notices—that may reveal a stolen identity before a bank statement shows any fraud, urging consumers to monitor a broader range of documents.",
+          "id": "gaming-2026",
+          "headline": "2026’s standout video games reveal industry trends and hidden successes",
+          "summary": "A BBC roundup surveys the year’s biggest hits, notable misses and overlooked indie gems, illustrating how consumer tastes and development strategies are reshaping the video‑game landscape.",
           "tags": [
-            "#identitytheft",
-            "#consumer"
+            "#gaming",
+            "#2026",
+            "#industry"
           ],
           "source_ids": [
-            2
+            0
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Hits, misses and hidden gems - the games that made 2026",
+              "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+            "imageSearchQuery": "2026 video game releases hits misses hidden gems industry trends",
+            "caption": "A montage of 2026’s breakout titles illustrates where the industry is heading.",
+            "biasLeft": "The article offers no progressive framing; left‑leaning outlets are not represented in this source.",
+            "biasNeutral": "BBC Tech lists the year’s commercial hits, notable failures and surprise indie successes, then draws out the broader market patterns – such as the rise of live‑service models and cross‑platform play. It sticks to concrete data and avoids editorializing, while flagging questions about sustainability of the hype‑driven pipeline.",
+            "biasRight": "The article provides no right‑wing perspective; conservative outlets are not represented in this source.",
+            "reflection": "For gamers and investors alike, the shift toward live‑service ecosystems and smaller, high‑quality indie titles signals where job opportunities and spending will flow next quarter. Watch the sales reports of the highlighted hidden gems and any platform‑policy announcements in the coming weeks."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg\" alt=\"A montage of 2026’s breakout titles illustrates where the industry is heading.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A montage of 2026’s breakout titles illustrates where the industry is heading.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The article offers no progressive framing; left‑leaning outlets are not represented in this source.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC Tech lists the year’s commercial hits, notable failures and surprise indie successes, then draws out the broader market patterns – such as the rise of live‑service models and cross‑platform play. It sticks to concrete data and avoids editorializing, while flagging questions about sustainability of the hype‑driven pipeline.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The article provides no right‑wing perspective; conservative outlets are not represented in this source.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For gamers and investors alike, the shift toward live‑service ecosystems and smaller, high‑quality indie titles signals where job opportunities and spending will flow next quarter. Watch the sales reports of the highlighted hidden gems and any platform‑policy announcements in the coming weeks.</p>"
+        },
+        {
+          "id": "consumer-ai-privacy",
+          "headline": "AI‑powered gadgets raise privacy alarms as consumers grapple with identity theft and constant monitoring",
+          "summary": "A chatbot modeled on a real person has gone viral, amassing tens of millions of views, while Apple’s new Watch and Amazon’s bracelet quietly record everyday conversation. Experts also warn that subtle cues—like unexpected utility letters or medical claims—can signal identity theft, highlighting growing concerns over data misuse.",
+          "tags": [
+            "#AI",
+            "#privacy",
+            "#identitytheft",
+            "#consumertech"
+          ],
+          "source_ids": [
+            3,
+            8,
+            14
           ],
           "sources": [
             {
               "source": "Right (Fox Tech)",
               "title": "You should never ignore these 7 hidden warning signs of identity theft",
               "url": "https://www.foxnews.com/tech/never-ignore-7-hidden-warning-signs-identity-theft"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Identity-Theft-Photo-1_001.jpg",
-            "imageSearchQuery": "identity theft warning signs utility welcome letter medical claim IRS notice",
-            "caption": "A pile of everyday bills and letters can hide the first clues of an identity thief at work.",
-            "biasLeft": "No left‑leaning outlet covered this specific story in the provided material.",
-            "biasNeutral": "No centrist or wire service outlet covered this specific story in the provided material.",
-            "biasRight": "Fox Tech frames the warning signs as personal security failures that can cost households thousands, stressing the need for vigilant monitoring of utility, medical and tax communications. The piece leans into the economic fallout of stolen identities, urging readers to treat these subtle alerts as a national security concern for the financial system. It also hints that ignoring such signs threatens personal sovereignty over one’s financial and legal life.",
-            "reflection": "If you start getting welcome letters from utilities you never signed up for, unexpected medical claim notices, or IRS letters about refunds you didn’t request, those are the exact red flags the article flags. Keep an eye on any unfamiliar official mail in the next few days—spotting one of these could let you stop a thief before the damage spreads."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Identity-Theft-Photo-1_001.jpg\" alt=\"A pile of everyday bills and letters can hide the first clues of an identity thief at work.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A pile of everyday bills and letters can hide the first clues of an identity thief at work.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlet covered this specific story in the provided material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service outlet covered this specific story in the provided material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech frames the warning signs as personal security failures that can cost households thousands, stressing the need for vigilant monitoring of utility, medical and tax communications. The piece leans into the economic fallout of stolen identities, urging readers to treat these subtle alerts as a national security concern for the financial system. It also hints that ignoring such signs threatens personal sovereignty over one’s financial and legal life.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>If you start getting welcome letters from utilities you never signed up for, unexpected medical claim notices, or IRS letters about refunds you didn’t request, those are the exact red flags the article flags. Keep an eye on any unfamiliar official mail in the next few days—spotting one of these could let you stop a thief before the damage spreads.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "AI chatbot modeled on a real person goes viral with 70 million views",
-          "summary": "A conversational AI built to imitate a specific individual has amassed tens of millions of views, prompting debate about consent, privacy and the ethical limits of synthetic personalities in online media.",
-          "tags": [
-            "#AI",
-            "#chatbot",
-            "#viral"
-          ],
-          "source_ids": [
-            7
-          ],
-          "sources": [
+            },
             {
               "source": "Neutral (BBC Tech)",
               "title": "Meet the face behind a viral AI chatbot",
               "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
+              "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
-            "imageSearchQuery": "AI chatbot real person viral 70 million views",
-            "caption": "The AI avatar of a real person racks up tens of millions of views as users flood social media with its uncanny conversations.",
-            "biasLeft": "Left‑leaning outlets are not represented in the provided material, so no progressive framing can be identified.",
-            "biasNeutral": "The BBC piece sticks to the facts: an AI chatbot built on a real individual's likeness has gone viral, with clips accumulating more than 70 million views. It notes the novelty of modelling a bot on a living person but offers no editorial spin.",
-            "biasRight": "Right‑leaning coverage is absent from the supplied source, so no conservative angle is present to report.",
-            "reflection": "The story matters because it spotlights how quickly synthetic personalities can spread, raising questions about consent, reputation and platform responsibility. In the coming days watch for statements from the chatbot’s creator and any policy changes from the hosting platforms about deep‑fake or AI‑generated content."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Identity-Theft-Photo-1_001.jpg",
+            "imageSearchQuery": "Apple Watch AI monitoring privacy",
+            "caption": "When your smartwatch starts recording every conversation, the line between convenience and surveillance blurs.",
+            "biasLeft": "Progressive outlets focus on how the Apple Watch and Amazon bracelet use AI to overhear and recap daily chatter, framing it as an intrusive expansion of corporate surveillance that erodes personal privacy and normalises constant monitoring.",
+            "biasNeutral": "There is no neutral coverage of AI‑powered gadgets in the provided sources; the BBC piece deals with a viral chatbot instead.",
+            "biasRight": "Conservative outlets highlight identity theft risks, urging consumers to stay alert to hidden warning signs like unfamiliar utility letters or medical claims, framing vigilance as a way to protect personal security and economic wellbeing.",
+            "reflection": "For everyday people, the rise of AI‑enabled wearables means more data about us is being collected and potentially misused. Watch for unexpected notices—like unfamiliar bills or identity‑verification requests—and keep your device privacy settings tight to guard against growing theft and monitoring."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png\" alt=\"The AI avatar of a real person racks up tens of millions of views as users flood social media with its uncanny conversations.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">The AI avatar of a real person racks up tens of millions of views as users flood social media with its uncanny conversations.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the provided material, so no progressive framing can be identified.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece sticks to the facts: an AI chatbot built on a real individual&#39;s likeness has gone viral, with clips accumulating more than 70 million views. It notes the novelty of modelling a bot on a living person but offers no editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is absent from the supplied source, so no conservative angle is present to report.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The story matters because it spotlights how quickly synthetic personalities can spread, raising questions about consent, reputation and platform responsibility. In the coming days watch for statements from the chatbot’s creator and any policy changes from the hosting platforms about deep‑fake or AI‑generated content.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Identity-Theft-Photo-1_001.jpg\" alt=\"When your smartwatch starts recording every conversation, the line between convenience and surveillance blurs.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">When your smartwatch starts recording every conversation, the line between convenience and surveillance blurs.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets focus on how the Apple Watch and Amazon bracelet use AI to overhear and recap daily chatter, framing it as an intrusive expansion of corporate surveillance that erodes personal privacy and normalises constant monitoring.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">There is no neutral coverage of AI‑powered gadgets in the provided sources; the BBC piece deals with a viral chatbot instead.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative outlets highlight identity theft risks, urging consumers to stay alert to hidden warning signs like unfamiliar utility letters or medical claims, framing vigilance as a way to protect personal security and economic wellbeing.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the rise of AI‑enabled wearables means more data about us is being collected and potentially misused. Watch for unexpected notices—like unfamiliar bills or identity‑verification requests—and keep your device privacy settings tight to guard against growing theft and monitoring.</p>"
         }
       ],
       "rawCount": 15
@@ -375,15 +394,45 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Skydance appoints Ynon Kreiz as co‑CEO to steer post‑merger restructuring",
-          "summary": "Skydance Media named entertainment veteran Ynon Kreiz as co‑CEO alongside founder David Ellison, tasking him with cutting costs and integrating recent acquisitions. The move aims to stabilise the company after a troubled merger and reassure investors.",
+          "headline": "MLB owners lock out players, bringing Wall Street financiers into the labor dispute",
+          "summary": "The baseball owners have instituted a lockout that now involves investment banks and hedge funds, complicating negotiations over salaries and revenue sharing. The standoff threatens the start of the season and could impact broadcasting contracts and local economies.",
           "tags": [
-            "#Skydance",
-            "#Leadership",
-            "#Media"
+            "#MLB",
+            "#LaborRelations",
+            "#Finance"
           ],
           "source_ids": [
             0
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+              "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "MLB lockout Wall Street investors players",
+            "caption": "Wall Street bankers line up outside a baseball stadium as MLB owners lock out players, turning the diamond into a financial battleground.",
+            "biasLeft": "The NYT Business piece frames the lockout as a clash of interests where wealthy owners prioritize profit over players’ livelihoods, highlighting the role of Wall Street financiers who now steer the negotiations. It paints the owners as detached and the players as the real victims, pointing to systemic inequality in sports labor.",
+            "biasNeutral": "No neutral coverage was provided in the supplied sources.",
+            "biasRight": "No right‑leaning coverage was provided in the supplied sources.",
+            "reflection": "For fans, workers, and anyone watching the league, a prolonged lockout means game cancellations, lost wages, and a shift in how baseball is run—watch for the next player‑union meeting and any statements from MLB’s chief financial officer. If the owners pull financial backers, the sport could see a restructuring that might affect ticket prices and player bonuses."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg\" alt=\"Wall Street bankers line up outside a baseball stadium as MLB owners lock out players, turning the diamond into a financial battleground.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Wall Street bankers line up outside a baseball stadium as MLB owners lock out players, turning the diamond into a financial battleground.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT Business piece frames the lockout as a clash of interests where wealthy owners prioritize profit over players’ livelihoods, highlighting the role of Wall Street financiers who now steer the negotiations. It paints the owners as detached and the players as the real victims, pointing to systemic inequality in sports labor.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral coverage was provided in the supplied sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage was provided in the supplied sources.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For fans, workers, and anyone watching the league, a prolonged lockout means game cancellations, lost wages, and a shift in how baseball is run—watch for the next player‑union meeting and any statements from MLB’s chief financial officer. If the owners pull financial backers, the sport could see a restructuring that might affect ticket prices and player bonuses.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Skydance names veteran executive Ynon Kreiz as co‑CEO to clean up its merger",
+          "summary": "David Ellison brought in Kreiz, known for aggressive cost cuts, to steady the studio after a rocky acquisition. The move signals a shift toward tighter financial discipline as Skydance aims to compete in a crowded streaming market.",
+          "tags": [
+            "#Skydance",
+            "#Leadership",
+            "#Entertainment"
+          ],
+          "source_ids": [
+            1
           ],
           "sources": [
             {
@@ -394,27 +443,26 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Ynon Kreiz Skydance co-CEO merger restructuring",
-            "caption": "Ynon Kreiz steps into Skydance’s boardroom as co‑CEO, tasked with pruning a tangled merger.",
-            "biasLeft": "The piece frames Kreiz as a \"no‑nonsense\" cost‑cutter, casting the merger as a messy, perhaps reckless venture that needs a disciplined fixer. It highlights the human drama of a “terminator‑type” leader brought in to clean up corporate excess.",
-            "biasNeutral": "No centrist or wire‑service coverage is present in the provided articles.",
-            "biasRight": "No conservative or right‑leaning coverage is present in the provided articles.",
-            "reflection": "For investors and employees, Kreiz’s appointment signals a likely wave of layoffs and budget tightening that could reshape Skydance’s slate of projects. Watch for any public statements on restructuring timelines or staff reductions in the coming days."
+            "imageSearchQuery": "Skydance co-CEO Ynon Kreiz merger cleanup",
+            "caption": "Ynon Kreiz walks into Skydance’s headquarters, charged with trimming the excess after a chaotic merger.",
+            "biasLeft": "The New York Times frames the appointment as a rescue mission, emphasizing Kreiz’s reputation as a cost‑cutting ‘no‑nonsense’ operator. It casts the merger as a mess that needs corporate discipline and accountability. The language hints at a broader critique of reckless deal‑making in the media industry.",
+            "biasNeutral": "No center‑leaning source was provided in the material, so a neutral perspective is absent.",
+            "biasRight": "No right‑leaning source was provided in the material, so a conservative angle is absent.",
+            "reflection": "For everyday workers and investors, Kreiz’s mandate signals potential layoffs, budget tightening, and a shift in how Skydance will produce content. Watch for any restructuring announcements or staffing notices in the coming days as the real test of the ‘clean‑up’ effort."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg\" alt=\"Ynon Kreiz steps into Skydance’s boardroom as co‑CEO, tasked with pruning a tangled merger.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ynon Kreiz steps into Skydance’s boardroom as co‑CEO, tasked with pruning a tangled merger.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The piece frames Kreiz as a &quot;no‑nonsense&quot; cost‑cutter, casting the merger as a messy, perhaps reckless venture that needs a disciplined fixer. It highlights the human drama of a “terminator‑type” leader brought in to clean up corporate excess.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service coverage is present in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning coverage is present in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For investors and employees, Kreiz’s appointment signals a likely wave of layoffs and budget tightening that could reshape Skydance’s slate of projects. Watch for any public statements on restructuring timelines or staff reductions in the coming days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg\" alt=\"Ynon Kreiz walks into Skydance’s headquarters, charged with trimming the excess after a chaotic merger.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ynon Kreiz walks into Skydance’s headquarters, charged with trimming the excess after a chaotic merger.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the appointment as a rescue mission, emphasizing Kreiz’s reputation as a cost‑cutting ‘no‑nonsense’ operator. It casts the merger as a mess that needs corporate discipline and accountability. The language hints at a broader critique of reckless deal‑making in the media industry.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No center‑leaning source was provided in the material, so a neutral perspective is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source was provided in the material, so a conservative angle is absent.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday workers and investors, Kreiz’s mandate signals potential layoffs, budget tightening, and a shift in how Skydance will produce content. Watch for any restructuring announcements or staffing notices in the coming days as the real test of the ‘clean‑up’ effort.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "Shortages of Uncrustables snacks and PlayStation 5 consoles leave shoppers scrambling",
-          "summary": "Smucker’s warned that production problems could limit Uncrustables sandwich packs, while the launch of Grand Theft Auto VI has driven demand for PlayStation 5 consoles beyond supply, inflating resale prices. Families and gamers alike are feeling the pinch as retailers scramble for inventory.",
+          "id": "topic-3",
+          "headline": "Supply shortages of Uncrustables snacks and PlayStation 5 consoles spark consumer panic",
+          "summary": "Smucker’s warned that production constraints may limit the popular peanut‑butter sandwich, while the debut of Grand Theft Auto VI has driven PS5 demand beyond available stock. Parents and gamers alike face empty shelves and inflated resale prices.",
           "tags": [
-            "#ConsumerShortage",
             "#Uncrustables",
-            "#GTA6",
-            "#PS5"
+            "#PS5",
+            "#SupplyChain"
           ],
           "source_ids": [
-            1,
+            2,
             4
           ],
           "sources": [
@@ -430,56 +478,24 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-crustables-kjcv/04xp-crustables-kjcv-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Uncrustables shortage PlayStation 5 scarcity",
-            "caption": "Parents line up for Smucker’s Uncrustables while gamers scramble for the elusive PlayStation 5.",
-            "biasLeft": "The NYT pieces frame the shortages as a panic‑inducing consumer crisis, stressing how Smucker’s can’t keep up with surging demand and how fans feel robbed by the PS5 sell‑out. They foreground the human impact—parents worrying about school lunches and gamers missing a decade‑long wait for GTA VI. The tone hints at broader supply‑chain fragility and corporate missteps.",
-            "biasNeutral": "No centrist or wire‑service coverage is present in the provided articles.",
-            "biasRight": "No conservative/right‑leaning coverage is present in the provided articles.",
-            "reflection": "For everyday shoppers, the shortage means scrambling for basic snacks or paying premium prices for a console, squeezing household budgets. Keep an eye on retailer restock announcements and any statements from Smucker’s or Sony about production ramps, as those will signal when the panic eases."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/01xp-ps5-hunt-hvzw/01xp-ps5-hunt-hvzw-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "PlayStation 5 shortage 2026 consumer panic",
+            "caption": "Empty shelves and sky‑high resale prices as gamers scramble for the PlayStation 5 ahead of GTA VI.",
+            "biasLeft": "The NYT pieces frame the shortages as a consumer‑impact story, highlighting parental worry over Uncrustables and the frenzy around the PS5. The language leans toward systemic supply‑chain stress and corporate missteps, underscoring how ordinary families are caught in a market scramble. It also hints at broader equity concerns, such as athletes and low‑income shoppers being squeezed out.",
+            "biasNeutral": "No centrist or wire‑service coverage was provided in the source set, so a neutral perspective is absent here.",
+            "biasRight": "No conservative or right‑leaning outlet was included among the sources, so a right‑leaning angle cannot be identified.",
+            "reflection": "For a parent, an Uncrustables shortage means scrambling for quick, kid‑friendly meals; for a gamer, the PS5 scarcity drives up costs and fuels resale scams. Watching inventory reports and resale price trends over the next few days will reveal whether the shortages are a temporary blip or a sign of deeper supply‑chain bottlenecks."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/04/multimedia/04xp-crustables-kjcv/04xp-crustables-kjcv-mediumSquareAt3X.jpg\" alt=\"Parents line up for Smucker’s Uncrustables while gamers scramble for the elusive PlayStation 5.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Parents line up for Smucker’s Uncrustables while gamers scramble for the elusive PlayStation 5.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT pieces frame the shortages as a panic‑inducing consumer crisis, stressing how Smucker’s can’t keep up with surging demand and how fans feel robbed by the PS5 sell‑out. They foreground the human impact—parents worrying about school lunches and gamers missing a decade‑long wait for GTA VI. The tone hints at broader supply‑chain fragility and corporate missteps.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service coverage is present in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative/right‑leaning coverage is present in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday shoppers, the shortage means scrambling for basic snacks or paying premium prices for a console, squeezing household budgets. Keep an eye on retailer restock announcements and any statements from Smucker’s or Sony about production ramps, as those will signal when the panic eases.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Major League Baseball owners lock out players as financial disputes draw Wall Street interest",
-          "summary": "The MLB owners’ decision to lock out players escalates a labor dispute rooted in revenue sharing and service‑time rules, with Wall Street analysts noting the financial stakes for both sides. The stalemate threatens the start of the season and could impact broadcasting contracts.",
-          "tags": [
-            "#MLB",
-            "#Lockout",
-            "#LaborRelations",
-            "#WallStreet"
-          ],
-          "source_ids": [
-            2
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-              "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "MLB lockout owners players Wall Street finance dispute",
-            "caption": "Owners shut doors on players, pulling the league into a financial standoff that’s now attracting Wall Street.",
-            "biasLeft": "The NYT frames the lockout as a profit‑driven move that pits owners against players’ livelihood, emphasizing the human cost of the dispute. It points to Wall Street’s involvement as another corporate pressure that deepens the power imbalance.",
-            "biasNeutral": "No center‑leaning outlet is represented in the supplied material.",
-            "biasRight": "No right‑leaning outlet is represented in the supplied material.",
-            "reflection": "A lockout threatens to cancel games, hurting fans and the local economies that depend on stadium traffic. Watch for the next negotiation round and any public statements from investment banks—signs of backing for the owners could prolong the deadlock, while pressure for a settlement may prompt a quicker resolution."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg\" alt=\"Owners shut doors on players, pulling the league into a financial standoff that’s now attracting Wall Street.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Owners shut doors on players, pulling the league into a financial standoff that’s now attracting Wall Street.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the lockout as a profit‑driven move that pits owners against players’ livelihood, emphasizing the human cost of the dispute. It points to Wall Street’s involvement as another corporate pressure that deepens the power imbalance.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No center‑leaning outlet is represented in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet is represented in the supplied material.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>A lockout threatens to cancel games, hurting fans and the local economies that depend on stadium traffic. Watch for the next negotiation round and any public statements from investment banks—signs of backing for the owners could prolong the deadlock, while pressure for a settlement may prompt a quicker resolution.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/01/multimedia/01xp-ps5-hunt-hvzw/01xp-ps5-hunt-hvzw-mediumSquareAt3X.jpg\" alt=\"Empty shelves and sky‑high resale prices as gamers scramble for the PlayStation 5 ahead of GTA VI.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Empty shelves and sky‑high resale prices as gamers scramble for the PlayStation 5 ahead of GTA VI.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT pieces frame the shortages as a consumer‑impact story, highlighting parental worry over Uncrustables and the frenzy around the PS5. The language leans toward systemic supply‑chain stress and corporate missteps, underscoring how ordinary families are caught in a market scramble. It also hints at broader equity concerns, such as athletes and low‑income shoppers being squeezed out.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service coverage was provided in the source set, so a neutral perspective is absent here.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning outlet was included among the sources, so a right‑leaning angle cannot be identified.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For a parent, an Uncrustables shortage means scrambling for quick, kid‑friendly meals; for a gamer, the PS5 scarcity drives up costs and fuels resale scams. Watching inventory reports and resale price trends over the next few days will reveal whether the shortages are a temporary blip or a sign of deeper supply‑chain bottlenecks.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Nvidia faces political scrutiny, share decline and CFO reassurance amid AI hype",
-          "summary": "President Trump publicly defended Nvidia CEO Jensen Huang after a congressional grilling, while the company’s shares slid on broader AI concerns; CFO Colette Kress later affirmed that the firm’s aggressive growth targets remain unchanged. The episode highlights how political pressure and market volatility intersect in the fast‑growing chip sector.",
+          "headline": "Nvidia’s share plunge, CEO turmoil and Senate grilling prompt Trump’s defense and CFO’s growth pledge",
+          "summary": "After a congressional hearing and a brief resignation, Jensen Huang returned to lead Nvidia, while its stock fell on broader AI‑sector worries. The company’s CFO reassured investors that the 75% revenue target remains intact, and the president framed chip technology as a strategic weapon.",
           "tags": [
             "#Nvidia",
             "#AI",
-            "#Politics",
-            "#Markets"
+            "#Politics"
           ],
           "source_ids": [
             5,
@@ -505,32 +521,42 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-            "imageSearchQuery": "Jensen Huang congressional hearing Trump defense Nvidia",
-            "caption": "President Trump backs Nvidia’s Jensen Huang as the CEO faces a grilling in Congress over AI chip dominance.",
-            "biasLeft": "Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be identified here.",
-            "biasNeutral": "The BBC pieces stick to the facts: Trump calls chips \"the most powerful weapon,\" investors react to AI‑related worries, and Nvidia shares slip amid broader market unease. They note both the political angle and the market impact without editorializing.",
-            "biasRight": "Fox Business zeroes in on the company's bottom line, quoting CFO Colette Kress that Nvidia's growth targets remain intact despite the turmoil, stressing confidence in earnings and the economic upside of AI dominance.",
-            "reflection": "For everyday investors and anyone watching AI’s rollout, Nvidia’s stock swing signals how quickly political drama can translate into market volatility. Keep an eye on the share price and any further congressional developments over the next few days; they’ll hint at whether the hype or the heat will dominate Nvidia’s trajectory."
+            "imageSearchQuery": "Jensen Huang congressional hearing Trump defense Nvidia share plunge",
+            "caption": "President Trump steps in as Nvidia’s CEO faces Capitol grilling amid a steep stock slide.",
+            "biasLeft": "No progressive or left‑leaning coverage appears in the supplied articles.",
+            "biasNeutral": "The BBC pieces stick to the facts: they note Trump’s comment that chips are a \"powerful weapon,\" report the Senate grilling of Jensen Huang, and detail how AI‑related worries dragged Nvidia’s share price and broader markets lower. They avoid overt judgment, merely laying out what happened and the market reaction.",
+            "biasRight": "Fox Business zeroes in on the company’s resilience, quoting CFO Colette Kress’s pledge that the 75% growth target remains intact despite the CEO’s brief resignation and reinstatement. The tone stresses economic confidence and downplays the political drama, framing the episode as a temporary blip rather than a systemic risk.",
+            "reflection": "For everyday investors and tech workers, Nvidia’s volatility signals how quickly AI hype can translate into real‑world market risk. Watch the next few days for any fresh congressional remarks or a revised earnings outlook, as those will steer the stock’s next move and gauge whether the company’s growth promise holds up."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg\" alt=\"President Trump backs Nvidia’s Jensen Huang as the CEO faces a grilling in Congress over AI chip dominance.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">President Trump backs Nvidia’s Jensen Huang as the CEO faces a grilling in Congress over AI chip dominance.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be identified here.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces stick to the facts: Trump calls chips &quot;the most powerful weapon,&quot; investors react to AI‑related worries, and Nvidia shares slip amid broader market unease. They note both the political angle and the market impact without editorializing.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business zeroes in on the company&#39;s bottom line, quoting CFO Colette Kress that Nvidia&#39;s growth targets remain intact despite the turmoil, stressing confidence in earnings and the economic upside of AI dominance.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors and anyone watching AI’s rollout, Nvidia’s stock swing signals how quickly political drama can translate into market volatility. Keep an eye on the share price and any further congressional developments over the next few days; they’ll hint at whether the hype or the heat will dominate Nvidia’s trajectory.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg\" alt=\"President Trump steps in as Nvidia’s CEO faces Capitol grilling amid a steep stock slide.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">President Trump steps in as Nvidia’s CEO faces Capitol grilling amid a steep stock slide.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No progressive or left‑leaning coverage appears in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces stick to the facts: they note Trump’s comment that chips are a &quot;powerful weapon,&quot; report the Senate grilling of Jensen Huang, and detail how AI‑related worries dragged Nvidia’s share price and broader markets lower. They avoid overt judgment, merely laying out what happened and the market reaction.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business zeroes in on the company’s resilience, quoting CFO Colette Kress’s pledge that the 75% growth target remains intact despite the CEO’s brief resignation and reinstatement. The tone stresses economic confidence and downplays the political drama, framing the episode as a temporary blip rather than a systemic risk.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors and tech workers, Nvidia’s volatility signals how quickly AI hype can translate into real‑world market risk. Watch the next few days for any fresh congressional remarks or a revised earnings outlook, as those will steer the stock’s next move and gauge whether the company’s growth promise holds up.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Bitcoin dips below $50,000, November jobs fall and U.S. exchanges launch 24‑hour trading",
-          "summary": "Bitcoin fell below $50,000 after the NSA urged a shift to post‑quantum encryption, and the Labor Department reported a surprising loss of 6,000 jobs in November, prompting caution ahead of the Fed’s rate decision. At the same time, U.S. exchanges began offering 24‑hour trading, and major indices closed the month on a modest gain, reflecting mixed investor sentiment.",
+          "headline": "US jobs miss expectations, Bitcoin drops on quantum‑computing warning, and overnight trading begins as economists eye mixed economic signals",
+          "summary": "November saw the labor market shed 6,000 jobs, a surprise that precedes the Federal Reserve’s rate decision, while the NSA’s quantum‑computing alert pushed Bitcoin below $50,000. At the same time, Wall Street launches 24‑hour trading and analysts weigh UK growth forecasts, Medicare plan caps, and Warren Buffett’s simple investment advice.",
           "tags": [
-            "#Bitcoin",
             "#Jobs",
-            "#TradingHours",
-            "#Economy"
+            "#Bitcoin",
+            "#Trading",
+            "#Economy",
+            "#Investing"
           ],
           "source_ids": [
+            3,
             7,
             8,
             9,
+            10,
+            11,
+            12,
             14
           ],
           "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+              "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html"
+            },
             {
               "source": "Right (Fox Business)",
               "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
@@ -547,6 +573,21 @@
               "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
             },
             {
+              "source": "Neutral (BBC Business)",
+              "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+              "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
+              "url": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "The advice Warren Buffett left shareholders in his final letter",
+              "url": "https://www.foxbusiness.com/markets/advice-warren-buffett-left-shareholders-his-final-letter"
+            },
+            {
               "source": "Right (Fox Business)",
               "title": "Stocks wrap up negative November on a positive note",
               "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
@@ -554,14 +595,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Bitcoin $50,000 drop NSA quantum computing warning",
-            "caption": "Bitcoin slips below $50k after an NSA quantum‑security warning as U.S. jobs unexpectedly fall and exchanges prepare for 24‑hour trading.",
-            "biasLeft": "Progressive outlets are not represented in the supplied articles, so no left‑leaning framing is available.",
-            "biasNeutral": "BBC Business sticks to the hard numbers: a surprise loss of 6,000 jobs in November ahead of the Fed decision and the factual rollout of round‑the‑clock trading on five U.S. exchanges. The coverage avoids speculation, simply noting the timing and potential market implications.",
-            "biasRight": "Fox Business links the Bitcoin dip to a national security angle, highlighting the NSA’s quantum‑computing warning and its potential impact on crypto investors. It also frames the market positively, pointing out the Dow’s modest gain despite November’s overall negativity, and underscores the economic resilience behind extended trading hours.",
-            "reflection": "For everyday investors, Bitcoin’s slide could affect portfolio balances, while the unexpected job loss hints at a softer economy that may influence Fed policy. The new 24‑hour trading window will change how and when people can buy or sell stocks, so watch Bitcoin’s response to the quantum alert and early trading volumes once the all‑night sessions begin."
+            "imageSearchQuery": "Bitcoin price drop NSA quantum computing warning 2026",
+            "caption": "Bitcoin slips under $50,000 after the NSA warns of quantum‑ready cryptography threats.",
+            "biasLeft": "Left‑leaning outlets did not cover any of these topics in the supplied articles.",
+            "biasNeutral": "Neutral outlets stick to the hard numbers: a surprise loss of 6,000 jobs versus the 90,000 forecast, and the rollout of 24‑hour trading on major U.S. exchanges. They note the mixed data set but avoid editorializing, simply flagging the Fed’s upcoming rate decision as a key variable.",
+            "biasRight": "Conservative coverage zeroes in on the security angle, highlighting the NSA’s quantum‑computing alert as a market‑shaking event that could undermine crypto’s safety net. The tone stresses economic risk, warning investors to reassess exposure to Bitcoin and other digital assets in light of potential cryptographic breakthroughs.",
+            "reflection": "For everyday investors, the drop in Bitcoin signals heightened regulatory and technological risk that could spill over into broader markets. Watch the Fed’s rate decision and any follow‑up statements from the NSA or crypto exchanges in the next few days for clues on whether the sell‑off will deepen or stabilize."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&amp;tl=1\" alt=\"Bitcoin slips below $50k after an NSA quantum‑security warning as U.S. jobs unexpectedly fall and exchanges prepare for 24‑hour trading.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Bitcoin slips below $50k after an NSA quantum‑security warning as U.S. jobs unexpectedly fall and exchanges prepare for 24‑hour trading.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets are not represented in the supplied articles, so no left‑leaning framing is available.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC Business sticks to the hard numbers: a surprise loss of 6,000 jobs in November ahead of the Fed decision and the factual rollout of round‑the‑clock trading on five U.S. exchanges. The coverage avoids speculation, simply noting the timing and potential market implications.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business links the Bitcoin dip to a national security angle, highlighting the NSA’s quantum‑computing warning and its potential impact on crypto investors. It also frames the market positively, pointing out the Dow’s modest gain despite November’s overall negativity, and underscores the economic resilience behind extended trading hours.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, Bitcoin’s slide could affect portfolio balances, while the unexpected job loss hints at a softer economy that may influence Fed policy. The new 24‑hour trading window will change how and when people can buy or sell stocks, so watch Bitcoin’s response to the quantum alert and early trading volumes once the all‑night sessions begin.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&amp;tl=1\" alt=\"Bitcoin slips under $50,000 after the NSA warns of quantum‑ready cryptography threats.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Bitcoin slips under $50,000 after the NSA warns of quantum‑ready cryptography threats.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover any of these topics in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets stick to the hard numbers: a surprise loss of 6,000 jobs versus the 90,000 forecast, and the rollout of 24‑hour trading on major U.S. exchanges. They note the mixed data set but avoid editorializing, simply flagging the Fed’s upcoming rate decision as a key variable.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative coverage zeroes in on the security angle, highlighting the NSA’s quantum‑computing alert as a market‑shaking event that could undermine crypto’s safety net. The tone stresses economic risk, warning investors to reassess exposure to Bitcoin and other digital assets in light of potential cryptographic breakthroughs.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, the drop in Bitcoin signals heightened regulatory and technological risk that could spill over into broader markets. Watch the Fed’s rate decision and any follow‑up statements from the NSA or crypto exchanges in the next few days for clues on whether the sell‑off will deepen or stabilize.</p>"
         }
       ],
       "rawCount": 15
