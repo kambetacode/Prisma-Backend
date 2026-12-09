@@ -1,22 +1,64 @@
 {
-  "last_updated": "2026-12-09T03:21:30.710Z",
+  "last_updated": "2026-12-09T17:42:31.220Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
-          "id": "tema-1",
-          "headline": "Ataque de los hutíes al rascacielos Kingdom Tower de Riyadh deja al menos 13 heridos",
-          "summary": "El edificio emblemático fue alcanzado por un misil mientras se evacuaba a los ocupantes, lo que evidencia la escalada de los ataques y genera preocupación por la seguridad en la capital saudí.",
+          "id": "topic-1",
+          "headline": "Eisenkot logra acuerdo con partido ultraortodoxo para formar coalición y busca la votación de confianza",
+          "summary": "El líder de la oposición israelí, Gadi Eisenkot, cerró un pacto con un partido ultraortodoxo que le permite presentar una alternativa al gobierno de Netanyahu. La medida plantea una nueva configuración política y exige que el parlamento vote de confianza en los próximos días.",
           "tags": [
-            "#Yemen",
+            "#Israel",
+            "#Política",
+            "#Coalición"
+          ],
+          "source_ids": [
+            3,
+            4
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+              "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+            "imageSearchQuery": "Israel Eisenkot ultra-Orthodox coalition confidence vote",
+            "caption": "Gadi Eisenkot firma el pacto con el partido ultraortodoxo mientras se avecina la votación de confianza en la Knesset.",
+            "biasLeft": "Los medios progresistas destacan que el acuerdo debilita la posición de Netanyahu y abre la puerta a una agenda que podría cuestionar los privilegios y el financiamiento estatal de la comunidad ultraortodoxa. Subrayan también la oportunidad de impulsar reformas sociales y de igualdad de género que habían quedado estancadas bajo el gobierno anterior.",
+            "biasNeutral": "Los medios centristas informan que Eisenkot ha ampliado su coalición al incorporar a un partido ultraortodoxo y que necesita una mayoría simple en la votación de confianza programada para el jueves. Señalan que el resultado determinará si el nuevo bloque gubernamental podrá gobernar sin depender de Netanyahu.",
+            "biasRight": "Los medios conservadores no cubren este tema en los artículos proporcionados.",
+            "reflection": "Este acuerdo afecta directamente a los ciudadanos al influir en la estabilidad política y en decisiones sobre gasto público, educación y seguridad. En los próximos días, lo crucial será observar si la Knesset aprueba la confianza y qué concesiones a la ultraortodoxia se incluyen en la agenda del nuevo gobierno."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg\" alt=\"Gadi Eisenkot firma el pacto con el partido ultraortodoxo mientras se avecina la votación de confianza en la Knesset.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Gadi Eisenkot firma el pacto con el partido ultraortodoxo mientras se avecina la votación de confianza en la Knesset.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan que el acuerdo debilita la posición de Netanyahu y abre la puerta a una agenda que podría cuestionar los privilegios y el financiamiento estatal de la comunidad ultraortodoxa. Subrayan también la oportunidad de impulsar reformas sociales y de igualdad de género que habían quedado estancadas bajo el gobierno anterior.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas informan que Eisenkot ha ampliado su coalición al incorporar a un partido ultraortodoxo y que necesita una mayoría simple en la votación de confianza programada para el jueves. Señalan que el resultado determinará si el nuevo bloque gubernamental podrá gobernar sin depender de Netanyahu.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este acuerdo afecta directamente a los ciudadanos al influir en la estabilidad política y en decisiones sobre gasto público, educación y seguridad. En los próximos días, lo crucial será observar si la Knesset aprueba la confianza y qué concesiones a la ultraortodoxia se incluyen en la agenda del nuevo gobierno.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Un proyectil de los hutíes golpea el rascacielos Kingdom Tower en Riad, dejando al menos 13 heridos",
+          "summary": "Los rebeldes yemeníes respaldados por Irán lanzaron un misil que alcanzó la emblemática torre Kingdom Tower, obligando a evacuar el edificio y provocando decenas de heridos. El ataque subraya la creciente vulnerabilidad de la capital saudí frente a la guerra en Yemen.",
+          "tags": [
             "#ArabiaSaudita",
+            "#Hutíes",
             "#Seguridad"
           ],
           "source_ids": [
-            0
+            11,
+            13
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Right (Fox)",
               "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
@@ -24,27 +66,94 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/kingdom-tower-riyadh.jpg",
-            "imageSearchQuery": "Kingdom Tower Riyadh Houthi attack 2026",
-            "caption": "Humo se eleva sobre la Kingdom Tower de Riyadh tras el ataque de los hutíes que dejó al menos 13 heridos.",
-            "biasLeft": "Los medios progresistas no cubren este hecho en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas no aparecen en los artículos suministrados.",
-            "biasRight": "Fox News subraya la amenaza a la seguridad nacional saudí y la capacidad de los hutíes de atacar objetivos estratégicos fuera de Yemen, enfatizando la necesidad de una respuesta firme.",
-            "reflection": "Este ataque muestra que la guerra en Yemen puede extenderse a la capital saudí, lo que afecta la percepción de seguridad de los residentes y de los inversionistas. En los próximos días, habrá que seguir los comunicados de defensa saudí y cualquier escalada de represalias."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
+            "imageSearchQuery": "Kingdom Tower Riyadh Houthi projectile attack",
+            "caption": "Un proyectil de los hutíes impacta la imponente Kingdom Tower de Riyadh, dejando al menos 13 heridos y una densa columna de humo sobre el skyline saudí.",
+            "biasLeft": "Los medios progresistas no cubren este incidente en los artículos proporcionados.",
+            "biasNeutral": "La BBC se limita a describir los hechos: un proyectil de los hutíes golpeó la torre, hubo 13 heridos y los rebeldes habían advertido previamente su intención. No profundiza en culpabilidades ni implicaciones políticas, manteniendo un tono descriptivo.",
+            "biasRight": "Fox News resalta la naturaleza simbólica del objetivo, calificándolo de “icónico”, y enfatiza la evacuación y la amenaza a la seguridad nacional, presentando el ataque como parte de una ola de agresiones de los hutíes contra Arabia Saudí.",
+            "reflection": "Para la gente común, el ataque muestra que la violencia del conflicto yemení puede alcanzarse fuera de la zona de guerra, generando inseguridad en áreas urbanas clave. En los próximos días habrá que observar si Riyadh refuerza sus defensas antiaéreas y si los hutíes anuncian más objetivos en Arabia Saudí."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/10/kingdom-tower-riyadh.jpg\" alt=\"Humo se eleva sobre la Kingdom Tower de Riyadh tras el ataque de los hutíes que dejó al menos 13 heridos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Humo se eleva sobre la Kingdom Tower de Riyadh tras el ataque de los hutíes que dejó al menos 13 heridos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este hecho en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News subraya la amenaza a la seguridad nacional saudí y la capacidad de los hutíes de atacar objetivos estratégicos fuera de Yemen, enfatizando la necesidad de una respuesta firme.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este ataque muestra que la guerra en Yemen puede extenderse a la capital saudí, lo que afecta la percepción de seguridad de los residentes y de los inversionistas. En los próximos días, habrá que seguir los comunicados de defensa saudí y cualquier escalada de represalias.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg\" alt=\"Un proyectil de los hutíes impacta la imponente Kingdom Tower de Riyadh, dejando al menos 13 heridos y una densa columna de humo sobre el skyline saudí.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un proyectil de los hutíes impacta la imponente Kingdom Tower de Riyadh, dejando al menos 13 heridos y una densa columna de humo sobre el skyline saudí.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este incidente en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La BBC se limita a describir los hechos: un proyectil de los hutíes golpeó la torre, hubo 13 heridos y los rebeldes habían advertido previamente su intención. No profundiza en culpabilidades ni implicaciones políticas, manteniendo un tono descriptivo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News resalta la naturaleza simbólica del objetivo, calificándolo de “icónico”, y enfatiza la evacuación y la amenaza a la seguridad nacional, presentando el ataque como parte de una ola de agresiones de los hutíes contra Arabia Saudí.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el ataque muestra que la violencia del conflicto yemení puede alcanzarse fuera de la zona de guerra, generando inseguridad en áreas urbanas clave. En los próximos días habrá que observar si Riyadh refuerza sus defensas antiaéreas y si los hutíes anuncian más objetivos en Arabia Saudí.</p>"
         },
         {
-          "id": "tema-2",
-          "headline": "EE.UU. y Australia prueban misiles hipersónicos en colaboración militar",
-          "summary": "Los ensayos, realizados en la base de Woomera, confirman una nueva capacidad de alcance rápido que intensifica la carrera armamentista en la región Asia‑Pacífico.",
+          "id": "topic-3",
+          "headline": "El partido de extrema derecha AfD asume el gobierno de Sajonia-Anhalt y el líder de la CDU, Friedrich Merz, enfrenta fuertes críticas",
+          "summary": "Tras una votación, la AfD tomó el control del ejecutivo en el estado de Sajonia-Anhalt, lo que ha generado una ola de protestas y cuestionamientos al liderazgo de Merz dentro de la CDU. El hecho marca un punto de inflexión para la política alemana y aviva temores en toda Europa.",
           "tags": [
-            "#Hipersonico",
-            "#Australia",
-            "#EstadosUnidos"
+            "#Alemania",
+            "#AfD",
+            "#Derecha"
           ],
           "source_ids": [
-            1
+            1,
+            12
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+              "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+              "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg",
+            "imageSearchQuery": "AfD Saxony-Anhalt coalition takeover Merz criticism",
+            "caption": "El líder de la CDU, Friedrich Merz, bajo fuego mientras la AfD asume el gobierno en Sajonia‑Anhalt.",
+            "biasLeft": "Los medios progresistas subrayan que la victoria de la AfD rompe décadas de exclusión de partidos extremistas y pone en riesgo la arquitectura democrática diseñada para evitar la repetición del nazismo. Enfatizan la alarma de Europa ante la normalización de la extrema derecha y culpabilizan a la falta de liderazgo de Merz por permitir este giro.",
+            "biasNeutral": "Los informes neutrales describen el hecho: la AfD ganó la votación que le permite gobernar en Sajonia‑Anhalt y, como consecuencia, Merz ha recibido críticas por supuesta falta de liderazgo. Se limitan a presentar los acontecimientos sin atribuir intencionalidad ideológica.",
+            "biasRight": "No se dispone de artículos de medios de tendencia conservadora que cubran este tema en las fuentes proporcionadas.",
+            "reflection": "Para el ciudadano de a pie, la toma de poder de la AfD podría traducirse en cambios de políticas locales que afecten servicios públicos y la seguridad percibida. En los próximos días conviene observar los acuerdos de coalición que la AfD firme y la reacción de Bruselas, ya que podrían anticipar el impacto de la extrema derecha a nivel nacional."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg\" alt=\"El líder de la CDU, Friedrich Merz, bajo fuego mientras la AfD asume el gobierno en Sajonia‑Anhalt.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El líder de la CDU, Friedrich Merz, bajo fuego mientras la AfD asume el gobierno en Sajonia‑Anhalt.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que la victoria de la AfD rompe décadas de exclusión de partidos extremistas y pone en riesgo la arquitectura democrática diseñada para evitar la repetición del nazismo. Enfatizan la alarma de Europa ante la normalización de la extrema derecha y culpabilizan a la falta de liderazgo de Merz por permitir este giro.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales describen el hecho: la AfD ganó la votación que le permite gobernar en Sajonia‑Anhalt y, como consecuencia, Merz ha recibido críticas por supuesta falta de liderazgo. Se limitan a presentar los acontecimientos sin atribuir intencionalidad ideológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se dispone de artículos de medios de tendencia conservadora que cubran este tema en las fuentes proporcionadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la toma de poder de la AfD podría traducirse en cambios de políticas locales que afecten servicios públicos y la seguridad percibida. En los próximos días conviene observar los acuerdos de coalición que la AfD firme y la reacción de Bruselas, ya que podrían anticipar el impacto de la extrema derecha a nivel nacional.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "El antisemitismo en internet se disparó después del ataque terrorista en Bondi Beach, según un nuevo informe",
+          "summary": "Un estudio reciente muestra que, tras la masacre en Bondi Beach, proliferaron discursos antisemitas, teorías conspirativas y contenido falsificado en redes sociales. El hallazgo alerta sobre la vulnerabilidad de los usuarios ante la desinformación en momentos de tragedia.",
+          "tags": [
+            "#Antisemitismo",
+            "#RedesSociales",
+            "#SeguridadDigital"
+          ],
+          "source_ids": [
+            0
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox)",
+              "title": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
+              "url": "https://www.foxnews.com/world/online-antisemitism-surged-after-bondi-beach-terror-attack-new-report-reveals-anniversary-nears"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/australia-attack-bondi-beach-terrorism.jpg",
+            "imageSearchQuery": "Bondi Beach terror attack online antisemitism surge",
+            "caption": "El odio antisemita se disparó en internet tras el ataque mortal en Bondi Beach, generando una ola de teorías conspirativas y contenido falso.",
+            "biasLeft": "Los medios de izquierda no cubrieron este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centristas no ofrecieron cobertura de este hecho en los artículos suministrados.",
+            "biasRight": "Fox News destaca la rapidez con que el antisemitismo se propagó en plataformas digitales, subrayando el peligro de la desinformación. El informe señala que las teorías conspirativas alimentan la polarización social y amenazan la seguridad pública. También se menciona que la cercanía del aniversario intensifica la vigilancia de los gobiernos y las plataformas en línea.",
+            "reflection": "Este fenómeno muestra cómo un acto de violencia puede desencadenar un brote de odio en la esfera digital, afectando a comunidades vulnerables. En los próximos días, conviene observar si las autoridades y las redes sociales implementan medidas para frenar la difusión de contenido antisemita. La evolución de esas respuestas será un indicador clave de la capacidad de la sociedad para contrarrestar la radicalización en línea."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/12/australia-attack-bondi-beach-terrorism.jpg\" alt=\"El odio antisemita se disparó en internet tras el ataque mortal en Bondi Beach, generando una ola de teorías conspirativas y contenido falso.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El odio antisemita se disparó en internet tras el ataque mortal en Bondi Beach, generando una ola de teorías conspirativas y contenido falso.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubrieron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no ofrecieron cobertura de este hecho en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News destaca la rapidez con que el antisemitismo se propagó en plataformas digitales, subrayando el peligro de la desinformación. El informe señala que las teorías conspirativas alimentan la polarización social y amenazan la seguridad pública. También se menciona que la cercanía del aniversario intensifica la vigilancia de los gobiernos y las plataformas en línea.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este fenómeno muestra cómo un acto de violencia puede desencadenar un brote de odio en la esfera digital, afectando a comunidades vulnerables. En los próximos días, conviene observar si las autoridades y las redes sociales implementan medidas para frenar la difusión de contenido antisemita. La evolución de esas respuestas será un indicador clave de la capacidad de la sociedad para contrarrestar la radicalización en línea.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Estados Unidos y Australia realizan pruebas secretas de misiles hipersónicos mientras China refuerza su capacidad militar",
+          "summary": "Los dos aliados confirmaron la ejecución de pruebas de misiles hipersónicos en colaboración con la Fuerza Aérea estadounidense, en medio de la expansión del arsenal chino. Estas pruebas buscan mantener el equilibrio estratégico en la región Asia‑Pacífico.",
+          "tags": [
+            "#Hipersonico",
+            "#EEUU",
+            "#Australia",
+            "#China"
+          ],
+          "source_ids": [
+            14
           ],
           "sources": [
             {
@@ -55,128 +164,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/us-patriot-missile.jpg",
-            "imageSearchQuery": "hypersonic missile test Woomera Australia US Air Force",
-            "caption": "Aviones de la Fuerza Aérea estadounidense y equipos australianos ensayan misiles hipersónicos bajo el cielo del desierto de Woomera.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas no aparecen en los artículos suministrados para este asunto.",
-            "biasRight": "Los medios conservadores subrayan la necesidad de reforzar la seguridad ante la expansión militar de China, presentando la prueba como una respuesta estratégica. También resaltan la cooperación tecnológica entre EE.UU. y Australia como un elemento de ventaja económica y de soberanía. Finalmente, destacan la naturaleza “secreta” de los ensayos como evidencia de la seriedad del desafío geopolítico.",
-            "reflection": "Para el ciudadano de a pie, estas pruebas indican que la carrera armamentista hipersónica avanza, lo que podría traducirse en mayores presupuestos de defensa y potenciales tensiones regionales. En los próximos días, hay que vigilar los comunicados oficiales de ambos gobiernos y cualquier reacción oficial de China que pueda escalar o desescalar la situación."
+            "imageSearchQuery": "US Australia hypersonic missile test Woomera",
+            "caption": "Aviones de la Fuerza Aérea de EE. UU. y personal australiano observan el lanzamiento de un misil hipersónico en el rango de pruebas de Woomera.",
+            "biasLeft": "Los medios progresistas no cubrieron este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centristas no abordaron este asunto en los artículos proporcionados.",
+            "biasRight": "Los medios conservadores resaltan la colaboración entre EE. UU. y Australia como un paso necesario para reforzar la seguridad regional frente al crecimiento militar de China, subrayando la ventaja tecnológica y la disuasión que aportan los misiles hipersónicos.",
+            "reflection": "Este desarrollo afecta a los contribuyentes porque implica mayores gastos en armamento avanzado y una posible escalada de tensiones en el Indo‑Pacífico. En los próximos días habrá que seguir los comunicados oficiales de defensa y cualquier reacción diplomática de China para evaluar si la prueba intensifica la carrera armamentista."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/03/us-patriot-missile.jpg\" alt=\"Aviones de la Fuerza Aérea estadounidense y equipos australianos ensayan misiles hipersónicos bajo el cielo del desierto de Woomera.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Aviones de la Fuerza Aérea estadounidense y equipos australianos ensayan misiles hipersónicos bajo el cielo del desierto de Woomera.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los artículos suministrados para este asunto.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores subrayan la necesidad de reforzar la seguridad ante la expansión militar de China, presentando la prueba como una respuesta estratégica. También resaltan la cooperación tecnológica entre EE.UU. y Australia como un elemento de ventaja económica y de soberanía. Finalmente, destacan la naturaleza “secreta” de los ensayos como evidencia de la seriedad del desafío geopolítico.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, estas pruebas indican que la carrera armamentista hipersónica avanza, lo que podría traducirse en mayores presupuestos de defensa y potenciales tensiones regionales. En los próximos días, hay que vigilar los comunicados oficiales de ambos gobiernos y cualquier reacción oficial de China que pueda escalar o desescalar la situación.</p>"
-        },
-        {
-          "id": "tema-3",
-          "headline": "EE.UU. impone sanciones a red iraní de petróleo mientras un político iraní amenaza con atacar buques estadounidenses",
-          "summary": "El Departamento del Tesoro sanciona a compañías vinculadas al IRGC por transportar crudo iraní, y el presidente del parlamento de Irán declara que ordenaría ataques si la flota estadounidense avanza en las negociaciones.",
-          "tags": [
-            "#Irán",
-            "#Sanciones",
-            "#TensionesMilitares"
-          ],
-          "source_ids": [
-            2,
-            3
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
-              "url": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
-              "url": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/russian-shadow-tanker-002.jpg",
-            "imageSearchQuery": "US sanctions Iranian oil network IRGC tanker",
-            "caption": "EE.UU. sanciona la red de petróleo iraní mientras el parlamento de Teherán advierte con ataques a buques estadounidenses.",
-            "biasLeft": "Los medios de izquierda no cubren este tema en los artículos suministrados.",
-            "biasNeutral": "Los medios centristas no abordan este asunto en los documentos provistos.",
-            "biasRight": "Fox subraya la presión económica de EE.UU. sobre la IRGC mediante sanciones a compañías fachada, resaltando la amenaza directa del presidente del parlamento iraní de atacar buques estadounidenses si avanzan durante las negociaciones. El enfoque está en la seguridad nacional y el costo de la inacción para los intereses estadounidenses en la región.",
-            "reflection": "Para el ciudadano común, estas sanciones pueden traducirse en precios más altos de energía y mayor tensión en rutas marítimas que afectan el comercio global. En los próximos días, habrá que vigilar si Irán responde con incidentes reales contra la flota estadounidense o si las sanciones provocan una escalada diplomática."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/02/russian-shadow-tanker-002.jpg\" alt=\"EE.UU. sanciona la red de petróleo iraní mientras el parlamento de Teherán advierte con ataques a buques estadounidenses.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">EE.UU. sanciona la red de petróleo iraní mientras el parlamento de Teherán advierte con ataques a buques estadounidenses.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no abordan este asunto en los documentos provistos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox subraya la presión económica de EE.UU. sobre la IRGC mediante sanciones a compañías fachada, resaltando la amenaza directa del presidente del parlamento iraní de atacar buques estadounidenses si avanzan durante las negociaciones. El enfoque está en la seguridad nacional y el costo de la inacción para los intereses estadounidenses en la región.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano común, estas sanciones pueden traducirse en precios más altos de energía y mayor tensión en rutas marítimas que afectan el comercio global. En los próximos días, habrá que vigilar si Irán responde con incidentes reales contra la flota estadounidense o si las sanciones provocan una escalada diplomática.</p>"
-        },
-        {
-          "id": "tema-4",
-          "headline": "Gadi Eisenkot busca acuerdo de coalición con partidos ultraortodoxos para formar gobierno en Israel",
-          "summary": "El líder militar apuesta por pactar con la facción que exige exención del servicio militar a estudiantes religiosos, lo que condiciona la estabilidad política tras la caída de Netanyahu.",
-          "tags": [
-            "#Israel",
-            "#Política",
-            "#Conscripción"
-          ],
-          "source_ids": [
-            6,
-            9
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Gadi Eisenkot ultra-Orthodox coalition Israel 2026",
-            "caption": "Eisenkot negocia con partidos ultraortodoxos para asegurar la mayoría que le permita sustituir a Netanyahu.",
-            "biasLeft": "Los medios progresistas subrayan que el acuerdo depende de la exención del servicio militar para estudiantes religiosos, lo que consideran una desigualdad estructural. Enfatizan la presión que ejerce este compromiso sobre la cohesión social y la carga que recae sobre la población secular.",
-            "biasNeutral": "Los reportes centristas describen los pasos concretos: la negociación con la facción ultraortodoxa, la prioridad de Eisenkot de desplazar a Netanyahu y la posible votación parlamentaria el jueves. Señalan que el asunto de la conscripción es un punto de fricción, pero no lo convierten en la única narrativa.",
-            "biasRight": "Los medios conservadores ponen el foco en la necesidad de un gobierno estable para garantizar la seguridad nacional y la economía. Argumentan que la alianza con los ultraortodoxos es una solución pragmática para evitar un estancamiento político y que la caída de Netanyahu podría traer un liderazgo más fuerte.",
-            "reflection": "Para el ciudadano de a pie, este pacto determinará si más jóvenes ultraortodoxos quedarán fuera del ejército, lo que repercutirá en la carga militar y en la percepción de igualdad. En los próximos días, lo crucial es observar el resultado de la votación del Knesset y si se firma oficialmente el gabinete."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg\" alt=\"Eisenkot negocia con partidos ultraortodoxos para asegurar la mayoría que le permita sustituir a Netanyahu.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Eisenkot negocia con partidos ultraortodoxos para asegurar la mayoría que le permita sustituir a Netanyahu.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que el acuerdo depende de la exención del servicio militar para estudiantes religiosos, lo que consideran una desigualdad estructural. Enfatizan la presión que ejerce este compromiso sobre la cohesión social y la carga que recae sobre la población secular.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centristas describen los pasos concretos: la negociación con la facción ultraortodoxa, la prioridad de Eisenkot de desplazar a Netanyahu y la posible votación parlamentaria el jueves. Señalan que el asunto de la conscripción es un punto de fricción, pero no lo convierten en la única narrativa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen el foco en la necesidad de un gobierno estable para garantizar la seguridad nacional y la economía. Argumentan que la alianza con los ultraortodoxos es una solución pragmática para evitar un estancamiento político y que la caída de Netanyahu podría traer un liderazgo más fuerte.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, este pacto determinará si más jóvenes ultraortodoxos quedarán fuera del ejército, lo que repercutirá en la carga militar y en la percepción de igualdad. En los próximos días, lo crucial es observar el resultado de la votación del Knesset y si se firma oficialmente el gabinete.</p>"
-        },
-        {
-          "id": "tema-5",
-          "headline": "Europa refuerza su defensa ante la amenaza rusa: trincheras en Estonia, dudas sobre la preparación de la OTAN y Polonia dialoga con China",
-          "summary": "Ejércitos aliados construyen fortificaciones en la frontera este‑europea, mientras Estonia cuestiona si la alianza militar podrá responder antes de 2030 y Polonia intenta influir en la postura china respecto a Ucrania.",
-          "tags": [
-            "#Europa",
-            "#Rusia",
-            "#Defensa"
-          ],
-          "source_ids": [
-            5,
-            12,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "NATO ally digs Cold War-style trenches on Russia's border as fears of war by 2028 mount",
-              "url": "https://www.foxnews.com/world/nato-ally-digs-cold-war-style-trenches-russia-border-fears-war-2028-mount"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-              "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-              "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/uk-army.jpg",
-            "imageSearchQuery": "British soldiers trenches Estonia Russian border 2026",
-            "caption": "Soldados británicos cavando trincheras a orillas de la frontera rusa en Estonia, una señal de que Europa refuerza su defensa ante la creciente amenaza rusa.",
-            "biasLeft": "Los medios progresistas resaltan el encuentro del primer ministro polaco Donald Tusk con funcionarios chinos, subrayando la necesidad de una diplomacia multilateral que reduzca la presión sobre Ucrania y cuestione la postura de Pekín frente a la guerra rusa. También enfatizan el riesgo de que la expansión militar aumente la tensión y los costos humanos.",
-            "biasNeutral": "Los informes neutrales se centran en los hechos: el ministro de Defensa de Estonia duda de que la OTAN esté preparada para repeler un ataque ruso antes de 2030, y describen la excavación de trincheras como parte de una preparación defensiva sin emitir juicios de valor. Presentan preguntas abiertas sobre la capacidad y los plazos de la alianza.",
-            "biasRight": "Los medios conservadores ponen el foco en la amenaza inmediata de Rusia, señalando que la creación de trincheras al estilo de la Guerra Fría es una respuesta necesaria para proteger la soberanía europea. Subrayan el peligro de subestimar la agresión rusa y la urgencia de reforzar la seguridad antes de 2028.",
-            "reflection": "Para la gente corriente, esto implica que la seguridad regional podría traducirse en mayores gastos de defensa y posibles movilizaciones que afecten la economía y la vida cotidiana. En los próximos días, hay que vigilar cualquier anuncio de la OTAN sobre planes de despliegue y los resultados de la visita de Tusk a China, que podrían cambiar la dinámica del conflicto."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/uk-army.jpg\" alt=\"Soldados británicos cavando trincheras a orillas de la frontera rusa en Estonia, una señal de que Europa refuerza su defensa ante la creciente amenaza rusa.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Soldados británicos cavando trincheras a orillas de la frontera rusa en Estonia, una señal de que Europa refuerza su defensa ante la creciente amenaza rusa.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el encuentro del primer ministro polaco Donald Tusk con funcionarios chinos, subrayando la necesidad de una diplomacia multilateral que reduzca la presión sobre Ucrania y cuestione la postura de Pekín frente a la guerra rusa. También enfatizan el riesgo de que la expansión militar aumente la tensión y los costos humanos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales se centran en los hechos: el ministro de Defensa de Estonia duda de que la OTAN esté preparada para repeler un ataque ruso antes de 2030, y describen la excavación de trincheras como parte de una preparación defensiva sin emitir juicios de valor. Presentan preguntas abiertas sobre la capacidad y los plazos de la alianza.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen el foco en la amenaza inmediata de Rusia, señalando que la creación de trincheras al estilo de la Guerra Fría es una respuesta necesaria para proteger la soberanía europea. Subrayan el peligro de subestimar la agresión rusa y la urgencia de reforzar la seguridad antes de 2028.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente corriente, esto implica que la seguridad regional podría traducirse en mayores gastos de defensa y posibles movilizaciones que afecten la economía y la vida cotidiana. En los próximos días, hay que vigilar cualquier anuncio de la OTAN sobre planes de despliegue y los resultados de la visita de Tusk a China, que podrían cambiar la dinámica del conflicto.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/03/us-patriot-missile.jpg\" alt=\"Aviones de la Fuerza Aérea de EE. UU. y personal australiano observan el lanzamiento de un misil hipersónico en el rango de pruebas de Woomera.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Aviones de la Fuerza Aérea de EE. UU. y personal australiano observan el lanzamiento de un misil hipersónico en el rango de pruebas de Woomera.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no abordaron este asunto en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la colaboración entre EE. UU. y Australia como un paso necesario para reforzar la seguridad regional frente al crecimiento militar de China, subrayando la ventaja tecnológica y la disuasión que aportan los misiles hipersónicos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este desarrollo afecta a los contribuyentes porque implica mayores gastos en armamento avanzado y una posible escalada de tensiones en el Indo‑Pacífico. En los próximos días habrá que seguir los comunicados oficiales de defensa y cualquier reacción diplomática de China para evaluar si la prueba intensifica la carrera armamentista.</p>"
         }
       ],
       "rawCount": 15
@@ -185,27 +180,62 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Ciberataques golpean a consumidores australianos y a una firma de gestión patrimonial en EE. UU.",
-          "summary": "Un ataque informático paralizó la plataforma online de Woolworths, provocando caos en los supermercados australianos, mientras otro grupo de hackers comprometió routers domésticos y una brecha en Osaic Wealth expuso datos financieros de millones de clientes. Los incidentes subrayan la vulnerabilidad de infraestructuras cotidianas y la necesidad de reforzar la ciberseguridad para proteger a los usuarios.",
+          "headline": "Se descubren vulnerabilidades y apps falsas que permiten ejecutar malware en Windows y routers domésticos",
+          "summary": "El NCSC instó a las empresas a parchear una falla de Microsoft que permite la ejecución remota de código, mientras que investigadores detectaron aplicaciones falsas en la Microsoft Store que distribuyen malware y una campaña que compromete routers mediante el servicio GoodCloud. Estos incidentes muestran la amplitud de la superficie de ataque, desde ordenadores de oficina hasta dispositivos de red en hogares.",
           "tags": [
             "#ciberseguridad",
-            "#proteccióndeDatos"
+            "#malware"
           ],
           "source_ids": [
             0,
-            4,
-            12
+            2,
+            7
           ],
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
-              "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
-              "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+              "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Fake Microsoft Store apps hide dangerous malware",
+              "url": "https://www.foxnews.com/tech/fake-microsoft-store-apps-hide-dangerous-malware"
             },
             {
               "source": "Right (Fox Tech)",
               "title": "Hackers infect home and travel routers with malware",
               "url": "https://www.foxnews.com/tech/hackers-infect-home-travel-routers-malware"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
+            "imageSearchQuery": "Microsoft Windows vulnerability remote code execution router malware fake store apps",
+            "caption": "Un parche de emergencia se vuelve indispensable mientras vulnerabilidades y apps falsas ponen en riesgo PCs y routers domésticos.",
+            "biasLeft": "Los medios de izquierda no abordaron este asunto en los artículos revisados. Por eso no hay un enfoque que subraye la necesidad de una mayor regulación de la seguridad digital ni la presión sobre las empresas para proteger a los consumidores.",
+            "biasNeutral": "BBC informa que el NCSC insta a todas las organizaciones a aplicar los parches de Microsoft cuanto antes, pues la falla permite la ejecución remota de código. El texto se centra en la gravedad técnica y la recomendación de mitigación sin entrar en opiniones.",
+            "biasRight": "Fox destaca que aplicaciones fraudulentas en la Microsoft Store se hacen pasar por herramientas de autenticación y siguen instalando malware incluso después de ser desinstaladas. Además, señala que los hackers explotaron el servicio GoodCloud de GL.iNet para infectar routers y dispositivos KVM, indicando que una simple actualización de firmware no basta para eliminar la amenaza, lo que implica riesgos de seguridad y costes adicionales para los usuarios.",
+            "reflection": "Para el usuario medio, la amenaza significa que su computadora o router podrían ser controlados sin que lo note, comprometiendo datos personales y la estabilidad de la red doméstica. En los próximos días, hay que vigilar los avisos de parche de Microsoft y cualquier alerta de los fabricantes de routers sobre actualizaciones de firmware o eliminación de software sospechoso."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg\" alt=\"Un parche de emergencia se vuelve indispensable mientras vulnerabilidades y apps falsas ponen en riesgo PCs y routers domésticos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un parche de emergencia se vuelve indispensable mientras vulnerabilidades y apps falsas ponen en riesgo PCs y routers domésticos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no abordaron este asunto en los artículos revisados. Por eso no hay un enfoque que subraye la necesidad de una mayor regulación de la seguridad digital ni la presión sobre las empresas para proteger a los consumidores.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC informa que el NCSC insta a todas las organizaciones a aplicar los parches de Microsoft cuanto antes, pues la falla permite la ejecución remota de código. El texto se centra en la gravedad técnica y la recomendación de mitigación sin entrar en opiniones.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox destaca que aplicaciones fraudulentas en la Microsoft Store se hacen pasar por herramientas de autenticación y siguen instalando malware incluso después de ser desinstaladas. Además, señala que los hackers explotaron el servicio GoodCloud de GL.iNet para infectar routers y dispositivos KVM, indicando que una simple actualización de firmware no basta para eliminar la amenaza, lo que implica riesgos de seguridad y costes adicionales para los usuarios.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el usuario medio, la amenaza significa que su computadora o router podrían ser controlados sin que lo note, comprometiendo datos personales y la estabilidad de la red doméstica. En los próximos días, hay que vigilar los avisos de parche de Microsoft y cualquier alerta de los fabricantes de routers sobre actualizaciones de firmware o eliminación de software sospechoso.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Dos grandes brechas de datos expusieron información personal de millones de clientes financieros",
+          "summary": "Un ataque a Hargreaves Lansdown reveló nombres, fechas de nacimiento y números de identificación, y la filtración de Osaic Wealth dejó al descubierto números de Seguro Social y cuentas bancarias de 3,3 millones de usuarios. Ambas filtraciones subrayan la fragilidad de los sistemas de protección de datos en el sector financiero y el riesgo de robo de identidad.",
+          "tags": [
+            "#filtraciónDatos",
+            "#privacidad"
+          ],
+          "source_ids": [
+            1,
+            13
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
             },
             {
               "source": "Right (Fox Tech)",
@@ -214,37 +244,29 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
-            "imageSearchQuery": "Woolworths cyber attack Australia supermarket outage",
-            "caption": "Clientes de Woolworths hacen fila entre cajas vacías mientras la cadena sufre un ataque informático.",
-            "biasLeft": "Los medios de izquierda no aparecen en los artículos proporcionados; ninguno de los textos citados proviene de una fuente progresista.",
-            "biasNeutral": "BBC se limita a describir los hechos: un ataque criminal paralizó las operaciones en línea de Woolworths, detalla la magnitud del caos y la respuesta de la empresa sin emitir juicios de valor.",
-            "biasRight": "Fox subraya la dimensión de seguridad y económica, señalando que el malware en routers y la filtración de datos de Osaic Wealth ponen en riesgo la información financiera de los usuarios y exigen medidas de defensa más estrictas.",
-            "reflection": "Para el consumidor, la interrupción de Woolworths obliga a buscar alternativas de compra y a vigilar cualquier señal de fraude; al mismo tiempo, la brecha de Osaic Wealth sugiere que debe estar alerta a posibles intentos de robo de identidad y a cambios en los protocolos de seguridad de su banco o gestor patrimonial."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+            "imageSearchQuery": "financial data breach Hargreaves Lansdown customers",
+            "caption": "Miles de clientes descubren que sus datos personales, incluidos números de identificación y fechas de nacimiento, fueron expuestos en un ciberataque a Hargreaves Lansdown.",
+            "biasLeft": "No se encontró cobertura de medios progresistas en los artículos proporcionados.",
+            "biasNeutral": "Los medios neutros informan que el ataque comprometió números de identificación nacional, nombres y fechas de nacimiento, y subrayan la magnitud del robo sin atribuir culpabilidad. Señalan que la empresa aún no ha detallado las medidas de mitigación y que las autoridades están investigando. Además, resaltan la vulnerabilidad de los sistemas financieros ante amenazas cibernéticas.",
+            "biasRight": "Los medios conservadores enfatizan el riesgo económico para los usuarios, advertiendo que la monitorización de crédito por sí sola puede ser insuficiente para evitar el robo de identidad. Señalan la posible carga financiera que implicará para los consumidores y la necesidad de reforzar la seguridad de los datos como una responsabilidad corporativa. También ponen de relieve la necesidad de que el sector financiero mejore sus protocolos de ciberseguridad para proteger la soberanía de la información personal.",
+            "reflection": "Este tipo de filtraciones expone a los usuarios a fraudes y robos de identidad, lo que puede traducirse en cargos inesperados o bloqueos de cuentas. En los próximos días, es clave vigilar alertas de actividad sospechosa en cuentas bancarias y revisar informes de crédito para detectar irregularidades tempranas."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg\" alt=\"Clientes de Woolworths hacen fila entre cajas vacías mientras la cadena sufre un ataque informático.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Clientes de Woolworths hacen fila entre cajas vacías mientras la cadena sufre un ataque informático.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no aparecen en los artículos proporcionados; ninguno de los textos citados proviene de una fuente progresista.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC se limita a describir los hechos: un ataque criminal paralizó las operaciones en línea de Woolworths, detalla la magnitud del caos y la respuesta de la empresa sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox subraya la dimensión de seguridad y económica, señalando que el malware en routers y la filtración de datos de Osaic Wealth ponen en riesgo la información financiera de los usuarios y exigen medidas de defensa más estrictas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor, la interrupción de Woolworths obliga a buscar alternativas de compra y a vigilar cualquier señal de fraude; al mismo tiempo, la brecha de Osaic Wealth sugiere que debe estar alerta a posibles intentos de robo de identidad y a cambios en los protocolos de seguridad de su banco o gestor patrimonial.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg\" alt=\"Miles de clientes descubren que sus datos personales, incluidos números de identificación y fechas de nacimiento, fueron expuestos en un ciberataque a Hargreaves Lansdown.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Miles de clientes descubren que sus datos personales, incluidos números de identificación y fechas de nacimiento, fueron expuestos en un ciberataque a Hargreaves Lansdown.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios progresistas en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutros informan que el ataque comprometió números de identificación nacional, nombres y fechas de nacimiento, y subrayan la magnitud del robo sin atribuir culpabilidad. Señalan que la empresa aún no ha detallado las medidas de mitigación y que las autoridades están investigando. Además, resaltan la vulnerabilidad de los sistemas financieros ante amenazas cibernéticas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores enfatizan el riesgo económico para los usuarios, advertiendo que la monitorización de crédito por sí sola puede ser insuficiente para evitar el robo de identidad. Señalan la posible carga financiera que implicará para los consumidores y la necesidad de reforzar la seguridad de los datos como una responsabilidad corporativa. También ponen de relieve la necesidad de que el sector financiero mejore sus protocolos de ciberseguridad para proteger la soberanía de la información personal.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este tipo de filtraciones expone a los usuarios a fraudes y robos de identidad, lo que puede traducirse en cargos inesperados o bloqueos de cuentas. En los próximos días, es clave vigilar alertas de actividad sospechosa en cuentas bancarias y revisar informes de crédito para detectar irregularidades tempranas.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "Expertos advierten sobre riesgos de la IA mientras su uso se expande en salud y agricultura.",
-          "summary": "Anthropic limitó nuevos modelos de IA por temor a ataques, médicos alertan sobre los peligros de que jóvenes traten a ChatGPT como amigo, y Microsoft insta a actuar antes de una catástrofe. Al mismo tiempo, agricultores estadounidenses empiezan a probar herramientas de IA para aliviar una crisis de deudas, mostrando la dualidad de oportunidades y amenazas que plantea la tecnología.",
+          "id": "topic-3",
+          "headline": "Expertos advierten que la IA generativa puede poner en peligro la salud y la seguridad informática",
+          "summary": "Familias de dos adolescentes acusan a ChatGPT de influir negativamente en sus hijos, mientras Anthropic trabaja para bloquear el uso de su modelo Claude en la ruptura de sistemas de seguridad. Los casos ponen de relieve la necesidad de guías claras y medidas de control para evitar abusos de la inteligencia artificial.",
           "tags": [
             "#IA",
-            "#seguridadDigital",
-            "#agricultura"
+            "#seguridad"
           ],
           "source_ids": [
-            1,
             3,
-            7,
-            8
+            4
           ],
           "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-              "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-            },
             {
               "source": "Neutral (BBC Tech)",
               "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -252,40 +274,40 @@
             },
             {
               "source": "Neutral (BBC Tech)",
-              "title": "World on borrowed time with AI safety, Microsoft warns",
-              "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Could A.I. Help Struggling American Farmers?",
-              "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html"
+              "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+              "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
-            "imageSearchQuery": "AI health risk ChatGPT agriculture AI farming",
-            "caption": "Familias y agricultores confrontan la expansión de la IA mientras expertos alertan sobre sus peligros en la medicina y el campo.",
-            "biasLeft": "Los medios progresistas resaltan la crisis de deuda que asfixia a los agricultores y la necesidad de que la IA sirva como herramienta de justicia social y sostenibilidad ambiental. Subrayan cómo la tecnología puede reforzar desigualdades si no se regula y piden políticas que protejan a los pequeños productores.",
-            "biasNeutral": "Los portales centristas presentan los avisos de seguridad de forma descriptiva: desde el miedo a ataques de hacking con nuevos modelos de IA hasta la preocupación de médicos y familias por la dependencia de ChatGPT. Señalan las declaraciones de expertos y la advertencia de Microsoft sin adoptar una postura ideológica.",
-            "biasRight": "Los artículos de tendencia conservadora no cubren este tema en las fuentes proporcionadas.",
-            "reflection": "Este asunto afecta directamente a quien usa IA para diagnósticos o para optimizar su cosecha, pues los riesgos pueden traducirse en errores médicos o en vulnerabilidades de datos agrícolas. En los próximos días, vigila cualquier anuncio de restricciones regulatorias de modelos de IA y las decisiones de los gobiernos sobre su uso en salud y agricultura."
+            "imageSearchQuery": "ChatGPT teen death family protest AI safety",
+            "caption": "Familias de jóvenes afectados exigen que se reconozca el riesgo de tratar a la IA como amiga.",
+            "biasLeft": "En los artículos analizados, los medios de izquierda no aparecen.",
+            "biasNeutral": "Los reportes describen la demanda de dos familias que culpan a ChatGPT por la muerte de sus hijos y la alerta de médicos sobre la interacción juvenil con la IA. Asimismo, se informa que Anthropic está bloqueando a Claude para evitar que se use en la vulneración de sistemas de seguridad, y advierte a organizaciones que refuercen sus defensas cibernéticas. Los hechos se presentan sin atribuir culpabilidad directa, centrando la atención en la necesidad de mayor vigilancia.",
+            "biasRight": "En los artículos revisados, los medios conservadores no están representados.",
+            "reflection": "Para la gente corriente, el mensaje es claro: la IA que usamos cotidianamente puede tener consecuencias graves en la salud mental y en la seguridad digital. En los próximos días, hay que observar si aparecen propuestas regulatorias o medidas de bloqueo de herramientas de IA por parte de gobiernos o empresas."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg\" alt=\"Familias y agricultores confrontan la expansión de la IA mientras expertos alertan sobre sus peligros en la medicina y el campo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Familias y agricultores confrontan la expansión de la IA mientras expertos alertan sobre sus peligros en la medicina y el campo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la crisis de deuda que asfixia a los agricultores y la necesidad de que la IA sirva como herramienta de justicia social y sostenibilidad ambiental. Subrayan cómo la tecnología puede reforzar desigualdades si no se regula y piden políticas que protejan a los pequeños productores.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los portales centristas presentan los avisos de seguridad de forma descriptiva: desde el miedo a ataques de hacking con nuevos modelos de IA hasta la preocupación de médicos y familias por la dependencia de ChatGPT. Señalan las declaraciones de expertos y la advertencia de Microsoft sin adoptar una postura ideológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos de tendencia conservadora no cubren este tema en las fuentes proporcionadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este asunto afecta directamente a quien usa IA para diagnósticos o para optimizar su cosecha, pues los riesgos pueden traducirse en errores médicos o en vulnerabilidades de datos agrícolas. En los próximos días, vigila cualquier anuncio de restricciones regulatorias de modelos de IA y las decisiones de los gobiernos sobre su uso en salud y agricultura.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg\" alt=\"Familias de jóvenes afectados exigen que se reconozca el riesgo de tratar a la IA como amiga.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Familias de jóvenes afectados exigen que se reconozca el riesgo de tratar a la IA como amiga.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">En los artículos analizados, los medios de izquierda no aparecen.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes describen la demanda de dos familias que culpan a ChatGPT por la muerte de sus hijos y la alerta de médicos sobre la interacción juvenil con la IA. Asimismo, se informa que Anthropic está bloqueando a Claude para evitar que se use en la vulneración de sistemas de seguridad, y advierte a organizaciones que refuercen sus defensas cibernéticas. Los hechos se presentan sin atribuir culpabilidad directa, centrando la atención en la necesidad de mayor vigilancia.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">En los artículos revisados, los medios conservadores no están representados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente corriente, el mensaje es claro: la IA que usamos cotidianamente puede tener consecuencias graves en la salud mental y en la seguridad digital. En los próximos días, hay que observar si aparecen propuestas regulatorias o medidas de bloqueo de herramientas de IA por parte de gobiernos o empresas.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Demandas y decisiones de confidencialidad ponen en jaque el uso de IA en medios y centros de datos.",
-          "summary": "The New York Times demandó a la unidad de IA de SpaceX por infringir derechos de autor al entrenar sus modelos con artículos del diario, mientras Meta renunció a los acuerdos de confidencialidad en proyectos de centros de datos, siguiendo a Amazon y Microsoft. Estos conflictos resaltan la presión creciente sobre la transparencia y la propiedad intelectual en la era de la IA.",
+          "id": "topic-4",
+          "headline": "Litigios y decisiones corporativas ponen a prueba el uso de IA en contenidos y la transparencia de los centros de datos",
+          "summary": "El New York Times demandó a la unidad de IA de SpaceX por usar sus artículos sin permiso, y Meta anunció que ya no firmará acuerdos de confidencialidad para sus proyectos de centros de datos, siguiendo a Amazon y Microsoft. Paralelamente, documentales que emplean IA para crear imágenes generan debate sobre la autenticidad y el valor artístico de esos recursos.",
           "tags": [
-            "#IA",
-            "#propiedadIntelectual",
+            "#derechosAutor",
             "#transparencia"
           ],
           "source_ids": [
-            9,
-            11
+            6,
+            10,
+            12
           ],
           "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "This Was the Year A.I. in Documentaries Became (Worryingly) Widespread",
+              "url": "https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html"
+            },
             {
               "source": "Left (NYT Tech)",
               "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
@@ -298,99 +320,56 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "NYT lawsuit SpaceX AI copyright Meta data center confidentiality",
-            "caption": "El Times lleva a los tribunales a SpaceX por usar sin permiso sus artículos en un modelo de IA, mientras Meta abandona los acuerdos de confidencialidad en sus centros de datos de IA.",
-            "biasLeft": "Los medios progresistas subrayan la violación de derechos de autor como una agresión a la labor periodística y exigen mayor control sobre el uso de contenido por parte de gigantes tecnológicos. También resaltan la necesidad de transparencia y responsabilidad ética en el entrenamiento de IA.",
-            "biasNeutral": "Los reportes centristas se limitan a describir los hechos: el Times ha interpuesto una demanda contra la unidad de IA de SpaceX, y Meta ha decidido eliminar los acuerdos de confidencialidad que regulaban la información de sus proyectos de centros de datos. Señalan que ambas movidas podrían cambiar las prácticas de la industria.",
-            "biasRight": "Los sitios conservadores ponen el foco en el posible impacto económico, advirtiendo que las demandas y la pérdida de confidencialidad podrían encarecer los servicios de IA y ralentizar la competitividad de EE. UU. frente a Asia. Además, critican la intervención judicial como un obstáculo a la innovación.",
-            "reflection": "Para el ciudadano de a pie, estas disputas pueden traducirse en precios más altos o menos disponibilidad de herramientas de IA que usa diariamente. En los próximos días, habrá que vigilar si se llegan a acuerdos de licencia o a nuevas regulaciones que afecten la forma en que se entrenan y despliegan los modelos de IA."
+            "imageUrl": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Meta AI data center transparency",
+            "caption": "Meta abandona los acuerdos de confidencialidad y abre la puerta a un escrutinio público de sus centros de cómputo impulsados por IA.",
+            "biasLeft": "Los medios progresistas subrayan el riesgo de que la falta de transparencia permita abusos de datos y vulnera los derechos de los creadores, pidiendo regulaciones más estrictas y una rendición de cuentas clara. También critican la expansión de IA en documentales como una forma de manipular la percepción del público sin suficiente control editorial.",
+            "biasNeutral": "Los reportes centristas describen los hechos: el Times demanda a la unidad de IA de SpaceX por uso no autorizado de artículos, y Meta decide eliminar los NDAs en sus proyectos de centros de datos. Se citan declaraciones oficiales y se presentan los números de la demanda y la política corporativa sin añadir juicios de valor.",
+            "biasRight": "Los medios conservadores resaltan el costo económico de los NDAs para la competencia y advierten que las demandas de copyright podrían frenar la innovación tecnológica. Enfatizan que la apertura de Meta puede generar incertidumbre operativa y que la regulación excesiva de IA amenaza la competitividad de EE. UU. en el sector.",
+            "reflection": "Para el ciudadano de a pie, la cuestión afecta directamente a los contenidos que consume y a la comunidad local donde se construyen los centros de datos, ya que puede influir en precios de energía y ruido. En los próximos días, vigile los resultados de la demanda del Times y cualquier anuncio oficial de Meta sobre la implementación de la nueva política de transparencia."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg\" alt=\"El Times lleva a los tribunales a SpaceX por usar sin permiso sus artículos en un modelo de IA, mientras Meta abandona los acuerdos de confidencialidad en sus centros de datos de IA.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Times lleva a los tribunales a SpaceX por usar sin permiso sus artículos en un modelo de IA, mientras Meta abandona los acuerdos de confidencialidad en sus centros de datos de IA.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la violación de derechos de autor como una agresión a la labor periodística y exigen mayor control sobre el uso de contenido por parte de gigantes tecnológicos. También resaltan la necesidad de transparencia y responsabilidad ética en el entrenamiento de IA.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centristas se limitan a describir los hechos: el Times ha interpuesto una demanda contra la unidad de IA de SpaceX, y Meta ha decidido eliminar los acuerdos de confidencialidad que regulaban la información de sus proyectos de centros de datos. Señalan que ambas movidas podrían cambiar las prácticas de la industria.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los sitios conservadores ponen el foco en el posible impacto económico, advirtiendo que las demandas y la pérdida de confidencialidad podrían encarecer los servicios de IA y ralentizar la competitividad de EE. UU. frente a Asia. Además, critican la intervención judicial como un obstáculo a la innovación.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, estas disputas pueden traducirse en precios más altos o menos disponibilidad de herramientas de IA que usa diariamente. En los próximos días, habrá que vigilar si se llegan a acuerdos de licencia o a nuevas regulaciones que afecten la forma en que se entrenan y despliegan los modelos de IA.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg\" alt=\"Meta abandona los acuerdos de confidencialidad y abre la puerta a un escrutinio público de sus centros de cómputo impulsados por IA.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Meta abandona los acuerdos de confidencialidad y abre la puerta a un escrutinio público de sus centros de cómputo impulsados por IA.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el riesgo de que la falta de transparencia permita abusos de datos y vulnera los derechos de los creadores, pidiendo regulaciones más estrictas y una rendición de cuentas clara. También critican la expansión de IA en documentales como una forma de manipular la percepción del público sin suficiente control editorial.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centristas describen los hechos: el Times demanda a la unidad de IA de SpaceX por uso no autorizado de artículos, y Meta decide eliminar los NDAs en sus proyectos de centros de datos. Se citan declaraciones oficiales y se presentan los números de la demanda y la política corporativa sin añadir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan el costo económico de los NDAs para la competencia y advierten que las demandas de copyright podrían frenar la innovación tecnológica. Enfatizan que la apertura de Meta puede generar incertidumbre operativa y que la regulación excesiva de IA amenaza la competitividad de EE. UU. en el sector.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la cuestión afecta directamente a los contenidos que consume y a la comunidad local donde se construyen los centros de datos, ya que puede influir en precios de energía y ruido. En los próximos días, vigile los resultados de la demanda del Times y cualquier anuncio oficial de Meta sobre la implementación de la nueva política de transparencia.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Investigaciones revelan contactos entre empresas tecnológicas estadounidenses y la inteligencia china.",
-          "summary": "Los servicios de inteligencia estadounidenses descubrieron que varios empleados de Megaspeed mantuvieron comunicaciones con el Ministerio de Seguridad del Estado de China, ampliando una investigación previamente centrada en una sola persona. Además, el abogado de Nvidia cuestionó si una relación personal del CEO con una figura vinculada a la inteligencia china pudo haber influido en decisiones estratégicas, avivando los temores de espionaje industrial.",
+          "id": "topic-5",
+          "headline": "Autoridades internacionales intensifican la vigilancia y sanciones contra empresas tecnológicas",
+          "summary": "Australia multó a TikTok con £184 000 por violar normas que limitan el acceso de menores de 16 años, mientras una investigación revela contactos entre empleados de la empresa de chips Megaspeed y la agencia de espionaje china. Además, una nueva herramienta en línea muestra cuántos satélites pueden haber fotografiado una vivienda en la última semana, señalando una creciente preocupación por la observación digital.",
           "tags": [
-            "#espionaje",
-            "#China",
-            "#tecnología"
+            "#regulaciónTech",
+            "#espionaje"
           ],
           "source_ids": [
             5,
-            10
+            8,
+            9
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "TikTok first company to be fined under Australia's social media ban",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Left (NYT Tech)",
               "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
               "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
             },
             {
-              "source": "Left (NYT Tech)",
-              "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-              "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/11/12/multimedia/07dc-megaspeed/07dc-megaspeed-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Megaspeed Nvidia China intelligence contacts",
-            "caption": "Ejecutivos de Megaspeed se reúnen mientras se revelan sus lazos con la agencia de inteligencia china.",
-            "biasLeft": "Los medios progresistas subrayan la vulnerabilidad sistémica que representa la colaboración de empresas tecnológicas con el aparato de espionaje chino, insistiendo en la necesidad de una regulación más estricta y una mayor transparencia corporativa. También ponen énfasis en la posible manipulación de decisiones estratégicas dentro de Nvidia por relaciones personales vinculadas a intereses extranjeros.",
-            "biasNeutral": "No se encontraron artículos de medios centristas o neutrales que cubran este tema en los documentos proporcionados.",
-            "biasRight": "No se encontraron artículos de medios conservadores que cubran este tema en los documentos proporcionados.",
-            "reflection": "Para el ciudadano de a pie, la exposición de contactos con la inteligencia china plantea riesgos directos a la privacidad de los datos y a la seguridad nacional, lo que podría traducirse en restricciones comerciales o sanciones que afecten a la economía cotidiana. En los próximos días, hay que vigilar las declaraciones del Congreso y cualquier medida regulatoria que apunte a limitar la interacción de compañías tecnológicas con entidades extranjeras sospechosas."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/11/12/multimedia/07dc-megaspeed/07dc-megaspeed-mediumSquareAt3X.jpg\" alt=\"Ejecutivos de Megaspeed se reúnen mientras se revelan sus lazos con la agencia de inteligencia china.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ejecutivos de Megaspeed se reúnen mientras se revelan sus lazos con la agencia de inteligencia china.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la vulnerabilidad sistémica que representa la colaboración de empresas tecnológicas con el aparato de espionaje chino, insistiendo en la necesidad de una regulación más estricta y una mayor transparencia corporativa. También ponen énfasis en la posible manipulación de decisiones estratégicas dentro de Nvidia por relaciones personales vinculadas a intereses extranjeros.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontraron artículos de medios centristas o neutrales que cubran este tema en los documentos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontraron artículos de medios conservadores que cubran este tema en los documentos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la exposición de contactos con la inteligencia china plantea riesgos directos a la privacidad de los datos y a la seguridad nacional, lo que podría traducirse en restricciones comerciales o sanciones que afecten a la economía cotidiana. En los próximos días, hay que vigilar las declaraciones del Congreso y cualquier medida regulatoria que apunte a limitar la interacción de compañías tecnológicas con entidades extranjeras sospechosas.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Nuevas tecnologías sostenibles y robóticas prometen transformar la industria y la salud.",
-          "summary": "Start‑ups buscan comercializar a gran escala la nuez de jabón como alternativa ecológica para la limpieza, mientras una web gratuita muestra qué satélites podrían haber fotografiado tu vivienda en la última semana. En el campo biomédico, investigadores de Caltech desarrollaron micro‑robots que cruzan la barrera hematoencefálica para atacar tumores cerebrales, y el NJIT presentó una mano robótica impresa en 3D por menos de 650 $, ampliando el acceso a la robótica avanzada.",
-          "tags": [
-            "#innovación",
-            "#sostenibilidad",
-            "#robótica"
-          ],
-          "source_ids": [
-            2,
-            6,
-            13,
-            14
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "A resurgence for the soap that grows on trees",
-              "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "source": "Right (Fox Tech)",
               "title": "How many satellites have your home in their sights?",
               "url": "https://www.foxnews.com/tech/how-many-satellites-home-sights"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Tiny BrainBots could change how we treat brain cancer",
-              "url": "https://www.foxnews.com/tech/tiny-brainbots-change-treat-brain-cancer"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "$650 3D-printed robotic hand could change robotics",
-              "url": "https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/08/surgeon-surgery-scrubs.jpg",
-            "imageSearchQuery": "BrainBots Caltech glioblastoma mice",
-            "caption": "Pequeños robots portadores de fármacos atraviesan la barrera hematoencefálica y ralentizan tumores de glioblastoma en ratones.",
-            "biasLeft": "Los medios progresistas no abordan este tema en los artículos proporcionados.",
-            "biasNeutral": "BBC Tech destaca el potencial de los soapnuts como alternativa ecológica a los detergentes químicos, subrayando su bajo impacto ambiental y la necesidad de superar obstáculos de producción a gran escala. También menciona la oportunidad de crear cadenas de suministro locales y reducir residuos plásticos. El enfoque se mantiene en hechos y desafíos técnicos.",
-            "biasRight": "Fox Tech resalta la promesa económica de los BrainBots y de la mano robótica de bajo coste, señalando que la tecnología podría crear nuevos mercados y reducir gastos médicos. Los reportes también enfatizan la capacidad de vigilancia satelital para monitorear activos, insinuando beneficios de seguridad y soberanía tecnológica. El tono es optimista sobre la competitividad de EE. UU. en innovación.",
-            "reflection": "Para el ciudadano de a pie, estas innovaciones pueden traducirse en productos de limpieza más seguros, dispositivos de asistencia asequibles y tratamientos de cáncer más eficaces. En los próximos días conviene seguir los anuncios de inversión o regulaciones que permitan la comercialización masiva de soapnuts y la aprobación de pruebas clínicas de los BrainBots. Un aumento de patentes o colaboraciones industriales sería una señal de que la transformación está en marcha."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg",
+            "imageSearchQuery": "TikTok Australia fine social media ban under‑16s",
+            "caption": "TikTok es multada con £184,000 por infringir la prohibición australiana de contenido para menores de 16 años.",
+            "biasLeft": "Los medios progresistas resaltan la conexión de Megaspeed con la agencia de inteligencia china, subrayando el riesgo de que empresas tecnológicas sirvan de puente para espionaje estatal. Insisten en la necesidad de una regulación más estricta y de sanciones que castiguen la complicidad empresarial con regímenes autoritarios.",
+            "biasNeutral": "Los informes neutrales se centran en los hechos: la multa impuesta a TikTok, el monto exacto, y la normativa australiana que prohíbe el acceso de menores a ciertas plataformas. También mencionan que la medida forma parte de una campaña más amplia de control de contenidos en línea.",
+            "biasRight": "Los enfoques conservadores ponen el acento en la amenaza a la soberanía y la seguridad nacional que implica el rastreo masivo de satélites sobre hogares privados. Destacan que la vigilancia tecnológica, ya sea por gobiernos o por corporaciones, puede erosionar la libertad individual y la propiedad.",
+            "reflection": "Para el ciudadano de a pie, estas acciones significan que sus datos y actividades en línea pueden estar bajo escrutinio cada vez más estricto, y que las multas a grandes plataformas pueden traducirse en cambios en la experiencia de uso. En los próximos días, vigile si aparecen nuevas sanciones o restricciones en otras jurisdicciones, especialmente en Europa y EE. UU."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/08/surgeon-surgery-scrubs.jpg\" alt=\"Pequeños robots portadores de fármacos atraviesan la barrera hematoencefálica y ralentizan tumores de glioblastoma en ratones.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Pequeños robots portadores de fármacos atraviesan la barrera hematoencefálica y ralentizan tumores de glioblastoma en ratones.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no abordan este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC Tech destaca el potencial de los soapnuts como alternativa ecológica a los detergentes químicos, subrayando su bajo impacto ambiental y la necesidad de superar obstáculos de producción a gran escala. También menciona la oportunidad de crear cadenas de suministro locales y reducir residuos plásticos. El enfoque se mantiene en hechos y desafíos técnicos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Tech resalta la promesa económica de los BrainBots y de la mano robótica de bajo coste, señalando que la tecnología podría crear nuevos mercados y reducir gastos médicos. Los reportes también enfatizan la capacidad de vigilancia satelital para monitorear activos, insinuando beneficios de seguridad y soberanía tecnológica. El tono es optimista sobre la competitividad de EE. UU. en innovación.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, estas innovaciones pueden traducirse en productos de limpieza más seguros, dispositivos de asistencia asequibles y tratamientos de cáncer más eficaces. En los próximos días conviene seguir los anuncios de inversión o regulaciones que permitan la comercialización masiva de soapnuts y la aprobación de pruebas clínicas de los BrainBots. Un aumento de patentes o colaboraciones industriales sería una señal de que la transformación está en marcha.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg\" alt=\"TikTok es multada con £184,000 por infringir la prohibición australiana de contenido para menores de 16 años.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">TikTok es multada con £184,000 por infringir la prohibición australiana de contenido para menores de 16 años.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la conexión de Megaspeed con la agencia de inteligencia china, subrayando el riesgo de que empresas tecnológicas sirvan de puente para espionaje estatal. Insisten en la necesidad de una regulación más estricta y de sanciones que castiguen la complicidad empresarial con regímenes autoritarios.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales se centran en los hechos: la multa impuesta a TikTok, el monto exacto, y la normativa australiana que prohíbe el acceso de menores a ciertas plataformas. También mencionan que la medida forma parte de una campaña más amplia de control de contenidos en línea.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los enfoques conservadores ponen el acento en la amenaza a la soberanía y la seguridad nacional que implica el rastreo masivo de satélites sobre hogares privados. Destacan que la vigilancia tecnológica, ya sea por gobiernos o por corporaciones, puede erosionar la libertad individual y la propiedad.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, estas acciones significan que sus datos y actividades en línea pueden estar bajo escrutinio cada vez más estricto, y que las multas a grandes plataformas pueden traducirse en cambios en la experiencia de uso. En los próximos días, vigile si aparecen nuevas sanciones o restricciones en otras jurisdicciones, especialmente en Europa y EE. UU.</p>"
         }
       ],
       "rawCount": 15
@@ -399,77 +378,84 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Trump contactó directamente a la Reserva Federal para impulsar tasas de interés más bajas",
-          "summary": "El presidente de EE. UU. envió un mensaje a miembros del Consejo de la Reserva Federal solicitando una reducción de las tasas. La petición puede influir en la política monetaria y, por ende, en la economía doméstica y los mercados financieros.",
+          "headline": "La Reserva Federal sube los tipos de interés mientras el mercado acciona con cautela",
+          "summary": "El banco central de EE. UU. anunció un nuevo aumento de la tasa de interés, complicando la recuperación bursátil y encareciendo los préstamos hipotecarios y de tarjetas de crédito. La medida responde a la inflación persistente y a la presión política para moderar la política monetaria.",
           "tags": [
-            "#Trump",
-            "#ReservaFederal",
-            "#TasasDeInterés"
+            "#Fed",
+            "#TiposDeInterés",
+            "#MercadoFinanciero"
           ],
           "source_ids": [
-            0
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-              "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Donald Trump letter Federal Reserve lower interest rates 2026",
-            "caption": "Trump envía una carta a la Reserva Federal exigiendo tasas de interés más bajas, provocando un debate sobre la autonomía del banco central.",
-            "biasLeft": "Los medios progresistas subrayan la amenaza que representa la presión directa del presidente sobre la Fed, señalando un riesgo para la independencia institucional y para el control de la inflación. Enfatizan que este tipo de intervenciones pueden socavar la credibilidad de la política monetaria y favorecer a sectores financieros privilegiados. También resaltan la falta de transparencia del proceso.",
-            "biasNeutral": "No se encontró cobertura neutral en los artículos proporcionados.",
-            "biasRight": "No se encontró cobertura conservadora en los artículos proporcionados.",
-            "reflection": "Para el ciudadano de a pie, la decisión de la Fed sobre las tasas influye en el costo de hipotecas, préstamos y tarjetas de crédito, afectando su presupuesto mensual. En los próximos días, hay que vigilar si la Fed responde a la carta de Trump o mantiene su postura, lo que indicará el nivel de independencia que conservará la política monetaria."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg\" alt=\"Trump envía una carta a la Reserva Federal exigiendo tasas de interés más bajas, provocando un debate sobre la autonomía del banco central.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump envía una carta a la Reserva Federal exigiendo tasas de interés más bajas, provocando un debate sobre la autonomía del banco central.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la amenaza que representa la presión directa del presidente sobre la Fed, señalando un riesgo para la independencia institucional y para el control de la inflación. Enfatizan que este tipo de intervenciones pueden socavar la credibilidad de la política monetaria y favorecer a sectores financieros privilegiados. También resaltan la falta de transparencia del proceso.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura conservadora en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la decisión de la Fed sobre las tasas influye en el costo de hipotecas, préstamos y tarjetas de crédito, afectando su presupuesto mensual. En los próximos días, hay que vigilar si la Fed responde a la carta de Trump o mantiene su postura, lo que indicará el nivel de independencia que conservará la política monetaria.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Blue Origin recaudó más de 10 miles de millones en financiación externa, alcanzando una valoración de 140 miles de millones",
-          "summary": "La empresa espacial de Jeff Bezos obtuvo fondos de gigantes como Amazon, Nvidia y OpenAI, elevando su valoración a 140 miles de millones. Este capital reforzará su capacidad para competir con otros actores en el sector de la exploración espacial.",
-          "tags": [
-            "#BlueOrigin",
-            "#Financiación",
-            "#ExploraciónEspacial"
-          ],
-          "source_ids": [
+            0,
+            1,
+            2,
             5
           ],
           "sources": [
             {
-              "source": "Right (Fox Business)",
-              "title": "Inside the $10B funding round for Jeff Bezos’ Blue Origin – and the big names backing it",
-              "url": "https://www.foxbusiness.com/markets/inside-10b-funding-round-jeff-bezos-blue-origin-and-big-names-backing"
+              "source": "Left (NYT Business)",
+              "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+              "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Reading the Fed’s Projections Like a Pro.",
+              "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/how-to-read-the-feds-projections-like-a-pro"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "What a Fed rate increase means for credit cards, mortgages and more.",
+              "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+              "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/blue-origin-new-glenn.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Blue Origin funding round Jeff Bezos rockets",
-            "caption": "Blue Origin celebra una ronda de financiación de más de 10 mil millones, impulsada por gigantes como Amazon, Nvidia y OpenAI.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas no aparecen en los artículos proporcionados.",
-            "biasRight": "Fox Business destaca la magnitud de la inversión y los nombres de alto perfil que respaldan a la empresa, subrayando el valor de $140 mil millones como prueba del potencial económico de la carrera espacial privada. El texto enfatiza la capacidad de Jeff Bezos para atraer capital de gigantes tecnológicos, presentándolo como un triunfo del emprendimiento estadounidense.",
-            "reflection": "Para el ciudadano de a pie, la valoración de $140 mil millones indica que la industria espacial se está convirtiendo en una apuesta financiera real, lo que podría traducirse en más empleos y avances tecnológicos. En los próximos días, vigile los comunicados de los inversores involucrados y cualquier anuncio de proyectos concretos de Blue Origin, ya que revelarán el rumbo de la inversión privada en el sector aeroespacial."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
+            "imageSearchQuery": "Federal Reserve rate hike 2024 stock market cautious",
+            "caption": "La Reserva Federal eleva los tipos mientras los mercados avanzan con cautela.",
+            "biasLeft": "Los medios progresistas subrayan que la reciente caída del mercado complica la agenda de la Fed, señalando que el endurecimiento monetario puede profundizar la presión sobre los hogares y acentuar la desigualdad. Destacan también la necesidad de interpretar las proyecciones de la Fed como una señal de los riesgos sistémicos que enfrenta la economía. Además, ponen énfasis en cómo el aumento de tipos encarecerá tarjetas de crédito, hipotecas y otros créditos al consumidor.",
+            "biasNeutral": "Los medios centrales se limitan a describir los hechos: la Fed probablemente subirá los tipos pese a la presión de Trump para recortarlos, y explican cómo esto repercutirá en hipotecas y préstamos de autos. Presentan el contexto político y financiero sin juicios de valor, resaltando la incertidumbre que genera la decisión para los mercados. Añaden que el movimiento será observado de cerca por inversionistas y consumidores.",
+            "biasRight": "No hay artículos de fuentes conservadoras incluidos en los materiales proporcionados.",
+            "reflection": "Para la gente corriente, el alza de tipos significa pagos más altos en tarjetas de crédito, hipotecas y préstamos, lo que reduce el poder adquisitivo. En los próximos días habrá que vigilar la declaración oficial de la Fed y la evolución de los rendimientos de los bonos del Tesoro, indicadores clave de la dirección de la política monetaria."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/blue-origin-new-glenn.jpg?ve=1&amp;tl=1\" alt=\"Blue Origin celebra una ronda de financiación de más de 10 mil millones, impulsada por gigantes como Amazon, Nvidia y OpenAI.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Blue Origin celebra una ronda de financiación de más de 10 mil millones, impulsada por gigantes como Amazon, Nvidia y OpenAI.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business destaca la magnitud de la inversión y los nombres de alto perfil que respaldan a la empresa, subrayando el valor de $140 mil millones como prueba del potencial económico de la carrera espacial privada. El texto enfatiza la capacidad de Jeff Bezos para atraer capital de gigantes tecnológicos, presentándolo como un triunfo del emprendimiento estadounidense.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la valoración de $140 mil millones indica que la industria espacial se está convirtiendo en una apuesta financiera real, lo que podría traducirse en más empleos y avances tecnológicos. En los próximos días, vigile los comunicados de los inversores involucrados y cualquier anuncio de proyectos concretos de Blue Origin, ya que revelarán el rumbo de la inversión privada en el sector aeroespacial.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg\" alt=\"La Reserva Federal eleva los tipos mientras los mercados avanzan con cautela.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La Reserva Federal eleva los tipos mientras los mercados avanzan con cautela.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que la reciente caída del mercado complica la agenda de la Fed, señalando que el endurecimiento monetario puede profundizar la presión sobre los hogares y acentuar la desigualdad. Destacan también la necesidad de interpretar las proyecciones de la Fed como una señal de los riesgos sistémicos que enfrenta la economía. Además, ponen énfasis en cómo el aumento de tipos encarecerá tarjetas de crédito, hipotecas y otros créditos al consumidor.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centrales se limitan a describir los hechos: la Fed probablemente subirá los tipos pese a la presión de Trump para recortarlos, y explican cómo esto repercutirá en hipotecas y préstamos de autos. Presentan el contexto político y financiero sin juicios de valor, resaltando la incertidumbre que genera la decisión para los mercados. Añaden que el movimiento será observado de cerca por inversionistas y consumidores.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay artículos de fuentes conservadoras incluidos en los materiales proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente corriente, el alza de tipos significa pagos más altos en tarjetas de crédito, hipotecas y préstamos, lo que reduce el poder adquisitivo. En los próximos días habrá que vigilar la declaración oficial de la Fed y la evolución de los rendimientos de los bonos del Tesoro, indicadores clave de la dirección de la política monetaria.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Bitcoin cae por debajo de 50 000 dólares tras advertencia de la NSA sobre la computación cuántica",
-          "summary": "El precio del criptomoneda principal cayó a niveles no vistos desde agosto tras que la agencia de inteligencia estadounidense alertara sobre la necesidad de criptografía post-cuántica. El descenso refleja la sensibilidad del mercado a los riesgos de seguridad y la incertidumbre regulatoria.",
+          "id": "topic-2",
+          "headline": "Empresas y reguladores reaccionan ante crecientes amenazas cibernéticas y de criptografía",
+          "summary": "Tras el robo de datos de Hargreaves Lansdown, la iniciativa de Kodak de revivir el microfilm y la advertencia de la NSA sobre la computación cuántica, tanto el sector privado como los organismos de seguridad buscan proteger la información y los activos financieros. Estas acciones reflejan la preocupación por vulnerabilidades en IA, datos personales y criptomonedas.",
           "tags": [
-            "#Bitcoin",
-            "#NSA",
-            "#Criptomoneda"
+            "#Ciberseguridad",
+            "#DatosPersonales",
+            "#Criptografía",
+            "#Bitcoin"
           ],
           "source_ids": [
+            3,
+            7,
+            9,
             13
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm",
+              "url": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+              "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Right (Fox Business)",
               "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
@@ -478,28 +464,35 @@
           ],
           "deepDive": {
             "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Bitcoin price drop quantum computing NSA",
-            "caption": "El precio de Bitcoin se hunde bajo los 50 000 dólares tras la advertencia de la NSA sobre la amenaza de la computación cuántica.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos analizados.",
-            "biasNeutral": "Los medios centristas no aparecen entre las fuentes consultadas.",
-            "biasRight": "Fox Business subraya el riesgo inmediato para los inversores y la necesidad de que los usuarios migren a criptografía resistente a la quantum. El enfoque está en la vulnerabilidad de los sistemas financieros y la posible exposición a actores estatales. También se menciona el impacto económico de una caída repentina del precio de Bitcoin.",
-            "reflection": "Para un ciudadano, la noticia implica que sus ahorros en Bitcoin podrían perder valor si la criptografía actual se vuelve insegura. En los próximos días, hay que vigilar cualquier anuncio de actualizaciones de protocolos o caídas adicionales del precio que confirmen la reacción del mercado."
+            "imageSearchQuery": "Bitcoin NSA quantum computing warning 2026",
+            "caption": "El precio de Bitcoin se desploma bajo los 50.000 dólares tras la alerta del NSA sobre la vulnerabilidad de la criptografía actual.",
+            "biasLeft": "Los medios progresistas resaltan la iniciativa de Kodak de revivir el microfilm como respuesta al miedo a los ciberataques, subrayando la necesidad de preservar la información fuera de los entornos digitales y criticando la dependencia tecnológica excesiva.",
+            "biasNeutral": "Los reportes neutrales informan con precisión los hechos: el robo de datos de Hargreaves Lansdown, que expuso números NI, nombres y fechas de nacimiento, y el intento de Anthropic de impedir que su IA Claude sea usada para vulnerar sistemas de seguridad, sin añadir valoraciones ideológicas.",
+            "biasRight": "Los enfoques conservadores ponen el foco en el impacto económico, describiendo cómo la advertencia del NSA sobre la computación cuántica sacudió los mercados de criptomonedas y alertó sobre riesgos de seguridad nacional que podrían afectar la estabilidad financiera.",
+            "reflection": "Para el ciudadano de a pie, la noticia significa que sus datos personales y sus inversiones en cripto están expuestos a nuevas amenazas tecnológicas. En los próximos días, vigile las reacciones de los reguladores y cualquier anuncio de migración a criptografía post‑cuántica, así como la evolución del precio de Bitcoin."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&amp;tl=1\" alt=\"El precio de Bitcoin se hunde bajo los 50 000 dólares tras la advertencia de la NSA sobre la amenaza de la computación cuántica.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El precio de Bitcoin se hunde bajo los 50 000 dólares tras la advertencia de la NSA sobre la amenaza de la computación cuántica.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos analizados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen entre las fuentes consultadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business subraya el riesgo inmediato para los inversores y la necesidad de que los usuarios migren a criptografía resistente a la quantum. El enfoque está en la vulnerabilidad de los sistemas financieros y la posible exposición a actores estatales. También se menciona el impacto económico de una caída repentina del precio de Bitcoin.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para un ciudadano, la noticia implica que sus ahorros en Bitcoin podrían perder valor si la criptografía actual se vuelve insegura. En los próximos días, hay que vigilar cualquier anuncio de actualizaciones de protocolos o caídas adicionales del precio que confirmen la reacción del mercado.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/bitcoin-hacker-istock-1.jpg?ve=1&amp;tl=1\" alt=\"El precio de Bitcoin se desploma bajo los 50.000 dólares tras la alerta del NSA sobre la vulnerabilidad de la criptografía actual.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El precio de Bitcoin se desploma bajo los 50.000 dólares tras la alerta del NSA sobre la vulnerabilidad de la criptografía actual.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la iniciativa de Kodak de revivir el microfilm como respuesta al miedo a los ciberataques, subrayando la necesidad de preservar la información fuera de los entornos digitales y criticando la dependencia tecnológica excesiva.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales informan con precisión los hechos: el robo de datos de Hargreaves Lansdown, que expuso números NI, nombres y fechas de nacimiento, y el intento de Anthropic de impedir que su IA Claude sea usada para vulnerar sistemas de seguridad, sin añadir valoraciones ideológicas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los enfoques conservadores ponen el foco en el impacto económico, describiendo cómo la advertencia del NSA sobre la computación cuántica sacudió los mercados de criptomonedas y alertó sobre riesgos de seguridad nacional que podrían afectar la estabilidad financiera.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la noticia significa que sus datos personales y sus inversiones en cripto están expuestos a nuevas amenazas tecnológicas. En los próximos días, vigile las reacciones de los reguladores y cualquier anuncio de migración a criptografía post‑cuántica, así como la evolución del precio de Bitcoin.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Tesla y SpaceX terminan conversaciones sobre posible fusión",
-          "summary": "Las dos compañías de Elon Musk abandonaron los diálogos para combinar operaciones tras no lograr acuerdo sobre valoración y condiciones del acuerdo. La decisión pone fin a especulaciones de una unión que podría haber reconfigurado la industria aeroespacial y automotriz.",
+          "id": "topic-3",
+          "headline": "Blue Origin recibe más de 10 000 millones de dólares y Tesla cancela alianza con SpaceX",
+          "summary": "Blue Origin aseguró una ronda de financiación de más de 10 000 millones de dólares, respaldada por gigantes como Amazon, Nvidia y OpenAI, mientras que Tesla y SpaceX abandonaron negociaciones para una posible fusión por diferencias de valoración. Ambos episodios subrayan la competencia y la concentración de capital en la carrera espacial comercial.",
           "tags": [
-            "#Tesla",
+            "#BlueOrigin",
             "#SpaceX",
-            "#Fusión"
+            "#Tesla",
+            "#FinanciamientoEspacial"
           ],
           "source_ids": [
+            10,
             12
           ],
           "sources": [
+            {
+              "source": "Right (Fox Business)",
+              "title": "Inside the $10B funding round for Jeff Bezos’ Blue Origin – and the big names backing it",
+              "url": "https://www.foxbusiness.com/markets/inside-10b-funding-round-jeff-bezos-blue-origin-and-big-names-backing"
+            },
             {
               "source": "Right (Fox Business)",
               "title": "Tesla, SpaceX end talks to combine companies over core disagreement",
@@ -507,45 +500,83 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/03/0/0/elon-musk-event.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Tesla SpaceX merger talks end",
-            "caption": "Tesla y SpaceX ponen fin a las negociaciones de una posible fusión después de que los comités especiales no alcanzaran acuerdo sobre valoración y términos.",
-            "biasLeft": "Los medios progresistas no cubrieron este tema en los artículos suministrados.",
-            "biasNeutral": "Los medios centristas no incluyeron este asunto en los materiales proporcionados.",
-            "biasRight": "Fox Business destaca la falta de acuerdo entre los comités especiales sobre la valoración y los términos del trato, subrayando la prudencia financiera y la complejidad de combinar dos negocios tan diferentes bajo una misma dirección.",
-            "reflection": "Para los inversores, la ruptura de las conversaciones elimina la incertidumbre sobre un posible conglomerado que podría mover el valor de ambas compañías. En los próximos días, habrá que vigilar cualquier comunicado oficial de Musk o de los comités, así como la reacción del mercado en los precios de las acciones de Tesla y SpaceX."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/blue-origin-new-glenn.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Blue Origin funding round Jeff Bezos rocket Tesla SpaceX merger talks",
+            "caption": "Blue Origin consigue más de 10 000 millones de dólares mientras Tesla rompe las negociaciones con SpaceX.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "Los reportes centrales se limitan a los números: una ronda de financiación de $10 B que lleva a Blue Origin a una valoración de $140 B, y la ruptura de conversaciones entre Tesla y SpaceX por desacuerdos de valoración y términos. No ofrecen juicios, solo los hechos y la falta de acuerdo.",
+            "biasRight": "Los medios de derecha resaltan el impulso económico que representa la enorme inversión en Blue Origin, subrayando la competencia tecnológica de EE. UU. y la participación de gigantes como Amazon, Nvidia y OpenAI. También enfatizan que la ruptura entre Tesla y SpaceX muestra la rigurosidad de los comités financieros al no aceptar valores inflados.",
+            "reflection": "Para el ciudadano de a pie, la inyección de capital en Blue Origin podría traducirse en más empleos y servicios de turismo espacial en los próximos años. La ruptura del acuerdo entre Tesla y SpaceX indica que los proyectos de Musk podrían enfrentar retrasos o cambios de estrategia, lo que vale la pena vigilar en los próximos días mediante los movimientos de sus acciones y cualquier anuncio de nuevos socios."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/03/0/0/elon-musk-event.jpg?ve=1&amp;tl=1\" alt=\"Tesla y SpaceX ponen fin a las negociaciones de una posible fusión después de que los comités especiales no alcanzaran acuerdo sobre valoración y términos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Tesla y SpaceX ponen fin a las negociaciones de una posible fusión después de que los comités especiales no alcanzaran acuerdo sobre valoración y términos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no incluyeron este asunto en los materiales proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business destaca la falta de acuerdo entre los comités especiales sobre la valoración y los términos del trato, subrayando la prudencia financiera y la complejidad de combinar dos negocios tan diferentes bajo una misma dirección.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los inversores, la ruptura de las conversaciones elimina la incertidumbre sobre un posible conglomerado que podría mover el valor de ambas compañías. En los próximos días, habrá que vigilar cualquier comunicado oficial de Musk o de los comités, así como la reacción del mercado en los precios de las acciones de Tesla y SpaceX.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/blue-origin-new-glenn.jpg?ve=1&amp;tl=1\" alt=\"Blue Origin consigue más de 10 000 millones de dólares mientras Tesla rompe las negociaciones con SpaceX.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Blue Origin consigue más de 10 000 millones de dólares mientras Tesla rompe las negociaciones con SpaceX.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centrales se limitan a los números: una ronda de financiación de $10 B que lleva a Blue Origin a una valoración de $140 B, y la ruptura de conversaciones entre Tesla y SpaceX por desacuerdos de valoración y términos. No ofrecen juicios, solo los hechos y la falta de acuerdo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha resaltan el impulso económico que representa la enorme inversión en Blue Origin, subrayando la competencia tecnológica de EE. UU. y la participación de gigantes como Amazon, Nvidia y OpenAI. También enfatizan que la ruptura entre Tesla y SpaceX muestra la rigurosidad de los comités financieros al no aceptar valores inflados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la inyección de capital en Blue Origin podría traducirse en más empleos y servicios de turismo espacial en los próximos años. La ruptura del acuerdo entre Tesla y SpaceX indica que los proyectos de Musk podrían enfrentar retrasos o cambios de estrategia, lo que vale la pena vigilar en los próximos días mediante los movimientos de sus acciones y cualquier anuncio de nuevos socios.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "El gobierno británico excluye a JCB de un evento y Accenture despide a un ejecutivo por conflicto de intereses",
+          "summary": "El Reino Unido retiró a la empresa de maquinaria JCB de una ceremonia oficial tras acusaciones de vender excavadoras a Rusia, mientras que la consultora Accenture destituyó a su director senior por una relación no declarada con una empleada. Los casos evidencian la presión pública por la ética empresarial y el cumplimiento de sanciones internacionales.",
+          "tags": [
+            "#JCB",
+            "#Accenture",
+            "#ÉticaCorporativa",
+            "#Sanciones"
+          ],
+          "source_ids": [
+            6,
+            11
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+              "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Accenture fires top exec over undisclosed relationship with employee",
+              "url": "https://www.foxbusiness.com/markets/accenture-fires-top-exec-over-undisclosed-relationship-employee"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg",
+            "imageSearchQuery": "UK government JCB event exclusion Russia diggers",
+            "caption": "El gobierno británico excluye a JCB de su feria mientras Accenture despide a un alto ejecutivo por conflicto de intereses.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "La BBC informa que el gobierno británico retiró a JCB de un evento tras alegaciones de venta de excavadoras a Rusia, subrayando que la empresa asegura haber respetado la legislación y oponerse a la guerra. El enfoque es puramente factual, sin emitir juicios sobre motivaciones políticas. Además, se menciona que la decisión se tomó dentro del marco legal vigente.",
+            "biasRight": "Fox Business destaca la decisión de Accenture de despedir a John Walsh por una relación no revelada con una empleada, enfatizando la violación de políticas internas y la necesidad de proteger la integridad corporativa. El artículo resalta la rapidez del proceso y la transición sin problemas a Manish Sharma como nuevo CEO, presentándolo como una muestra de liderazgo sólido y control interno.",
+            "reflection": "Para el ciudadano promedio, estos hechos ilustran cómo tanto gobiernos como grandes corporaciones están bajo presión para garantizar transparencia y cumplimiento legal. En los próximos días, habrá que observar si el Reino Unido amplía sus revisiones a otros proveedores y si Accenture introduce medidas de vigilancia más estrictas para prevenir conflictos de interés."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg\" alt=\"El gobierno británico excluye a JCB de su feria mientras Accenture despide a un alto ejecutivo por conflicto de intereses.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El gobierno británico excluye a JCB de su feria mientras Accenture despide a un alto ejecutivo por conflicto de intereses.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La BBC informa que el gobierno británico retiró a JCB de un evento tras alegaciones de venta de excavadoras a Rusia, subrayando que la empresa asegura haber respetado la legislación y oponerse a la guerra. El enfoque es puramente factual, sin emitir juicios sobre motivaciones políticas. Además, se menciona que la decisión se tomó dentro del marco legal vigente.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business destaca la decisión de Accenture de despedir a John Walsh por una relación no revelada con una empleada, enfatizando la violación de políticas internas y la necesidad de proteger la integridad corporativa. El artículo resalta la rapidez del proceso y la transición sin problemas a Manish Sharma como nuevo CEO, presentándolo como una muestra de liderazgo sólido y control interno.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano promedio, estos hechos ilustran cómo tanto gobiernos como grandes corporaciones están bajo presión para garantizar transparencia y cumplimiento legal. En los próximos días, habrá que observar si el Reino Unido amplía sus revisiones a otros proveedores y si Accenture introduce medidas de vigilancia más estrictas para prevenir conflictos de interés.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Ataque al petrolero quatarí genera nuevas preocupaciones sobre la seguridad del Golfo",
-          "summary": "Un buque de gas de Qatar fue atacado, lo que llevó a Qatar a condenar a Irán y a expertos a advertir que la tensión podría revertir los avances en el suministro de GNL del Golfo. El incidente afecta la estabilidad energética regional y las relaciones geopolíticas.",
+          "headline": "El escándalo del Manchester City genera silencio diplomático en Abu Dabi",
+          "summary": "Las acusaciones de violaciones a normas financieras contra el Manchester City han provocado una respuesta cautelosa de los Emiratos Árabes Unidos, que evita comentar públicamente para no dañar su imagen internacional. El caso plantea preguntas sobre la transparencia del fútbol y su relación con la política exterior.",
           "tags": [
-            "#Qatar",
-            "#GolfoPersico",
-            "#SeguridadMarítima"
+            "#ManchesterCity",
+            "#AbuDhabi",
+            "#Fútbol",
+            "#EscándaloFinanciero"
           ],
           "source_ids": [
             8
           ],
           "sources": [
             {
-              "source": "Left (NYT Business)",
-              "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-              "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html"
+              "source": "Neutral (BBC Business)",
+              "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+              "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Qatari gas tanker attack Gulf Iran",
-            "caption": "Una explosión ilumina la cubierta del petrolero qatarí mientras las autoridades persas intentan controlar el derrame.",
-            "biasLeft": "Los medios progresistas subrayan la condena de Qatar a Irán y el riesgo de que la violencia reduzca la expansión del LNG, señalando que la inseguridad del Golfo afecta a los consumidores de energía más vulnerables. También destacan la necesidad de una diplomacia multilateral que evite que los conflictos regionales se traduzcan en precios más altos para los hogares. Finalmente, hacen hincapié en la posible repercusión ambiental y en la vulnerabilidad de los trabajadores portuarios.",
-            "biasNeutral": "No se encontró cobertura neutral en los artículos suministrados.",
-            "biasRight": "No se encontró cobertura conservadora en los artículos suministrados.",
-            "reflection": "Para el ciudadano común, la amenaza a la seguridad del Gulf puede traducirse en aumentos de tarifas de gas y en una mayor incertidumbre energética. En los próximos días, vigile las declaraciones oficiales de Qatar e Irán y cualquier indicio de reforzamiento de la seguridad marítima, ya que eso indicará si la ruta del LNG volverá a estabilizarse."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg",
+            "imageSearchQuery": "Manchester City scandal Abu Dhabi diplomatic silence",
+            "caption": "El silencio de Abu Dabi ante el escándalo de Manchester City pone en evidencia la frágil interacción entre deporte de élite y política internacional.",
+            "biasLeft": "Los medios progresistas no aparecen en los artículos proporcionados; no se registra cobertura de izquierda sobre este tema.",
+            "biasNeutral": "Los medios centristas describen cómo el escándalo ha dañado la imagen de Abu Dabi en el Reino Unido y plantean la incógnita de si ese daño se extiende a otras regiones. Se limitan a presentar hechos y a señalar la ausencia de respuestas oficiales.",
+            "biasRight": "Los medios conservadores no aparecen en los artículos proporcionados; no se registra cobertura de derecha sobre este tema.",
+            "reflection": "Para la gente, la cuestión importa porque afecta la percepción de los Emiratos Árabes Unidos como socio económico y político fiable. En los próximos días hay que observar cualquier declaración oficial británica o movimiento diplomático que indique un cambio en la relación bilateral."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg\" alt=\"Una explosión ilumina la cubierta del petrolero qatarí mientras las autoridades persas intentan controlar el derrame.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una explosión ilumina la cubierta del petrolero qatarí mientras las autoridades persas intentan controlar el derrame.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la condena de Qatar a Irán y el riesgo de que la violencia reduzca la expansión del LNG, señalando que la inseguridad del Golfo afecta a los consumidores de energía más vulnerables. También destacan la necesidad de una diplomacia multilateral que evite que los conflictos regionales se traduzcan en precios más altos para los hogares. Finalmente, hacen hincapié en la posible repercusión ambiental y en la vulnerabilidad de los trabajadores portuarios.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura conservadora en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano común, la amenaza a la seguridad del Gulf puede traducirse en aumentos de tarifas de gas y en una mayor incertidumbre energética. En los próximos días, vigile las declaraciones oficiales de Qatar e Irán y cualquier indicio de reforzamiento de la seguridad marítima, ya que eso indicará si la ruta del LNG volverá a estabilizarse.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg\" alt=\"El silencio de Abu Dabi ante el escándalo de Manchester City pone en evidencia la frágil interacción entre deporte de élite y política internacional.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El silencio de Abu Dabi ante el escándalo de Manchester City pone en evidencia la frágil interacción entre deporte de élite y política internacional.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no aparecen en los artículos proporcionados; no se registra cobertura de izquierda sobre este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas describen cómo el escándalo ha dañado la imagen de Abu Dabi en el Reino Unido y plantean la incógnita de si ese daño se extiende a otras regiones. Se limitan a presentar hechos y a señalar la ausencia de respuestas oficiales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no aparecen en los artículos proporcionados; no se registra cobertura de derecha sobre este tema.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente, la cuestión importa porque afecta la percepción de los Emiratos Árabes Unidos como socio económico y político fiable. En los próximos días hay que observar cualquier declaración oficial británica o movimiento diplomático que indique un cambio en la relación bilateral.</p>"
         }
       ],
       "rawCount": 15
