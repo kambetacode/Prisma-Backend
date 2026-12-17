@@ -1,27 +1,175 @@
 {
-  "last_updated": "2026-12-17T04:51:18.855Z",
+  "last_updated": "2026-12-17T12:30:17.564Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "tema-1",
-          "headline": "Cuatro peacekeepers nepalíes mueren tras el fuego de artillería israelí en los Altos del Golán",
-          "summary": "Un pelotón de la ONU fue alcanzado por un proyectil israelí que, según el ejército de Israel, fue un error. El incidente reaviva el debate sobre la seguridad de las misiones de paz en zonas de conflicto.",
+          "headline": "El ébola avanza hacia Kinshasa y amenaza a 17 millones de habitantes",
+          "summary": "Las autoridades sanitarias temen que el brote en la República Democrática del Congo siga el cauce del río Congo hasta la capital, Kinshasa, donde vivirían más de 17 millones de personas. El retraso en la respuesta aumenta el riesgo de una catástrofe sanitaria a gran escala en la región.",
           "tags": [
-            "#ONU",
-            "#Israel",
-            "#Golan"
+            "#Salud",
+            "#Ébola",
+            "#África"
           ],
           "source_ids": [
-            0,
-            6
+            0
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Ebola Kinshasa Congo River outbreak",
+            "caption": "El Ébola avanza por el río Congo y amenaza con llegar a Kinshasa, la megaciudad de 17 millones de habitantes.",
+            "biasLeft": "Los medios progresistas subrayan la vulnerabilidad de las poblaciones africanas ante brotes como el Ébola, señalando fallas estructurales en los sistemas de salud y la necesidad de una respuesta internacional solidaria. Enfatizan el costo humano y la desigualdad que exacerban la propagación del virus. También critican la falta de financiación sostenible para la vigilancia epidemiológica.",
+            "biasNeutral": "No hay cobertura de medios centristas o neutrales sobre este tema en los artículos proporcionados.",
+            "biasRight": "No hay cobertura de medios conservadores o de derecha sobre este tema en los artículos proporcionados.",
+            "reflection": "Este brote importa porque una infección en Kinshasa podría desencadenar una crisis sanitaria a gran escala, afectando a millones y sobrecargando los servicios médicos. En los próximos días, hay que vigilar los informes sobre la contención del virus en los puertos fluviales y la distribución de vacunas en la región. Una respuesta eficaz reducirá el riesgo de una catástrofe regional y mundial."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg\" alt=\"El Ébola avanza por el río Congo y amenaza con llegar a Kinshasa, la megaciudad de 17 millones de habitantes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Ébola avanza por el río Congo y amenaza con llegar a Kinshasa, la megaciudad de 17 millones de habitantes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la vulnerabilidad de las poblaciones africanas ante brotes como el Ébola, señalando fallas estructurales en los sistemas de salud y la necesidad de una respuesta internacional solidaria. Enfatizan el costo humano y la desigualdad que exacerban la propagación del virus. También critican la falta de financiación sostenible para la vigilancia epidemiológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de medios centristas o neutrales sobre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios conservadores o de derecha sobre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este brote importa porque una infección en Kinshasa podría desencadenar una crisis sanitaria a gran escala, afectando a millones y sobrecargando los servicios médicos. En los próximos días, hay que vigilar los informes sobre la contención del virus en los puertos fluviales y la distribución de vacunas en la región. Una respuesta eficaz reducirá el riesgo de una catástrofe regional y mundial.</p>"
+        },
+        {
+          "id": "tema-2",
+          "headline": "Congreso de EE. UU. prepara anular el veto de Trump al nuevo proyecto de ley sobre Epstein",
+          "summary": "El presidente bloqueó en el último minuto un proyecto que obligaría a revelar documentos del caso Epstein, pero la mayoría legislativa se muestra lista para superar el veto. El enfrentamiento muestra la creciente tensión entre el Ejecutivo y el Congreso sobre la rendición de cuentas en escándalos de abuso sexual.",
+          "tags": [
+            "#PolíticaEEUU",
+            "#Epstein",
+            "#Veto"
+          ],
+          "source_ids": [
+            1,
+            8
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
-              "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+              "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+            "imageSearchQuery": "US Congress override Trump veto Epstein bill",
+            "caption": "El Congreso se prepara para anular el veto de Trump y obligar la publicación de documentos sobre Jeffrey Epstein.",
+            "biasLeft": "Los artículos proporcionados no provienen de medios progresistas, por lo que no hay cobertura de sesgo izquierdo disponible.",
+            "biasNeutral": "Los informes de la BBC se centran en los hechos: Trump vetó el proyecto de ley que exigiría la liberación de archivos de Epstein y el Congreso está listo para superar ese veto. Se describen los pasos legislativos y el contenido del proyecto sin añadir juicio de valor.",
+            "biasRight": "Los artículos proporcionados no provienen de medios conservadores, por lo que no hay cobertura de sesgo derecho disponible.",
+            "reflection": "Este debate importa porque una eventual anulación del veto podría abrir documentos que revelen conexiones entre figuras poderosas y el caso Epstein, afectando la confianza pública en las instituciones. En los próximos días, lo crucial será observar el voto del Congreso y cualquier declaración de Trump sobre su posición."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg\" alt=\"El Congreso se prepara para anular el veto de Trump y obligar la publicación de documentos sobre Jeffrey Epstein.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Congreso se prepara para anular el veto de Trump y obligar la publicación de documentos sobre Jeffrey Epstein.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos proporcionados no provienen de medios progresistas, por lo que no hay cobertura de sesgo izquierdo disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes de la BBC se centran en los hechos: Trump vetó el proyecto de ley que exigiría la liberación de archivos de Epstein y el Congreso está listo para superar ese veto. Se describen los pasos legislativos y el contenido del proyecto sin añadir juicio de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos proporcionados no provienen de medios conservadores, por lo que no hay cobertura de sesgo derecho disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este debate importa porque una eventual anulación del veto podría abrir documentos que revelen conexiones entre figuras poderosas y el caso Epstein, afectando la confianza pública en las instituciones. En los próximos días, lo crucial será observar el voto del Congreso y cualquier declaración de Trump sobre su posición.</p>"
+        },
+        {
+          "id": "tema-3",
+          "headline": "Trump acusa a Ucrania de no querer paz; Zelenski lo denuncia como apoyo a Rusia",
+          "summary": "En la cumbre del G20, el expresidente estadounidense afirmó que Ucrania rechaza un acuerdo de paz, comentario que el mandatario ucraniano calificó de “tomar el lado de Rusia”. La polémica alimenta la ya tensa relación entre Washington y Kiev en medio del conflicto armado.",
+          "tags": [
+            "#Ucrania",
+            "#Trump",
+            "#Guerra"
+          ],
+          "source_ids": [
+            9,
+            11
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+              "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+            "imageSearchQuery": "Trump G20 Ukraine peace comment Zelensky",
+            "caption": "Zelensky responde en el G20 de Miami, calificando la acusación de Trump de que Ucrania no quiere la paz como una toma del lado de Rusia.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "BBC se centra en los hechos: la declaración de Trump en el G20 y la respuesta inmediata de Zelensky, subrayando que el presidente ucraniano considera la acusación como propaganda pro‑rusa. No se introducen juicios de valor, sólo se presentan las palabras de ambos líderes.",
+            "biasRight": "Fox News destaca la presión de Trump a Zelensky para que convoque elecciones durante el conflicto, presentando a Ucrania como dispuesta a una votación tras un alto al fuego de tres meses y retando al presidente ruso a “ir primero”. El enfoque está en la soberanía y la seguridad nacional, insinuando que la postura de Trump es una medida de firmeza contra Putin.",
+            "reflection": "Este debate revela cuán polarizada está la narrativa sobre la guerra, lo que influye en la percepción pública de la legitimidad de cualquier proceso de paz. En los próximos días, vigila si se avanza alguna propuesta de cese de hostilidades o si Trump vuelve a comentar sobre elecciones ucranianas, ya que ambos temas podrían afectar la presión internacional sobre Moscú."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg\" alt=\"Zelensky responde en el G20 de Miami, calificando la acusación de Trump de que Ucrania no quiere la paz como una toma del lado de Rusia.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Zelensky responde en el G20 de Miami, calificando la acusación de Trump de que Ucrania no quiere la paz como una toma del lado de Rusia.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC se centra en los hechos: la declaración de Trump en el G20 y la respuesta inmediata de Zelensky, subrayando que el presidente ucraniano considera la acusación como propaganda pro‑rusa. No se introducen juicios de valor, sólo se presentan las palabras de ambos líderes.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News destaca la presión de Trump a Zelensky para que convoque elecciones durante el conflicto, presentando a Ucrania como dispuesta a una votación tras un alto al fuego de tres meses y retando al presidente ruso a “ir primero”. El enfoque está en la soberanía y la seguridad nacional, insinuando que la postura de Trump es una medida de firmeza contra Putin.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este debate revela cuán polarizada está la narrativa sobre la guerra, lo que influye en la percepción pública de la legitimidad de cualquier proceso de paz. En los próximos días, vigila si se avanza alguna propuesta de cese de hostilidades o si Trump vuelve a comentar sobre elecciones ucranianas, ya que ambos temas podrían afectar la presión internacional sobre Moscú.</p>"
+        },
+        {
+          "id": "tema-4",
+          "headline": "India y la UE firman histórico tratado comercial mientras Irán usa oro para burlar sanciones estadounidenses",
+          "summary": "El acuerdo, anunciado como el “madre de todos los pactos”, abrirá mercados y redefinirá la relación económica entre la India y la Unión Europea en medio de la guerra comercial de EE. UU. Paralelamente, Irán continúa importando oro en grandes cantidades para sortear las sanciones financieras impuestas por Washington, manteniendo su economía bajo presión.",
+          "tags": [
+            "#Comercio",
+            "#India",
+            "#UE",
+            "#Irán",
+            "#Sanciones"
+          ],
+          "source_ids": [
+            10,
+            3
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+              "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+            "imageSearchQuery": "India EU trade agreement signing 2026",
+            "caption": "Los líderes indios y europeos estrechan la mano en la firma del histórico acuerdo comercial mientras en Teherán se moviliza oro para eludir sanciones estadounidenses.",
+            "biasLeft": "Los medios progresistas subrayan que el uso del oro por parte de Irán revela la vulnerabilidad de un sistema sancionado que empuja a la élite gobernante a buscar recursos fuera del sistema financiero global, poniendo en riesgo la vida de la población civil al priorizar al poder militar. Además, critican la doble moral de las sanciones que, según ellos, castigan a los más desfavorecidos mientras benefician a actores geopolíticos. El enfoque está en la dimensión humana y estructural deludir la presión internacional.",
+            "biasNeutral": "Los informes neutrales describen el acuerdo India‑UE como una apertura de mercados que podría reconfigurar el comercio mundial, señalando que llega en medio de la política tarifaria de EE. UU. En cuanto a Irán, se limita a explicar que el país está comprando oro en grandes cantidades para sortear las sanciones, sin emitir juicios de valor. El relato se centra en los hechos y en el contexto geopolítico más amplio.",
+            "biasRight": "Los medios conservadores no cubren este tema en los artículos proporcionados.",
+            "reflection": "Para el ciudadano promedio, el tratado India‑UE puede traducirse en precios más competitivos y nuevas oportunidades de empleo en sectores exportadores, mientras que el flujo de oro iraní indica que las sanciones siguen siendo elusivas, lo que podría presionar a EE. UU. a endurecer sus medidas. En los próximos días, vigile la respuesta de Washington al comercio Indo‑europeo y cualquier anuncio oficial sobre nuevas restricciones al oro iraní."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg\" alt=\"Los líderes indios y europeos estrechan la mano en la firma del histórico acuerdo comercial mientras en Teherán se moviliza oro para eludir sanciones estadounidenses.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los líderes indios y europeos estrechan la mano en la firma del histórico acuerdo comercial mientras en Teherán se moviliza oro para eludir sanciones estadounidenses.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que el uso del oro por parte de Irán revela la vulnerabilidad de un sistema sancionado que empuja a la élite gobernante a buscar recursos fuera del sistema financiero global, poniendo en riesgo la vida de la población civil al priorizar al poder militar. Además, critican la doble moral de las sanciones que, según ellos, castigan a los más desfavorecidos mientras benefician a actores geopolíticos. El enfoque está en la dimensión humana y estructural deludir la presión internacional.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales describen el acuerdo India‑UE como una apertura de mercados que podría reconfigurar el comercio mundial, señalando que llega en medio de la política tarifaria de EE. UU. En cuanto a Irán, se limita a explicar que el país está comprando oro en grandes cantidades para sortear las sanciones, sin emitir juicios de valor. El relato se centra en los hechos y en el contexto geopolítico más amplio.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano promedio, el tratado India‑UE puede traducirse en precios más competitivos y nuevas oportunidades de empleo en sectores exportadores, mientras que el flujo de oro iraní indica que las sanciones siguen siendo elusivas, lo que podría presionar a EE. UU. a endurecer sus medidas. En los próximos días, vigile la respuesta de Washington al comercio Indo‑europeo y cualquier anuncio oficial sobre nuevas restricciones al oro iraní.</p>"
+        },
+        {
+          "id": "tema-5",
+          "headline": "Israel y Egipto acuerdan entrenar una nueva fuerza policial en Gaza; un error israelí mata a cuatro pacificadores de la ONU en Siria",
+          "summary": "El consejo de paz liderado por EE. UU. y Egipto firmó un convenio para crear y entrenar una policía en la Franja de Gaza, en un intento de estabilizar la zona tras la caída del gobierno de Netanyahu. Días después, un disparo de artillería israelí alcanzó por accidente una posición de la ONU en los Altos del Golán, dejando cuatro soldados de paz nepaleses fallecidos.",
+          "tags": [
+            "#Israel",
+            "#Gaza",
+            "#ONU",
+            "#Siria",
+            "#Seguridad"
+          ],
+          "source_ids": [
+            4,
+            13,
+            14
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+              "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump"
             },
             {
               "source": "Right (Fox)",
@@ -30,153 +178,15 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Israeli artillery Golan Heights UN peacekeepers Nepal",
-            "caption": "Una explosión de artillería israelí impacta inesperadamente una posición de la ONU en los Altos del Golán, matando a cuatro cascos blancos nepalíes.",
-            "biasLeft": "Los medios progresistas no aparecen en los artículos suministrados; no hay cobertura izquierda del hecho.",
-            "biasNeutral": "Los reportes neutrales se centran en los hechos: cuatro cascos blancos nepalíes murieron cuando un disparo de artillería israelí alcanzó una posición de la ONU en la zona del Monte Hermón. Se menciona la versión israelí de que el golpe fue \"inadvertido\" y se citan las declaraciones de la ONU y la necesidad de una investigación.",
-            "biasRight": "Los medios conservadores destacan que el incidente fue un \"error\" del ejército israelí y subrayan la apertura de una investigación militar. Enfatizan la naturaleza puntual del accidente y la implicación de la seguridad israelí en la zona, sin cuestionar la legitimidad de la presencia de la ONU.",
-            "reflection": "Este hecho muestra cuán frágil es la convivencia de fuerzas internacionales y militares en zonas de conflicto, lo que puede afectar la percepción de seguridad de las comunidades locales. En los próximos días, habrá que vigilar los resultados de la investigación israelí y cualquier respuesta oficial de la ONU, pues determinarán si se toman medidas para prevenir incidentes similares."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-egypt-BOP-thfv/17int-egypt-BOP-thfv-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Gaza police training Egypt Israel",
+            "caption": "Funcionarios egipcios e israelíes firman un acuerdo para formar una nueva fuerza policial en Gaza mientras, a cientos de kilómetros, un error militar cuesta la vida a cuatro pacificadores de la ONU en Siria.",
+            "biasLeft": "Los medios progresistas subrayan la dimensión humanitaria del acuerdo, presentándolo como un paso hacia la estabilidad y la dignidad palestina tras la salida de Netanyahu. Enfatizan la cooperación multilateral y el papel del Board of Peace como agente de paz, dejando entrever una visión de solución política a largo plazo.",
+            "biasNeutral": "Los medios centristas no cubren este tema en los artículos proporcionados.",
+            "biasRight": "Los conservadores resaltan la visita de Huckabee y la proximidad del nuevo primer ministro israelí a Donald Trump, insinuando un alineamiento estratégico entre EE. UU. e Israel. En la cobertura del incidente sirio, se centra en el error militar y la necesidad de una investigación, subrayando la seguridad israelí y la responsabilidad frente a la comunidad internacional.",
+            "reflection": "Para la gente corriente, el entrenamiento de una policía en Gaza puede traducirse en mayor orden o en una mayor presencia de fuerzas que controlen la vida cotidiana. El fallecimiento de los pacificadores de la ONU genera dudas sobre la precisión de los ataques israelíes y podría afectar las relaciones internacionales; vigilemos los resultados de la investigación y cualquier anuncio diplomático en los próximos días."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg\" alt=\"Una explosión de artillería israelí impacta inesperadamente una posición de la ONU en los Altos del Golán, matando a cuatro cascos blancos nepalíes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una explosión de artillería israelí impacta inesperadamente una posición de la ONU en los Altos del Golán, matando a cuatro cascos blancos nepalíes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no aparecen en los artículos suministrados; no hay cobertura izquierda del hecho.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales se centran en los hechos: cuatro cascos blancos nepalíes murieron cuando un disparo de artillería israelí alcanzó una posición de la ONU en la zona del Monte Hermón. Se menciona la versión israelí de que el golpe fue &quot;inadvertido&quot; y se citan las declaraciones de la ONU y la necesidad de una investigación.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan que el incidente fue un &quot;error&quot; del ejército israelí y subrayan la apertura de una investigación militar. Enfatizan la naturaleza puntual del accidente y la implicación de la seguridad israelí en la zona, sin cuestionar la legitimidad de la presencia de la ONU.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este hecho muestra cuán frágil es la convivencia de fuerzas internacionales y militares en zonas de conflicto, lo que puede afectar la percepción de seguridad de las comunidades locales. En los próximos días, habrá que vigilar los resultados de la investigación israelí y cualquier respuesta oficial de la ONU, pues determinarán si se toman medidas para prevenir incidentes similares.</p>"
-        },
-        {
-          "id": "tema-2",
-          "headline": "El nuevo primer ministro israelí Gadi Eisenkot enfrenta protestas y encuentros diplomáticos en EE. UU.",
-          "summary": "Eisenkot culpó a la incitación venenosa por la violencia contra la comunidad árabe en Jerusalén, mientras que el político estadounidense Mike Huckabee lo recibió en Jerusalén antes de su visita a Mar‑a‑Lago. Sus declaraciones y contactos subrayan la tensión interna de Israel y su búsqueda de apoyo externo.",
-          "tags": [
-            "#Israel",
-            "#Eisenkot",
-            "#PolíticaExterior"
-          ],
-          "source_ids": [
-            1,
-            5
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-              "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
-              "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Gadi Eisenkot Jerusalem protests",
-            "caption": "El nuevo primer ministro Gadi Eisenkot, rodeado de manifestantes en Jerusalén, se prepara para su primera reunión con Donald Trump en Mar‑a‑Lago.",
-            "biasLeft": "Los medios progresistas subrayan la violencia contra la comunidad árabe y culpan al discurso incendiario del gobierno, señalando que Netanyahu ha alimentado la hostilidad hacia partidos árabes. Enfatizan el impacto humano de los ataques y la necesidad de frenar la incitación. Presentan la respuesta de Eisenkot como una defensa de los derechos civiles.",
-            "biasNeutral": "Los artículos proporcionados no incluyen cobertura de medios centristas o neutrales sobre este tema.",
-            "biasRight": "Los medios conservadores centran la atención en la agenda diplomática de Eisenkot, destacando su encuentro con Mike Huckabee y el próximo diálogo con Donald Trump en Mar‑a‑Lago. Resaltan el potencial de esas conversaciones para reforzar la seguridad y los intereses estratégicos de Israel. El tono es optimista respecto a los resultados de la visita en Washington.",
-            "reflection": "Para la gente común, la combinación de protestas internas y negociaciones de alto nivel define la estabilidad política y la seguridad cotidiana. El tono de Eisenkot frente a la violencia y su acercamiento a EE. UU. indicarán si habrá cambios en la política exterior israelí. En los próximos días, vigile los comunicados del primer ministro tras la reunión en Mar‑a‑Lago y cualquier nuevo brote de disturbios en Jerusalén."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg\" alt=\"El nuevo primer ministro Gadi Eisenkot, rodeado de manifestantes en Jerusalén, se prepara para su primera reunión con Donald Trump en Mar‑a‑Lago.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El nuevo primer ministro Gadi Eisenkot, rodeado de manifestantes en Jerusalén, se prepara para su primera reunión con Donald Trump en Mar‑a‑Lago.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la violencia contra la comunidad árabe y culpan al discurso incendiario del gobierno, señalando que Netanyahu ha alimentado la hostilidad hacia partidos árabes. Enfatizan el impacto humano de los ataques y la necesidad de frenar la incitación. Presentan la respuesta de Eisenkot como una defensa de los derechos civiles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los artículos proporcionados no incluyen cobertura de medios centristas o neutrales sobre este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores centran la atención en la agenda diplomática de Eisenkot, destacando su encuentro con Mike Huckabee y el próximo diálogo con Donald Trump en Mar‑a‑Lago. Resaltan el potencial de esas conversaciones para reforzar la seguridad y los intereses estratégicos de Israel. El tono es optimista respecto a los resultados de la visita en Washington.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, la combinación de protestas internas y negociaciones de alto nivel define la estabilidad política y la seguridad cotidiana. El tono de Eisenkot frente a la violencia y su acercamiento a EE. UU. indicarán si habrá cambios en la política exterior israelí. En los próximos días, vigile los comunicados del primer ministro tras la reunión en Mar‑a‑Lago y cualquier nuevo brote de disturbios en Jerusalén.</p>"
-        },
-        {
-          "id": "tema-3",
-          "headline": "Ucrania avanza con intercambio masivo de prisioneros mientras Trump presiona por elecciones durante la guerra",
-          "summary": "Más de 2.000 combatientes fueron liberados en el mayor intercambio de la contienda, y la administración de Zelenskiy se enfrenta a la exigencia del expresidente Donald Trump de convocar votaciones antes del cese de hostilidades. La situación pone a prueba la capacidad de Ucrania para combinar diplomacia y defensa.",
-          "tags": [
-            "#Ucrania",
-            "#Guerra",
-            "#Trump"
-          ],
-          "source_ids": [
-            2,
-            12
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-              "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-            "imageSearchQuery": "Ukraine Russia prisoner exchange Belarus 2026",
-            "caption": "Más de 2,000 prisioneros cambian de bando en la mayor permuta desde el inicio del conflicto, mientras Trump urge a Zelensky a convocar elecciones en plena guerra.",
-            "biasLeft": "Los medios progresistas no abordaron este tema en los artículos suministrados.",
-            "biasNeutral": "BBC se centra en los números y la logística: entre martes y miércoles se realizaron más de 2,000 intercambios de prisioneros en Bielorrusia, con la participación de los enviados estadounidenses Kushner y Witkoff. Señala que es la permuta más grande desde que comenzó la guerra y menciona que se produce tras un alto el fuego de tres meses. No ofrece juicios, solo datos y el contexto del proceso.",
-            "biasRight": "Fox destaca la presión de Donald Trump sobre Zelensky para que convoque elecciones durante la guerra, describiendo la demanda como una interferencia externa. Resalta la reacción de Kiev, que califica la postura de Trump como una falta de respeto al conflicto y lanza un desafío a Putin para que sea el primero en dar pasos. El enfoque está en la dimensión política y de soberanía, vinculando la cuestión electoral a la seguridad nacional.",
-            "reflection": "Para la gente común, la permuta masiva alivia la carga humanitaria y puede abrir espacio para negociaciones de paz, mientras la presión electoral de Trump añade incertidumbre al liderazgo ucraniano. En los próximos días, observar si Zelensky accede a abrir un debate electoral o si se mantiene la agenda de defensa será clave para medir la estabilidad del gobierno ucraniano."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg\" alt=\"Más de 2,000 prisioneros cambian de bando en la mayor permuta desde el inicio del conflicto, mientras Trump urge a Zelensky a convocar elecciones en plena guerra.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Más de 2,000 prisioneros cambian de bando en la mayor permuta desde el inicio del conflicto, mientras Trump urge a Zelensky a convocar elecciones en plena guerra.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no abordaron este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC se centra en los números y la logística: entre martes y miércoles se realizaron más de 2,000 intercambios de prisioneros en Bielorrusia, con la participación de los enviados estadounidenses Kushner y Witkoff. Señala que es la permuta más grande desde que comenzó la guerra y menciona que se produce tras un alto el fuego de tres meses. No ofrece juicios, solo datos y el contexto del proceso.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox destaca la presión de Donald Trump sobre Zelensky para que convoque elecciones durante la guerra, describiendo la demanda como una interferencia externa. Resalta la reacción de Kiev, que califica la postura de Trump como una falta de respeto al conflicto y lanza un desafío a Putin para que sea el primero en dar pasos. El enfoque está en la dimensión política y de soberanía, vinculando la cuestión electoral a la seguridad nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, la permuta masiva alivia la carga humanitaria y puede abrir espacio para negociaciones de paz, mientras la presión electoral de Trump añade incertidumbre al liderazgo ucraniano. En los próximos días, observar si Zelensky accede a abrir un debate electoral o si se mantiene la agenda de defensa será clave para medir la estabilidad del gobierno ucraniano.</p>"
-        },
-        {
-          "id": "tema-4",
-          "headline": "Partidos de derecha en Europa generan polémica: AfD cancela contrato de TV pública y el RN se prepara para honrar a sobreviviente de Auschwitz",
-          "summary": "En Alemania, la AfD votó para terminar un acuerdo con emisoras estatales, mientras que en Francia la extrema derecha del RN considera participar en un homenaje a Ginette Kolinka, una testigo del Holocausto, pese a la oposición de su familia. Ambos casos reflejan la creciente confrontación entre la derecha populista y la memoria histórica.",
-          "tags": [
-            "#Europa",
-            "#Derecha",
-            "#Medios"
-          ],
-          "source_ids": [
-            10,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-              "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-              "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "AfD cancel public TV contract Germany",
-            "caption": "El AfD anula su contrato con la televisión pública mientras el RN se prepara para asistir al homenaje a la sobreviviente de Auschwitz.",
-            "biasLeft": "Los medios progresistas resaltan la medida del AfD como un ataque a la pluralidad informativa y a la democracia, subrayando su historial de acusaciones contra los medios y la amenaza que representa para la prensa pública.",
-            "biasNeutral": "Los medios centristas se limitan a describir los hechos: el voto del AfD para cancelar el contrato y la polémica en Francia sobre la posible presencia del RN en el tributo, citando a Marine Le Pen y a la familia de la superviviente.",
-            "biasRight": "No hay cobertura de medios conservadores en los artículos proporcionados.",
-            "reflection": "Este episodio muestra cómo partidos de derecha están dispuestos a confrontar instituciones públicas y la memoria histórica, lo que puede traducirse en tensiones políticas locales. En los próximos días habrá que observar la respuesta del parlamento alemán y la decisión definitiva del RN sobre su participación en el homenaje."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg\" alt=\"El AfD anula su contrato con la televisión pública mientras el RN se prepara para asistir al homenaje a la sobreviviente de Auschwitz.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El AfD anula su contrato con la televisión pública mientras el RN se prepara para asistir al homenaje a la sobreviviente de Auschwitz.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la medida del AfD como un ataque a la pluralidad informativa y a la democracia, subrayando su historial de acusaciones contra los medios y la amenaza que representa para la prensa pública.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se limitan a describir los hechos: el voto del AfD para cancelar el contrato y la polémica en Francia sobre la posible presencia del RN en el tributo, citando a Marine Le Pen y a la familia de la superviviente.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios conservadores en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este episodio muestra cómo partidos de derecha están dispuestos a confrontar instituciones públicas y la memoria histórica, lo que puede traducirse en tensiones políticas locales. En los próximos días habrá que observar la respuesta del parlamento alemán y la decisión definitiva del RN sobre su participación en el homenaje.</p>"
-        },
-        {
-          "id": "tema-5",
-          "headline": "Miles de haitianos huyen por mar tras el colapso de la ofensiva contra pandillas en Carrefour",
-          "summary": "El intento del gobierno de desarticular a las bandas criminales fracasó, dejando a medio millón de residentes sin protección y obligándolos a arriesgar sus vidas en embarcaciones improvisadas. La crisis humanitaria plantea una urgente necesidad de asistencia internacional.",
-          "tags": [
-            "#Haití",
-            "#CrisisHumanitaria",
-            "#Seguridad"
-          ],
-          "source_ids": [
-            8
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-              "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Haiti sea refugees Carrefour gang raid",
-            "caption": "Civiles haitianos se aventuran en embarcaciones improvisadas, huyendo del caos tras el colapso de la ofensiva contra pandillas en Carrefour.",
-            "biasLeft": "Los medios progresistas resaltan el enorme costo humano y la vulnerabilidad de medio millón de residentes que quedan a merced de la violencia. Subrayan la falta de una política estatal que proteja a la población y la responsabilidad internacional en la crisis. Además, critican la narrativa de seguridad que encubre la negligencia gubernamental.",
-            "biasNeutral": "No hay cobertura neutral en los artículos proporcionados.",
-            "biasRight": "No hay cobertura conservadora en los artículos proporcionados.",
-            "reflection": "Este éxodo marítimo muestra que la inseguridad en Haití puede desbordar a países vecinos y generar una ola de migración irregular. En los próximos días, vigilemos la respuesta de la ONU y de los gobiernos caribeños ante los barcos de refugiados, ya que indicará si la crisis se expandirá o se estabilizará."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg\" alt=\"Civiles haitianos se aventuran en embarcaciones improvisadas, huyendo del caos tras el colapso de la ofensiva contra pandillas en Carrefour.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Civiles haitianos se aventuran en embarcaciones improvisadas, huyendo del caos tras el colapso de la ofensiva contra pandillas en Carrefour.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el enorme costo humano y la vulnerabilidad de medio millón de residentes que quedan a merced de la violencia. Subrayan la falta de una política estatal que proteja a la población y la responsabilidad internacional en la crisis. Además, critican la narrativa de seguridad que encubre la negligencia gubernamental.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura neutral en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura conservadora en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este éxodo marítimo muestra que la inseguridad en Haití puede desbordar a países vecinos y generar una ola de migración irregular. En los próximos días, vigilemos la respuesta de la ONU y de los gobiernos caribeños ante los barcos de refugiados, ya que indicará si la crisis se expandirá o se estabilizará.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17int-egypt-BOP-thfv/17int-egypt-BOP-thfv-mediumSquareAt3X.jpg\" alt=\"Funcionarios egipcios e israelíes firman un acuerdo para formar una nueva fuerza policial en Gaza mientras, a cientos de kilómetros, un error militar cuesta la vida a cuatro pacificadores de la ONU en Siria.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Funcionarios egipcios e israelíes firman un acuerdo para formar una nueva fuerza policial en Gaza mientras, a cientos de kilómetros, un error militar cuesta la vida a cuatro pacificadores de la ONU en Siria.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la dimensión humanitaria del acuerdo, presentándolo como un paso hacia la estabilidad y la dignidad palestina tras la salida de Netanyahu. Enfatizan la cooperación multilateral y el papel del Board of Peace como agente de paz, dejando entrever una visión de solución política a largo plazo.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los conservadores resaltan la visita de Huckabee y la proximidad del nuevo primer ministro israelí a Donald Trump, insinuando un alineamiento estratégico entre EE. UU. e Israel. En la cobertura del incidente sirio, se centra en el error militar y la necesidad de una investigación, subrayando la seguridad israelí y la responsabilidad frente a la comunidad internacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente corriente, el entrenamiento de una policía en Gaza puede traducirse en mayor orden o en una mayor presencia de fuerzas que controlen la vida cotidiana. El fallecimiento de los pacificadores de la ONU genera dudas sobre la precisión de los ataques israelíes y podría afectar las relaciones internacionales; vigilemos los resultados de la investigación y cualquier anuncio diplomático en los próximos días.</p>"
         }
       ],
       "rawCount": 15
@@ -185,12 +195,12 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Microsoft y Amazon se suman al pacto de IA del presidente Trump mientras advierten sobre el aumento de ciberataques",
-          "summary": "El presidente de Microsoft, Brad Smith, dijo que la industria tecnológica está enfrentando un crecimiento de ataques cibernéticos. La alianza con la administración Trump busca coordinar respuestas y normas comunes en inteligencia artificial.",
+          "headline": "TikTok multado con 1.900 millones de euros y obligado a eliminar funciones que fomentan la adicción",
+          "summary": "La Comisión Europea impuso la mayor sanción jamás aplicada a una plataforma de redes sociales por presuntas violaciones de la normativa de servicios digitales. La empresa ha anunciado que apelará la decisión mientras retira de la app las herramientas señaladas como adictivas.",
           "tags": [
-            "#IA",
-            "#ciberseguridad",
-            "#EEUU"
+            "#TikTok",
+            "#RegulaciónDigital",
+            "#MultaEU"
           ],
           "source_ids": [
             0
@@ -198,36 +208,42 @@
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
-              "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-              "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-            "imageSearchQuery": "Microsoft Amazon Trump AI pact cyber attacks",
-            "caption": "Brad Smith de Microsoft anuncia la adhesión de Amazon al pacto de IA de Trump mientras advierte sobre la ola de ciberataques.",
-            "biasLeft": "Los medios de izquierda no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas destacan la alianza de Microsoft y Amazon con la iniciativa de IA del presidente Trump y subrayan la advertencia de Brad Smith sobre el aumento de los ciberataques. También señalan que la industria tecnológica está bajo presión para equilibrar innovación y seguridad.",
-            "biasRight": "Los medios de derecha no cubren este tema en los artículos proporcionados.",
-            "reflection": "Para el ciudadano de a pie, la unión de dos gigantes tecnológicos con la política de Trump indica que la IA será una prioridad nacional, lo que puede traducirse en más regulaciones y oportunidades de empleo en el sector. En los próximos días, vigile los comunicados oficiales sobre inversiones en ciberseguridad y cualquier nueva normativa de IA que surja."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+            "imageSearchQuery": "TikTok fine EU digital services act",
+            "caption": "TikTok recibe una multa de 1.900 millones de euros y debe eliminar funciones que fomentan la adicción",
+            "biasLeft": "No se incluye ninguna cobertura de medios de izquierda en los artículos proporcionados.",
+            "biasNeutral": "La Comisión Europea impuso una multa de 1.900 millones de euros a TikTok por incumplimiento de la Ley de Servicios Digitales, señalando que ciertas funciones del algoritmo pueden promover la adicción. TikTok rechazó la decisión y planea apelar, mientras se exige la eliminación de dichas funciones para proteger la salud mental de los usuarios.",
+            "biasRight": "No se incluye ninguna cobertura de medios de derecha en los artículos proporcionados.",
+            "reflection": "Para los usuarios, la multa indica que las plataformas digitales están siendo reguladas para proteger la salud mental y la seguridad en línea. En los próximos días, se debe prestar atención a las posibles modificaciones en el algoritmo de TikTok y a futuras acciones regulatorias en la UE."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg\" alt=\"Brad Smith de Microsoft anuncia la adhesión de Amazon al pacto de IA de Trump mientras advierte sobre la ola de ciberataques.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Brad Smith de Microsoft anuncia la adhesión de Amazon al pacto de IA de Trump mientras advierte sobre la ola de ciberataques.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas destacan la alianza de Microsoft y Amazon con la iniciativa de IA del presidente Trump y subrayan la advertencia de Brad Smith sobre el aumento de los ciberataques. También señalan que la industria tecnológica está bajo presión para equilibrar innovación y seguridad.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha no cubren este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la unión de dos gigantes tecnológicos con la política de Trump indica que la IA será una prioridad nacional, lo que puede traducirse en más regulaciones y oportunidades de empleo en el sector. En los próximos días, vigile los comunicados oficiales sobre inversiones en ciberseguridad y cualquier nueva normativa de IA que surja.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg\" alt=\"TikTok recibe una multa de 1.900 millones de euros y debe eliminar funciones que fomentan la adicción\" class=\"hero-image\" />\n  <div class=\"hero-caption\">TikTok recibe una multa de 1.900 millones de euros y debe eliminar funciones que fomentan la adicción</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se incluye ninguna cobertura de medios de izquierda en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La Comisión Europea impuso una multa de 1.900 millones de euros a TikTok por incumplimiento de la Ley de Servicios Digitales, señalando que ciertas funciones del algoritmo pueden promover la adicción. TikTok rechazó la decisión y planea apelar, mientras se exige la eliminación de dichas funciones para proteger la salud mental de los usuarios.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se incluye ninguna cobertura de medios de derecha en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los usuarios, la multa indica que las plataformas digitales están siendo reguladas para proteger la salud mental y la seguridad en línea. En los próximos días, se debe prestar atención a las posibles modificaciones en el algoritmo de TikTok y a futuras acciones regulatorias en la UE.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Empresas chinas de IA temen quedar atrapadas mientras EE.UU. investiga la filtración de chips Nvidia a China",
-          "summary": "Las nuevas restricciones estadounidenses al exportar semiconductores ponen en riesgo los proyectos de inteligencia artificial de China, que ya dependen de chips avanzados de Nvidia. El secretario de Comercio, Raimondo, será interrogado sobre cuándo supo que esos chips estaban llegando al país asiático.",
+          "headline": "EE. UU. intensifica restricciones a la exportación de chips Nvidia, provocando preocupación en empresas chinas de IA",
+          "summary": "El secretario de Comercio, Gina Lutnick, enfrenta preguntas del Congreso sobre cuándo supo que los procesadores avanzados de Nvidia llegaban a China, mientras Beijing advierte que la escasez de tecnología podría convertir a sus startups de IA en “munición de cañón”.",
           "tags": [
             "#Nvidia",
-            "#chips",
+            "#Exportaciones",
             "#China",
-            "#EEUU"
+            "#IA"
           ],
           "source_ids": [
             1,
-            2
+            4,
+            5
           ],
           "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
+              "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew"
+            },
             {
               "source": "Left (NYT Tech)",
               "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
@@ -241,26 +257,63 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Nvidia chips export ban China US Commerce Department investigation",
-            "caption": "Empresas chinas de IA observan con inquietud cómo las nuevas restricciones estadounidenses amenazan su acceso a los procesadores Nvidia.",
-            "biasLeft": "Los medios progresistas subrayan la vulnerabilidad de la industria tecnológica china ante una política exterior que privilegia la competencia y descuida los costos humanos. Enfatizan que la escasez de chips locales refleja una falta de inversión estatal en investigación y desarrollo, dejando a miles de trabajadores en incertidumbre. Además, señalan el riesgo de que la presión estadounidense perpetúe una brecha tecnológica que exacerbe desigualdades globales.",
-            "biasNeutral": "Los reportes neutrales se centran en los hechos: el secretario de Comercio de EE. UU., Gina Raimondo, será interrogado sobre cuándo supo que los chips avanzados de Nvidia llegaban a China. El artículo enumera las preguntas que podrían surgir en el Congreso y menciona que la investigación aún está en curso. No se inclinan ni a favor ni en contra, simplemente describen el proceso legislativo.",
-            "biasRight": "Los medios conservadores no cubren este tema en los artículos presentados.",
-            "reflection": "Para los ciudadanos, el asunto afecta la disponibilidad de productos basados en IA y la estabilidad de los precios de los dispositivos electrónicos. En los próximos días, la señal clave será cualquier anuncio oficial de nuevas restricciones de exportación o la respuesta del Congreso a las preguntas al secretario de Comercio."
+            "imageSearchQuery": "Nvidia chip export restriction China AI",
+            "caption": "Empresarios chinos de IA observan con inquietud la nueva restricción estadounidense a los chips de Nvidia, temiendo quedar fuera del circuito global.",
+            "biasLeft": "Los medios progresistas resaltan la vulnerabilidad de las empresas chinas ante la falta de capacidad interna de diseño y fabricación de semiconductores, subrayando el riesgo de que sus proyectos de IA se conviertan en “cañones de munición” del conflicto geopolítico. También critican la escasa presión para impulsar una política industrial que reduzca la dependencia de tecnologías estadounidenses.",
+            "biasNeutral": "Los medios centristas se centran en los hechos: el secretario de Comercio, Gina Lutnick, será interrogado por senadores sobre cuándo supo que los chips avanzados de Nvidia llegaban a China, y qué medidas tomará su oficina. Señalan la incertidumbre sobre la extensión exacta de la normativa y sus implicaciones legales.",
+            "biasRight": "No se dispone de cobertura de medios conservadores sobre este tema en los artículos proporcionados.",
+            "reflection": "Para el ciudadano, la decisión afecta el precio y la disponibilidad de productos basados en IA, desde smartphones hasta servicios en la nube. En los próximos días habrá que vigilar las declaraciones de Lutnick y cualquier anuncio de sanciones adicionales, que indicarán la dirección de la política tecnológica estadounidense."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg\" alt=\"Empresas chinas de IA observan con inquietud cómo las nuevas restricciones estadounidenses amenazan su acceso a los procesadores Nvidia.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Empresas chinas de IA observan con inquietud cómo las nuevas restricciones estadounidenses amenazan su acceso a los procesadores Nvidia.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la vulnerabilidad de la industria tecnológica china ante una política exterior que privilegia la competencia y descuida los costos humanos. Enfatizan que la escasez de chips locales refleja una falta de inversión estatal en investigación y desarrollo, dejando a miles de trabajadores en incertidumbre. Además, señalan el riesgo de que la presión estadounidense perpetúe una brecha tecnológica que exacerbe desigualdades globales.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales se centran en los hechos: el secretario de Comercio de EE. UU., Gina Raimondo, será interrogado sobre cuándo supo que los chips avanzados de Nvidia llegaban a China. El artículo enumera las preguntas que podrían surgir en el Congreso y menciona que la investigación aún está en curso. No se inclinan ni a favor ni en contra, simplemente describen el proceso legislativo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren este tema en los artículos presentados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los ciudadanos, el asunto afecta la disponibilidad de productos basados en IA y la estabilidad de los precios de los dispositivos electrónicos. En los próximos días, la señal clave será cualquier anuncio oficial de nuevas restricciones de exportación o la respuesta del Congreso a las preguntas al secretario de Comercio.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg\" alt=\"Empresarios chinos de IA observan con inquietud la nueva restricción estadounidense a los chips de Nvidia, temiendo quedar fuera del circuito global.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Empresarios chinos de IA observan con inquietud la nueva restricción estadounidense a los chips de Nvidia, temiendo quedar fuera del circuito global.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la vulnerabilidad de las empresas chinas ante la falta de capacidad interna de diseño y fabricación de semiconductores, subrayando el riesgo de que sus proyectos de IA se conviertan en “cañones de munición” del conflicto geopolítico. También critican la escasa presión para impulsar una política industrial que reduzca la dependencia de tecnologías estadounidenses.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se centran en los hechos: el secretario de Comercio, Gina Lutnick, será interrogado por senadores sobre cuándo supo que los chips avanzados de Nvidia llegaban a China, y qué medidas tomará su oficina. Señalan la incertidumbre sobre la extensión exacta de la normativa y sus implicaciones legales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se dispone de cobertura de medios conservadores sobre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano, la decisión afecta el precio y la disponibilidad de productos basados en IA, desde smartphones hasta servicios en la nube. En los próximos días habrá que vigilar las declaraciones de Lutnick y cualquier anuncio de sanciones adicionales, que indicarán la dirección de la política tecnológica estadounidense.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Varios estados demandan a OpenAI, Anthropic y Google por supuestos riesgos ultraperigosos de sus sistemas de IA",
-          "summary": "Un grupo liderado por Nuevo México ha pedido al tribunal federal que obligue a las empresas a implementar medidas de seguridad similares a las de armas nucleares. La demanda busca que los desarrolladores asuman responsabilidad por daños causados por sus modelos.",
+          "headline": "El CEO de Nvidia, Jensen Huang, admite a Congreso haber tenido relaciones con mujeres extranjeras, generando inquietud sobre posibles chantajes",
+          "summary": "Durante una audiencia, Huang reveló que sus vínculos personales con ciudadanos de otros países fueron más amplios de lo que había declarado, alimentando temores de que pudiera ser objeto de presión o extorsión por parte de agentes externos.",
           "tags": [
-            "#IA",
-            "#seguridad",
-            "#demanda"
+            "#Nvidia",
+            "#JensenHuang",
+            "#SeguridadNacional"
           ],
           "source_ids": [
-            3,
+            11,
+            12
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
+              "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-nvidia-capitol-hill.jpg",
+            "imageSearchQuery": "Jensen Huang congressional hearing foreign affairs scandal",
+            "caption": "Jensen Huang testifica ante el Congreso mientras surgen sospechas de chantaje por sus relaciones con mujeres extranjeras.",
+            "biasLeft": "Los medios progresistas subrayan la incongruencia entre la declaración bajo juramento de Huang y la revelación posterior, señalando una posible falta de transparencia y riesgos de manipulación política. También ponen énfasis en la dimensión de poder y género, cuestionando el comportamiento personal de un líder tecnológico.",
+            "biasNeutral": "No hay cobertura neutral en los artículos suministrados.",
+            "biasRight": "Los conservadores destacan el posible peligro para la seguridad nacional al que podrían exponerse datos críticos de Nvidia si Huang es objeto de chantaje. Además, advierten sobre posibles repercusiones económicas para la empresa y la industria tecnológica estadounidense.",
+            "reflection": "Para el ciudadano corriente, el caso plantea la posibilidad de que decisiones estratégicas de una empresa clave estén influenciadas por presiones externas. En los próximos días, habrá que vigilar cualquier anuncio de investigación oficial o medidas de seguridad que el Congreso pueda tomar."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-nvidia-capitol-hill.jpg\" alt=\"Jensen Huang testifica ante el Congreso mientras surgen sospechas de chantaje por sus relaciones con mujeres extranjeras.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Jensen Huang testifica ante el Congreso mientras surgen sospechas de chantaje por sus relaciones con mujeres extranjeras.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la incongruencia entre la declaración bajo juramento de Huang y la revelación posterior, señalando una posible falta de transparencia y riesgos de manipulación política. También ponen énfasis en la dimensión de poder y género, cuestionando el comportamiento personal de un líder tecnológico.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura neutral en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los conservadores destacan el posible peligro para la seguridad nacional al que podrían exponerse datos críticos de Nvidia si Huang es objeto de chantaje. Además, advierten sobre posibles repercusiones económicas para la empresa y la industria tecnológica estadounidense.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano corriente, el caso plantea la posibilidad de que decisiones estratégicas de una empresa clave estén influenciadas por presiones externas. En los próximos días, habrá que vigilar cualquier anuncio de investigación oficial o medidas de seguridad que el Congreso pueda tomar.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Varios estados presentan demanda contra OpenAI, Anthropic y Google por supuestos riesgos de IA comparables a armas nucleares",
+          "summary": "Una coalición liderada por Nuevo México exige que los creadores de inteligencia artificial adopten medidas de seguridad obligatorias y asuman responsabilidad civil por los daños que sus modelos pudieran causar, citando la tecnología como “ultrarriesgosa”.",
+          "tags": [
+            "#IA",
+            "#Responsabilidad",
+            "#Litigio",
+            "#Seguridad"
+          ],
+          "source_ids": [
+            6,
             7
           ],
           "sources": [
@@ -277,87 +330,57 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-            "imageSearchQuery": "US states lawsuit OpenAI Anthropic Google AI hazard",
-            "caption": "Un tribunal federal recibe la demanda de varios estados contra OpenAI, Anthropic y Google por supuestos riesgos ultraperigosos de sus sistemas de IA.",
-            "biasLeft": "Los medios progresistas resaltan la analogía con armas nucleares, subrayando la urgencia de frenar una tecnología que consideran una amenaza existencial. Enfatizan la necesidad de una regulación estricta para proteger a la población y evitar daños sistémicos. Además, ponen el foco en la responsabilidad moral de las compañías frente a posibles víctimas.",
-            "biasNeutral": "Los informes neutros describen la acción judicial como una petición de medidas de seguridad y de responsabilidad civil por parte de los estados. Señalan que los demandantes buscan que las empresas de IA asuman los daños causados por sus modelos. El artículo se limita a presentar los hechos y los argumentos legales sin juicios de valor.",
-            "biasRight": "No se dispone de cobertura de medios conservadores sobre este tema en los artículos proporcionados.",
-            "reflection": "Para la gente común, el caso podría traducirse en mayores garantías de seguridad al usar herramientas de IA en su vida diaria. Un fallo que obligue a las compañías a responder por daños cambiará la forma en que se despliegan estos productos. En los próximos días hay que vigilar cualquier orden judicial que limite el lanzamiento de nuevas versiones de modelos de IA."
+            "imageSearchQuery": "OpenAI lawsuit states AI nuclear weapons",
+            "caption": "Varios estados demandan a OpenAI, Anthropic y Google por desarrollar IA que consideran tan peligrosa como armas nucleares.",
+            "biasLeft": "Los medios progresistas resaltan la comparación de la IA con armas nucleares, subrayando el carácter \"ultrarriesgoso\" de la tecnología y la urgencia de una regulación robusta para proteger a la población. Enfatizan la responsabilidad social de las compañías y el riesgo sistémico que representa para la democracia y la equidad. Además, critican la falta de transparencia y la concentración de poder en manos de unos pocos gigantes tecnológicos.",
+            "biasNeutral": "Los informes neutrales describen la acción legal de los estados, señalando que la demanda busca que las empresas de IA adopten medidas de seguridad y asuman responsabilidad por posibles daños. Se citan los argumentos de los demandantes y se menciona que el caso podría sentar precedentes sobre la responsabilidad civil de los modelos de IA. El artículo se limita a presentar los hechos sin emitir juicios de valor.",
+            "biasRight": "Ningún medio de tendencia conservadora cubrió este tema en los artículos proporcionados.",
+            "reflection": "Esta demanda puede traducirse en regulaciones que limiten el acceso o la velocidad de desarrollo de productos de IA que usamos a diario, como asistentes virtuales o generadores de contenido. En los próximos días, hay que vigilar las decisiones judiciales y cualquier anuncio de nuevas normas de seguridad que afecten a los servicios de IA que consumimos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg\" alt=\"Un tribunal federal recibe la demanda de varios estados contra OpenAI, Anthropic y Google por supuestos riesgos ultraperigosos de sus sistemas de IA.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un tribunal federal recibe la demanda de varios estados contra OpenAI, Anthropic y Google por supuestos riesgos ultraperigosos de sus sistemas de IA.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la analogía con armas nucleares, subrayando la urgencia de frenar una tecnología que consideran una amenaza existencial. Enfatizan la necesidad de una regulación estricta para proteger a la población y evitar daños sistémicos. Además, ponen el foco en la responsabilidad moral de las compañías frente a posibles víctimas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutros describen la acción judicial como una petición de medidas de seguridad y de responsabilidad civil por parte de los estados. Señalan que los demandantes buscan que las empresas de IA asuman los daños causados por sus modelos. El artículo se limita a presentar los hechos y los argumentos legales sin juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se dispone de cobertura de medios conservadores sobre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el caso podría traducirse en mayores garantías de seguridad al usar herramientas de IA en su vida diaria. Un fallo que obligue a las compañías a responder por daños cambiará la forma en que se despliegan estos productos. En los próximos días hay que vigilar cualquier orden judicial que limite el lanzamiento de nuevas versiones de modelos de IA.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg\" alt=\"Varios estados demandan a OpenAI, Anthropic y Google por desarrollar IA que consideran tan peligrosa como armas nucleares.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Varios estados demandan a OpenAI, Anthropic y Google por desarrollar IA que consideran tan peligrosa como armas nucleares.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la comparación de la IA con armas nucleares, subrayando el carácter &quot;ultrarriesgoso&quot; de la tecnología y la urgencia de una regulación robusta para proteger a la población. Enfatizan la responsabilidad social de las compañías y el riesgo sistémico que representa para la democracia y la equidad. Además, critican la falta de transparencia y la concentración de poder en manos de unos pocos gigantes tecnológicos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales describen la acción legal de los estados, señalando que la demanda busca que las empresas de IA adopten medidas de seguridad y asuman responsabilidad por posibles daños. Se citan los argumentos de los demandantes y se menciona que el caso podría sentar precedentes sobre la responsabilidad civil de los modelos de IA. El artículo se limita a presentar los hechos sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Ningún medio de tendencia conservadora cubrió este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta demanda puede traducirse en regulaciones que limiten el acceso o la velocidad de desarrollo de productos de IA que usamos a diario, como asistentes virtuales o generadores de contenido. En los próximos días, hay que vigilar las decisiones judiciales y cualquier anuncio de nuevas normas de seguridad que afecten a los servicios de IA que consumimos.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Jensen Huang, CEO de Nvidia, admite más relaciones con extranjeras ante el Congreso, generando preocupación sobre posibles presiones externas",
-          "summary": "Durante una comparecencia, Huang reveló haber tenido más encuentros con mujeres extranjeras de los que había declarado inicialmente, lo que ha intensificado el escrutinio sobre su lealtad y vulnerabilidad a chantajes. El episodio se produce mientras el gobierno investiga la exportación de chips avanzados.",
+          "id": "topic-5",
+          "headline": "Aumentan los robos de datos: desde filtraciones en compañías de seguros hasta ataques impulsados por IA",
+          "summary": "Recientes incidentes, como la filtración de fotos de hogares de clientes de Liberty Mutual y el uso de algoritmos para extraer información confidencial, ponen de relieve la necesidad de que los usuarios refuercen sus defensas digitales y comprendan los nuevos métodos de los ciberdelincuentes.",
           "tags": [
-            "#Nvidia",
-            "#JensenHuang",
-            "#Congreso"
+            "#Ciberseguridad",
+            "#Privacidad",
+            "#Hackers",
+            "#IA"
           ],
           "source_ids": [
-            4,
-            11,
-            12
+            2,
+            10,
+            13
           ],
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
-              "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-              "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+              "title": "A company has been hacked and my data has been stolen - what should I do?",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "How Hackers Are Stealing Your Deepest Secrets",
+              "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html"
             },
             {
               "source": "Right (Fox Tech)",
-              "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
-              "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-              "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+              "title": "Liberty Mutual data breach may expose photos of your home",
+              "url": "https://www.foxnews.com/tech/liberty-mutual-data-breach-expose-photos-home"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
-            "imageSearchQuery": "Jensen Huang congressional testimony foreign women affairs",
-            "caption": "Jensen Huang declara ante el Congreso que sus relaciones íntimas con extranjeras son más numerosas de lo que había admitido antes.",
-            "biasLeft": "Los medios progresistas subrayan la posible contradicción de Huang bajo juramento y plantean preguntas sobre la ética personal del líder de una empresa clave en la IA. Enfatizan que la falta de transparencia podría esconder influencias externas que comprometan la integridad corporativa. El foco está en la responsabilidad y el riesgo de manipulación política.",
-            "biasNeutral": "Los informes neutrales describen el hecho como una ampliación de la declaración de Huang, señalando que la revelación podría intensificar el escrutinio legislativo. Mencionan que el CEO había sido reinstalado recientemente, lo que añade contexto al momento de la confesión. Se limitan a presentar los datos sin emitir juicios de valor.",
-            "biasRight": "Los medios conservadores resaltan el posible riesgo de chantaje o presión externa sobre Nvidia, una empresa estratégica para la seguridad nacional. Insisten en que las relaciones con extranjeras pueden ser un vector de vulnerabilidad para la industria tecnológica estadounidense. El ángulo se centra en la necesidad de proteger la soberanía y la economía.",
-            "reflection": "Para el ciudadano de a pie, la noticia indica que una figura tan influyente en la IA está bajo vigilancia política, lo que podría traducirse en regulaciones más estrictas. En los próximos días conviene observar si el Congreso lanza investigaciones formales o solicita documentos adicionales sobre posibles conflictos de interés."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/on-vaction-home-robbery.jpg",
+            "imageSearchQuery": "Liberty Mutual data breach home photos",
+            "caption": "Una vivienda cuyo interior quedó expuesto en la dark web después de la filtración de datos de Liberty Mutual.",
+            "biasLeft": "Los medios progresistas subrayan que los ciberataques impulsados por IA están dirigidos a los más vulnerables, como pacientes y consumidores, y piden regulaciones más estrictas sobre el uso de algoritmos. Enfatizan la responsabilidad de las empresas de seguros de proteger datos sensibles y la necesidad de una legislación que limite la venta de información a terceros. También critican la falta de transparencia en la cadena de suministro tecnológica.",
+            "biasNeutral": "Los informes neutrales describen los hechos: un aumento de filtraciones en aseguradoras y el uso de IA por parte de hackers. Ofrecen pasos prácticos para que los usuarios protejan sus datos, como cambiar contraseñas y monitorear sus cuentas. Señalan que la investigación sigue abierta y que aún se desconocen todos los impactos.",
+            "biasRight": "Los medios conservadores ponen el foco en la amenaza a la seguridad doméstica y en el daño económico que la exposición de fotos de hogares puede generar. Señalan que la culpa recae en el proveedor externo que manejó la información, llamando a una mayor vigilancia de los contratos de terceros. También advierten sobre la necesidad de que los consumidores exijan a las aseguradoras una gestión más responsable de sus datos.",
+            "reflection": "Para una persona común, la filtración significa que imágenes de su casa pueden estar circulando sin su autorización, lo que incrementa el riesgo de robos o extorsiones. En los próximos días, vigile si su compañía de seguros emite alertas de seguridad o recomendaciones de cambio de credenciales. Además, preste atención a cualquier señal de campañas de phishing que aprovechen la noticia para engañar a usuarios desprevenidos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg\" alt=\"Jensen Huang declara ante el Congreso que sus relaciones íntimas con extranjeras son más numerosas de lo que había admitido antes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Jensen Huang declara ante el Congreso que sus relaciones íntimas con extranjeras son más numerosas de lo que había admitido antes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la posible contradicción de Huang bajo juramento y plantean preguntas sobre la ética personal del líder de una empresa clave en la IA. Enfatizan que la falta de transparencia podría esconder influencias externas que comprometan la integridad corporativa. El foco está en la responsabilidad y el riesgo de manipulación política.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales describen el hecho como una ampliación de la declaración de Huang, señalando que la revelación podría intensificar el escrutinio legislativo. Mencionan que el CEO había sido reinstalado recientemente, lo que añade contexto al momento de la confesión. Se limitan a presentar los datos sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan el posible riesgo de chantaje o presión externa sobre Nvidia, una empresa estratégica para la seguridad nacional. Insisten en que las relaciones con extranjeras pueden ser un vector de vulnerabilidad para la industria tecnológica estadounidense. El ángulo se centra en la necesidad de proteger la soberanía y la economía.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la noticia indica que una figura tan influyente en la IA está bajo vigilancia política, lo que podría traducirse en regulaciones más estrictas. En los próximos días conviene observar si el Congreso lanza investigaciones formales o solicita documentos adicionales sobre posibles conflictos de interés.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Texas impulsa su capacidad de fabricación de semiconductores con nuevas inversiones de TSMC y Samsung",
-          "summary": "Los planes incluyen la construcción de fábricas que aumentarán la producción de chips en suelo estadounidense, reduciendo la dependencia de Asia. La iniciativa forma parte de un esfuerzo nacional por reforzar la cadena de suministro tecnológica.",
-          "tags": [
-            "#semiconductores",
-            "#Texas",
-            "#TSMC",
-            "#Samsung"
-          ],
-          "source_ids": [
-            5
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-              "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-texas-tsmc-fcpz/16biz-texas-tsmc-fcpz-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Texas semiconductor plant TSMC Samsung expansion",
-            "caption": "Una vista del futuro de Texas: los nuevos complejos de TSMC y Samsung que prometen cientos de empleos en la industria de chips.",
-            "biasLeft": "Los medios progresistas resaltan la inversión como una oportunidad para generar empleos bien remunerados en Texas y reducir la dependencia de Asia en la cadena de suministro de semiconductores. Subrayan también la dimensión de seguridad nacional y la necesidad de una política industrial que apoye la transición verde.",
-            "biasNeutral": "Los medios centristos no cubren este tema en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores no cubren este tema en los artículos proporcionados.",
-            "reflection": "Para los trabajadores texanos, la llegada de TSMC y Samsung significa nuevas oportunidades laborales y mayor dinamismo económico local. En los próximos días, habrá que vigilar la aprobación de subsidios estatales y federales, pues determinarán el ritmo de construcción y los incentivos fiscales vinculados."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/16/multimedia/16biz-texas-tsmc-fcpz/16biz-texas-tsmc-fcpz-mediumSquareAt3X.jpg\" alt=\"Una vista del futuro de Texas: los nuevos complejos de TSMC y Samsung que prometen cientos de empleos en la industria de chips.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una vista del futuro de Texas: los nuevos complejos de TSMC y Samsung que prometen cientos de empleos en la industria de chips.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la inversión como una oportunidad para generar empleos bien remunerados en Texas y reducir la dependencia de Asia en la cadena de suministro de semiconductores. Subrayan también la dimensión de seguridad nacional y la necesidad de una política industrial que apoye la transición verde.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristos no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los trabajadores texanos, la llegada de TSMC y Samsung significa nuevas oportunidades laborales y mayor dinamismo económico local. En los próximos días, habrá que vigilar la aprobación de subsidios estatales y federales, pues determinarán el ritmo de construcción y los incentivos fiscales vinculados.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/on-vaction-home-robbery.jpg\" alt=\"Una vivienda cuyo interior quedó expuesto en la dark web después de la filtración de datos de Liberty Mutual.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una vivienda cuyo interior quedó expuesto en la dark web después de la filtración de datos de Liberty Mutual.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que los ciberataques impulsados por IA están dirigidos a los más vulnerables, como pacientes y consumidores, y piden regulaciones más estrictas sobre el uso de algoritmos. Enfatizan la responsabilidad de las empresas de seguros de proteger datos sensibles y la necesidad de una legislación que limite la venta de información a terceros. También critican la falta de transparencia en la cadena de suministro tecnológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales describen los hechos: un aumento de filtraciones en aseguradoras y el uso de IA por parte de hackers. Ofrecen pasos prácticos para que los usuarios protejan sus datos, como cambiar contraseñas y monitorear sus cuentas. Señalan que la investigación sigue abierta y que aún se desconocen todos los impactos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen el foco en la amenaza a la seguridad doméstica y en el daño económico que la exposición de fotos de hogares puede generar. Señalan que la culpa recae en el proveedor externo que manejó la información, llamando a una mayor vigilancia de los contratos de terceros. También advierten sobre la necesidad de que los consumidores exijan a las aseguradoras una gestión más responsable de sus datos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para una persona común, la filtración significa que imágenes de su casa pueden estar circulando sin su autorización, lo que incrementa el riesgo de robos o extorsiones. En los próximos días, vigile si su compañía de seguros emite alertas de seguridad o recomendaciones de cambio de credenciales. Además, preste atención a cualquier señal de campañas de phishing que aprovechen la noticia para engañar a usuarios desprevenidos.</p>"
         }
       ],
       "rawCount": 15
@@ -365,134 +388,117 @@
     "MARKETS_ECONOMY": {
       "items": [
         {
-          "id": "tema-1",
-          "headline": "Trump Media aprueba fusión nuclear, planifica escisión de Truth Social y reabre cuentas bloqueadas",
-          "summary": "Trump Media & Technology Group aprobó la fusión con la empresa de fusión nuclear TAE y anunció que separará la red social Truth Social en una entidad independiente, mientras que JPMorgan reabrió las cuentas del expresidente que habían sido cerradas tras el asalto del 6 de enero. Elon Musk también indicó que la distribución de acciones de SpaceX a través de esas cuentas podría iniciarse pronto, lo que refuerza la estrategia de expansión del conglomerado.",
+          "id": "topic-1",
+          "headline": "El Banco de Inglaterra mantiene la tasa de interés en 4 % y el Dow Jones pierde más de 1 500 puntos ante la incertidumbre monetaria",
+          "summary": "El Banco de Inglaterra decidió mantener su tasa de interés en el 4 % pese a la presión de los analistas que pedían un aumento para frenar la inflación. La decisión coincidió con una fuerte caída del Dow Jones, que perdió más de 1 500 puntos al reaccionar a la incertidumbre sobre futuras subidas de tipos.",
           "tags": [
-            "#TrumpMedia",
-            "#FusiónNuclear",
-            "#TecnologíaFinanciera"
-          ],
-          "source_ids": [
-            6,
-            9,
-            10,
-            12
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
-              "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html"
-            },
-            {
-              "source": "Left (NYT Business)",
-              "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
-              "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "Musk gives update on SpaceX shares for Trump Accounts",
-              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
-              "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-truth-social-phone.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Trump Media nuclear fusion merger TAE Technologies",
-            "caption": "Trump Media celebra la aprobación de su fusión nuclear con TAE Technologies mientras estudia escindir la plataforma Truth Social.",
-            "biasLeft": "Los medios progresistas subrayan que la escisión de Truth Social busca aislar la faceta política de la compañía y reducir riesgos reputacionales. También ponen énfasis en la decisión de JPMorgan de cerrar cuentas tras el asalto del Capitolio, aunque afirman que la medida no violó la ley.",
-            "biasNeutral": "No hay cobertura de medios centristas en los artículos proporcionados.",
-            "biasRight": "Los portales conservadores destacan la aprobación del accionariado como una victoria empresarial y resaltan la asociación con Elon Musk y SpaceX, presentándola como una oportunidad de crecimiento y de recompensar a los seguidores de Trump con acciones. El tono es optimista y enfocado en el potencial económico.",
-            "reflection": "Para el público, la fusión nuclear podría traducirse en recursos financieros y tecnológicos que cambien la dinámica de la empresa, mientras que la escisión de Truth Social podría afectar la disponibilidad y la percepción de la red social. En los próximos días, vigile los documentos de la SEC sobre la escisión y cualquier anuncio de JPMorgan sobre la reapertura de cuentas."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-truth-social-phone.jpg?ve=1&amp;tl=1\" alt=\"Trump Media celebra la aprobación de su fusión nuclear con TAE Technologies mientras estudia escindir la plataforma Truth Social.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump Media celebra la aprobación de su fusión nuclear con TAE Technologies mientras estudia escindir la plataforma Truth Social.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que la escisión de Truth Social busca aislar la faceta política de la compañía y reducir riesgos reputacionales. También ponen énfasis en la decisión de JPMorgan de cerrar cuentas tras el asalto del Capitolio, aunque afirman que la medida no violó la ley.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de medios centristas en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los portales conservadores destacan la aprobación del accionariado como una victoria empresarial y resaltan la asociación con Elon Musk y SpaceX, presentándola como una oportunidad de crecimiento y de recompensar a los seguidores de Trump con acciones. El tono es optimista y enfocado en el potencial económico.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el público, la fusión nuclear podría traducirse en recursos financieros y tecnológicos que cambien la dinámica de la empresa, mientras que la escisión de Truth Social podría afectar la disponibilidad y la percepción de la red social. En los próximos días, vigile los documentos de la SEC sobre la escisión y cualquier anuncio de JPMorgan sobre la reapertura de cuentas.</p>"
-        },
-        {
-          "id": "tema-2",
-          "headline": "Fallos en Resy y polémica por sartenes de Chipotle dejan a comensales y restaurantes sin solución",
-          "summary": "Un fallo inesperado dejó inoperativa la plataforma de reservas Resy, obligando a restaurantes y comensales a buscar alternativas de última hora. Paralelamente, Chipotle retiró los recubrimientos antiadherentes de sus parrillas tras la presión de usuarios que temían riesgos para la salud, aunque los estudios no detectaron peligros.",
-          "tags": [
-            "#Restaurantes",
-            "#ReservasOnline",
-            "#SeguridadAlimentaria"
+            "#tasas",
+            "#mercados"
           ],
           "source_ids": [
             0,
-            1
+            14
           ],
           "sources": [
             {
-              "source": "Left (NYT Business)",
-              "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
-              "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html"
+              "source": "Neutral (BBC Business)",
+              "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "Left (NYT Business)",
-              "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
-              "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html"
+              "source": "Right (Fox Business)",
+              "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+              "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
-            "imageSearchQuery": "Resy outage restaurant reservation system",
-            "caption": "Los comensales y dueños de restaurantes quedan a la deriva mientras Resy se corta sin aviso y la controversia por las sartenes de Chipotle genera incertidumbre.",
-            "biasLeft": "Los medios progresistas resaltan la vulnerabilidad de los consumidores ante la falta de una plataforma de reservas fiable y critican la reacción tardía de Chipotle, subrayando la necesidad de mayor responsabilidad corporativa y transparencia. También enfatizan el impacto desproporcionado en pequeños restaurantes que dependen de la tecnología para sobrevivir.",
-            "biasNeutral": "Los medios neutrales no cubren este tema en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores no cubren este tema en los artículos proporcionados.",
-            "reflection": "Para quien cena fuera o maneja un restaurante, la caída de Resy significa perder reservas y ingresos inmediatos; la polémica de Chipotle muestra cómo un detalle de producto puede dañar la confianza del cliente. En los próximos días, vigile si Resy restaura el servicio y si Chipotle anuncia una solución definitiva o cambia su política de materiales."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Bank of England interest rate 4% Dow Jones plunge 1500 points",
+            "caption": "El Banco de Inglaterra mantiene el tipo al 4 % mientras el Dow Jones se desploma más de 1 500 puntos bajo la sombra de la incertidumbre monetaria.",
+            "biasLeft": "Los medios progresistas no cubrieron este tema en los artículos suministrados.",
+            "biasNeutral": "La BBC indica que la decisión de mantener el tipo al 4 % sorprendió a la mayoría de los analistas, que esperaban una subida para frenar la inflación. Además, menciona la posibilidad de un nuevo aumento en febrero, subrayando la fragilidad del consenso del mercado.",
+            "biasRight": "Fox Business pone el acento en que la caída del Dow refleja temores renovados sobre el gasto en IA y una mayor probabilidad de nuevas subidas de tipos por parte de la Fed. El enfoque está en el impacto inmediato sobre los inversores y la presión sobre los mercados bursátiles.",
+            "reflection": "Para el ciudadano, la combinación de tipos estables en Reino Unido y la volatilidad en EE.UU. genera incertidumbre en los costos de financiación y en el valor de sus inversiones. En los próximos días, vigile los comunicados del Banco de Inglaterra y cualquier señal de la Fed sobre futuros aumentos de tipos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png\" alt=\"Los comensales y dueños de restaurantes quedan a la deriva mientras Resy se corta sin aviso y la controversia por las sartenes de Chipotle genera incertidumbre.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los comensales y dueños de restaurantes quedan a la deriva mientras Resy se corta sin aviso y la controversia por las sartenes de Chipotle genera incertidumbre.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la vulnerabilidad de los consumidores ante la falta de una plataforma de reservas fiable y critican la reacción tardía de Chipotle, subrayando la necesidad de mayor responsabilidad corporativa y transparencia. También enfatizan el impacto desproporcionado en pequeños restaurantes que dependen de la tecnología para sobrevivir.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para quien cena fuera o maneja un restaurante, la caída de Resy significa perder reservas y ingresos inmediatos; la polémica de Chipotle muestra cómo un detalle de producto puede dañar la confianza del cliente. En los próximos días, vigile si Resy restaura el servicio y si Chipotle anuncia una solución definitiva o cambia su política de materiales.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"El Banco de Inglaterra mantiene el tipo al 4 % mientras el Dow Jones se desploma más de 1 500 puntos bajo la sombra de la incertidumbre monetaria.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Banco de Inglaterra mantiene el tipo al 4 % mientras el Dow Jones se desploma más de 1 500 puntos bajo la sombra de la incertidumbre monetaria.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La BBC indica que la decisión de mantener el tipo al 4 % sorprendió a la mayoría de los analistas, que esperaban una subida para frenar la inflación. Además, menciona la posibilidad de un nuevo aumento en febrero, subrayando la fragilidad del consenso del mercado.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business pone el acento en que la caída del Dow refleja temores renovados sobre el gasto en IA y una mayor probabilidad de nuevas subidas de tipos por parte de la Fed. El enfoque está en el impacto inmediato sobre los inversores y la presión sobre los mercados bursátiles.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano, la combinación de tipos estables en Reino Unido y la volatilidad en EE.UU. genera incertidumbre en los costos de financiación y en el valor de sus inversiones. En los próximos días, vigile los comunicados del Banco de Inglaterra y cualquier señal de la Fed sobre futuros aumentos de tipos.</p>"
         },
         {
-          "id": "tema-3",
-          "headline": "Microsoft y Amazon se unen al pacto de IA de Trump mientras el CEO de Nvidia enfrenta preguntas sobre sus encuentros con extranjeros",
-          "summary": "Microsoft y Amazon se unieron al pacto de inteligencia artificial impulsado por el expresidente, al mismo tiempo que advirtieron sobre el aumento de ciberataques contra la industria. En Washington, el director de Nvidia, Jensen Huang, declaró ante el Congreso que ha mantenido relaciones personales con extranjeros, lo que intensifica el escrutinio regulatorio sobre la empresa.",
+          "id": "topic-2",
+          "headline": "La UE impone una multa récord de 2 000 millones de dólares a TikTok y ordena eliminar funciones adictivas",
+          "summary": "La Comisión Europea sancionó a TikTok con una multa de 2 000 millones de dólares y exigió la retirada de características que consideran adictivas, sobre todo para menores. La plataforma anunció que apelará la decisión, alegando que sus medidas de seguridad son suficientes.",
           "tags": [
-            "#Ciberseguridad",
-            "#IA",
-            "#Nvidia",
-            "#Regulación"
+            "#TikTok",
+            "#UE"
           ],
           "source_ids": [
-            2,
-            3
+            3,
+            5
           ],
           "sources": [
             {
               "source": "Neutral (BBC Business)",
-              "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-              "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "Neutral (BBC Business)",
-              "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-              "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+              "source": "Left (NYT Business)",
+              "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+              "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-            "imageSearchQuery": "Microsoft Amazon Trump AI pact Brad Smith conference",
-            "caption": "Brad Smith anuncia la adhesión de Microsoft y Amazon al pacto de IA impulsado por Trump mientras el sector enfrenta crecientes ciberataques.",
-            "biasLeft": "Los medios progresistas criticarían la alianza con la administración de Trump, subrayando riesgos para la privacidad y la posible instrumentalización de la IA para fines políticos. No hay cobertura explícita de la izquierda en los artículos proporcionados.",
-            "biasNeutral": "Los informes neutros se limitan a relatar los hechos: la participación de Microsoft y Amazon en el pacto de IA y la confesión del CEO de Nvidia sobre encuentros sexuales con extranjeros, sin emitir juicios de valor.",
-            "biasRight": "Los medios conservadores enfatizarían la necesidad de reforzar la seguridad nacional frente a ciberamenazas y resaltarán la iniciativa como una oportunidad para que EE. UU. mantenga liderazgo tecnológico bajo la dirección de Trump.",
-            "reflection": "Para el ciudadano de a pie, la unión de gigantes tecnológicos con la política de IA de Trump implica posibles cambios en la regulación de datos y la exposición a ciberataques. En los próximos días, vigile los comunicados oficiales sobre normas de IA y cualquier investigación al CEO de Nvidia."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+            "imageSearchQuery": "TikTok EU fine addictive features 2026",
+            "caption": "TikTok recibe una multa récord de 2 000 millones de dólares y debe eliminar los mecanismos que fomentan el uso compulsivo.",
+            "biasLeft": "Los medios progresistas subrayan el daño que el diseño adictivo de TikTok provoca en niños y adolescentes, señalando la falta de responsabilidad de la empresa. Resaltan la necesidad de proteger a la juventud frente a la manipulación digital y critican la lentitud de la autorregulación. También enfatizan el mensaje de que la regulación europea es una victoria para la salud pública.",
+            "biasNeutral": "Los reportes neutrales se centran en los datos: la UE impuso una sanción de 1.9 mil millones de euros y ordenó suprimir funciones adictivas. Informan que TikTok ha anunciado su desacuerdo y que apelará la decisión. Además, presentan el contexto del proceso regulatorio sin tomar partido.",
+            "biasRight": "No se encontró cobertura de este tema en los artículos de fuentes conservadoras o de derecha proporcionados.",
+            "reflection": "Para el usuario medio, la medida puede traducirse en una experiencia de TikTok menos persuasiva y en menos notificaciones de contenido que inciten a pasar horas en la app. En los próximos días habrá que observar si la UE exige la eliminación de los bucles infinitos y cómo responde TikTok, lo que indicará la firmeza de la nueva normativa digital europea."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg\" alt=\"Brad Smith anuncia la adhesión de Microsoft y Amazon al pacto de IA impulsado por Trump mientras el sector enfrenta crecientes ciberataques.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Brad Smith anuncia la adhesión de Microsoft y Amazon al pacto de IA impulsado por Trump mientras el sector enfrenta crecientes ciberataques.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas criticarían la alianza con la administración de Trump, subrayando riesgos para la privacidad y la posible instrumentalización de la IA para fines políticos. No hay cobertura explícita de la izquierda en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutros se limitan a relatar los hechos: la participación de Microsoft y Amazon en el pacto de IA y la confesión del CEO de Nvidia sobre encuentros sexuales con extranjeros, sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores enfatizarían la necesidad de reforzar la seguridad nacional frente a ciberamenazas y resaltarán la iniciativa como una oportunidad para que EE. UU. mantenga liderazgo tecnológico bajo la dirección de Trump.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la unión de gigantes tecnológicos con la política de IA de Trump implica posibles cambios en la regulación de datos y la exposición a ciberataques. En los próximos días, vigile los comunicados oficiales sobre normas de IA y cualquier investigación al CEO de Nvidia.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg\" alt=\"TikTok recibe una multa récord de 2 000 millones de dólares y debe eliminar los mecanismos que fomentan el uso compulsivo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">TikTok recibe una multa récord de 2 000 millones de dólares y debe eliminar los mecanismos que fomentan el uso compulsivo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el daño que el diseño adictivo de TikTok provoca en niños y adolescentes, señalando la falta de responsabilidad de la empresa. Resaltan la necesidad de proteger a la juventud frente a la manipulación digital y critican la lentitud de la autorregulación. También enfatizan el mensaje de que la regulación europea es una victoria para la salud pública.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales se centran en los datos: la UE impuso una sanción de 1.9 mil millones de euros y ordenó suprimir funciones adictivas. Informan que TikTok ha anunciado su desacuerdo y que apelará la decisión. Además, presentan el contexto del proceso regulatorio sin tomar partido.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de este tema en los artículos de fuentes conservadoras o de derecha proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el usuario medio, la medida puede traducirse en una experiencia de TikTok menos persuasiva y en menos notificaciones de contenido que inciten a pasar horas en la app. En los próximos días habrá que observar si la UE exige la eliminación de los bucles infinitos y cómo responde TikTok, lo que indicará la firmeza de la nueva normativa digital europea.</p>"
         },
         {
-          "id": "tema-4",
-          "headline": "Stellantis pausará producción en EE. UU. en 2027 y Nissan invertirá 1.400 millones en nuevas fábricas de SUV e híbridos",
-          "summary": "Stellantis anunció que pausará la producción en varias plantas norteamericanas a principios de 2027 para reducir el exceso de inventario y apoyar a sus concesionarios. En contraste, Nissan reveló una inversión de 1.400 millones de dólares para modernizar sus fábricas en EE. UU. y lanzar una nueva línea de SUV e híbridos antes de 2030.",
+          "id": "topic-3",
+          "headline": "El secretario de Comercio Howard Lutnick será interrogado por el Senado sobre Nvidia y el contrabando de chips",
+          "summary": "El secretario de Comercio, Howard Lutnick, comparecerá ante el Senado para responder por su gestión de las exportaciones de semiconductores y su trato a Nvidia en relación con China. El testimonio llega en medio de un debate creciente sobre la seguridad tecnológica y la lucha contra el tráfico ilícito de chips.",
           "tags": [
-            "#Automoción",
-            "#Inversión",
-            "#Producción"
+            "#Lutnick",
+            "#Nvidia"
+          ],
+          "source_ids": [
+            6,
+            8
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+              "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+              "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-jwtz/17dc-lutnick-jwtz-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Howard Lutnick Senate hearing Nvidia chip smuggling",
+            "caption": "El secretario de Comercio Howard Lutnick se prepara para el interrogatorio del Senado sobre su manejo del caso Nvidia y el contrabando de chips.",
+            "biasLeft": "Los medios progresistas subrayan la aparente contradicción de Lutnick, que ahora se atribuye el impulso contra el contrabando después de haberlo ignorado antes. Enfatizan el riesgo de que la política favorezca a gigantes tecnológicos como Nvidia a expensas de la seguridad nacional y de los pequeños fabricantes. También ponen el foco en la falta de transparencia y en la presión de grupos de derechos civiles para que el gobierno actúe con mayor rigor.",
+            "biasNeutral": "No se encontraron fuentes neutrales en los artículos proporcionados; por lo tanto, no hay cobertura centrada exclusivamente en hechos verificables sin un ángulo ideológico.",
+            "biasRight": "No se hallaron fuentes conservadoras en los artículos suministrados; por ende, no hay énfasis en argumentos económicos, de seguridad o soberanía típicos de la derecha.",
+            "reflection": "Este caso importa porque una decisión del Senado podría redefinir cuán estrictas serán las restricciones a la exportación de chips, lo que afecta tanto a la industria tecnológica como a la seguridad nacional. Los consumidores podrían ver cambios en los precios y disponibilidad de productos que dependen de GPUs Nvidia. En los próximos días, vigile los resultados del interrogatorio y cualquier propuesta legislativa que busque endurecer o relajar las normas de comercio de semiconductores."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-jwtz/17dc-lutnick-jwtz-mediumSquareAt3X.jpg\" alt=\"El secretario de Comercio Howard Lutnick se prepara para el interrogatorio del Senado sobre su manejo del caso Nvidia y el contrabando de chips.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El secretario de Comercio Howard Lutnick se prepara para el interrogatorio del Senado sobre su manejo del caso Nvidia y el contrabando de chips.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la aparente contradicción de Lutnick, que ahora se atribuye el impulso contra el contrabando después de haberlo ignorado antes. Enfatizan el riesgo de que la política favorezca a gigantes tecnológicos como Nvidia a expensas de la seguridad nacional y de los pequeños fabricantes. También ponen el foco en la falta de transparencia y en la presión de grupos de derechos civiles para que el gobierno actúe con mayor rigor.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontraron fuentes neutrales en los artículos proporcionados; por lo tanto, no hay cobertura centrada exclusivamente en hechos verificables sin un ángulo ideológico.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se hallaron fuentes conservadoras en los artículos suministrados; por ende, no hay énfasis en argumentos económicos, de seguridad o soberanía típicos de la derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este caso importa porque una decisión del Senado podría redefinir cuán estrictas serán las restricciones a la exportación de chips, lo que afecta tanto a la industria tecnológica como a la seguridad nacional. Los consumidores podrían ver cambios en los precios y disponibilidad de productos que dependen de GPUs Nvidia. En los próximos días, vigile los resultados del interrogatorio y cualquier propuesta legislativa que busque endurecer o relajar las normas de comercio de semiconductores.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Stellantis suspenderá la producción en EE. UU. en 2027 y Nissan invertirá 1,4 mil millones en sus plantas norteamericanas",
+          "summary": "Stellantis ha planificado una pausa temporal en la producción de varias plantas norteamericanas a principios de 2027 para equilibrar inventarios y apoyar a su red de distribuidores. Al mismo tiempo, Nissan anunció una inversión de 1,4 mil millones de dólares en EE. UU. para modernizar sus fábricas y fabricar SUVs e híbridos, creando alrededor de 1 500 empleos.",
+          "tags": [
+            "#automotriz",
+            "#inversión"
           ],
           "source_ids": [
             11,
@@ -511,57 +517,81 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nissan-assembly-plant-01.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Stellantis pause 2027 Nissan SUV hybrid",
-            "caption": "Nissan anuncia una inversión de 1.400 millones de dólares en sus plantas de EE. UU. mientras Stellantis pausa la producción para reducir inventarios en 2027.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos suministrados.",
-            "biasNeutral": "Los medios centristas se limitan a describir los hechos: Stellantis suspenderá temporalmente la producción en Norteamérica a inicios de 2027 para aliviar el exceso de inventario, y Nissan invertirá 1.400 millones de dólares en sus fábricas de Smyrna, Decherd y Canton, creando alrededor de 1.500 empleos hasta 2030.",
-            "biasRight": "Los medios conservadores subrayan el impacto económico: la pausa de Stellantis busca proteger a los concesionarios y evitar pérdidas, mientras la inversión de Nissan se presenta como un impulso a la creación de empleo y a la competitividad industrial estadounidense.",
-            "reflection": "Para el consumidor, la pausa de Stellantis podría traducirse en menos disponibilidad de modelos en los concesionarios a principios de 2027, mientras que la inversión de Nissan generará nuevos puestos de trabajo locales. En los próximos días, vigile los comunicados oficiales sobre qué plantas se verán afectadas y el calendario de puesta en marcha de la nueva línea de SUV e híbridos de Nissan."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Stellantis plant pause 2027 Nissan $1.4 billion US plant upgrade",
+            "caption": "Stellantis suspende temporalmente la producción en EE. UU. mientras Nissan destina 1,4 mil millones para modernizar sus fábricas y generar 1.500 empleos.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centristas no aparecen en los artículos proporcionados.",
+            "biasRight": "Los medios conservadores destacan que la pausa de Stellantis busca corregir un exceso de inventario y proteger a los concesionarios, mientras la inversión de Nissan se presenta como un impulso al empleo y a la competitividad industrial estadounidense. Subrayan el efecto positivo sobre la economía local y la creación de puestos de trabajo hasta 2030.",
+            "reflection": "Para el consumidor y el trabajador, la pausa de Stellantis puede traducirse en retrasos de entrega y riesgos de empleo en las plantas afectadas, mientras la inversión de Nissan promete nuevos puestos y mayor oferta de SUVs e híbridos. En los próximos días, vigile los comunicados oficiales de ambas compañías y cualquier anuncio de sindicatos o gobiernos estatales sobre planes de apoyo o reubicación."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nissan-assembly-plant-01.jpg?ve=1&amp;tl=1\" alt=\"Nissan anuncia una inversión de 1.400 millones de dólares en sus plantas de EE. UU. mientras Stellantis pausa la producción para reducir inventarios en 2027.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nissan anuncia una inversión de 1.400 millones de dólares en sus plantas de EE. UU. mientras Stellantis pausa la producción para reducir inventarios en 2027.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se limitan a describir los hechos: Stellantis suspenderá temporalmente la producción en Norteamérica a inicios de 2027 para aliviar el exceso de inventario, y Nissan invertirá 1.400 millones de dólares en sus fábricas de Smyrna, Decherd y Canton, creando alrededor de 1.500 empleos hasta 2030.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores subrayan el impacto económico: la pausa de Stellantis busca proteger a los concesionarios y evitar pérdidas, mientras la inversión de Nissan se presenta como un impulso a la creación de empleo y a la competitividad industrial estadounidense.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor, la pausa de Stellantis podría traducirse en menos disponibilidad de modelos en los concesionarios a principios de 2027, mientras que la inversión de Nissan generará nuevos puestos de trabajo locales. En los próximos días, vigile los comunicados oficiales sobre qué plantas se verán afectadas y el calendario de puesta en marcha de la nueva línea de SUV e híbridos de Nissan.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&amp;tl=1\" alt=\"Stellantis suspende temporalmente la producción en EE. UU. mientras Nissan destina 1,4 mil millones para modernizar sus fábricas y generar 1.500 empleos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Stellantis suspende temporalmente la producción en EE. UU. mientras Nissan destina 1,4 mil millones para modernizar sus fábricas y generar 1.500 empleos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan que la pausa de Stellantis busca corregir un exceso de inventario y proteger a los concesionarios, mientras la inversión de Nissan se presenta como un impulso al empleo y a la competitividad industrial estadounidense. Subrayan el efecto positivo sobre la economía local y la creación de puestos de trabajo hasta 2030.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor y el trabajador, la pausa de Stellantis puede traducirse en retrasos de entrega y riesgos de empleo en las plantas afectadas, mientras la inversión de Nissan promete nuevos puestos y mayor oferta de SUVs e híbridos. En los próximos días, vigile los comunicados oficiales de ambas compañías y cualquier anuncio de sindicatos o gobiernos estatales sobre planes de apoyo o reubicación.</p>"
         },
         {
-          "id": "tema-5",
-          "headline": "Analistas prevén alza de tipos y el Dow cae mientras mujeres descubren la necesidad de reforzar sus pensiones",
-          "summary": "Los analistas esperan que el Banco Central eleve la tasa de interés del 4 % al 4,25 % en la próxima reunión, una decisión que podría encarecer los créditos. Al mismo tiempo, el índice Dow Jones cayó más de 1 500 puntos tras la preocupación por el gasto en IA y la inflación, mientras muchas mujeres descubren la urgencia de reforzar sus ahorros para la jubilación.",
+          "id": "topic-5",
+          "headline": "Novedades empresariales: rescate de Poundland, aumento de aportes a pensiones, vacuna de ARNm contra cáncer de vejiga y cambios regulatorios en entregas de Amazon",
+          "summary": "Poundland fue salvada mediante un acuerdo de último minuto que preserva más de 10 000 puestos de trabajo, mientras muchas mujeres están incrementando sus contribuciones a pensiones en etapas tardías de sus carreras. En salud, una vacuna de ARNm muestra prometedoras señales contra el cáncer de vejiga; además, Nueva York aprobó una norma que podría transformar la logística de entregas de Amazon, y en el ámbito tecnológico se suman polémicas como los encuentros del CEO de Nvidia, la iniciativa de Elon Musk de ofrecer acciones de SpaceX a hijos de familias vinculadas a Trump y la fusión de Trump Media con una empresa de fusión nuclear.",
           "tags": [
-            "#MercadosFinancieros",
-            "#TiposDeInterés",
-            "#Pensiones"
+            "#economía",
+            "#salud",
+            "#tecnología"
           ],
           "source_ids": [
-            5,
-            14,
-            4
+            1,
+            2,
+            4,
+            7,
+            9,
+            10,
+            12
           ],
           "sources": [
             {
               "source": "Neutral (BBC Business)",
-              "title": "Interest rate vote on knife-edge ahead of decision",
-              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-              "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+              "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
             },
             {
               "source": "Neutral (BBC Business)",
               "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
               "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+              "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
+              "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+              "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Musk gives update on SpaceX shares for Trump Accounts",
+              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
+              "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Dow Jones plunge interest rate hike women pension",
-            "caption": "El Dow se desploma mientras analistas advierten un alza de tipos y mujeres descubren que deben reforzar sus pensiones.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "Los informes neutrales se centran en la expectativa de que la Reserva Federal suba los tipos del 4 % al 4,25 % y en la historia de mujeres que, al percatarse de su bajo ahorro, aumentan sus aportes a la pensión. Presentan los datos de inflación y la reacción del mercado sin juicios de valor. También subrayan que nunca es tarde para mejorar la seguridad financiera personal.",
-            "biasRight": "Los medios conservadores resaltan la caída del Dow como señal de que los inversores están reevaluando el gasto en IA y los riesgos de una política monetaria más restrictiva. Enfatizan el impacto económico de las apuestas al alza de tipos y la necesidad de prudencia financiera. El tono sugiere que la inflación y los tipos son los factores decisivos para el futuro del mercado.",
-            "reflection": "Para una persona normal, la posible subida de tipos podría encarecer los créditos y reducir el rendimiento de sus ahorros, mientras que la caída del Dow refleja volatilidad que afecta pensiones vinculadas al mercado. En los próximos días, hay que seguir la decisión oficial de la Fed y la evolución del índice Dow para ajustar tanto inversiones como planes de ahorro."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
+            "imageSearchQuery": "Poundland rescue jobs UK discount retailer",
+            "caption": "El salvavidas de Poundland, la nueva vacuna de ARNm contra el cáncer de vejiga y la reforma de pensiones se entrelazan con la lucha de Nueva York por frenar la rapidez de Amazon.",
+            "biasLeft": "Los medios progresistas destacan la vacuna de ARNm como un avance revolucionario para la salud pública y subrayan la importancia de ampliar la investigación a más tipos de cáncer. También presentan la propuesta de la ciudad de Nueva York como una medida de justicia laboral y medioambiental, poniendo énfasis en la protección de los trabajadores y la reducción de la congestión urbana. En general, el enfoque está en los beneficios sociales y la equidad.",
+            "biasNeutral": "Los medios neutrales se centran en los hechos: el rescate de Poundland que salvará más de 10.000 empleos, el aumento de aportes a pensiones como una oportunidad para quienes empiezan a ahorrar tarde, y la información concreta sobre la votación del consejo de la ciudad sobre Amazon. No hacen juicios de valor, solo presentan datos y declaraciones oficiales.",
+            "biasRight": "Los medios conservadores no cubren ninguno de los temas aquí presentados.",
+            "reflection": "Para la gente común, el rescate de Poundland significa seguridad laboral, mientras que la posibilidad de incrementar la pensión brinda un colchón financiero en la jubilación. La vacuna de ARNm ofrece esperanza para pacientes con cáncer de vejiga, y la regulación de Amazon podría influir en los costos y tiempos de entrega. En los próximos días, vigile los resultados del análisis clínico de la vacuna y la votación del consejo de Nueva York sobre la ley de entregas."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"El Dow se desploma mientras analistas advierten un alza de tipos y mujeres descubren que deben reforzar sus pensiones.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Dow se desploma mientras analistas advierten un alza de tipos y mujeres descubren que deben reforzar sus pensiones.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales se centran en la expectativa de que la Reserva Federal suba los tipos del 4 % al 4,25 % y en la historia de mujeres que, al percatarse de su bajo ahorro, aumentan sus aportes a la pensión. Presentan los datos de inflación y la reacción del mercado sin juicios de valor. También subrayan que nunca es tarde para mejorar la seguridad financiera personal.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la caída del Dow como señal de que los inversores están reevaluando el gasto en IA y los riesgos de una política monetaria más restrictiva. Enfatizan el impacto económico de las apuestas al alza de tipos y la necesidad de prudencia financiera. El tono sugiere que la inflación y los tipos son los factores decisivos para el futuro del mercado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para una persona normal, la posible subida de tipos podría encarecer los créditos y reducir el rendimiento de sus ahorros, mientras que la caída del Dow refleja volatilidad que afecta pensiones vinculadas al mercado. En los próximos días, hay que seguir la decisión oficial de la Fed y la evolución del índice Dow para ajustar tanto inversiones como planes de ahorro.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg\" alt=\"El salvavidas de Poundland, la nueva vacuna de ARNm contra el cáncer de vejiga y la reforma de pensiones se entrelazan con la lucha de Nueva York por frenar la rapidez de Amazon.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El salvavidas de Poundland, la nueva vacuna de ARNm contra el cáncer de vejiga y la reforma de pensiones se entrelazan con la lucha de Nueva York por frenar la rapidez de Amazon.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la vacuna de ARNm como un avance revolucionario para la salud pública y subrayan la importancia de ampliar la investigación a más tipos de cáncer. También presentan la propuesta de la ciudad de Nueva York como una medida de justicia laboral y medioambiental, poniendo énfasis en la protección de los trabajadores y la reducción de la congestión urbana. En general, el enfoque está en los beneficios sociales y la equidad.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales se centran en los hechos: el rescate de Poundland que salvará más de 10.000 empleos, el aumento de aportes a pensiones como una oportunidad para quienes empiezan a ahorrar tarde, y la información concreta sobre la votación del consejo de la ciudad sobre Amazon. No hacen juicios de valor, solo presentan datos y declaraciones oficiales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren ninguno de los temas aquí presentados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el rescate de Poundland significa seguridad laboral, mientras que la posibilidad de incrementar la pensión brinda un colchón financiero en la jubilación. La vacuna de ARNm ofrece esperanza para pacientes con cáncer de vejiga, y la regulación de Amazon podría influir en los costos y tiempos de entrega. En los próximos días, vigile los resultados del análisis clínico de la vacuna y la votación del consejo de Nueva York sobre la ley de entregas.</p>"
         }
       ],
       "rawCount": 15
