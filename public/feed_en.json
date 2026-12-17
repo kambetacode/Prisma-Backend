@@ -1,92 +1,157 @@
 {
-  "last_updated": "2026-12-17T12:27:33.090Z",
+  "last_updated": "2026-12-17T18:50:25.958Z",
   "language": "en",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "Ebola cases near Kinshasa raise fear of outbreak in one of the world’s largest cities",
-          "summary": "Health workers warn that the virus is moving down the Congo River toward Kinshasa, where 17 million people live; if it spreads, hospitals already stretched could be overwhelmed and regional travel may be halted.",
+          "headline": "UK prime minister Andy Burnham proposes replacing the unelected House of Lords with an elected senate",
+          "summary": "Burnham’s ‘Hope for Britain’ plan calls for abolishing the centuries‑old Lords and creating a directly elected upper house within a ten‑year timeline, alongside other social measures. The proposal has ignited debate over constitutional change and the future balance of power in Westminster.",
           "tags": [
-            "#Ebola",
-            "#PublicHealth",
-            "#DRC"
+            "#UKPolitics",
+            "#ParliamentReform"
+          ],
+          "source_ids": [
+            1,
+            5
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+              "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
+              "url": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Andy Burnham elected Senate House of Lords reform UK",
+            "caption": "Prime Minister Andy Burnham announces a 10‑year plan to dismantle the unelected Lords and install a directly elected Senate.",
+            "biasLeft": "The NYT frames the move as a democratic corrective, stressing the antiquated nature of an unelected chamber and the need for a more representative Parliament. Language like “abolish” and “centuries‑old” highlights systemic injustice. It presents the proposal as part of a broader progressive overhaul of the political system.",
+            "biasNeutral": "No neutral or center‑leaning outlet covered this specific story in the provided sources.",
+            "biasRight": "Fox News points to the voter‑chosen Senate but bundles it with other populist promises such as free teen bus rides and capped train fares, hinting at fiscal implications. The coverage treats the reform as another item in a broader “Hope for Britain” agenda rather than a deep constitutional shift. Economic impact and the practicality of funding are foregrounded.",
+            "reflection": "For ordinary Britons, changing the Lords could alter how laws are scrutinised and potentially speed up reforms that affect daily life. In the next few days, watch for parliamentary debate outcomes and any budgetary details that reveal how the new Senate would be financed."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg\" alt=\"Prime Minister Andy Burnham announces a 10‑year plan to dismantle the unelected Lords and install a directly elected Senate.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Prime Minister Andy Burnham announces a 10‑year plan to dismantle the unelected Lords and install a directly elected Senate.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the move as a democratic corrective, stressing the antiquated nature of an unelected chamber and the need for a more representative Parliament. Language like “abolish” and “centuries‑old” highlights systemic injustice. It presents the proposal as part of a broader progressive overhaul of the political system.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or center‑leaning outlet covered this specific story in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News points to the voter‑chosen Senate but bundles it with other populist promises such as free teen bus rides and capped train fares, hinting at fiscal implications. The coverage treats the reform as another item in a broader “Hope for Britain” agenda rather than a deep constitutional shift. Economic impact and the practicality of funding are foregrounded.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary Britons, changing the Lords could alter how laws are scrutinised and potentially speed up reforms that affect daily life. In the next few days, watch for parliamentary debate outcomes and any budgetary details that reveal how the new Senate would be financed.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "U.S. warns three African nations of secondary sanctions as Iran expands gold trade and energy ties on the continent",
+          "summary": "Washington says Mali, Burkina Faso and Niger risk penalties for facilitating Iranian financial activities, part of Tehran’s broader strategy of using gold and African partnerships to bypass U.S. sanctions. The move underscores growing geopolitical friction and the challenges of enforcing sanctions far from the Middle East.",
+          "tags": [
+            "#Iran",
+            "#Sanctions",
+            "#Africa"
+          ],
+          "source_ids": [
+            3,
+            4
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+              "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/mali-military_001.jpg",
+            "imageSearchQuery": "Iran Africa gold sanctions Mali Burkina Faso Niger",
+            "caption": "U.S. diplomats warn Mali, Burkina Faso and Niger of secondary sanctions after they struck energy and gold deals with Tehran.",
+            "biasLeft": "The New York Times frames the story around Iran’s use of gold to sidestep U.S. sanctions, painting the metal as a financial lifeline for the regime’s military and elite. It stresses how the illicit flow of bullion fuels a broader system of repression and undermines international non‑proliferation efforts.",
+            "biasNeutral": "No centrist outlet is represented in the supplied sources, so a neutral perspective is absent.",
+            "biasRight": "Fox News highlights the security and banking risks posed by the Iran‑Africa pact, stressing that the State Department’s warning is a direct response to “strategic” energy deals. The tone underscores American sovereignty and the economic fallout for the three nations if they ignore the sanctions threat.",
+            "reflection": "For ordinary citizens in Mali, Burkina Faso or Niger, secondary sanctions could choke off access to the global financial system, affecting everything from imports to salaries. Watch for any official statements from the State Department or the three governments in the next few days that confirm whether the deals proceed or are paused."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/mali-military_001.jpg\" alt=\"U.S. diplomats warn Mali, Burkina Faso and Niger of secondary sanctions after they struck energy and gold deals with Tehran.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">U.S. diplomats warn Mali, Burkina Faso and Niger of secondary sanctions after they struck energy and gold deals with Tehran.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the story around Iran’s use of gold to sidestep U.S. sanctions, painting the metal as a financial lifeline for the regime’s military and elite. It stresses how the illicit flow of bullion fuels a broader system of repression and undermines international non‑proliferation efforts.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist outlet is represented in the supplied sources, so a neutral perspective is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the security and banking risks posed by the Iran‑Africa pact, stressing that the State Department’s warning is a direct response to “strategic” energy deals. The tone underscores American sovereignty and the economic fallout for the three nations if they ignore the sanctions threat.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary citizens in Mali, Burkina Faso or Niger, secondary sanctions could choke off access to the global financial system, affecting everything from imports to salaries. Watch for any official statements from the State Department or the three governments in the next few days that confirm whether the deals proceed or are paused.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Commerce Secretary Howard Lutnick defends department against claims that Nvidia AI chips were smuggled to China",
+          "summary": "In a Senate hearing, Lutnick argued that existing export controls were robust and that the alleged leak involved illicit actors beyond the department’s direct control. The exchange highlights bipartisan concern over China’s access to advanced AI technology.",
+          "tags": [
+            "#USPolitics",
+            "#AI",
+            "#China"
           ],
           "source_ids": [
             0
           ],
           "sources": [
             {
-              "source": "Left (NYT)",
-              "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
-              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html"
+              "source": "Neutral (BBC)",
+              "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+              "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Ebola outbreak Kinshasa Congo River 2026 megacity",
-            "caption": "Health officials scramble as Ebola edges toward Kinshasa, the 17‑million‑strong capital of the Democratic Republic of Congo.",
-            "biasLeft": "Left‑leaning coverage stresses the human toll and the systemic gaps in Congo's health infrastructure, painting the faltering response as a failure of international solidarity. It frames the looming threat as a consequence of decades of under‑investment in public health and calls for stronger global aid.",
-            "biasNeutral": "Neutral outlets are not represented in the supplied material, so no central‑wire perspective can be summarized.",
-            "biasRight": "Right‑leaning outlets are not present among the provided sources, so no conservative framing can be detailed.",
-            "reflection": "For anyone living in or doing business with the DRC, a spill into Kinshasa could cripple transport, trade, and daily life in one of Africa's biggest cities. Watch for official statements on river quarantine measures and any surge in vaccination or containment resources over the next few days."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg",
+            "imageSearchQuery": "Howard Lutnick Senate testimony Nvidia AI chips China",
+            "caption": "Commerce Secretary Howard Lutnick rebuts senators' accusations that his bureau let Nvidia AI chips reach China.",
+            "biasLeft": "The left‑leaning press is not represented in the supplied material, so no progressive framing can be reported.",
+            "biasNeutral": "The neutral coverage sticks to the facts: Lutnick testified before the Senate, denied that the Commerce Department failed to stop Nvidia chips from being smuggled to China, and defended the agency's enforcement record. It notes the grilling but offers no editorial spin.",
+            "biasRight": "The right‑leaning perspective is absent from the provided source, so no conservative framing can be described.",
+            "reflection": "The issue matters because AI chips are dual‑use technology that could bolster Chinese military AI, raising security concerns for everyday Americans. Watch for any follow‑up legislative moves or tighter export controls announced in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg\" alt=\"Health officials scramble as Ebola edges toward Kinshasa, the 17‑million‑strong capital of the Democratic Republic of Congo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Health officials scramble as Ebola edges toward Kinshasa, the 17‑million‑strong capital of the Democratic Republic of Congo.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage stresses the human toll and the systemic gaps in Congo&#39;s health infrastructure, painting the faltering response as a failure of international solidarity. It frames the looming threat as a consequence of decades of under‑investment in public health and calls for stronger global aid.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets are not represented in the supplied material, so no central‑wire perspective can be summarized.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning outlets are not present among the provided sources, so no conservative framing can be detailed.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone living in or doing business with the DRC, a spill into Kinshasa could cripple transport, trade, and daily life in one of Africa&#39;s biggest cities. Watch for official statements on river quarantine measures and any surge in vaccination or containment resources over the next few days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg\" alt=\"Commerce Secretary Howard Lutnick rebuts senators&#39; accusations that his bureau let Nvidia AI chips reach China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Commerce Secretary Howard Lutnick rebuts senators&#39; accusations that his bureau let Nvidia AI chips reach China.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning press is not represented in the supplied material, so no progressive framing can be reported.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral coverage sticks to the facts: Lutnick testified before the Senate, denied that the Commerce Department failed to stop Nvidia chips from being smuggled to China, and defended the agency&#39;s enforcement record. It notes the grilling but offers no editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The right‑leaning perspective is absent from the provided source, so no conservative framing can be described.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The issue matters because AI chips are dual‑use technology that could bolster Chinese military AI, raising security concerns for everyday Americans. Watch for any follow‑up legislative moves or tighter export controls announced in the coming days.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "U.S. Congress moves to override President’s veto of new Epstein records bill",
-          "summary": "Lawmakers are preparing a bipartisan vote to overturn Trump’s last‑minute veto, aiming to force the Justice Department to release additional documents about the late financier’s crimes, a step seen as crucial for accountability.",
+          "id": "topic-4",
+          "headline": "International Criminal Court issues arrest warrants for two senior Venezuelan security chiefs accused of overseeing torture and rape",
+          "summary": "The warrants mark the ICC’s first public charges linked to Venezuela’s internal repression, but both officials remain in government positions, limiting immediate enforcement. The case puts additional international pressure on Maduro’s regime and raises questions about accountability for human rights abuses.",
           "tags": [
-            "#Epstein",
-            "#Congress",
-            "#Veto"
+            "#Venezuela",
+            "#ICC",
+            "#HumanRights"
           ],
           "source_ids": [
-            1,
-            8
+            2
           ],
           "sources": [
             {
-              "source": "Neutral (BBC)",
-              "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+              "source": "Left (NYT)",
+              "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+              "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-            "imageSearchQuery": "Congress override veto Epstein records bill",
-            "caption": "Lawmakers prepare to defy the president by voting to overturn his veto of the new Epstein documents bill.",
-            "biasLeft": "Left-leaning outlets are not represented in the provided articles.",
-            "biasNeutral": "The BBC pieces lay out the procedural clash: Trump last‑minute vetoed a bill demanding additional Jeffrey Epstein files, and both the House and Senate are set to vote on a veto override. They explain what the bill contains—expanded access to flight logs, financial records, and other documentation tied to Epstein’s network. The coverage sticks to the timeline and the political arithmetic needed for an override.",
-            "biasRight": "Right-leaning outlets are not represented in the provided articles.",
-            "reflection": "For everyday citizens, the outcome will determine whether more potentially incriminating evidence about Epstein becomes public, influencing ongoing legal and political fallout. Watch the congressional vote count in the next few days; a successful override would signal that Congress can push back against a presidential veto on high‑profile transparency issues."
+            "imageUrl": "https://static01.nyt.com/images/2024/06/27/multimedia/17int-venezuela-icc/17int-venezuela-icc-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "International Criminal Court arrest warrants Venezuela security chiefs torture rape",
+            "caption": "The ICC issues its first public indictments against Venezuela, naming two senior security officials for alleged torture and rape.",
+            "biasLeft": "Left‑leaning coverage frames the warrants as a long‑overdue step toward justice for victims of state‑sanctioned abuse. It stresses the systematic nature of torture, rape and persecution under the Maduro regime. The language highlights accountability and human‑rights violations over any geopolitical calculus.",
+            "biasNeutral": "No center or neutral outlet coverage was provided in the supplied articles.",
+            "biasRight": "No conservative or right‑leaning outlet coverage was provided in the supplied articles.",
+            "reflection": "This matters because it signals that even high‑ranking officials in a hostile regime can face international legal scrutiny, which may affect diplomatic relations and travel for Venezuelan elites. Watch for the Venezuelan government's response and any moves by the ICC to enforce the warrants in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg\" alt=\"Lawmakers prepare to defy the president by voting to overturn his veto of the new Epstein documents bill.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Lawmakers prepare to defy the president by voting to overturn his veto of the new Epstein documents bill.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning outlets are not represented in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces lay out the procedural clash: Trump last‑minute vetoed a bill demanding additional Jeffrey Epstein files, and both the House and Senate are set to vote on a veto override. They explain what the bill contains—expanded access to flight logs, financial records, and other documentation tied to Epstein’s network. The coverage sticks to the timeline and the political arithmetic needed for an override.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right-leaning outlets are not represented in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the outcome will determine whether more potentially incriminating evidence about Epstein becomes public, influencing ongoing legal and political fallout. Watch the congressional vote count in the next few days; a successful override would signal that Congress can push back against a presidential veto on high‑profile transparency issues.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2024/06/27/multimedia/17int-venezuela-icc/17int-venezuela-icc-mediumSquareAt3X.jpg\" alt=\"The ICC issues its first public indictments against Venezuela, naming two senior security officials for alleged torture and rape.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">The ICC issues its first public indictments against Venezuela, naming two senior security officials for alleged torture and rape.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage frames the warrants as a long‑overdue step toward justice for victims of state‑sanctioned abuse. It stresses the systematic nature of torture, rape and persecution under the Maduro regime. The language highlights accountability and human‑rights violations over any geopolitical calculus.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No center or neutral outlet coverage was provided in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning outlet coverage was provided in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>This matters because it signals that even high‑ranking officials in a hostile regime can face international legal scrutiny, which may affect diplomatic relations and travel for Venezuelan elites. Watch for the Venezuelan government&#39;s response and any moves by the ICC to enforce the warrants in the coming days.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Ukraine condemns President Trump’s remarks on peace talks and election timing",
-          "summary": "President Zelenskyy rebuked Trump’s suggestion that Ukraine does not want a peace deal and his push for wartime elections, arguing the comments aid Russia and could destabilize the fragile cease‑fire.",
+          "id": "topic-5",
+          "headline": "Ukrainian officials condemn President Trump’s claim that Kyiv opposes a peace deal and his push for wartime elections",
+          "summary": "President Zelensky called Trump’s G20 comments ‘nonsense’ and stressed that Ukraine remains committed to ending the war on its terms, while Kyiv rebuked the president’s demand for an early vote, viewing it as interference. The exchange reflects growing tension between the United States’ former president and Ukraine’s leadership.",
           "tags": [
             "#Ukraine",
             "#Trump",
-            "#PeaceTalks"
+            "#Diplomacy"
           ],
           "source_ids": [
-            9,
-            11
+            10,
+            13
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
-              "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+              "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
               "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
             },
             {
@@ -97,80 +162,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-            "imageSearchQuery": "Zelensky Trump G20 Miami peace remarks",
-            "caption": "Zelensky slams Trump’s claim that Ukraine shuns a peace deal, accusing the U.S. president of siding with Russia.",
-            "biasLeft": "No left‑leaning source was included among the supplied articles.",
-            "biasNeutral": "The BBC piece sticks to the facts: it reports Trump’s G20 comment, Zelensky’s sharp rebuttal, and frames the exchange as a diplomatic spat. It highlights the accusation that Trump is \"taking Russia's side\" without adding editorial spin.",
-            "biasRight": "Fox News frames the story around Ukraine’s readiness to hold elections after a ceasefire, portraying Trump’s push as a legitimate wartime demand. It casts the debate as a test of Putin’s resolve, emphasizing sovereignty and security implications.",
-            "reflection": "The clash matters because it could strain U.S. support for Ukraine and influence the timing of any ceasefire or peace talks. Watch for any official response from the White House or State Department in the coming days, which will signal whether the friction will affect aid or diplomatic coordination."
+            "imageSearchQuery": "Trump Zelensky G20 Miami peace deal claim",
+            "caption": "Zelensky rebukes Trump’s peace‑deal allegation at the G20 in Miami, accusing the U.S. leader of siding with Russia.",
+            "biasLeft": "Left‑leaning outlets are not represented in the supplied sources, so no specific emphasis can be drawn. Consequently we cannot identify the typical progressive framing, such as focus on diplomatic norms or humanitarian impact.",
+            "biasNeutral": "The BBC sticks to the facts: it notes Trump’s claim at the G20, relays Zelensky’s sharp condemnation, and labels the remark as \"nonsense\" while accusing Trump of taking Russia’s side. The tone is measured, quoting officials without adding editorial spin. It frames the episode as a diplomatic row rather than a policy debate.",
+            "biasRight": "Fox News foregrounds Trump’s push for wartime elections, quoting Kira Rudik that Ukraine would hold a vote after a three‑month ceasefire. The piece frames the demand as bold, even daring Putin to go first, and presents it as a test of Ukrainian resolve. It emphasizes sovereignty and the political gamble of holding elections amid conflict.",
+            "reflection": "For ordinary citizens, the clash signals how U.S. political rhetoric can ripple into frontline diplomacy, potentially affecting aid and peace talks. Watch for any official response from the White House or shifts in NATO’s messaging in the next few days, as those will indicate whether the dispute escalates or is brushed aside."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg\" alt=\"Zelensky slams Trump’s claim that Ukraine shuns a peace deal, accusing the U.S. president of siding with Russia.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Zelensky slams Trump’s claim that Ukraine shuns a peace deal, accusing the U.S. president of siding with Russia.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning source was included among the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece sticks to the facts: it reports Trump’s G20 comment, Zelensky’s sharp rebuttal, and frames the exchange as a diplomatic spat. It highlights the accusation that Trump is &quot;taking Russia&#39;s side&quot; without adding editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News frames the story around Ukraine’s readiness to hold elections after a ceasefire, portraying Trump’s push as a legitimate wartime demand. It casts the debate as a test of Putin’s resolve, emphasizing sovereignty and security implications.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The clash matters because it could strain U.S. support for Ukraine and influence the timing of any ceasefire or peace talks. Watch for any official response from the White House or State Department in the coming days, which will signal whether the friction will affect aid or diplomatic coordination.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Israeli Prime Minister Eisenkot meets U.S. officials to discuss Gaza police training and broader ties",
-          "summary": "New Israeli leader Gadi Eisenkot met with former Congressman Mike Huckabee and representatives of a peace‑building NGO to plan a training program for a future Gaza police force, signaling a shift in regional cooperation after the change in Israel’s government.",
-          "tags": [
-            "#Israel",
-            "#Gaza",
-            "#Diplomacy"
-          ],
-          "source_ids": [
-            4,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
-              "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-egypt-BOP-thfv/17int-egypt-BOP-thfv-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Gadi Eisenkot Gaza police training United States Board of Peace",
-            "caption": "Prime Minister Gadi Eisenkot meets Board of Peace officials to map out a new Gaza police force.",
-            "biasLeft": "The left‑leaning piece frames the meeting as a hopeful step toward civilian security and peace in Gaza, stressing the collaborative effort with the Board of Peace and Egypt. It underscores Eisenkot's recent ouster of Netanyahu as a chance for a more humanitarian approach. The language leans toward systemic change rather than mere diplomatic posturing.",
-            "biasNeutral": "No centrist or wire service article is provided among the sources, so a neutral framing is absent.",
-            "biasRight": "The right‑leaning article spotlights the political calculus, noting Huckabee’s meeting with Eisenkot ahead of a high‑stakes Mar‑a‑Lago sit‑down with Trump. It frames the encounter in terms of security cooperation and sovereign interests, implying that the talks could reshape U.S.–Israel ties. Economic and strategic implications are hinted at through the reference to Trump’s involvement.",
-            "reflection": "For everyday citizens, the push to train a Gaza police force could affect daily safety and stability in the enclave, while any Trump‑Eisenkot summit may shift U.S. policy in the region. Watch for official announcements on the training program rollout or a confirmed Mar‑a‑Lago meeting in the coming days, as those signals will indicate how quickly the diplomatic momentum translates into concrete action."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17int-egypt-BOP-thfv/17int-egypt-BOP-thfv-mediumSquareAt3X.jpg\" alt=\"Prime Minister Gadi Eisenkot meets Board of Peace officials to map out a new Gaza police force.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Prime Minister Gadi Eisenkot meets Board of Peace officials to map out a new Gaza police force.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning piece frames the meeting as a hopeful step toward civilian security and peace in Gaza, stressing the collaborative effort with the Board of Peace and Egypt. It underscores Eisenkot&#39;s recent ouster of Netanyahu as a chance for a more humanitarian approach. The language leans toward systemic change rather than mere diplomatic posturing.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service article is provided among the sources, so a neutral framing is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The right‑leaning article spotlights the political calculus, noting Huckabee’s meeting with Eisenkot ahead of a high‑stakes Mar‑a‑Lago sit‑down with Trump. It frames the encounter in terms of security cooperation and sovereign interests, implying that the talks could reshape U.S.–Israel ties. Economic and strategic implications are hinted at through the reference to Trump’s involvement.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the push to train a Gaza police force could affect daily safety and stability in the enclave, while any Trump‑Eisenkot summit may shift U.S. policy in the region. Watch for official announcements on the training program rollout or a confirmed Mar‑a‑Lago meeting in the coming days, as those signals will indicate how quickly the diplomatic momentum translates into concrete action.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "European Christmas markets placed on heightened security alert amid terror warnings",
-          "summary": "Authorities in the United States and United Kingdom have warned that the festive markets across Europe could be targeted by extremists, prompting increased police presence and public vigilance as the holiday season approaches.",
-          "tags": [
-            "#Security",
-            "#ChristmasMarkets",
-            "#TerrorThreat"
-          ],
-          "source_ids": [
-            5
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "Beloved Christmas markets on high security alert amid terror fears",
-              "url": "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/christmas-market-frankfurt-germany.jpg",
-            "imageSearchQuery": "European Christmas markets security alert terror warnings 2026",
-            "caption": "Police line off stalls at Frankfurt’s festive market as officials raise the terror alert level.",
-            "biasLeft": "Left-leaning outlets did not cover this story in the supplied material.",
-            "biasNeutral": "Center or wire services did not cover this story in the supplied material.",
-            "biasRight": "The Fox piece frames the alert as a direct response to U.S. and U.K. intelligence, stressing the need for heightened police presence and the risk to tourists. It hints that any disruption could hurt local economies that rely on holiday shoppers. The language leans toward portraying the threat as imminent, justifying stronger security spending.",
-            "reflection": "For anyone planning a holiday trip to Europe, the alert means extra bag checks, possible crowd limits, and a higher chance of cancellations. Keep an eye on official travel advisories and local police updates over the next few days for any changes in the threat level."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/christmas-market-frankfurt-germany.jpg\" alt=\"Police line off stalls at Frankfurt’s festive market as officials raise the terror alert level.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Police line off stalls at Frankfurt’s festive market as officials raise the terror alert level.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning outlets did not cover this story in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center or wire services did not cover this story in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The Fox piece frames the alert as a direct response to U.S. and U.K. intelligence, stressing the need for heightened police presence and the risk to tourists. It hints that any disruption could hurt local economies that rely on holiday shoppers. The language leans toward portraying the threat as imminent, justifying stronger security spending.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone planning a holiday trip to Europe, the alert means extra bag checks, possible crowd limits, and a higher chance of cancellations. Keep an eye on official travel advisories and local police updates over the next few days for any changes in the threat level.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg\" alt=\"Zelensky rebukes Trump’s peace‑deal allegation at the G20 in Miami, accusing the U.S. leader of siding with Russia.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Zelensky rebukes Trump’s peace‑deal allegation at the G20 in Miami, accusing the U.S. leader of siding with Russia.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied sources, so no specific emphasis can be drawn. Consequently we cannot identify the typical progressive framing, such as focus on diplomatic norms or humanitarian impact.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: it notes Trump’s claim at the G20, relays Zelensky’s sharp condemnation, and labels the remark as &quot;nonsense&quot; while accusing Trump of taking Russia’s side. The tone is measured, quoting officials without adding editorial spin. It frames the episode as a diplomatic row rather than a policy debate.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News foregrounds Trump’s push for wartime elections, quoting Kira Rudik that Ukraine would hold a vote after a three‑month ceasefire. The piece frames the demand as bold, even daring Putin to go first, and presents it as a test of Ukrainian resolve. It emphasizes sovereignty and the political gamble of holding elections amid conflict.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary citizens, the clash signals how U.S. political rhetoric can ripple into frontline diplomacy, potentially affecting aid and peace talks. Watch for any official response from the White House or shifts in NATO’s messaging in the next few days, as those will indicate whether the dispute escalates or is brushed aside.</p>"
         }
       ],
       "rawCount": 15
@@ -179,173 +178,31 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "EU fines TikTok €1.9 billion and orders removal of addictive design features",
-          "summary": "The European Commission concluded that TikTok's recommendation engine violates the bloc’s digital safety rules and imposed a record penalty, demanding the platform redesign its user interface. TikTok says it will appeal the decision, while regulators say the move aims to protect younger users from harmful content.",
-          "tags": [
-            "#TikTok",
-            "#EURegulation",
-            "#DigitalSafety"
-          ],
-          "source_ids": [
-            0
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
-            "imageSearchQuery": "EU fine TikTok 1.9 billion addictive features",
-            "caption": "EU regulators slap TikTok with a €1.9 billion penalty and order the removal of its most addictive UI tricks.",
-            "biasLeft": "No left‑leaning outlet coverage appears in the supplied articles.",
-            "biasNeutral": "The BBC report sticks to the facts: the European Commission has fined TikTok €1.9 billion for breaching the Digital Services Act and demanded the platform disable design elements deemed overly addictive. It notes TikTok’s intent to appeal, but offers no editorial spin.",
-            "biasRight": "No right‑leaning outlet coverage appears in the supplied articles.",
-            "reflection": "For everyday users, the ruling could mean a less compulsive TikTok experience if the mandated changes are implemented. Watch for TikTok’s appeal outcome and any follow‑up statements from the EU, as they will indicate how quickly the platform must alter its interface."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg\" alt=\"EU regulators slap TikTok with a €1.9 billion penalty and order the removal of its most addictive UI tricks.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">EU regulators slap TikTok with a €1.9 billion penalty and order the removal of its most addictive UI tricks.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlet coverage appears in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the facts: the European Commission has fined TikTok €1.9 billion for breaching the Digital Services Act and demanded the platform disable design elements deemed overly addictive. It notes TikTok’s intent to appeal, but offers no editorial spin.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet coverage appears in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, the ruling could mean a less compulsive TikTok experience if the mandated changes are implemented. Watch for TikTok’s appeal outcome and any follow‑up statements from the EU, as they will indicate how quickly the platform must alter its interface.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "US commerce officials tighten chip export rules, sparking Nvidia scandal and Chinese AI firms’ supply worries",
-          "summary": "The Commerce Department faced congressional grilling over how its advanced graphics chips reached China, prompting a crackdown that threatens Nvidia’s sales and leaves Chinese AI startups scrambling for alternatives. The policy shift highlights the growing geopolitical tug‑of‑war over high‑performance computing hardware.",
+          "headline": "U.S. officials question Nvidia’s CEO and chip‑export practices after allegations of undisclosed foreign affairs and China sales",
+          "summary": "In recent congressional hearings, Commerce Secretary Lutnick faced bipartisan queries about Nvidia’s advanced chips reaching China and the CEO’s admission of multiple affairs with foreign nationals, raising concerns over national security and corporate governance. The scrutiny highlights growing tension between U.S. tech firms and lawmakers over export controls and potential black‑mail risks.",
           "tags": [
             "#Nvidia",
-            "#USExportControls",
-            "#ChinaTech",
-            "#ChipShortage"
+            "#USCongress",
+            "#ExportControls",
+            "#NationalSecurity"
           ],
           "source_ids": [
-            1,
-            4,
-            5
+            0,
+            7,
+            12,
+            13
           ],
           "sources": [
             {
               "source": "Left (NYT Tech)",
-              "title": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
-              "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-              "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+              "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+              "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
             },
             {
               "source": "Neutral (BBC Tech)",
               "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
               "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-soft-touch-version-ltmb/17lutnick-live-soft-touch-version-ltmb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Gina Lutkenchip Nvidia export restrictions China",
-            "caption": "Commerce Secretary Gina Lutkenchip fielding questions as new rules threaten Nvidia's high‑end chips from reaching Chinese AI labs.",
-            "biasLeft": "The NYT pieces stress that Lutkenchip’s softer tone masks growing pressure from progressives to clamp down on technology transfers that could empower authoritarian surveillance. They frame the crackdown as a response to systemic gaps in U.S. chip policy and the moral hazard of fueling a rival’s AI boom. The narrative also highlights Chinese firms’ vulnerability, casting them as victims of a broken global supply chain.",
-            "biasNeutral": "The BBC story sticks to the facts: senators will grill Lutkenchip about when his department learned Nvidia’s chips were ending up in China, and it lists the specific policy questions awaiting answers. It avoids judgment, simply mapping the political timeline and the potential legislative fallout.",
-            "biasRight": "No right‑leaning coverage of this specific topic appears in the provided articles.",
-            "reflection": "For everyday Americans, tighter export rules could slow the rollout of AI services that rely on Nvidia hardware, affecting everything from cloud pricing to new consumer apps. Keep an eye on the upcoming congressional hearing and any swift regulatory tweaks – they’ll signal how far Washington will go to curb China’s AI progress while protecting domestic industry."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-soft-touch-version-ltmb/17lutnick-live-soft-touch-version-ltmb-mediumSquareAt3X.jpg\" alt=\"Commerce Secretary Gina Lutkenchip fielding questions as new rules threaten Nvidia&#39;s high‑end chips from reaching Chinese AI labs.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Commerce Secretary Gina Lutkenchip fielding questions as new rules threaten Nvidia&#39;s high‑end chips from reaching Chinese AI labs.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT pieces stress that Lutkenchip’s softer tone masks growing pressure from progressives to clamp down on technology transfers that could empower authoritarian surveillance. They frame the crackdown as a response to systemic gaps in U.S. chip policy and the moral hazard of fueling a rival’s AI boom. The narrative also highlights Chinese firms’ vulnerability, casting them as victims of a broken global supply chain.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC story sticks to the facts: senators will grill Lutkenchip about when his department learned Nvidia’s chips were ending up in China, and it lists the specific policy questions awaiting answers. It avoids judgment, simply mapping the political timeline and the potential legislative fallout.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage of this specific topic appears in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, tighter export rules could slow the rollout of AI services that rely on Nvidia hardware, affecting everything from cloud pricing to new consumer apps. Keep an eye on the upcoming congressional hearing and any swift regulatory tweaks – they’ll signal how far Washington will go to curb China’s AI progress while protecting domestic industry.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "A coalition of states sues OpenAI, Anthropic and Google, labeling their AI work ‘ultrahazardous’",
-          "summary": "Led by New Mexico, the plaintiffs argue that generative‑AI systems pose risks comparable to nuclear weapons and seek court‑ordered safety standards and liability rules. The case could set the first nationwide legal framework for AI accountability.",
-          "tags": [
-            "#AIRegulation",
-            "#OpenAI",
-            "#Anthropic",
-            "#Google",
-            "#LegalAction"
-          ],
-          "source_ids": [
-            6,
-            7
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-              "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
             },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-              "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-            "imageSearchQuery": "US states lawsuit OpenAI Anthropic Google AI ultrahazardous",
-            "caption": "State attorneys general gather in federal court, branding leading AI models as “ultrahazardous” technology.",
-            "biasLeft": "The New York Times frames the suit as a moral imperative, likening AI development to nuclear weapons and stressing the need for aggressive federal oversight. It highlights the potential societal harms and calls for stronger consumer protections. The language leans toward systemic risk and the responsibility of powerful tech firms to the public.",
-            "biasNeutral": "The BBC sticks to the facts: a coalition of states is asking a federal judge to impose safety measures and hold AI firms liable for any damage their models cause. It lists the specific demands without editorializing. The piece also notes the legal strategy and the parties involved.",
-            "biasRight": "No right‑leaning source covering this specific story was provided in the material.",
-            "reflection": "For everyday people, the case could shape whether AI companies are forced to adopt tighter safety checks that affect product availability and cost. Watch for any court order or settlement in the next few days, as it will signal how aggressively regulators will intervene in the AI space."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg\" alt=\"State attorneys general gather in federal court, branding leading AI models as “ultrahazardous” technology.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">State attorneys general gather in federal court, branding leading AI models as “ultrahazardous” technology.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the suit as a moral imperative, likening AI development to nuclear weapons and stressing the need for aggressive federal oversight. It highlights the potential societal harms and calls for stronger consumer protections. The language leans toward systemic risk and the responsibility of powerful tech firms to the public.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: a coalition of states is asking a federal judge to impose safety measures and hold AI firms liable for any damage their models cause. It lists the specific demands without editorializing. The piece also notes the legal strategy and the parties involved.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source covering this specific story was provided in the material.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the case could shape whether AI companies are forced to adopt tighter safety checks that affect product availability and cost. Watch for any court order or settlement in the next few days, as it will signal how aggressively regulators will intervene in the AI space.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Recent data breaches and AI‑driven hacking raise new warnings for consumers and insurers",
-          "summary": "High‑profile leaks at firms like Liberty Mutual exposed personal records and even home photos, while researchers show that AI tools can automate credential theft and blackmail. Experts advise stronger passwords, two‑factor authentication, and vigilance against AI‑generated phishing.",
-          "tags": [
-            "#DataBreach",
-            "#Cybersecurity",
-            "#AIHacking",
-            "#Privacy"
-          ],
-          "source_ids": [
-            2,
-            10,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "A company has been hacked and my data has been stolen - what should I do?",
-              "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "How Hackers Are Stealing Your Deepest Secrets",
-              "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Liberty Mutual data breach may expose photos of your home",
-              "url": "https://www.foxnews.com/tech/liberty-mutual-data-breach-expose-photos-home"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/2026-11-20-ransomware-index/2026-11-20-ransomware-index-mediumSquareAt3X-v3.png",
-            "imageSearchQuery": "AI hacking data breach insurance consumer",
-            "caption": "Hackers wield AI tools to pry into personal records, leaving insurers and homeowners scrambling.",
-            "biasLeft": "The NYT frames AI‑driven attacks as a weapon against ordinary people, spotlighting how hackers harvest intimate health and financial data to blackmail victims. It stresses the systemic vulnerability of patients and consumers, urging stronger regulation of AI tools.",
-            "biasNeutral": "The BBC piece sticks to the facts, noting the uptick in breaches and laying out step‑by‑step actions anyone can take to safeguard their accounts. It also points out the broader trend without assigning blame.",
-            "biasRight": "Fox News zeroes in on the Liberty Mutual incident, warning that leaked home photos could fuel fraud and drive up insurance premiums. It stresses the economic fallout for insurers and the need for tighter vendor oversight.",
-            "reflection": "For you, a breached record means potential identity theft, higher insurance costs, or even extortion using personal photos. Keep an eye on alerts from your insurer and any news of AI‑enabled ransomware spikes in the next few days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/15/multimedia/2026-11-20-ransomware-index/2026-11-20-ransomware-index-mediumSquareAt3X-v3.png\" alt=\"Hackers wield AI tools to pry into personal records, leaving insurers and homeowners scrambling.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers wield AI tools to pry into personal records, leaving insurers and homeowners scrambling.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames AI‑driven attacks as a weapon against ordinary people, spotlighting how hackers harvest intimate health and financial data to blackmail victims. It stresses the systemic vulnerability of patients and consumers, urging stronger regulation of AI tools.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece sticks to the facts, noting the uptick in breaches and laying out step‑by‑step actions anyone can take to safeguard their accounts. It also points out the broader trend without assigning blame.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News zeroes in on the Liberty Mutual incident, warning that leaked home photos could fuel fraud and drive up insurance premiums. It stresses the economic fallout for insurers and the need for tighter vendor oversight.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For you, a breached record means potential identity theft, higher insurance costs, or even extortion using personal photos. Keep an eye on alerts from your insurer and any news of AI‑enabled ransomware spikes in the next few days.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Nvidia CEO Jensen Huang admits to undisclosed relationships with foreign nationals, prompting congressional concerns",
-          "summary": "During a recent hearing, Huang revealed he had more foreign‑affair relationships than previously reported, raising questions about potential blackmail and national‑security implications for the chip giant. Lawmakers are now probing whether the omissions affected export‑control oversight.",
-          "tags": [
-            "#Nvidia",
-            "#JensenHuang",
-            "#CongressionalInquiry",
-            "#Security"
-          ],
-          "source_ids": [
-            11,
-            12
-          ],
-          "sources": [
             {
               "source": "Right (Fox Tech)",
               "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
@@ -359,14 +216,158 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-nvidia-capitol-hill.jpg",
-            "imageSearchQuery": "Jensen Huang congressional hearing foreign affairs scandal",
-            "caption": "Nvidia’s founder Jensen Huang testifies on Capitol Hill amid allegations of undisclosed foreign relationships.",
-            "biasLeft": "The New York Times frames the revelation as a credibility problem, stressing that Huang’s expanded confession under oath raises questions about transparency and possible misuse of power. It hints at systemic issues of elite accountability and the human dimension of personal indiscretions spilling into public policy.",
-            "biasNeutral": "No centrist or wire-service article was provided, so a neutral framing is absent from the source set.",
-            "biasRight": "Fox Tech spotlights national‑security angles, warning that Huang’s undisclosed affairs could make him vulnerable to foreign blackmail and threaten U.S. tech supremacy. The piece also hints at economic fallout if the scandal rattles investor confidence in Nvidia.",
-            "reflection": "For everyday citizens, the story matters because it touches on the security of critical AI hardware that powers everything from data centers to autonomous cars. Watch for any formal investigations or sanctions in the coming days, which could affect Nvidia’s stock price and broader tech‑sector stability."
+            "imageSearchQuery": "Jensen Huang Congress testimony affair foreign women chip export scandal",
+            "caption": "Nvidia CEO Jensen Huang faces a grilling on the Senate floor over secret foreign relationships and chip shipments to China.",
+            "biasLeft": "The NYT pieces spotlight the personal misconduct angle, pointing out Alice Huang’s affair with Jensen Huang and suggesting a forthcoming indictment. They frame the episode as a failure of corporate ethics and a symptom of broader regulatory capture. The tone leans toward holding both the CEO and the Commerce Secretary accountable for systemic lapses.",
+            "biasNeutral": "BBC’s coverage stays focused on the procedural side, listing the specific questions Senators will press Commerce Secretary Lutnick about when the department learned chips were reaching China. It emphasizes the need for a clear timeline and factual answers without assigning blame. The reporting is framed as a straightforward account of the hearing agenda.",
+            "biasRight": "Fox highlights national‑security concerns, portraying the undisclosed affairs as a potential blackmail vector that could compromise U.S. tech leadership. It links the personal scandal to economic risks, warning that unchecked chip exports to China threaten American sovereignty. The narrative stresses the urgency of tightening export controls.",
+            "reflection": "For everyday Americans, this story matters because any new restrictions on Nvidia chips could ripple through consumer electronics, gaming, and AI services they use daily. Watch for whether an indictment is announced or if the Commerce Department tightens export licenses in the coming days, as both will signal how seriously Washington is treating the security risk."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-nvidia-capitol-hill.jpg\" alt=\"Nvidia’s founder Jensen Huang testifies on Capitol Hill amid allegations of undisclosed foreign relationships.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia’s founder Jensen Huang testifies on Capitol Hill amid allegations of undisclosed foreign relationships.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the revelation as a credibility problem, stressing that Huang’s expanded confession under oath raises questions about transparency and possible misuse of power. It hints at systemic issues of elite accountability and the human dimension of personal indiscretions spilling into public policy.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire-service article was provided, so a neutral framing is absent from the source set.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech spotlights national‑security angles, warning that Huang’s undisclosed affairs could make him vulnerable to foreign blackmail and threaten U.S. tech supremacy. The piece also hints at economic fallout if the scandal rattles investor confidence in Nvidia.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the story matters because it touches on the security of critical AI hardware that powers everything from data centers to autonomous cars. Watch for any formal investigations or sanctions in the coming days, which could affect Nvidia’s stock price and broader tech‑sector stability.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-nvidia-capitol-hill.jpg\" alt=\"Nvidia CEO Jensen Huang faces a grilling on the Senate floor over secret foreign relationships and chip shipments to China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia CEO Jensen Huang faces a grilling on the Senate floor over secret foreign relationships and chip shipments to China.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT pieces spotlight the personal misconduct angle, pointing out Alice Huang’s affair with Jensen Huang and suggesting a forthcoming indictment. They frame the episode as a failure of corporate ethics and a symptom of broader regulatory capture. The tone leans toward holding both the CEO and the Commerce Secretary accountable for systemic lapses.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC’s coverage stays focused on the procedural side, listing the specific questions Senators will press Commerce Secretary Lutnick about when the department learned chips were reaching China. It emphasizes the need for a clear timeline and factual answers without assigning blame. The reporting is framed as a straightforward account of the hearing agenda.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox highlights national‑security concerns, portraying the undisclosed affairs as a potential blackmail vector that could compromise U.S. tech leadership. It links the personal scandal to economic risks, warning that unchecked chip exports to China threaten American sovereignty. The narrative stresses the urgency of tightening export controls.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, this story matters because any new restrictions on Nvidia chips could ripple through consumer electronics, gaming, and AI services they use daily. Watch for whether an indictment is announced or if the Commerce Department tightens export licenses in the coming days, as both will signal how seriously Washington is treating the security risk.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "EU imposes €1.9 billion fine on TikTok and orders removal of addictive design features",
+          "summary": "The European Commission concluded that TikTok’s recommendation algorithms and endless‑scroll interface violate the bloc’s digital services rules, threatening user wellbeing, especially for minors. TikTok says it will appeal, but the penalty underscores regulators’ willingness to hold platforms accountable for manipulative design.",
+          "tags": [
+            "#TikTok",
+            "#EURegulation",
+            "#DigitalSafety",
+            "#Fines"
+          ],
+          "source_ids": [
+            2
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+            "imageSearchQuery": "TikTok EU fine 1.9bn addictive features",
+            "caption": "EU regulators clamp down on TikTok, demanding the removal of addictive design elements amid a €1.9 billion fine.",
+            "biasLeft": "The article does not offer a left‑leaning angle; progressive outlets would likely highlight youth mental‑health risks and data‑privacy concerns, but these themes are absent here.",
+            "biasNeutral": "The piece presents straight facts: TikTok received a €1.9 billion fine, the EU listed specific addictive features to be removed, and the company will appeal. It sticks to the regulatory decision and the platform’s reaction without editorializing.",
+            "biasRight": "No right‑leaning framing appears in this article; conservatives would probably emphasize the economic impact on the platform and national sovereignty, yet that perspective is missing here.",
+            "reflection": "For users, the fine signals that regulators are actively policing platform design and that TikTok may change how it engages audiences. In the coming days, watch for TikTok’s appeal outcome and any new EU guidelines on algorithmic transparency that could shape the app’s future."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg\" alt=\"EU regulators clamp down on TikTok, demanding the removal of addictive design elements amid a €1.9 billion fine.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">EU regulators clamp down on TikTok, demanding the removal of addictive design elements amid a €1.9 billion fine.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The article does not offer a left‑leaning angle; progressive outlets would likely highlight youth mental‑health risks and data‑privacy concerns, but these themes are absent here.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The piece presents straight facts: TikTok received a €1.9 billion fine, the EU listed specific addictive features to be removed, and the company will appeal. It sticks to the regulatory decision and the platform’s reaction without editorializing.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning framing appears in this article; conservatives would probably emphasize the economic impact on the platform and national sovereignty, yet that perspective is missing here.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For users, the fine signals that regulators are actively policing platform design and that TikTok may change how it engages audiences. In the coming days, watch for TikTok’s appeal outcome and any new EU guidelines on algorithmic transparency that could shape the app’s future.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "England’s esports squad clinches European title, giving Tekkz his first individual crown in six years",
+          "summary": "Competing in the Continental League, the English team overcame rivals to win the championship, while star player Donovan “Tekkz” Hunt secured his long‑awaited solo victory. The win signals a resurgence for the UK’s competitive gaming scene and boosts its profile ahead of upcoming world events.",
+          "tags": [
+            "#Esports",
+            "#EuropeChampionship",
+            "#Tekkz",
+            "#Gaming"
+          ],
+          "source_ids": [
+            3
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "England's esports team crowned champions of Europe",
+              "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
+            "imageSearchQuery": "England esports European championship Tekkz Hunt victory",
+            "caption": "England's squad hoists the European esports trophy as Tekkz celebrates his long‑awaited solo crown.",
+            "biasLeft": "No progressive or left‑leaning outlets are represented in the supplied material.",
+            "biasNeutral": "The neutral report sticks to the facts: England won the European esports title and Tekkz secured his first individual crown in six years. It notes the significance for both the team and the player without editorializing. The article includes a celebratory image of the moment.",
+            "biasRight": "No conservative or right‑leaning outlets are represented in the supplied material.",
+            "reflection": "The win underscores esports' rising commercial and cultural weight in the UK, likely attracting more sponsorship and grassroots interest. In the coming days, watch for prize‑money disclosures, reactions from sponsors, and announcements about future tournaments that could shape the sector's momentum."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg\" alt=\"England&#39;s squad hoists the European esports trophy as Tekkz celebrates his long‑awaited solo crown.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">England&#39;s squad hoists the European esports trophy as Tekkz celebrates his long‑awaited solo crown.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No progressive or left‑leaning outlets are represented in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral report sticks to the facts: England won the European esports title and Tekkz secured his first individual crown in six years. It notes the significance for both the team and the player without editorializing. The article includes a celebratory image of the moment.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning outlets are represented in the supplied material.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The win underscores esports&#39; rising commercial and cultural weight in the UK, likely attracting more sponsorship and grassroots interest. In the coming days, watch for prize‑money disclosures, reactions from sponsors, and announcements about future tournaments that could shape the sector&#39;s momentum.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "A coalition of states files lawsuit demanding stricter oversight of AI developers, likening risks to nuclear weapons",
+          "summary": "Led by New Mexico, the plaintiffs argue that companies such as OpenAI and Anthropic are advancing models without adequate safety safeguards, posing “ultrahazardous” threats to public safety. The case could force federal courts to impose new regulations on AI research and deployment.",
+          "tags": [
+            "#AI",
+            "#Lawsuit",
+            "#Safety",
+            "#OpenAI",
+            "#Anthropic"
+          ],
+          "source_ids": [
+            8
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+              "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "states lawsuit AI oversight nuclear weapons risk",
+            "caption": "State attorneys general march into court demanding AI firms be treated like nuclear‑weapon developers.",
+            "biasLeft": "Progressive outlets frame the case as a public‑health emergency, stressing that unchecked AI poses systemic hazards comparable to nuclear arms. They highlight the moral responsibility of tech firms to prioritize safety over profit. The language leans on precautionary principles and calls for strong federal oversight.",
+            "biasNeutral": "No centrist or wire-service coverage of this specific lawsuit is present in the supplied articles.",
+            "biasRight": "No right‑leaning coverage of this specific lawsuit is present in the supplied articles.",
+            "reflection": "For everyday users, the lawsuit could mean stricter limits on how AI chatbots are rolled out, potentially slowing new features they rely on. Watch for any court orders or settlement terms in the next few days—they’ll signal how quickly regulators may start treating AI like a high‑risk technology."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg\" alt=\"State attorneys general march into court demanding AI firms be treated like nuclear‑weapon developers.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">State attorneys general march into court demanding AI firms be treated like nuclear‑weapon developers.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets frame the case as a public‑health emergency, stressing that unchecked AI poses systemic hazards comparable to nuclear arms. They highlight the moral responsibility of tech firms to prioritize safety over profit. The language leans on precautionary principles and calls for strong federal oversight.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire-service coverage of this specific lawsuit is present in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage of this specific lawsuit is present in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, the lawsuit could mean stricter limits on how AI chatbots are rolled out, potentially slowing new features they rely on. Watch for any court orders or settlement terms in the next few days—they’ll signal how quickly regulators may start treating AI like a high‑risk technology.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Tech firms and insurers confront wave of cyber‑attacks as data breaches expose personal information",
+          "summary": "After Microsoft and Amazon pledged to cooperate on a presidential AI security pact, incidents like the Liberty Mutual breach and AI‑driven hacking campaigns have highlighted vulnerabilities across the sector. Experts advise consumers to adopt stronger protections while companies scramble to shore up defenses.",
+          "tags": [
+            "#Cybersecurity",
+            "#DataBreach",
+            "#Microsoft",
+            "#Amazon",
+            "#Insurance"
+          ],
+          "source_ids": [
+            4,
+            5,
+            11,
+            14
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "A company has been hacked and my data has been stolen - what should I do?",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+              "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "How Hackers Are Stealing Your Deepest Secrets",
+              "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Liberty Mutual data breach may expose photos of your home",
+              "url": "https://www.foxnews.com/tech/liberty-mutual-data-breach-expose-photos-home"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/on-vaction-home-robbery.jpg",
+            "imageSearchQuery": "Liberty Mutual data breach home photos dark web",
+            "caption": "A leaked photograph of a homeowner surfaces online after the Liberty Mutual breach.",
+            "biasLeft": "The New York Times frames the attacks as a symptom of unchecked AI weaponization, stressing how hackers exploit machine‑learning tools to pry into personal lives. It points to the human cost, especially for patients and consumers who become targets for blackmail. The piece calls for stronger regulation of AI-driven cyber‑crime.",
+            "biasNeutral": "BBC Tech reports a steady rise in cyber‑attacks, noting that giants like Microsoft and Amazon are joining a government AI pact to bolster defenses. It also offers practical steps for anyone whose data may have been compromised. The coverage sticks to the facts and avoids partisan framing.",
+            "biasRight": "Fox News highlights the privacy fallout from the Liberty Mutual breach, emphasizing that a third‑party vendor let home photos and personal records spill onto the dark web. It underscores the economic and security risks to ordinary citizens and hints that insurers need tighter oversight. The tone leans toward demanding accountability from private-sector partners.",
+            "reflection": "If your personal data or even a photo of your house has been exposed, you could face identity theft or extortion, so start monitoring your accounts and consider a credit freeze. Watch for any official notices from insurers or tech firms about additional breaches in the coming days."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/on-vaction-home-robbery.jpg\" alt=\"A leaked photograph of a homeowner surfaces online after the Liberty Mutual breach.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A leaked photograph of a homeowner surfaces online after the Liberty Mutual breach.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the attacks as a symptom of unchecked AI weaponization, stressing how hackers exploit machine‑learning tools to pry into personal lives. It points to the human cost, especially for patients and consumers who become targets for blackmail. The piece calls for stronger regulation of AI-driven cyber‑crime.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC Tech reports a steady rise in cyber‑attacks, noting that giants like Microsoft and Amazon are joining a government AI pact to bolster defenses. It also offers practical steps for anyone whose data may have been compromised. The coverage sticks to the facts and avoids partisan framing.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the privacy fallout from the Liberty Mutual breach, emphasizing that a third‑party vendor let home photos and personal records spill onto the dark web. It underscores the economic and security risks to ordinary citizens and hints that insurers need tighter oversight. The tone leans toward demanding accountability from private-sector partners.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>If your personal data or even a photo of your house has been exposed, you could face identity theft or extortion, so start monitoring your accounts and consider a credit freeze. Watch for any official notices from insurers or tech firms about additional breaches in the coming days.</p>"
         }
       ],
       "rawCount": 15
@@ -375,121 +376,96 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "EU fines TikTok €1.9 billion for addictive design and orders removal of certain features",
-          "summary": "The European Commission imposed a record fine on the video platform, saying its design harms young users, and required the company to disable a range of features. TikTok says it will appeal the decision while regulators monitor compliance.",
+          "headline": "Imprisoned U.S. reporter Evan Gershkovich releases memoir and joins The Atlantic",
+          "summary": "He wrote about his detention in Russia, offering a personal account that highlights the risks journalists face abroad and draws attention to ongoing diplomatic tensions.",
           "tags": [
-            "#TikTok",
-            "#EURegulation",
-            "#DigitalSafety"
-          ],
-          "source_ids": [
-            3,
-            5
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT Business)",
-              "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-              "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
-            "imageSearchQuery": "EU fine TikTok 1.9 billion addictive features",
-            "caption": "EU regulators hand TikTok a €1.9 billion penalty and order the removal of its most addictive scroll‑and‑like tricks.",
-            "biasLeft": "The New York Times frames the fine as a record‑size punishment for a platform that has ignored the harmful impact of its design on youth. It stresses the moral failure of a profit‑driven app that exploits addictive loops. The language leans toward a systemic critique of tech companies’ disregard for public health.",
-            "biasNeutral": "The BBC report sticks to the headline numbers – €1.9 billion in fines and a mandate to strip out specific features – and notes TikTok’s intention to appeal. It presents the regulatory decision without assigning blame, leaving the reader with the basic facts and the pending legal challenge.",
-            "biasRight": "No right‑leaning outlet is represented in the supplied sources, so no bias can be identified.",
-            "reflection": "For everyday users, the ruling could mean a less compulsive TikTok experience if the mandated changes roll out quickly. Keep an eye on whether TikTok files an appeal and how the EU follows up; the next few days will reveal if the fine translates into concrete redesigns or merely a legal battle."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg\" alt=\"EU regulators hand TikTok a €1.9 billion penalty and order the removal of its most addictive scroll‑and‑like tricks.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">EU regulators hand TikTok a €1.9 billion penalty and order the removal of its most addictive scroll‑and‑like tricks.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the fine as a record‑size punishment for a platform that has ignored the harmful impact of its design on youth. It stresses the moral failure of a profit‑driven app that exploits addictive loops. The language leans toward a systemic critique of tech companies’ disregard for public health.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the headline numbers – €1.9 billion in fines and a mandate to strip out specific features – and notes TikTok’s intention to appeal. It presents the regulatory decision without assigning blame, leaving the reader with the basic facts and the pending legal challenge.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet is represented in the supplied sources, so no bias can be identified.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, the ruling could mean a less compulsive TikTok experience if the mandated changes roll out quickly. Keep an eye on whether TikTok files an appeal and how the EU follows up; the next few days will reveal if the fine translates into concrete redesigns or merely a legal battle.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "U.S. Commerce Secretary Howard Lutnick to be grilled by Senate over Nvidia ties and chip‑smuggling enforcement",
-          "summary": "Lutnick faces a Senate hearing after critics say he was too soft on illegal chip shipments to China and mishandled the Nvidia controversy. Lawmakers are demanding a clearer stance on technology exports and enforcement of smuggling laws.",
-          "tags": [
-            "#Nvidia",
-            "#China",
-            "#USPolitics",
-            "#ChipSmuggling"
-          ],
-          "source_ids": [
-            6,
-            8
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-              "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
-            },
-            {
-              "source": "Left (NYT Business)",
-              "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-              "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-jwtz/17dc-lutnick-jwtz-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Howard Lutnick Senate hearing Nvidia chip smuggling enforcement",
-            "caption": "Commerce Secretary Howard Lutnick stands before the Senate committee as lawmakers press him on Nvidia ties and alleged laxity on chip‑smuggling cases.",
-            "biasLeft": "Progressive outlets spotlight Lutnick’s cozy relationship with Nvidia and its founder Jensen Huang, suggesting a conflict of interest that may have softened enforcement. They also frame his sudden credit‑claim for chip‑smuggling prosecutions as a political pivot after earlier indifference. The tone leans toward holding the administration accountable for favoring a tech giant over national security concerns.",
-            "biasNeutral": "No neutral or wire‑service coverage of this specific hearing appears in the supplied articles.",
-            "biasRight": "No conservative or right‑leaning coverage of this specific hearing appears in the supplied articles.",
-            "reflection": "The hearing matters because any shift in enforcement could directly affect U.S. firms that rely on Chinese markets and the broader tech supply chain, influencing jobs and product availability. Watch for whether the committee pushes for stricter export controls or a leadership shake‑up at Commerce in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-jwtz/17dc-lutnick-jwtz-mediumSquareAt3X.jpg\" alt=\"Commerce Secretary Howard Lutnick stands before the Senate committee as lawmakers press him on Nvidia ties and alleged laxity on chip‑smuggling cases.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Commerce Secretary Howard Lutnick stands before the Senate committee as lawmakers press him on Nvidia ties and alleged laxity on chip‑smuggling cases.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets spotlight Lutnick’s cozy relationship with Nvidia and its founder Jensen Huang, suggesting a conflict of interest that may have softened enforcement. They also frame his sudden credit‑claim for chip‑smuggling prosecutions as a political pivot after earlier indifference. The tone leans toward holding the administration accountable for favoring a tech giant over national security concerns.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire‑service coverage of this specific hearing appears in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning coverage of this specific hearing appears in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The hearing matters because any shift in enforcement could directly affect U.S. firms that rely on Chinese markets and the broader tech supply chain, influencing jobs and product availability. Watch for whether the committee pushes for stricter export controls or a leadership shake‑up at Commerce in the coming days.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Bank of England keeps interest rate at 4% in split vote, leaving inflation fight on hold",
-          "summary": "The central bank surprised most analysts by holding rates steady, giving mortgage borrowers a brief reprieve but keeping pressure on price growth. The decision underscores the delicate balance between curbing inflation and avoiding a credit squeeze.",
-          "tags": [
-            "#InterestRates",
-            "#BankOfEngland",
-            "#Inflation"
+            "#journalism",
+            "#Russia",
+            "#humanrights"
           ],
           "source_ids": [
             0
           ],
           "sources": [
             {
-              "source": "Neutral (BBC Business)",
-              "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
-              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+              "source": "Left (NYT Business)",
+              "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+              "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-us-journalist-imprisoned-in-russia-joins-the-atlantic.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
-            "imageSearchQuery": "Bank of England interest rate decision split vote 4%",
-            "caption": "Bank of England policymakers split 7‑6 as they freeze rates at 4%, pausing the fight against inflation.",
-            "biasLeft": "No left‑leaning coverage is present in the supplied articles.",
-            "biasNeutral": "The BBC notes the BoE held rates at 4% after a knife‑edge vote, contrary to most analysts who had forecast a hike to curb rising prices. It adds that a February increase remains possible if inflation stays stubborn.",
-            "biasRight": "No right‑leaning coverage is present in the supplied articles.",
-            "reflection": "The decision affects mortgage payments, loan costs and savers’ returns, so it hits households directly. Keep an eye on upcoming inflation figures and the BoE's minutes for clues about a potential February rate rise."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-gershkovich-pkcg/17biz-gershkovich-pkcg-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Evan Gershkovich memoir Atlantic release",
+            "caption": "Former Wall Street Journal reporter Evan Gershkovich, fresh out of a Russian prison, launches his memoir and signs on with The Atlantic.",
+            "biasLeft": "Left‑leaning coverage frames Gershkovich’s story as a human‑rights issue, stressing the personal toll of his detention and the broader assault on free press in Russia. It highlights the memoir as a testimony to resilience and a call for diplomatic pressure to secure his release.",
+            "biasNeutral": "No neutral or centrist outlet covered this specific development in the supplied articles.",
+            "biasRight": "No conservative or right‑leaning outlet covered this specific development in the supplied articles.",
+            "reflection": "The memoir gives the public a rare, first‑hand look at the experience of an American journalist behind bars, which can shape public opinion and policy debates. Keep an eye on any statements from the State Department or Russian officials about a possible prisoner exchange or legal maneuvering in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg\" alt=\"Bank of England policymakers split 7‑6 as they freeze rates at 4%, pausing the fight against inflation.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Bank of England policymakers split 7‑6 as they freeze rates at 4%, pausing the fight against inflation.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning coverage is present in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC notes the BoE held rates at 4% after a knife‑edge vote, contrary to most analysts who had forecast a hike to curb rising prices. It adds that a February increase remains possible if inflation stays stubborn.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage is present in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The decision affects mortgage payments, loan costs and savers’ returns, so it hits households directly. Keep an eye on upcoming inflation figures and the BoE&#39;s minutes for clues about a potential February rate rise.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17biz-gershkovich-pkcg/17biz-gershkovich-pkcg-mediumSquareAt3X.jpg\" alt=\"Former Wall Street Journal reporter Evan Gershkovich, fresh out of a Russian prison, launches his memoir and signs on with The Atlantic.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Former Wall Street Journal reporter Evan Gershkovich, fresh out of a Russian prison, launches his memoir and signs on with The Atlantic.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage frames Gershkovich’s story as a human‑rights issue, stressing the personal toll of his detention and the broader assault on free press in Russia. It highlights the memoir as a testimony to resilience and a call for diplomatic pressure to secure his release.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or centrist outlet covered this specific development in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning outlet covered this specific development in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The memoir gives the public a rare, first‑hand look at the experience of an American journalist behind bars, which can shape public opinion and policy debates. Keep an eye on any statements from the State Department or Russian officials about a possible prisoner exchange or legal maneuvering in the coming days.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Dow drops more than 1,500 points as investors reassess AI spending and future rate hikes",
-          "summary": "A sharp sell‑off on Wall Street reflects worries that corporate AI projects may be overvalued and that the Federal Reserve could raise rates sooner than expected. The plunge highlights how quickly market sentiment can turn on technology optimism and monetary policy forecasts.",
+          "id": "topic-2",
+          "headline": "U.S. Congress forwards bill to block Chinese-made cars from entering market until 2042",
+          "summary": "The proposal aims to shield domestic automakers from perceived unfair competition, reflecting growing bipartisan concerns over Chinese subsidies and trade practices.",
           "tags": [
-            "#DowJones",
-            "#AI",
-            "#FederalReserve",
-            "#Stocks"
+            "#trade",
+            "#automotive",
+            "#China"
           ],
           "source_ids": [
+            1
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+              "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "U.S. Congress Chinese car ban 2042 Capitol",
+            "caption": "Lawmakers convene on the House floor as a bill aims to bar Chinese‑made vehicles from U.S. roads until at least 2042.",
+            "biasLeft": "Progressive coverage frames the proposal as a protectionist move that could hurt consumers by limiting cheap, electric vehicle options and inflating prices. It highlights concerns about a trade war escalation and the human impact on workers in both the U.S. and China. The language leans toward questioning whether the ban serves broader climate and equity goals.",
+            "biasNeutral": "No neutral or wire service articles were provided for this story.",
+            "biasRight": "No conservative or right‑leaning articles were provided for this story.",
+            "reflection": "For everyday Americans, the ban could mean higher car prices and fewer choices, especially as Chinese firms push affordable electric models. Watch for the President's response and any statements from major automakers in the next few days, which will signal whether the bill will become law or face a rollback."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg\" alt=\"Lawmakers convene on the House floor as a bill aims to bar Chinese‑made vehicles from U.S. roads until at least 2042.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Lawmakers convene on the House floor as a bill aims to bar Chinese‑made vehicles from U.S. roads until at least 2042.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive coverage frames the proposal as a protectionist move that could hurt consumers by limiting cheap, electric vehicle options and inflating prices. It highlights concerns about a trade war escalation and the human impact on workers in both the U.S. and China. The language leans toward questioning whether the ban serves broader climate and equity goals.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire service articles were provided for this story.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning articles were provided for this story.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the ban could mean higher car prices and fewer choices, especially as Chinese firms push affordable electric models. Watch for the President&#39;s response and any statements from major automakers in the next few days, which will signal whether the bill will become law or face a rollback.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Regulators and lawmakers intensify scrutiny of AI and tech firms amid privacy and market worries",
+          "summary": "The FTC’s complaint on Google’s Gemini for children, the EU’s €1.9 bn TikTok fine, a Senate request for Nvidia testimony, and a market sell‑off over AI spending illustrate mounting pressure on the sector.",
+          "tags": [
+            "#AI",
+            "#privacy",
+            "#regulation",
+            "#markets"
+          ],
+          "source_ids": [
+            2,
+            3,
+            7,
             14
           ],
           "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+              "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Senators Ask Nvidia’s Board and Others to Testify",
+              "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Right (Fox Business)",
               "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
@@ -497,30 +473,105 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Dow Jones 1500 point drop AI spending investors rate hikes",
-            "caption": "The Dow tumbled over 1,500 points as investors re‑examined AI spending and the odds of another Fed rate hike.",
-            "biasLeft": "No left‑leaning coverage of this specific topic appears in the provided sources.",
-            "biasNeutral": "No neutral or center‑leaning coverage appears in the provided sources.",
-            "biasRight": "Conservative outlets stress the market fallout from over‑optimistic AI investment and the risk that higher Fed rates will choke growth. They frame the sell‑off as a warning that unchecked tech hype can destabilize the economy. The narrative ties the plunge to broader concerns about inflation and fiscal prudence.",
-            "reflection": "The drop matters because a volatile Dow can ripple through retirement accounts, mortgages and business financing, affecting everyday budgets. Watch the next Fed communication and upcoming CPI releases for clues on whether rate‑hike expectations will soften or intensify."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "FTC complaint Google Gemini chatbot children privacy",
+            "caption": "Federal regulators unveil a 49‑page complaint accusing Google of marketing its Gemini AI to kids without proper safeguards.",
+            "biasLeft": "The New York Times highlights the FTC’s detailed complaint, underscoring how Google pushed a child‑focused AI tool despite privacy red flags. It frames the issue as a failure of corporate responsibility toward vulnerable users and calls for stricter oversight. The tone is protective of consumers, especially minors.",
+            "biasNeutral": "The BBC sticks to the facts, reporting TikTok’s €1.9 bn fine and the directive to curb addictive design features. It notes the platform’s intent to appeal, without assigning blame or moral judgment, and leaves open how the ruling will affect future regulation.",
+            "biasRight": "Fox Business zeroes in on the market fallout, linking AI‑related regulatory anxiety to a steep Dow plunge and higher rate‑hop bets. The coverage treats the scrutiny as a catalyst for investor nervousness rather than a consumer‑rights issue, emphasizing economic consequences over privacy concerns.",
+            "reflection": "For everyday people, tighter AI oversight could mean fewer intrusive ads or hidden data grabs on the apps they use daily. Watch for any new enforcement actions or hearing dates in the next week—they’ll signal how quickly regulators are moving from paperwork to real limits on tech firms."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"The Dow tumbled over 1,500 points as investors re‑examined AI spending and the odds of another Fed rate hike.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">The Dow tumbled over 1,500 points as investors re‑examined AI spending and the odds of another Fed rate hike.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning coverage of this specific topic appears in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or center‑leaning coverage appears in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative outlets stress the market fallout from over‑optimistic AI investment and the risk that higher Fed rates will choke growth. They frame the sell‑off as a warning that unchecked tech hype can destabilize the economy. The narrative ties the plunge to broader concerns about inflation and fiscal prudence.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The drop matters because a volatile Dow can ripple through retirement accounts, mortgages and business financing, affecting everyday budgets. Watch the next Fed communication and upcoming CPI releases for clues on whether rate‑hike expectations will soften or intensify.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg\" alt=\"Federal regulators unveil a 49‑page complaint accusing Google of marketing its Gemini AI to kids without proper safeguards.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Federal regulators unveil a 49‑page complaint accusing Google of marketing its Gemini AI to kids without proper safeguards.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times highlights the FTC’s detailed complaint, underscoring how Google pushed a child‑focused AI tool despite privacy red flags. It frames the issue as a failure of corporate responsibility toward vulnerable users and calls for stricter oversight. The tone is protective of consumers, especially minors.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts, reporting TikTok’s €1.9 bn fine and the directive to curb addictive design features. It notes the platform’s intent to appeal, without assigning blame or moral judgment, and leaves open how the ruling will affect future regulation.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business zeroes in on the market fallout, linking AI‑related regulatory anxiety to a steep Dow plunge and higher rate‑hop bets. The coverage treats the scrutiny as a catalyst for investor nervousness rather than a consumer‑rights issue, emphasizing economic consequences over privacy concerns.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, tighter AI oversight could mean fewer intrusive ads or hidden data grabs on the apps they use daily. Watch for any new enforcement actions or hearing dates in the next week—they’ll signal how quickly regulators are moving from paperwork to real limits on tech firms.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "European and UK central banks hold or raise rates as inflation pressures persist, affecting mortgages and pensions",
+          "summary": "The Bank of England kept rates at 4% while the ECB lifted rates again, prompting concerns for homeowners, savers, and workers, with a UK discount retailer’s rescue highlighting broader economic strain.",
+          "tags": [
+            "#inflation",
+            "#interestrates",
+            "#UK",
+            "#EU",
+            "#pensions"
+          ],
+          "source_ids": [
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "European Central Bank Raises Rates for Third Time This Year",
+              "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+              "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+              "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-europe-rates-lagarde-mbtf/17biz-europe-rates-lagarde-mbtf-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "European Central Bank rate hike 2026 press conference",
+            "caption": "ECB policymakers gather to announce a third rate rise this year as inflation stubbornly clings to high levels.",
+            "biasLeft": "The New York Times frames the rate hikes as a response to soaring energy costs that disproportionately hurt working‑class households, emphasizing the need for broader policy tools beyond monetary tightening. It hints that the central banks are fighting a systemic price shock rather than a simple demand‑side problem. The piece also underscores the social fallout – higher living costs for renters and pensioners.",
+            "biasNeutral": "BBC pieces stick to the numbers: the Bank of England left its policy rate at 4% after a tight vote, while the ECB pushed it higher for a third time. They spell out the downstream effects – mortgage repayments rising, pension forecasts being knocked back – without assigning blame. The coverage also notes that the decisions are driven by persistent inflation pressures.",
+            "biasRight": "No right‑leaning outlet is represented among the supplied articles, so no specific conservative framing can be reported.",
+            "reflection": "For a homeowner with a variable‑rate mortgage, a rate hold or rise translates directly into higher monthly payments and tighter household budgets. Keep an eye on the next central‑bank minutes and any hint of a future rate move; a shift will quickly ripple through mortgage offers and pension fund projections."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17biz-europe-rates-lagarde-mbtf/17biz-europe-rates-lagarde-mbtf-mediumSquareAt3X.jpg\" alt=\"ECB policymakers gather to announce a third rate rise this year as inflation stubbornly clings to high levels.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">ECB policymakers gather to announce a third rate rise this year as inflation stubbornly clings to high levels.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the rate hikes as a response to soaring energy costs that disproportionately hurt working‑class households, emphasizing the need for broader policy tools beyond monetary tightening. It hints that the central banks are fighting a systemic price shock rather than a simple demand‑side problem. The piece also underscores the social fallout – higher living costs for renters and pensioners.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC pieces stick to the numbers: the Bank of England left its policy rate at 4% after a tight vote, while the ECB pushed it higher for a third time. They spell out the downstream effects – mortgage repayments rising, pension forecasts being knocked back – without assigning blame. The coverage also notes that the decisions are driven by persistent inflation pressures.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet is represented among the supplied articles, so no specific conservative framing can be reported.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For a homeowner with a variable‑rate mortgage, a rate hold or rise translates directly into higher monthly payments and tighter household budgets. Keep an eye on the next central‑bank minutes and any hint of a future rate move; a shift will quickly ripple through mortgage offers and pension fund projections.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Nissan pledges $1.4 billion to upgrade U.S. plants for new SUVs and hybrid models, creating 1,500 jobs",
-          "summary": "The Japanese automaker will invest in factories in Smyrna, Decherd and Canton to build next‑generation electric‑ready vehicles, aiming to meet growing consumer demand for greener transportation. The project is expected to generate thousands of jobs and strengthen Nissan’s U.S. footprint.",
+          "headline": "U.S. companies announce major operational shifts: Stellantis pauses North‑American production, Nissan invests $1.4 bn in U.S. plants, SpaceX plans teen‑focused share program, and Trump Media merges with fusion startup",
+          "summary": "The moves signal manufacturers adapting to inventory and market dynamics, while high‑profile financial initiatives tie political figures to emerging technology ventures.",
           "tags": [
-            "#Nissan",
-            "#AutoIndustry",
-            "#Investment",
-            "#Jobs"
+            "#industry",
+            "#investment",
+            "#SpaceX",
+            "#TrumpMedia",
+            "#automotive"
           ],
           "source_ids": [
+            10,
+            11,
+            12,
             13
           ],
           "sources": [
+            {
+              "source": "Right (Fox Business)",
+              "title": "Musk gives update on SpaceX shares for Trump Accounts",
+              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Stellantis to pause production at North American plants in early 2027",
+              "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
+              "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
+            },
             {
               "source": "Right (Fox Business)",
               "title": "Nissan to invest $1.4B in US plants for next-gen SUVs and hybrids",
@@ -528,15 +579,15 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nissan-assembly-plant-01.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Nissan plant Smyrna Tennessee upgrade hybrid SUV production",
-            "caption": "A Nissan assembly line at the Smyrna plant, poised for a $1.4 billion upgrade to build next‑gen SUVs and hybrids.",
-            "biasLeft": "Left‑leaning outlets did not cover this story in the supplied material.",
-            "biasNeutral": "Centrist or wire services did not feature this story in the supplied material.",
-            "biasRight": "Fox Business frames the investment as a boost to American manufacturing, emphasizing the creation of roughly 1,500 jobs and the strengthening of U.S. auto capacity. The piece highlights the strategic move to keep vehicle production domestic amid global supply chain concerns. It also points to the economic ripple effect for the regions around Smyrna, Decherd and Canton.",
-            "reflection": "For everyday workers, the announcement promises new job opportunities and a chance to earn wages in the auto sector. In the next few days, watch for details on hiring timelines and any state incentive announcements that could affect local economies."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Stellantis pause North American production 2027",
+            "caption": "Stellantis workers watch as a Jeep Grand Cherokee rolls off a line that will sit idle for months in early 2027.",
+            "biasLeft": "Left‑leaning outlets did not cover these topics in the supplied articles, so no progressive framing is available here.",
+            "biasNeutral": "Center‑leaning sources are absent from the supplied set, so there is no neutral summarisation to report.",
+            "biasRight": "Fox Business highlights the economic rationale: Stellantis is trimming inventory to protect dealers, Nissan is pouring $1.4 bn into U.S. jobs, SpaceX is courting a new, tech‑savvy generation, and Trump Media is bolstering its tech credentials with a fusion merger. The coverage leans on growth, market confidence and American competitiveness.",
+            "reflection": "For everyday Americans, the Stellantis pause could mean temporary job uncertainty at assembly plants, while Nissan's investment promises new hires. Watching the rollout of SpaceX's teen‑focused share program and the Trump‑TAE merger will signal how quickly non‑traditional finance and energy ventures are entering mainstream markets."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nissan-assembly-plant-01.jpg?ve=1&amp;tl=1\" alt=\"A Nissan assembly line at the Smyrna plant, poised for a $1.4 billion upgrade to build next‑gen SUVs and hybrids.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A Nissan assembly line at the Smyrna plant, poised for a $1.4 billion upgrade to build next‑gen SUVs and hybrids.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this story in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Centrist or wire services did not feature this story in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business frames the investment as a boost to American manufacturing, emphasizing the creation of roughly 1,500 jobs and the strengthening of U.S. auto capacity. The piece highlights the strategic move to keep vehicle production domestic amid global supply chain concerns. It also points to the economic ripple effect for the regions around Smyrna, Decherd and Canton.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday workers, the announcement promises new job opportunities and a chance to earn wages in the auto sector. In the next few days, watch for details on hiring timelines and any state incentive announcements that could affect local economies.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&amp;tl=1\" alt=\"Stellantis workers watch as a Jeep Grand Cherokee rolls off a line that will sit idle for months in early 2027.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Stellantis workers watch as a Jeep Grand Cherokee rolls off a line that will sit idle for months in early 2027.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover these topics in the supplied articles, so no progressive framing is available here.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑leaning sources are absent from the supplied set, so there is no neutral summarisation to report.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business highlights the economic rationale: Stellantis is trimming inventory to protect dealers, Nissan is pouring $1.4 bn into U.S. jobs, SpaceX is courting a new, tech‑savvy generation, and Trump Media is bolstering its tech credentials with a fusion merger. The coverage leans on growth, market confidence and American competitiveness.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the Stellantis pause could mean temporary job uncertainty at assembly plants, while Nissan&#39;s investment promises new hires. Watching the rollout of SpaceX&#39;s teen‑focused share program and the Trump‑TAE merger will signal how quickly non‑traditional finance and energy ventures are entering mainstream markets.</p>"
         }
       ],
       "rawCount": 15
