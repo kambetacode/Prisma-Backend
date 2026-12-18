@@ -1,21 +1,123 @@
 {
-  "last_updated": "2026-12-18T04:06:38.729Z",
+  "last_updated": "2026-12-18T12:02:40.278Z",
   "language": "en",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "U.S. moves troops and plans operation as pressure mounts on Cuba",
-          "summary": "The Pentagon announced the deployment of hundreds of soldiers to Guantánamo Bay for training while senior SOUTHCOM officials are drafting a contingency plan for a possible invasion of Cuba, reflecting heightened tensions after recent U.S. statements.",
+          "headline": "Russian-linked cyber unit escalates attacks on Europe and the UK amid a global hacking surge",
+          "summary": "A spate of high‑profile intrusions in the past two months has hit Polish and British networks, reflecting a broader rise in cyber‑attacks that analysts tie to the Russian Center 16 group. The wave underscores growing concerns about hybrid warfare and the difficulty governments face in defending critical infrastructure.",
           "tags": [
-            "#US",
+            "#cybersecurity",
+            "#Russia",
+            "#hybridwarfare"
+          ],
+          "source_ids": [
+            0,
+            5,
+            6
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "We have never seen this many cyber-attacks. This is why they're happening",
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+              "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Why Europe Struggles to Stop Russia’s Shadow War",
+              "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Center 16 Russian cyber unit Poland UK hack 2026",
+            "caption": "A shadowy Russian hacking unit probes European networks as cyber attacks surge across the continent.",
+            "biasLeft": "Left‑leaning coverage frames the attacks as part of a broader Russian \"shadow war\" aimed at destabilising democracies, stressing the human cost of data breaches and the role of state‑sponsored espionage. It underscores how AI‑enhanced tools could amplify these hybrid threats in the coming year. The narrative leans toward blaming Moscow’s strategic calculus rather than isolated criminals.",
+            "biasNeutral": "The BBC focuses on the sheer scale of the recent hacking wave, noting that services and major brands have been hit in the past two months. It points to a mix of technical vulnerabilities and geopolitical tension without assigning blame, and raises questions about why the surge is happening now.",
+            "biasRight": "No right‑leaning sources were provided among the supplied articles.",
+            "reflection": "For everyday users, the uptick in state‑backed cyber intrusions means a higher chance that personal data, banking credentials, or even public services could be compromised. Watch for official advisories from UK and EU cyber security agencies in the next few days—they’ll signal whether the threat is intensifying or being contained."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg\" alt=\"A shadowy Russian hacking unit probes European networks as cyber attacks surge across the continent.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A shadowy Russian hacking unit probes European networks as cyber attacks surge across the continent.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage frames the attacks as part of a broader Russian &quot;shadow war&quot; aimed at destabilising democracies, stressing the human cost of data breaches and the role of state‑sponsored espionage. It underscores how AI‑enhanced tools could amplify these hybrid threats in the coming year. The narrative leans toward blaming Moscow’s strategic calculus rather than isolated criminals.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC focuses on the sheer scale of the recent hacking wave, noting that services and major brands have been hit in the past two months. It points to a mix of technical vulnerabilities and geopolitical tension without assigning blame, and raises questions about why the surge is happening now.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning sources were provided among the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, the uptick in state‑backed cyber intrusions means a higher chance that personal data, banking credentials, or even public services could be compromised. Watch for official advisories from UK and EU cyber security agencies in the next few days—they’ll signal whether the threat is intensifying or being contained.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Investigators say Chilean firefighters intentionally ignited the 2022 blaze that killed 138 people",
+          "summary": "A police inquiry has concluded that the firefighters tasked with containing the fire were the ones who set it, a finding that revives grief for the victims and sparks calls for accountability and reform within Chile’s emergency services. The revelation also raises questions about oversight and training in the country’s firefighting corps.",
+          "tags": [
+            "#Chile",
+            "#wildfire",
+            "#firefighters"
+          ],
+          "source_ids": [
+            1
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+              "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Chile 2022 wildfire firefighters started fire Valparaiso 138 dead",
+            "caption": "Chilean firefighters stand amid the scorched hillside that claimed 138 lives after investigators say they set the blaze themselves.",
+            "biasLeft": "The New York Times frames the tragedy as a betrayal by the very people tasked with public safety, highlighting systemic failures and possible cover‑ups within state institutions. It stresses the human cost and calls for accountability and transparent investigations.",
+            "biasNeutral": "No neutral or wire‑service coverage appears in the provided sources.",
+            "biasRight": "No right‑leaning coverage appears in the provided sources.",
+            "reflection": "For everyday Chileans, the revelation that firefighters may have ignited the fire fuels distrust in emergency services and could spur demands for reforms. Watch for official statements or legal actions in the coming days that indicate whether authorities will pursue prosecutions or policy changes."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg\" alt=\"Chilean firefighters stand amid the scorched hillside that claimed 138 lives after investigators say they set the blaze themselves.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Chilean firefighters stand amid the scorched hillside that claimed 138 lives after investigators say they set the blaze themselves.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the tragedy as a betrayal by the very people tasked with public safety, highlighting systemic failures and possible cover‑ups within state institutions. It stresses the human cost and calls for accountability and transparent investigations.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire‑service coverage appears in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage appears in the provided sources.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Chileans, the revelation that firefighters may have ignited the fire fuels distrust in emergency services and could spur demands for reforms. Watch for official statements or legal actions in the coming days that indicate whether authorities will pursue prosecutions or policy changes.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Ukrainian forces strike railway bridge to Crimea, briefly halting train service",
+          "summary": "A missile strike damaged the bridge linking mainland Ukraine to the Russian‑occupied peninsula, causing temporary suspension of train traffic while officials assess the extent of the damage. The attack highlights the strategic importance of transport links in the ongoing conflict and Kyiv’s intent to disrupt Russian supply lines.",
+          "tags": [
+            "#Ukraine",
+            "#Crimea",
+            "#bridge"
+          ],
+          "source_ids": [
+            2
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+            "imageSearchQuery": "Ukrainian missile strike railway bridge Crimea",
+            "caption": "Ukrainian forces hit the Crimean railway bridge, briefly halting trains across the strategic link.",
+            "biasLeft": "The supplied material does not include any left‑leaning coverage, so we cannot describe their framing. Consequently no progressive angle is captured here.",
+            "biasNeutral": "The BBC sticks to the facts: a strike hit the bridge, train services were briefly halted, and officials said the damage level is unclear. It notes the location and the Moscow‑installed official's statement without speculation.",
+            "biasRight": "Right‑leaning outlets are not represented in the provided articles, so no specific framing can be outlined. Therefore no emphasis on security or sovereignty is shown here.",
+            "reflection": "For everyday citizens, the disruption signals that the conflict can reach infrastructure that supplies goods and travel, potentially affecting prices and mobility. Watch for follow‑up reports on whether the bridge remains operational or if further strikes are announced in the coming days."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg\" alt=\"Ukrainian forces hit the Crimean railway bridge, briefly halting trains across the strategic link.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ukrainian forces hit the Crimean railway bridge, briefly halting trains across the strategic link.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The supplied material does not include any left‑leaning coverage, so we cannot describe their framing. Consequently no progressive angle is captured here.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: a strike hit the bridge, train services were briefly halted, and officials said the damage level is unclear. It notes the location and the Moscow‑installed official&#39;s statement without speculation.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning outlets are not represented in the provided articles, so no specific framing can be outlined. Therefore no emphasis on security or sovereignty is shown here.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the disruption signals that the conflict can reach infrastructure that supplies goods and travel, potentially affecting prices and mobility. Watch for follow‑up reports on whether the bridge remains operational or if further strikes are announced in the coming days.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "U.S. plans and deploys troops for possible operation against Cuba as tensions rise",
+          "summary": "High‑level officials from SOUTHCOM and special‑operations commands are coordinating contingency plans for a military move against Cuba, while hundreds of troops are being sent to Guantánamo Bay for training exercises. The buildup reflects heightened political pressure from Washington and adds a new dimension to the strained U.S.–Cuba relationship.",
+          "tags": [
+            "#USA",
             "#Cuba",
             "#military"
           ],
           "source_ids": [
-            0,
-            5
+            10,
+            12
           ],
           "sources": [
             {
@@ -30,28 +132,29 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/army-uniform.jpg",
-            "imageSearchQuery": "U.S. troops Cuba operation planning Guantanamo Bay training",
-            "caption": "U.S. special‑ops leaders gather as the Pentagon readies troops at Guantánamo for a possible strike on Cuba.",
-            "biasLeft": "Left‑leaning outlets did not cover this story in the supplied articles.",
-            "biasNeutral": "Center or neutral outlets did not cover this story in the supplied articles.",
-            "biasRight": "Conservative sources stress that the move reflects a hardening U.S. security stance, citing Trump’s pressure on Cuba and the need to protect regional sovereignty. They frame the troop surge as a deterrent against perceived threats and a show of resolve. Economic angles are downplayed in favor of strategic and political messaging.",
-            "reflection": "For everyday Americans, the deployment could affect travel, trade, and regional stability, especially if tensions escalate. Watch for official statements from SOUTHCOM or the State Department in the next few days—they’ll indicate whether this is a rehearsal or the start of a broader operation."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/naval-station-guantanamo-bay.jpg",
+            "imageSearchQuery": "U.S. troops Guantanamo Bay training Cuba operation",
+            "caption": "Hundreds of American soldiers assemble at Guantánamo Bay as Washington ramps up plans for a possible strike on Cuba.",
+            "biasLeft": "Left-leaning outlets did not cover this story in the provided sources.",
+            "biasNeutral": "Center or neutral outlets did not cover this story in the provided sources.",
+            "biasRight": "Conservative coverage frames the move as a necessary security response, stressing high‑level planning by SOUTHCOM and special‑operations leaders. It highlights President Trump’s pressure on Havana and portrays the troop deployment as a deterrent to Cuban aggression. The narrative leans on sovereignty and regional stability arguments.",
+            "reflection": "The deployment signals a tangible escalation that could affect travel, trade, and regional security for anyone with ties to the Caribbean. Watch for official statements from the Pentagon or the White House in the next few days; a shift from planning to execution would be the decisive cue."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/11/army-uniform.jpg\" alt=\"U.S. special‑ops leaders gather as the Pentagon readies troops at Guantánamo for a possible strike on Cuba.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">U.S. special‑ops leaders gather as the Pentagon readies troops at Guantánamo for a possible strike on Cuba.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this story in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center or neutral outlets did not cover this story in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative sources stress that the move reflects a hardening U.S. security stance, citing Trump’s pressure on Cuba and the need to protect regional sovereignty. They frame the troop surge as a deterrent against perceived threats and a show of resolve. Economic angles are downplayed in favor of strategic and political messaging.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the deployment could affect travel, trade, and regional stability, especially if tensions escalate. Watch for official statements from SOUTHCOM or the State Department in the next few days—they’ll indicate whether this is a rehearsal or the start of a broader operation.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/naval-station-guantanamo-bay.jpg\" alt=\"Hundreds of American soldiers assemble at Guantánamo Bay as Washington ramps up plans for a possible strike on Cuba.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hundreds of American soldiers assemble at Guantánamo Bay as Washington ramps up plans for a possible strike on Cuba.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning outlets did not cover this story in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center or neutral outlets did not cover this story in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative coverage frames the move as a necessary security response, stressing high‑level planning by SOUTHCOM and special‑operations leaders. It highlights President Trump’s pressure on Havana and portrays the troop deployment as a deterrent to Cuban aggression. The narrative leans on sovereignty and regional stability arguments.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The deployment signals a tangible escalation that could affect travel, trade, and regional security for anyone with ties to the Caribbean. Watch for official statements from the Pentagon or the White House in the next few days; a shift from planning to execution would be the decisive cue.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "Belarus leader threatens launch of Russian missile as Russia loads new ICBM near Moscow",
-          "summary": "Alexander Lukashenko warned he would activate the Oreshnik missile system stationed in Belarus if NATO acts aggressively, and Russia simultaneously placed an RS‑24 Yars missile in a silo, signalling a sharp escalation in Eastern European security.",
+          "id": "topic-5",
+          "headline": "Belarusian leader threatens to launch Russian Oreshnik missile as Russia loads ICBM near Moscow",
+          "summary": "President Alexander Lukashenko warned he would activate the Russian Oreshnik system stationed in Belarus if NATO intervenes, while Moscow has placed a new RS‑24 Yars intercontinental ballistic missile in a silo close to the capital. The moves raise alarm in NATO capitals about a rapid escalation of missile posturing on Europe’s eastern flank.",
           "tags": [
             "#Russia",
             "#Belarus",
-            "#missiles"
+            "#missiles",
+            "#NATO"
           ],
           "source_ids": [
-            2,
-            11
+            11,
+            14
           ],
           "sources": [
             {
@@ -67,156 +170,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/russian-yars-ballistic.jpg",
-            "imageSearchQuery": "Belarus Lukashenko Oreshnik missile threat",
-            "caption": "Belarusian President Lukashenko vows to press the launch button on Russia's Oreshnik system as Moscow readies a new RS‑24 Yars ICBM in a nearby silo.",
-            "biasLeft": "Left‑leaning outlets do not appear in the supplied articles, so no progressive framing is present.",
-            "biasNeutral": "Center‑aligned outlets are not represented in the provided material, so no neutral reporting is available.",
-            "biasRight": "Conservative Fox pieces stress the imminent security gamble, painting Lukashenko’s warning as a direct response to NATO provocation and framing the Yars loading as a necessary deterrent for Russian sovereignty.",
-            "reflection": "For everyday citizens, the twin moves raise the risk of rapid escalation on Europe’s eastern flank, potentially affecting energy prices and travel safety. Watch for NATO’s diplomatic response and any official statements from Belarus or Moscow in the coming days."
+            "imageSearchQuery": "Oreshnik missile Belarus Lukashenko launch threat RS-24 Yars silo Moscow",
+            "caption": "Lukashenko vows to fire a Russian Oreshnik missile from Belarus if NATO strikes, just as Russia slides a Yars ICBM into a silo near Moscow.",
+            "biasLeft": "Left-leaning outlets did not cover this specific topic in the provided articles.",
+            "biasNeutral": "Center or wire services did not cover this specific topic in the provided articles.",
+            "biasRight": "Fox News frames Lukashenko's threat as a defensive response to NATO aggression, highlighting Belarusian sovereignty and the readiness of Russian strategic weapons. It also underscores Russia's bolstering of its nuclear posture near Moscow and increased logistics to Kaliningrad, casting the moves as a security imperative. The tone suggests a warning to Western policymakers about the costs of escalation.",
+            "reflection": "The pairing of a Belarusian launch threat with a fresh ICBM deployment raises the risk of a rapid nuclear escalation that could spill over into everyday life, from market volatility to heightened civil defense alerts. Watch for any NATO or U.S. diplomatic statements and for further Russian missile movements, which would signal how far the brink is being pushed."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/russian-yars-ballistic.jpg\" alt=\"Belarusian President Lukashenko vows to press the launch button on Russia&#39;s Oreshnik system as Moscow readies a new RS‑24 Yars ICBM in a nearby silo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Belarusian President Lukashenko vows to press the launch button on Russia&#39;s Oreshnik system as Moscow readies a new RS‑24 Yars ICBM in a nearby silo.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets do not appear in the supplied articles, so no progressive framing is present.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑aligned outlets are not represented in the provided material, so no neutral reporting is available.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative Fox pieces stress the imminent security gamble, painting Lukashenko’s warning as a direct response to NATO provocation and framing the Yars loading as a necessary deterrent for Russian sovereignty.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the twin moves raise the risk of rapid escalation on Europe’s eastern flank, potentially affecting energy prices and travel safety. Watch for NATO’s diplomatic response and any official statements from Belarus or Moscow in the coming days.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Board of Peace and Egypt finalize training program for a new Gaza police force",
-          "summary": "The joint agreement aims to create a civilian security unit in Gaza to replace Hamas rule, with training to be conducted in Egypt and support from Israeli officials, marking a diplomatic effort to stabilize the enclave.",
-          "tags": [
-            "#Gaza",
-            "#Egypt",
-            "#police"
-          ],
-          "source_ids": [
-            1,
-            14
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
-            "imageSearchQuery": "Board of Peace Gaza police training Egypt Cairo",
-            "caption": "Board of Peace officials sign in Cairo to launch a civilian police force that could replace Hamas rule in Gaza.",
-            "biasLeft": "The New York Times frames the deal as a hopeful step by Board of Peace officials working with Israel’s new Prime Minister Gadi Eisenkot after Benjamin Netanyahu’s ouster. It underscores the humanitarian angle, suggesting the civilian force could bring stability and better governance to the enclave. The language leans toward optimism about a post‑Hamas political order.",
-            "biasNeutral": "The BBC report sticks to the basics: a deal was signed in Cairo for Egypt to train a new civilian Gaza police force. It notes the force is intended to help govern Gaza as part of a broader plan to transfer authority away from Hamas. The piece avoids editorializing and simply states the facts.",
-            "biasRight": "No right‑leaning source covering this specific story was provided in the supplied articles.",
-            "reflection": "For everyday citizens, the deal signals a possible shift in how security and everyday life will be managed in Gaza, which could affect everything from travel to aid distribution. In the next few days watch for announcements about training timelines, the composition of the force, and reactions from Hamas and the broader Palestinian public."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg\" alt=\"Board of Peace officials sign in Cairo to launch a civilian police force that could replace Hamas rule in Gaza.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Board of Peace officials sign in Cairo to launch a civilian police force that could replace Hamas rule in Gaza.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the deal as a hopeful step by Board of Peace officials working with Israel’s new Prime Minister Gadi Eisenkot after Benjamin Netanyahu’s ouster. It underscores the humanitarian angle, suggesting the civilian force could bring stability and better governance to the enclave. The language leans toward optimism about a post‑Hamas political order.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the basics: a deal was signed in Cairo for Egypt to train a new civilian Gaza police force. It notes the force is intended to help govern Gaza as part of a broader plan to transfer authority away from Hamas. The piece avoids editorializing and simply states the facts.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source covering this specific story was provided in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the deal signals a possible shift in how security and everyday life will be managed in Gaza, which could affect everything from travel to aid distribution. In the next few days watch for announcements about training timelines, the composition of the force, and reactions from Hamas and the broader Palestinian public.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Israel sees protests and new Moroccan ambassador amid shifting regional ties",
-          "summary": "Police used water cannons and stun grenades to disperse anti-government demonstrations across Israel, while Morocco appointed its first ambassador to Jerusalem, highlighting both internal unrest and expanding diplomatic relations in the Middle East.",
-          "tags": [
-            "#Israel",
-            "#Morocco",
-            "#protests"
-          ],
-          "source_ids": [
-            8,
-            10
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "Israeli police blast protesters with water cannons as Netanyahu calls to 'bring down' government",
-              "url": "https://www.foxnews.com/world/israeli-police-blast-protesters-water-cannons-netanyahu-calls-bring-down-government"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/gadi-eisenkot-israeli-pm.jpg",
-            "imageSearchQuery": "Jerusalem Chords Bridge protest water cannons Israel 2026",
-            "caption": "Police unleash water‑cannon fire on demonstrators near Jerusalem’s Chords Bridge as anti‑Netanyahu riots erupt.",
-            "biasLeft": "The New York Times frames Morocco’s first ambassador to Israel as a diplomatic milestone that both celebrates growing ties and sparks backlash from critics who view the move as a betrayal of Palestinian solidarity. It highlights Zineb Bentahila’s long‑standing role in easing relations and underscores the moral debate surrounding normalization with a regime accused of human‑rights abuses.",
-            "biasNeutral": "No center‑leaning outlet is represented in the supplied articles.",
-            "biasRight": "Fox News zeroes in on the law‑and‑order fallout, describing police deploying water cannons and stun grenades while Netanyahu urges the opposition to bring down the government. The piece stresses the security threat posed by the riots and frames the unrest as a direct challenge to the prime minister’s authority.",
-            "reflection": "For everyday Israelis, the dual story signals a volatile mix: domestic unrest that could disrupt daily life and a new diplomatic channel that may reshape trade and travel opportunities. Watch how the government balances crackdowns on protests with the rollout of the Moroccan embassy in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/gadi-eisenkot-israeli-pm.jpg\" alt=\"Police unleash water‑cannon fire on demonstrators near Jerusalem’s Chords Bridge as anti‑Netanyahu riots erupt.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Police unleash water‑cannon fire on demonstrators near Jerusalem’s Chords Bridge as anti‑Netanyahu riots erupt.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames Morocco’s first ambassador to Israel as a diplomatic milestone that both celebrates growing ties and sparks backlash from critics who view the move as a betrayal of Palestinian solidarity. It highlights Zineb Bentahila’s long‑standing role in easing relations and underscores the moral debate surrounding normalization with a regime accused of human‑rights abuses.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No center‑leaning outlet is represented in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News zeroes in on the law‑and‑order fallout, describing police deploying water cannons and stun grenades while Netanyahu urges the opposition to bring down the government. The piece stresses the security threat posed by the riots and frames the unrest as a direct challenge to the prime minister’s authority.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Israelis, the dual story signals a volatile mix: domestic unrest that could disrupt daily life and a new diplomatic channel that may reshape trade and travel opportunities. Watch how the government balances crackdowns on protests with the rollout of the Moroccan embassy in the coming days.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Series of global issues from cyber‑hacking surge to Ebola outbreak and climate payouts",
-          "summary": "An AI‑driven hacking tool has accelerated cyber attacks on major brands, a U.S. law overrides a Trump veto on Epstein victim files, senators clash over Nvidia chip exports to China, the UK proposes abolishing the House of Lords, Congo battles a spreading Ebola threat, Iran circumvents sanctions using gold, and the UN distributes climate‑damage funds to five vulnerable nations.",
-          "tags": [
-            "#cybersecurity",
-            "#Epstein",
-            "#Nvidia",
-            "#UK",
-            "#Ebola",
-            "#Iran",
-            "#climate"
-          ],
-          "source_ids": [
-            3,
-            4,
-            6,
-            7,
-            9,
-            12,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-              "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-              "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-              "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
-              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Five countries first to receive cash from UN loss and damage climate fund",
-              "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-            "imageSearchQuery": "AI hacking tool cyber attack surge 2024",
-            "caption": "An AI‑driven script spawns a wave of ransomware attacks on global brands, exposing a new “chaos phase” in cyber security.",
-            "biasLeft": "The New York Times frames the Ebola crisis as a human tragedy, stressing the failure of health systems and the disproportionate risk to vulnerable populations along the Congo River. Its Iran piece paints gold smuggling as a moral breach, highlighting how ordinary citizens suffer under a regime that sidesteps sanctions. Both stories lean toward systemic accountability and the human cost of policy choices.",
-            "biasNeutral": "BBC reports stick to the facts: a rapid uptick in hacking incidents, the legislative tug‑of‑war over Epstein files, and a combative hearing on chip exports to China. The tone is descriptive, offering data points and quotes without overt moral judgment, and it flags unanswered questions about the scale and motives behind each event.",
-            "biasRight": "No right‑leaning outlets are represented in the supplied articles, so a conservative angle is absent from this set.",
-            "reflection": "For everyday people, the AI‑powered hack surge means more chances of personal data leaks and service disruptions, while the Ebola threat underscores how quickly a regional outbreak can become a global health emergency. Watch for official advisories on new cyber‑security patches and WHO updates on containment efforts in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"An AI‑driven script spawns a wave of ransomware attacks on global brands, exposing a new “chaos phase” in cyber security.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">An AI‑driven script spawns a wave of ransomware attacks on global brands, exposing a new “chaos phase” in cyber security.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the Ebola crisis as a human tragedy, stressing the failure of health systems and the disproportionate risk to vulnerable populations along the Congo River. Its Iran piece paints gold smuggling as a moral breach, highlighting how ordinary citizens suffer under a regime that sidesteps sanctions. Both stories lean toward systemic accountability and the human cost of policy choices.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC reports stick to the facts: a rapid uptick in hacking incidents, the legislative tug‑of‑war over Epstein files, and a combative hearing on chip exports to China. The tone is descriptive, offering data points and quotes without overt moral judgment, and it flags unanswered questions about the scale and motives behind each event.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlets are represented in the supplied articles, so a conservative angle is absent from this set.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the AI‑powered hack surge means more chances of personal data leaks and service disruptions, while the Ebola threat underscores how quickly a regional outbreak can become a global health emergency. Watch for official advisories on new cyber‑security patches and WHO updates on containment efforts in the coming days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/russian-yars-ballistic.jpg\" alt=\"Lukashenko vows to fire a Russian Oreshnik missile from Belarus if NATO strikes, just as Russia slides a Yars ICBM into a silo near Moscow.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Lukashenko vows to fire a Russian Oreshnik missile from Belarus if NATO strikes, just as Russia slides a Yars ICBM into a silo near Moscow.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning outlets did not cover this specific topic in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center or wire services did not cover this specific topic in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News frames Lukashenko&#39;s threat as a defensive response to NATO aggression, highlighting Belarusian sovereignty and the readiness of Russian strategic weapons. It also underscores Russia&#39;s bolstering of its nuclear posture near Moscow and increased logistics to Kaliningrad, casting the moves as a security imperative. The tone suggests a warning to Western policymakers about the costs of escalation.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The pairing of a Belarusian launch threat with a fresh ICBM deployment raises the risk of a rapid nuclear escalation that could spill over into everyday life, from market volatility to heightened civil defense alerts. Watch for any NATO or U.S. diplomatic statements and for further Russian missile movements, which would signal how far the brink is being pushed.</p>"
         }
       ],
       "rawCount": 15
@@ -225,21 +186,21 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "AI tools are accelerating cyberattacks, targeting businesses and individuals",
-          "summary": "In the past two months, hackers have leveraged generative AI to automate credential harvesting and blackmail, increasing the frequency and sophistication of breaches. The trend raises concerns for both corporate security teams and everyday users whose personal data is at risk.",
+          "headline": "Global cyber‑attack wave spikes in two months, with AI‑driven hackers targeting personal data",
+          "summary": "A sharp rise in ransomware and data‑theft incidents has hit major brands and ordinary users alike, driven in part by AI tools that automate credential harvesting. Security experts warn the surge could strain businesses and expose more consumers to identity fraud.",
           "tags": [
             "#cybersecurity",
-            "#AI",
-            "#hackers"
+            "#hacking",
+            "#AI"
           ],
           "source_ids": [
-            2,
-            12
+            0,
+            13
           ],
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
-              "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+              "title": "We have never seen this many cyber-attacks. This is why they're happening",
               "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
             },
             {
@@ -249,27 +210,64 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-            "imageSearchQuery": "AI hacking tool cyberattack surge 2024",
-            "caption": "A new AI‑driven hacking utility is turbo‑charging attacks on corporations and everyday users alike.",
-            "biasLeft": "The New York Times frames the story as a privacy crisis, stressing how AI lets criminals plunder personal health and consumer data for blackmail. It highlights the human toll on victims and calls out systemic laxity in protecting sensitive information. The tone is urgent, urging tighter regulation and stronger safeguards for individuals.",
-            "biasNeutral": "BBC News reports the sheer volume of recent attacks, noting an \"explosion\" in activity linked to a specific AI tool. It sticks to concrete incidents—service outages and breaches at major brands—while pointing out that the technology is amplifying existing threats. The coverage stays factual, leaving room for experts to explain the underlying mechanics.",
-            "biasRight": "No right‑leaning outlet covered this particular topic in the supplied articles.",
-            "reflection": "For anyone with an online presence, the rise of AI‑powered hacking means phishing emails and ransomware will become more convincing and faster to deploy. Keep an eye on alerts about new AI‑based attack kits or spikes in credential‑stealing campaigns over the next few days, and consider tightening multi‑factor authentication and backup routines."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/2026-11-20-ransomware-index/2026-11-20-ransomware-index-mediumSquareAt3X-v3.png",
+            "imageSearchQuery": "AI cyber attack wave personal data breach 2026",
+            "caption": "Hackers wield AI tools to pry open personal data vaults as attacks surge worldwide.",
+            "biasLeft": "The NYT frames the surge as a human‑centred crisis, stressing that AI‑driven criminals are hunting easy targets and extorting patients and consumers. It underscores the violation of privacy and the moral cost of unchecked tech. The tone is alarmist about the exploitation of vulnerable individuals.",
+            "biasNeutral": "The BBC sticks to the hard numbers, noting an unprecedented spike in attacks over the past two months and that both services and major brands are being hit. It points to the scale of the problem without assigning blame, and hints at underlying causes without speculation.",
+            "biasRight": "No right‑leaning source was provided in the material, so a conservative perspective is absent.",
+            "reflection": "For everyday people, the wave means a higher chance that their personal details—medical records, credit info, or social media data—could be stolen and leveraged for extortion. Watch for alerts from your bank or health provider and any sudden spikes in ransomware ransom notes over the next few days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"A new AI‑driven hacking utility is turbo‑charging attacks on corporations and everyday users alike.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A new AI‑driven hacking utility is turbo‑charging attacks on corporations and everyday users alike.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the story as a privacy crisis, stressing how AI lets criminals plunder personal health and consumer data for blackmail. It highlights the human toll on victims and calls out systemic laxity in protecting sensitive information. The tone is urgent, urging tighter regulation and stronger safeguards for individuals.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC News reports the sheer volume of recent attacks, noting an &quot;explosion&quot; in activity linked to a specific AI tool. It sticks to concrete incidents—service outages and breaches at major brands—while pointing out that the technology is amplifying existing threats. The coverage stays factual, leaving room for experts to explain the underlying mechanics.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet covered this particular topic in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone with an online presence, the rise of AI‑powered hacking means phishing emails and ransomware will become more convincing and faster to deploy. Keep an eye on alerts about new AI‑based attack kits or spikes in credential‑stealing campaigns over the next few days, and consider tightening multi‑factor authentication and backup routines.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/15/multimedia/2026-11-20-ransomware-index/2026-11-20-ransomware-index-mediumSquareAt3X-v3.png\" alt=\"Hackers wield AI tools to pry open personal data vaults as attacks surge worldwide.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers wield AI tools to pry open personal data vaults as attacks surge worldwide.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the surge as a human‑centred crisis, stressing that AI‑driven criminals are hunting easy targets and extorting patients and consumers. It underscores the violation of privacy and the moral cost of unchecked tech. The tone is alarmist about the exploitation of vulnerable individuals.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the hard numbers, noting an unprecedented spike in attacks over the past two months and that both services and major brands are being hit. It points to the scale of the problem without assigning blame, and hints at underlying causes without speculation.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source was provided in the material, so a conservative perspective is absent.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the wave means a higher chance that their personal details—medical records, credit info, or social media data—could be stolen and leveraged for extortion. Watch for alerts from your bank or health provider and any sudden spikes in ransomware ransom notes over the next few days.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "U.S. states sue OpenAI, Anthropic and others, accusing them of developing AI as 'ultrahazardous' technology",
-          "summary": "A coalition of states led by New Mexico filed a federal lawsuit demanding stricter safeguards, likening advanced AI systems to nuclear weapons in their potential harm. The case could force the industry to adopt new oversight mechanisms before further deployment.",
+          "headline": "Amazon expands drone delivery as rivalry with Walmart intensifies over ultra‑fast shipping",
+          "summary": "Amazon is rolling out its Prime Air service to new U.S. markets, promising minute‑level deliveries for everyday items, while Walmart pours billions into its own logistics network to keep pace. The competition could reshape how Americans receive online orders, especially during peak holiday periods.",
           "tags": [
-            "#AIregulation",
-            "#lawsuit",
-            "#technology"
+            "#Amazon",
+            "#Walmart",
+            "#droneDelivery",
+            "#retail"
           ],
           "source_ids": [
-            9
+            2,
+            5
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
+              "url": "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Amazon versus Walmart – the race for faster delivery",
+              "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/amazondronereadyfortakeoff.png",
+            "imageSearchQuery": "Amazon drone delivery expansion Prime Air last‑minute shipping",
+            "caption": "An Amazon delivery drone readies for take‑off as the retailer races Walmart to ultra‑fast doorstep service.",
+            "biasLeft": "No left‑leaning source covered this story in the provided set.",
+            "biasNeutral": "The BBC piece frames the competition as a high‑stakes money race, noting that Amazon and Walmart are pouring billions into speedier logistics without taking sides. It sticks to the facts—investment amounts, timeline hints, and the broader question of which model will dominate the market.",
+            "biasRight": "Fox Tech highlights the consumer benefit, portraying Amazon’s drone rollout as a relief for last‑minute shoppers who can now get gifts and essentials within minutes. The tone emphasizes convenience and market leadership rather than regulatory or labor concerns.",
+            "reflection": "For everyday shoppers, faster drone deliveries could mean getting needed items before a deadline without stepping out, reshaping how we plan purchases. Keep an eye on any new city approvals or pilot launches in the next few days—they’ll signal how quickly the service will move from niche to mainstream."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/amazondronereadyfortakeoff.png\" alt=\"An Amazon delivery drone readies for take‑off as the retailer races Walmart to ultra‑fast doorstep service.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">An Amazon delivery drone readies for take‑off as the retailer races Walmart to ultra‑fast doorstep service.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning source covered this story in the provided set.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece frames the competition as a high‑stakes money race, noting that Amazon and Walmart are pouring billions into speedier logistics without taking sides. It sticks to the facts—investment amounts, timeline hints, and the broader question of which model will dominate the market.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech highlights the consumer benefit, portraying Amazon’s drone rollout as a relief for last‑minute shoppers who can now get gifts and essentials within minutes. The tone emphasizes convenience and market leadership rather than regulatory or labor concerns.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday shoppers, faster drone deliveries could mean getting needed items before a deadline without stepping out, reshaping how we plan purchases. Keep an eye on any new city approvals or pilot launches in the next few days—they’ll signal how quickly the service will move from niche to mainstream.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Twenty‑seven U.S. states sue OpenAI, Anthropic and others, likening AI risks to nuclear weapons",
+          "summary": "The states argue that unchecked AI development poses 'ultrahazardous' threats to public safety and demand stricter oversight and safety testing. The lawsuit could force the industry to adopt rigorous risk‑assessment protocols before releasing powerful models.",
+          "tags": [
+            "#AI",
+            "#regulation",
+            "#legal"
+          ],
+          "source_ids": [
+            10
           ],
           "sources": [
             {
@@ -280,29 +278,58 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "US states lawsuit OpenAI Anthropic AI ultrahazardous technology",
-            "caption": "State attorneys general argue AI development is as risky as nuclear weapons in a federal court filing.",
-            "biasLeft": "Progressive outlets frame the lawsuit as a necessary check on corporate power, stressing the existential risk AI poses to society. They highlight the analogy to nuclear weapons to underscore the urgency of government oversight. The coverage leans heavily on the potential harm to marginalized communities if AI safety is ignored.",
-            "biasNeutral": "No neutral or wire service coverage of this specific lawsuit was provided in the supplied articles.",
-            "biasRight": "No conservative or right‑leaning coverage of this specific lawsuit was provided in the supplied articles.",
-            "reflection": "For everyday users, the case could dictate how quickly safety features are built into the chatbots they rely on. Watch for the court's initial ruling or any injunction in the coming days, as it will signal how aggressively regulators will intervene in AI development."
+            "imageSearchQuery": "U.S. states lawsuit OpenAI Anthropic AI risk nuclear weapons",
+            "caption": "State attorneys general gather in a federal courtroom, demanding stricter safeguards for AI tools they liken to nuclear weapons.",
+            "biasLeft": "The left‑leaning coverage frames the lawsuit as a moral imperative, branding AI development as an \"ultrahazardous activity\" that could threaten public safety. It stresses systemic risk, urging courts to treat AI with the same precautionary standards applied to nuclear tech. The language leans heavily on the need for collective responsibility and regulatory oversight.",
+            "biasNeutral": "No neutral or centrist outlet is represented in the supplied articles.",
+            "biasRight": "No conservative or right‑leaning outlet is represented in the supplied articles.",
+            "reflection": "For everyday citizens, the case could shape how quickly powerful AI tools appear in consumer apps, affecting privacy, job security, and misinformation exposure. Watch the court's next filing deadline and any statements from the companies—those will signal whether stricter safeguards are on the horizon."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg\" alt=\"State attorneys general argue AI development is as risky as nuclear weapons in a federal court filing.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">State attorneys general argue AI development is as risky as nuclear weapons in a federal court filing.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets frame the lawsuit as a necessary check on corporate power, stressing the existential risk AI poses to society. They highlight the analogy to nuclear weapons to underscore the urgency of government oversight. The coverage leans heavily on the potential harm to marginalized communities if AI safety is ignored.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire service coverage of this specific lawsuit was provided in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning coverage of this specific lawsuit was provided in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, the case could dictate how quickly safety features are built into the chatbots they rely on. Watch for the court&#39;s initial ruling or any injunction in the coming days, as it will signal how aggressively regulators will intervene in AI development.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg\" alt=\"State attorneys general gather in a federal courtroom, demanding stricter safeguards for AI tools they liken to nuclear weapons.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">State attorneys general gather in a federal courtroom, demanding stricter safeguards for AI tools they liken to nuclear weapons.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning coverage frames the lawsuit as a moral imperative, branding AI development as an &quot;ultrahazardous activity&quot; that could threaten public safety. It stresses systemic risk, urging courts to treat AI with the same precautionary standards applied to nuclear tech. The language leans heavily on the need for collective responsibility and regulatory oversight.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or centrist outlet is represented in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning outlet is represented in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the case could shape how quickly powerful AI tools appear in consumer apps, affecting privacy, job security, and misinformation exposure. Watch the court&#39;s next filing deadline and any statements from the companies—those will signal whether stricter safeguards are on the horizon.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Nvidia faces congressional scrutiny over alleged chip smuggling and CEO’s personal disclosures",
-          "summary": "In separate hearings, the Commerce Secretary defended the agency against claims of “fake news” about chip smuggling, while Nvidia’s chief executive Jensen Huang was questioned about undisclosed foreign relationships that could pose security risks. Lawmakers are probing both the company’s supply‑chain compliance and potential blackmail vulnerabilities.",
+          "id": "topic-4",
+          "headline": "Crypto thefts top $9 billion in 2025, driven by a $6.3 billion Binance hack",
+          "summary": "Researchers report record‑high losses from cryptocurrency scams and thefts, with a single Binance breach accounting for a large share of the total. The surge underscores the challenges regulators face in policing a largely unregulated digital‑asset market.",
           "tags": [
-            "#Nvidia",
-            "#Congress",
-            "#chipsmuggling",
-            "#security"
+            "#crypto",
+            "#theft",
+            "#Binance"
           ],
           "source_ids": [
-            4,
-            13,
-            14
+            4
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Crypto thefts soar past $9bn to new high, researchers say",
+              "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+            "imageSearchQuery": "Binance hack 2025 $6.3 billion crypto theft",
+            "caption": "The Binance logo looms over a digital vault as researchers tally a $9 bn wave of crypto thefts, topped by a $6.3 bn breach.",
+            "biasLeft": "Left‑leaning outlets are not represented in the supplied material, so no progressive framing can be identified.",
+            "biasNeutral": "The neutral BBC piece sticks to the numbers: total crypto thefts topped $9 bn in 2025, with a $6.3 bn loss linked to a single Binance hack. It highlights the scale without assigning blame or policy judgment.",
+            "biasRight": "Right‑leaning coverage is not present in the provided source, so no conservative emphasis on economic or security implications can be reported.",
+            "reflection": "For everyday investors, the surge signals that even major exchanges are vulnerable, urging tighter personal security and scrutiny of platform safeguards. Watch for any official Binance response or regulatory action in the coming days, as those will shape market confidence."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg\" alt=\"The Binance logo looms over a digital vault as researchers tally a $9 bn wave of crypto thefts, topped by a $6.3 bn breach.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">The Binance logo looms over a digital vault as researchers tally a $9 bn wave of crypto thefts, topped by a $6.3 bn breach.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied material, so no progressive framing can be identified.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral BBC piece sticks to the numbers: total crypto thefts topped $9 bn in 2025, with a $6.3 bn loss linked to a single Binance hack. It highlights the scale without assigning blame or policy judgment.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is not present in the provided source, so no conservative emphasis on economic or security implications can be reported.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, the surge signals that even major exchanges are vulnerable, urging tighter personal security and scrutiny of platform safeguards. Watch for any official Binance response or regulatory action in the coming days, as those will shape market confidence.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "US lawmakers confront Nvidia chip smuggling and new export bans, sparking tensions with China",
+          "summary": "A heated Senate hearing saw the Commerce Secretary label critics' claims as 'fake news' while officials pressed Nvidia executives over alleged illicit chip shipments, and new U.S. restrictions threaten Chinese AI firms that rely on advanced GPUs. The dispute raises questions about national security, supply chains and the future of AI development.",
+          "tags": [
+            "#Nvidia",
+            "#chipExport",
+            "#China",
+            "#USpolicy"
+          ],
+          "source_ids": [
+            6,
+            9
           ],
           "sources": [
             {
@@ -311,87 +338,21 @@
               "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "Right (Fox Tech)",
-              "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
-              "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
-            },
-            {
               "source": "Left (NYT Tech)",
-              "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-              "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+              "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+              "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-            "imageSearchQuery": "Nvidia chip smuggling congressional hearing Jensen Huang testimony",
-            "caption": "Nvidia’s CEO Jensen Huang faces a tense Capitol Hill hearing as senators grill him over alleged chip export violations and undisclosed foreign affairs.",
-            "biasLeft": "The New York Times frames Huang’s admission of additional foreign affairs as a breach of trust, stressing the ethical implications and potential abuse of power. It foregrounds the discrepancy between his earlier testimony and the new revelations, hinting at a systemic issue of accountability among tech elites. The tone is cautionary, suggesting that personal misconduct could have broader national‑security ramifications.",
-            "biasNeutral": "BBC reports the hearing in a matter‑of‑fact style, quoting both the Commerce Secretary’s dismissal of “fake news” and a Republican senator’s sharp rebuke. It sticks to the procedural details of the smuggling accusations without delving into speculation. The article underscores the political tension without assigning blame, leaving the outcome open.",
-            "biasRight": "Fox News spotlights the security angle, linking Huang’s undisclosed affairs with foreign nationals to possible blackmail threats. It emphasizes the risk to American technological supremacy and frames the episode as a failure to safeguard critical AI hardware. The coverage leans on the narrative of foreign exploitation and the need for tougher export controls.",
-            "reflection": "For investors and policymakers, the hearings could trigger tighter export regulations that affect Nvidia’s supply chain and stock performance. Watch for any congressional subpoenas, SEC filings, or new export‑control rules in the coming days, as they will signal how seriously Washington is taking the alleged violations."
+            "imageSearchQuery": "Nvidia chip smuggling hearing US lawmakers",
+            "caption": "Nvidia CEO Jensen Lutnick faces a storm of questions as senators accuse the company of facilitating illegal chip exports.",
+            "biasLeft": "The NYT frames the export bans as a humanitarian and economic blow to Chinese AI firms, stressing how they are left scrambling with inadequate domestic chip capabilities. It casts the U.S. policy as a power play that turns Chinese innovators into \"cannon fodder\" and highlights the human cost of the tech cold war.",
+            "biasNeutral": "The BBC sticks to the facts of the Capitol Hill hearing, noting the Commerce Secretary’s claim of \"fake news\" and a Republican’s warning that the administration is \"hurting your country.\" It reports the back‑and‑forth without assigning moral weight, focusing on who said what.",
+            "biasRight": "Right‑leaning outlets did not cover this specific topic in the articles provided.",
+            "reflection": "For everyday people, tighter chip export rules could push up prices for AI‑powered services and limit the rollout of new tech. Watch for any legislative moves or enforcement announcements in the next few days—they’ll signal how deep the trade friction will run and whether U.S. companies face new compliance hurdles."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Nvidia’s CEO Jensen Huang faces a tense Capitol Hill hearing as senators grill him over alleged chip export violations and undisclosed foreign affairs.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia’s CEO Jensen Huang faces a tense Capitol Hill hearing as senators grill him over alleged chip export violations and undisclosed foreign affairs.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames Huang’s admission of additional foreign affairs as a breach of trust, stressing the ethical implications and potential abuse of power. It foregrounds the discrepancy between his earlier testimony and the new revelations, hinting at a systemic issue of accountability among tech elites. The tone is cautionary, suggesting that personal misconduct could have broader national‑security ramifications.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC reports the hearing in a matter‑of‑fact style, quoting both the Commerce Secretary’s dismissal of “fake news” and a Republican senator’s sharp rebuke. It sticks to the procedural details of the smuggling accusations without delving into speculation. The article underscores the political tension without assigning blame, leaving the outcome open.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News spotlights the security angle, linking Huang’s undisclosed affairs with foreign nationals to possible blackmail threats. It emphasizes the risk to American technological supremacy and frames the episode as a failure to safeguard critical AI hardware. The coverage leans on the narrative of foreign exploitation and the need for tougher export controls.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For investors and policymakers, the hearings could trigger tighter export regulations that affect Nvidia’s supply chain and stock performance. Watch for any congressional subpoenas, SEC filings, or new export‑control rules in the coming days, as they will signal how seriously Washington is taking the alleged violations.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Amazon and Walmart pour billions into ultra‑fast delivery, intensifying competition for next‑day service",
-          "summary": "Both retailers are expanding logistics networks, adding fulfillment centers and autonomous vehicles to cut delivery times to under 24 hours. The race could reshape consumer expectations and put pressure on smaller merchants to keep up.",
-          "tags": [
-            "#ecommerce",
-            "#logistics",
-            "#delivery"
-          ],
-          "source_ids": [
-            3
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Amazon versus Walmart – the race for faster delivery",
-              "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-            "imageSearchQuery": "Amazon Walmart ultra fast delivery race",
-            "caption": "Amazon and Walmart are throwing billions into logistics to make next‑day delivery the new norm.",
-            "biasLeft": "No left‑leaning coverage is present in the provided articles.",
-            "biasNeutral": "The BBC piece sticks to the numbers: both firms are committing billions to speed up last‑mile logistics, expanding fulfillment centers and testing new transport modes. It frames the story as a head‑to‑head competition, asking which retailer will lock down the next‑day market. It also notes the consumer expectation shift toward instant fulfillment.",
-            "biasRight": "No right‑leaning coverage is present in the provided articles.",
-            "reflection": "For shoppers, the battle means faster access to a wider range of products, but also higher prices to cover the massive infrastructure spend. Keep an eye on announcements of new fulfillment hubs or partnership deals in the next few days—they’ll signal which company is gaining the upper hand."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg\" alt=\"Amazon and Walmart are throwing billions into logistics to make next‑day delivery the new norm.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Amazon and Walmart are throwing billions into logistics to make next‑day delivery the new norm.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning coverage is present in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece sticks to the numbers: both firms are committing billions to speed up last‑mile logistics, expanding fulfillment centers and testing new transport modes. It frames the story as a head‑to‑head competition, asking which retailer will lock down the next‑day market. It also notes the consumer expectation shift toward instant fulfillment.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage is present in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For shoppers, the battle means faster access to a wider range of products, but also higher prices to cover the massive infrastructure spend. Keep an eye on announcements of new fulfillment hubs or partnership deals in the next few days—they’ll signal which company is gaining the upper hand.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Crypto thefts top $9 billion in 2024, driven by a $6.3 billion Binance hack",
-          "summary": "Researchers report a sharp rise in crypto‑related losses, with the Binance breach alone accounting for a record‑size theft that has prompted calls for stronger exchange security and clearer regulatory guidance. Investors are left grappling with heightened risk in the digital‑asset market.",
-          "tags": [
-            "#crypto",
-            "#theft",
-            "#Binance",
-            "#security"
-          ],
-          "source_ids": [
-            1
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Crypto thefts soar past $9bn to new high, researchers say",
-              "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-            "imageSearchQuery": "Binance hack 2024 crypto theft $6.3bn $9bn losses",
-            "caption": "Crypto crime hits a new peak as a $6.3 billion Binance breach pushes 2024 thefts past $9 billion.",
-            "biasLeft": "Left‑leaning outlets did not cover this specific story in the supplied articles.",
-            "biasNeutral": "The BBC piece sticks to the numbers, noting total crypto thefts topping $9 billion and tying most of the surge to a $6.3 billion hack of Binance. It frames the data as a research finding without assigning blame or policy prescriptions. The tone is factual and avoids speculation about causes beyond the breach itself.",
-            "biasRight": "Right‑leaning outlets did not cover this specific story in the supplied articles.",
-            "reflection": "For anyone holding digital assets, the scale of the Binance breach underscores how vulnerable even large platforms can be, prompting a reassessment of personal security measures. Watch for regulatory responses or Binance's next steps in compensation, as those will shape market confidence in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg\" alt=\"Crypto crime hits a new peak as a $6.3 billion Binance breach pushes 2024 thefts past $9 billion.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Crypto crime hits a new peak as a $6.3 billion Binance breach pushes 2024 thefts past $9 billion.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this specific story in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece sticks to the numbers, noting total crypto thefts topping $9 billion and tying most of the surge to a $6.3 billion hack of Binance. It frames the data as a research finding without assigning blame or policy prescriptions. The tone is factual and avoids speculation about causes beyond the breach itself.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning outlets did not cover this specific story in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone holding digital assets, the scale of the Binance breach underscores how vulnerable even large platforms can be, prompting a reassessment of personal security measures. Watch for regulatory responses or Binance&#39;s next steps in compensation, as those will shape market confidence in the coming days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Nvidia CEO Jensen Lutnick faces a storm of questions as senators accuse the company of facilitating illegal chip exports.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia CEO Jensen Lutnick faces a storm of questions as senators accuse the company of facilitating illegal chip exports.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the export bans as a humanitarian and economic blow to Chinese AI firms, stressing how they are left scrambling with inadequate domestic chip capabilities. It casts the U.S. policy as a power play that turns Chinese innovators into &quot;cannon fodder&quot; and highlights the human cost of the tech cold war.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts of the Capitol Hill hearing, noting the Commerce Secretary’s claim of &quot;fake news&quot; and a Republican’s warning that the administration is &quot;hurting your country.&quot; It reports the back‑and‑forth without assigning moral weight, focusing on who said what.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning outlets did not cover this specific topic in the articles provided.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, tighter chip export rules could push up prices for AI‑powered services and limit the rollout of new tech. Watch for any legislative moves or enforcement announcements in the next few days—they’ll signal how deep the trade friction will run and whether U.S. companies face new compliance hurdles.</p>"
         }
       ],
       "rawCount": 15
@@ -400,106 +361,113 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "UK prime minister’s ten‑year plan proposes scrapping the House of Lords for an indirectly elected chamber",
-          "summary": "The Burnham administration aims to overhaul Parliament by replacing the unelected Lords with a new senate, a move that has prompted questions from Buckingham Palace and sparked debate about legislative oversight. Reporters break down how the reform could affect everyday citizens in areas like housing, health and welfare.",
+          "headline": "Cyberattacks surge worldwide, targeting brands and services over two months",
+          "summary": "The frequency of hacking incidents has risen sharply, affecting everything from consumer websites to major corporations, prompting urgent calls for stronger defenses.",
           "tags": [
-            "#UKPolitics",
-            "#ParliamentReform",
-            "#BurnhamPlan"
+            "#cybersecurity",
+            "#hacking"
           ],
           "source_ids": [
-            6,
-            8
+            0
           ],
           "sources": [
             {
               "source": "Neutral (BBC Business)",
-              "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-              "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+              "title": "We have never seen this many cyber-attacks. This is why they're happening",
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Burnham UK prime minister House of Lords reform 2024",
-            "caption": "Prime Minister Burnham outlines a ten‑year roadmap that would replace the hereditary House of Lords with an indirectly elected senate.",
-            "biasLeft": "Left‑leaning coverage is not present in the supplied articles.",
-            "biasNeutral": "Neutral outlets report that Burnham is confident he can allay Buckingham Palace’s worries about swapping the Lords for an indirectly elected chamber. They note the proposal is part of a broader ten‑year plan that also touches housing, health and welfare, but stop short of judging the reform’s merits.",
-            "biasRight": "Right‑leaning coverage is not present in the supplied articles.",
-            "reflection": "The reform could reshape how UK laws are checked, potentially speeding up or slowing down legislation that affects everyday services like health care and housing. In the coming days watch for the Palace’s formal response and the first parliamentary debate on the Senate proposal."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+            "imageSearchQuery": "global cyber attacks surge brands services two months",
+            "caption": "Hackers unleash a two‑month wave of attacks on major brands and online services.",
+            "biasLeft": "Progressive outlets are not represented in the supplied material, so no left‑leaning framing can be identified. Consequently we cannot point to any emphasis on regulatory reform or systemic inequality in this coverage.",
+            "biasNeutral": "The BBC focuses on the sheer volume of attacks, noting that the past two months have seen an unprecedented spike against both big brands and everyday services. It points to a mix of technical vulnerabilities and opportunistic criminal motives as drivers. The report sticks to observable data and avoids speculation about policy responses.",
+            "biasRight": "Conservative outlets are not represented in the supplied material, so no right‑leaning angle is evident. As a result we cannot describe any focus on economic cost, national security, or calls for stricter law‑enforcement action.",
+            "reflection": "For ordinary users this matters because a surge in attacks raises the risk of personal data leaks, service outages, and fraud. Keep an eye on alerts from the services you use and consider strengthening passwords or enabling two‑factor authentication in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg\" alt=\"Prime Minister Burnham outlines a ten‑year roadmap that would replace the hereditary House of Lords with an indirectly elected senate.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Prime Minister Burnham outlines a ten‑year roadmap that would replace the hereditary House of Lords with an indirectly elected senate.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage is not present in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets report that Burnham is confident he can allay Buckingham Palace’s worries about swapping the Lords for an indirectly elected chamber. They note the proposal is part of a broader ten‑year plan that also touches housing, health and welfare, but stop short of judging the reform’s merits.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is not present in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The reform could reshape how UK laws are checked, potentially speeding up or slowing down legislation that affects everyday services like health care and housing. In the coming days watch for the Palace’s formal response and the first parliamentary debate on the Senate proposal.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Hackers unleash a two‑month wave of attacks on major brands and online services.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers unleash a two‑month wave of attacks on major brands and online services.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets are not represented in the supplied material, so no left‑leaning framing can be identified. Consequently we cannot point to any emphasis on regulatory reform or systemic inequality in this coverage.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC focuses on the sheer volume of attacks, noting that the past two months have seen an unprecedented spike against both big brands and everyday services. It points to a mix of technical vulnerabilities and opportunistic criminal motives as drivers. The report sticks to observable data and avoids speculation about policy responses.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative outlets are not represented in the supplied material, so no right‑leaning angle is evident. As a result we cannot describe any focus on economic cost, national security, or calls for stricter law‑enforcement action.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary users this matters because a surge in attacks raises the risk of personal data leaks, service outages, and fraud. Keep an eye on alerts from the services you use and consider strengthening passwords or enabling two‑factor authentication in the coming days.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Japan ends deflation with a rate hike as the UK holds rates steady and US stocks swing between rally and steep drop",
-          "summary": "The Bank of Japan’s first interest‑rate increase in years signals the end of a long‑running deflationary spell, while the Bank of England surprised markets by keeping rates unchanged. In the United States, the S&P 500 rebounded after weeks of losses even as the Dow plunged over 1,500 points amid worries about AI spending and future Fed moves, highlighting volatile investor sentiment.",
+          "headline": "AI spending worries and rising rates trigger market tumble, while Japan pushes another rate hike",
+          "summary": "Concerns that spending on artificial‑intelligence projects could outpace profits, combined with expectations of higher interest rates, sent the Dow down over 1,500 points, and the Bank of Japan raised rates for the third time this year to curb inflation.",
           "tags": [
-            "#Finance",
-            "#InterestRates",
-            "#StockMarket"
+            "#AI",
+            "#stockmarket",
+            "#interestrates",
+            "#Japan"
           ],
           "source_ids": [
-            1,
-            5,
-            9,
-            14
+            4,
+            14,
+            7
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "Japan Declares Its Deflationary Days Over",
-              "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html"
-            },
-            {
-              "source": "Left (NYT Business)",
-              "title": "Stocks Rally After Weeks of Steep Losses",
-              "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
-            },
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+              "title": "The Tug of War Between A.I. and Interest Rates",
+              "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html"
             },
             {
               "source": "Right (Fox Business)",
               "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
               "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18Biz-Japan-BOJ-01-vkgb/18Biz-Japan-BOJ-01-vkgb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Bank of Japan rate hike end of deflation 2026",
-            "caption": "BOJ officials raise rates, marking Japan’s break from a long deflationary spell.",
-            "biasLeft": "The New York Times frames the BOJ move as a relief for ordinary households, highlighting how ending deflation could finally lift wages and reduce living‑cost stress. Its stock‑rally piece stresses the broader optimism that higher prices may restore consumer confidence after years of stagnation.",
-            "biasNeutral": "The BBC report sticks to the numbers: the UK’s Bank of England kept rates at 4% after a razor‑thin vote, noting analysts had expected a hike to tame inflation. It also flags a possible February increase, keeping the story balanced and forward‑looking.",
-            "biasRight": "Fox Business zeroes in on the market fallout, warning that a plunge in the Dow reflects renewed worries about AI‑driven spending and the Fed’s tightening path. The tone suggests the rate‑policy debate is a risk to investors and the broader economy.",
-            "reflection": "For everyday people, higher rates in Japan could mean more expensive loans but also a healthier economy, while the UK’s steady rates keep mortgage payments unchanged for now. Watch the next central‑bank minutes for hints of a rate move in the UK and the S&P’s reaction to US policy cues."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Dow plunge AI spending rate hike",
+            "caption": "The Dow nosedived over 1,500 points as investors wrestled with soaring AI costs and the prospect of higher interest rates.",
+            "biasLeft": "The NYT stresses that the AI‑driven rally many bullish investors are banking on is fragile, warning that higher rates and lingering AI‑related uncertainty could undercut the market. It frames the issue as a systemic tension between hype‑fuelled optimism and monetary tightening. The language hints at a cautious, people‑first perspective on market stability.",
+            "biasNeutral": "BBC sticks to the facts, noting the Bank of Japan’s third rate increase of the year as a move to curb inflation. It reports the policy shift without editorializing, simply placing it in the context of Japan’s longest streak of hikes since 1989. The focus is on concrete data and the central bank’s mandate.",
+            "biasRight": "Fox Business zeroes in on the immediate market fallout, highlighting the 1,500‑point Dow drop and investors’ reassessment of AI spending amid rising rate‑hike bets. The narrative stresses economic repercussions and the urgency for investors to brace for tighter monetary policy. It presents the story as a warning sign for market participants.",
+            "reflection": "For everyday investors, the combo of AI spending doubts and higher rates can erode portfolio returns and increase volatility. Keep an eye on upcoming Fed minutes and any new guidance on AI‑related capital allocation, as they will shape market sentiment in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18Biz-Japan-BOJ-01-vkgb/18Biz-Japan-BOJ-01-vkgb-mediumSquareAt3X.jpg\" alt=\"BOJ officials raise rates, marking Japan’s break from a long deflationary spell.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">BOJ officials raise rates, marking Japan’s break from a long deflationary spell.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the BOJ move as a relief for ordinary households, highlighting how ending deflation could finally lift wages and reduce living‑cost stress. Its stock‑rally piece stresses the broader optimism that higher prices may restore consumer confidence after years of stagnation.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to the numbers: the UK’s Bank of England kept rates at 4% after a razor‑thin vote, noting analysts had expected a hike to tame inflation. It also flags a possible February increase, keeping the story balanced and forward‑looking.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business zeroes in on the market fallout, warning that a plunge in the Dow reflects renewed worries about AI‑driven spending and the Fed’s tightening path. The tone suggests the rate‑policy debate is a risk to investors and the broader economy.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, higher rates in Japan could mean more expensive loans but also a healthier economy, while the UK’s steady rates keep mortgage payments unchanged for now. Watch the next central‑bank minutes for hints of a rate move in the UK and the S&amp;P’s reaction to US policy cues.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"The Dow nosedived over 1,500 points as investors wrestled with soaring AI costs and the prospect of higher interest rates.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">The Dow nosedived over 1,500 points as investors wrestled with soaring AI costs and the prospect of higher interest rates.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT stresses that the AI‑driven rally many bullish investors are banking on is fragile, warning that higher rates and lingering AI‑related uncertainty could undercut the market. It frames the issue as a systemic tension between hype‑fuelled optimism and monetary tightening. The language hints at a cautious, people‑first perspective on market stability.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC sticks to the facts, noting the Bank of Japan’s third rate increase of the year as a move to curb inflation. It reports the policy shift without editorializing, simply placing it in the context of Japan’s longest streak of hikes since 1989. The focus is on concrete data and the central bank’s mandate.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business zeroes in on the immediate market fallout, highlighting the 1,500‑point Dow drop and investors’ reassessment of AI spending amid rising rate‑hike bets. The narrative stresses economic repercussions and the urgency for investors to brace for tighter monetary policy. It presents the story as a warning sign for market participants.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, the combo of AI spending doubts and higher rates can erode portfolio returns and increase volatility. Keep an eye on upcoming Fed minutes and any new guidance on AI‑related capital allocation, as they will shape market sentiment in the coming days.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Stellantis to pause North American production in early 2027 as Nissan invests $1.4 bn in U.S. plants",
-          "summary": "Stellantis will temporarily shut assembly lines across its North American network to reduce inventory buildup and help dealers, while Nissan’s multi‑billion‑dollar investment will upgrade factories in Smyrna, Decherd and Canton and create roughly 1,500 jobs by 2030. The contrasting strategies illustrate divergent approaches to managing demand and capacity in the auto sector.",
+          "headline": "US firms announce major strategic shifts: biotech startup under fire, auto makers invest or pause, and Trump‑linked deals move forward",
+          "summary": "Colossal Biosciences faces scrutiny over its de‑extinction plans, Nissan pours $1.4 billion into U.S. plants, Stellantis will pause North‑American production in early 2027, while Elon Musk promotes a SpaceX share program for Trump‑linked accounts and Trump Media secures a merger with fusion company TAE.",
           "tags": [
-            "#Automotive",
-            "#Manufacturing",
-            "#Jobs"
+            "#business",
+            "#technology",
+            "#automotive",
+            "#politics"
           ],
           "source_ids": [
+            1,
+            10,
             11,
+            12,
             13
           ],
           "sources": [
             {
+              "source": "Left (NYT Business)",
+              "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+              "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Musk gives update on SpaceX shares for Trump Accounts",
+              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+            },
+            {
               "source": "Right (Fox Business)",
               "title": "Stellantis to pause production at North American plants in early 2027",
               "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
+              "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
             },
             {
               "source": "Right (Fox Business)",
@@ -508,87 +476,100 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Stellantis pause 2027, Nissan investment $1.4B, US plants",
-            "caption": "Stellantis shutters its North American lines for months while Nissan pours $1.4 billion into U.S. factories, reshaping the auto job map.",
-            "biasLeft": "Left‑leaning outlets did not cover this story in the provided articles.",
-            "biasNeutral": "Center‑leaning outlets did not cover this story in the provided articles.",
-            "biasRight": "Fox Business frames the Stellantis pause as a pragmatic move to curb inventory excess and protect dealers, while casting Nissan's $1.4 billion spend as a boost to American jobs and manufacturing competitiveness. The coverage stresses the economic upside of new hires and upgraded plants, and hints at the broader push to keep U.S. auto production sovereign. It also underscores how both moves reflect market‑driven adjustments rather than policy mandates.",
-            "reflection": "For workers and car buyers, the pause could mean fewer new models on dealer lots and a short‑term hiring freeze at Stellantis plants, while Nissan's investment promises up to 1,500 jobs through 2030. Watch for follow‑up statements on production schedules and inventory levels, as they will signal when the market will normalize."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Colossal Biosciences lab de‑extinction startup controversy",
+            "caption": "Researchers in a Colossal Biosciences facility examine gene sequences as the company battles regulatory scrutiny over its plan to bring extinct species back to life.",
+            "biasLeft": "Progressive outlets focus on the ethical and ecological risks of resurrecting extinct animals, framing Colossal’s work as a shortcut that bypasses essential oversight. They stress how the startup’s strategy could set a precedent for corporate‑driven wildlife manipulation without public input. The piece casts the regulatory evasion as a symptom of a broader problem where profit motives outrun environmental stewardship.",
+            "biasNeutral": "No centrist or wire service coverage of these specific developments appears in the provided articles.",
+            "biasRight": "Right‑leaning business reports spotlight the economic upside: Nissan’s $1.4 billion investment promises 1,500 new jobs, while Stellantis’ temporary plant pause is portrayed as a prudent inventory correction. Fox Business also highlights Trump‑linked deals as strategic moves, noting the merger with TAE Technologies as a step toward cutting‑edge energy and the SpaceX share plan as a way to involve younger supporters. The language leans toward market optimism and national‑competitive framing.",
+            "reflection": "These moves matter because they directly affect employment, investment flows, and the regulatory environment that shapes emerging technologies. Watch for any official response to Colossal’s regulatory gaps and for stock‑market reactions to Nissan’s investment and the Trump Media‑TAE merger in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&amp;tl=1\" alt=\"Stellantis shutters its North American lines for months while Nissan pours $1.4 billion into U.S. factories, reshaping the auto job map.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Stellantis shutters its North American lines for months while Nissan pours $1.4 billion into U.S. factories, reshaping the auto job map.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover this story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center‑leaning outlets did not cover this story in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business frames the Stellantis pause as a pragmatic move to curb inventory excess and protect dealers, while casting Nissan&#39;s $1.4 billion spend as a boost to American jobs and manufacturing competitiveness. The coverage stresses the economic upside of new hires and upgraded plants, and hints at the broader push to keep U.S. auto production sovereign. It also underscores how both moves reflect market‑driven adjustments rather than policy mandates.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For workers and car buyers, the pause could mean fewer new models on dealer lots and a short‑term hiring freeze at Stellantis plants, while Nissan&#39;s investment promises up to 1,500 jobs through 2030. Watch for follow‑up statements on production schedules and inventory levels, as they will signal when the market will normalize.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg\" alt=\"Researchers in a Colossal Biosciences facility examine gene sequences as the company battles regulatory scrutiny over its plan to bring extinct species back to life.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Researchers in a Colossal Biosciences facility examine gene sequences as the company battles regulatory scrutiny over its plan to bring extinct species back to life.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets focus on the ethical and ecological risks of resurrecting extinct animals, framing Colossal’s work as a shortcut that bypasses essential oversight. They stress how the startup’s strategy could set a precedent for corporate‑driven wildlife manipulation without public input. The piece casts the regulatory evasion as a symptom of a broader problem where profit motives outrun environmental stewardship.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service coverage of these specific developments appears in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning business reports spotlight the economic upside: Nissan’s $1.4 billion investment promises 1,500 new jobs, while Stellantis’ temporary plant pause is portrayed as a prudent inventory correction. Fox Business also highlights Trump‑linked deals as strategic moves, noting the merger with TAE Technologies as a step toward cutting‑edge energy and the SpaceX share plan as a way to involve younger supporters. The language leans toward market optimism and national‑competitive framing.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These moves matter because they directly affect employment, investment flows, and the regulatory environment that shapes emerging technologies. Watch for any official response to Colossal’s regulatory gaps and for stock‑market reactions to Nissan’s investment and the Trump Media‑TAE merger in the coming days.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Elizabeth Holmes seeks to overturn her fraud conviction as Epstein victims sue DOJ and Michigan passes influencer‑payment disclosure law",
-          "summary": "The Theranos founder has filed a motion to vacate her 2022 fraud verdict, while victims of Jeffrey Epstein have sued the Justice Department to slow the release of additional files and claim damages. At the same time, Michigan legislators enacted a bill forcing politicians to disclose any payments received from social‑media influencers, reflecting a broader push for transparency in finance and public life.",
+          "headline": "Government hearings and policy reviews spotlight conflicts of interest, medical pricing and cyclist safety",
+          "summary": "A Commerce Secretary’s congressional testimony raised questions about administration conflicts, federal data revealed outsized payouts for routine medical procedures, and new research on why cyclists run red lights points to behavioral interventions as a possible solution.",
           "tags": [
-            "#LegalNews",
-            "#Accountability",
-            "#Transparency"
+            "#policy",
+            "#healthcare",
+            "#transportation"
           ],
           "source_ids": [
-            0,
-            4,
-            7
+            2,
+            5,
+            9
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-              "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+              "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+              "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html"
             },
             {
               "source": "Left (NYT Business)",
-              "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
-              "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html"
+              "title": "Five Stunning Prices Approved by Medical Arbitrators",
+              "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html"
             },
             {
-              "source": "Left (NYT Business)",
-              "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-              "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html"
+              "source": "Neutral (BBC Business)",
+              "title": "Why some cyclists run red lights - and what could stop them",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Elizabeth Holmes motion vacate fraud conviction",
-            "caption": "Theranos founder Elizabeth Holmes appears in court, asking a judge to erase her 2022 fraud conviction.",
-            "biasLeft": "The New York Times frames Holmes’s appeal as a continuation of a high‑profile investor fraud, stressing the damage to backers and the need for accountability. It highlights the Epstein victims’ suit as a push for transparency and justice after a decades‑long cover‑up. The Michigan bill is presented as part of a progressive wave to expose hidden money flowing to social‑media influencers.",
-            "biasNeutral": "Neutral or wire outlets did not cover these stories in the provided set.",
-            "biasRight": "Conservative or right‑leaning outlets did not cover these stories in the provided set.",
-            "reflection": "For everyday investors and voters, Holmes’s attempt to overturn her conviction could reshape how startup claims are vetted, while the Epstein lawsuit may trigger a flood of previously sealed documents. Michigan’s new disclosure law will soon force politicians to reveal influencer payments, so watch upcoming campaign‑finance filings for any surprising donor ties."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18daily-lutnick-fbjq/18daily-lutnick-fbjq-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Howard Lutnick congressional hearing conflict of interest",
+            "caption": "Commerce Secretary Howard Lutnick appears before Congress amid fresh accusations of conflicts of interest.",
+            "biasLeft": "The NYT pieces spotlight internal Trump‑era infighting and flag the apparent conflict between Lutnick’s private interests and his public role. They frame the hearings as a chance for lawmakers to demand transparency and hold the administration accountable. The tone leans toward exposing systemic cronyism.",
+            "biasNeutral": "The BBC report sticks to data, outlining why cyclists run red lights and how behavioural science could curb the habit. It presents the issue as a public‑health and safety problem, laying out evidence‑based options without assigning blame.",
+            "biasRight": "No right‑leaning source covering this particular mix of topics is present in the supplied articles.",
+            "reflection": "For everyday citizens the three threads converge on cost and safety: inflated medical bills hit wallets, lax traffic rules endanger lives, and unchecked conflicts erode trust in government. Watch for any legislative moves on arbitration caps, traffic‑signal enforcement, or ethics reforms in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg\" alt=\"Theranos founder Elizabeth Holmes appears in court, asking a judge to erase her 2022 fraud conviction.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Theranos founder Elizabeth Holmes appears in court, asking a judge to erase her 2022 fraud conviction.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames Holmes’s appeal as a continuation of a high‑profile investor fraud, stressing the damage to backers and the need for accountability. It highlights the Epstein victims’ suit as a push for transparency and justice after a decades‑long cover‑up. The Michigan bill is presented as part of a progressive wave to expose hidden money flowing to social‑media influencers.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral or wire outlets did not cover these stories in the provided set.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative or right‑leaning outlets did not cover these stories in the provided set.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors and voters, Holmes’s attempt to overturn her conviction could reshape how startup claims are vetted, while the Epstein lawsuit may trigger a flood of previously sealed documents. Michigan’s new disclosure law will soon force politicians to reveal influencer payments, so watch upcoming campaign‑finance filings for any surprising donor ties.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18daily-lutnick-fbjq/18daily-lutnick-fbjq-mediumSquareAt3X.jpg\" alt=\"Commerce Secretary Howard Lutnick appears before Congress amid fresh accusations of conflicts of interest.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Commerce Secretary Howard Lutnick appears before Congress amid fresh accusations of conflicts of interest.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT pieces spotlight internal Trump‑era infighting and flag the apparent conflict between Lutnick’s private interests and his public role. They frame the hearings as a chance for lawmakers to demand transparency and hold the administration accountable. The tone leans toward exposing systemic cronyism.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC report sticks to data, outlining why cyclists run red lights and how behavioural science could curb the habit. It presents the issue as a public‑health and safety problem, laying out evidence‑based options without assigning blame.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source covering this particular mix of topics is present in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens the three threads converge on cost and safety: inflated medical bills hit wallets, lax traffic rules endanger lives, and unchecked conflicts erode trust in government. Watch for any legislative moves on arbitration caps, traffic‑signal enforcement, or ethics reforms in the coming days.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Crypto thefts exceed $9 bn in 2023, spurred by a $6.3 bn hack of Binance exchange",
-          "summary": "Researchers say criminal thefts of digital assets have hit a new record, with the bulk of losses tied to an unprecedented breach of the Binance platform. The surge raises fresh concerns about security standards and regulatory oversight in the rapidly expanding cryptocurrency industry.",
+          "headline": "Entertainment productions boost UK and US economies, from record GTA 6 sales to holiday‑movie tourism",
+          "summary": "Strong Black Friday discounts helped drive a rise in UK console sales of GTA 6, while blockbuster filming in the UK and a surge of Christmas‑movie locations in Connecticut are expected to create jobs and attract tourists to the regions.",
           "tags": [
-            "#Cryptocurrency",
-            "#Cybercrime",
-            "#Finance"
+            "#entertainment",
+            "#economy",
+            "#gaming",
+            "#film"
           ],
           "source_ids": [
-            2
+            3,
+            6,
+            8
           ],
           "sources": [
             {
               "source": "Neutral (BBC Business)",
-              "title": "Crypto thefts soar past $9bn to new high, researchers say",
-              "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+              "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+              "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+              "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-            "imageSearchQuery": "Binance hack 2023 $6.3bn crypto theft $9bn total loss",
-            "caption": "The Binance exchange under fire after a record $6.3 bn breach pushes 2023 crypto thefts past $9 bn.",
-            "biasLeft": "No progressive or left‑leaning coverage appears in the supplied material.",
-            "biasNeutral": "Neutral outlets focus on the raw numbers: researchers report crypto thefts topping $9 bn in 2023, with the bulk traced to a $6.3 bn breach of Binance. They present the data without assigning blame, noting the unprecedented scale.",
-            "biasRight": "No conservative or right‑leaning coverage appears in the supplied material.",
-            "reflection": "For everyday investors, the fallout means heightened risk to any crypto holdings and a reminder to scrutinize exchange security. Watch for regulatory statements or Binance's remedial actions in the next few days, as they will shape market confidence."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+            "imageSearchQuery": "GTA 6 UK sales Black Friday",
+            "caption": "Shoppers line up for discounted copies of GTA 6 as the new title fuels a surge in UK retail sales.",
+            "biasLeft": "The NYT piece frames Connecticut’s burgeoning Christmas‑movie set‑tourism as a cultural phenomenon that reshapes small towns, highlighting the community‑level benefits and the way these romances sell an idealized, consumer‑driven holiday experience. It leans into human‑interest stories, questioning whether the on‑screen fantasy lives up to residents’ realities.",
+            "biasNeutral": "BBC Business reports the concrete uplift in UK retail figures, noting a 0.3% month‑on‑month rise in November linked to Black Friday discounts and the launch of GTA 6. A separate story points to the blockbuster film slate’s potential to create new entry‑level jobs for young workers in the UK film sector, staying strictly factual.",
+            "biasRight": "No right‑leaning outlet covered this particular topic in the supplied articles.",
+            "reflection": "For shoppers and local residents, the spike in GTA 6 sales signals stronger disposable income and a healthy retail outlook as the holidays approach, while the growing film‑tourism draw in Connecticut could boost small‑town economies. Keep an eye on next week’s UK retail sales report and tourism visitor numbers to gauge whether these entertainment‑driven gains sustain momentum."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg\" alt=\"The Binance exchange under fire after a record $6.3 bn breach pushes 2023 crypto thefts past $9 bn.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">The Binance exchange under fire after a record $6.3 bn breach pushes 2023 crypto thefts past $9 bn.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No progressive or left‑leaning coverage appears in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets focus on the raw numbers: researchers report crypto thefts topping $9 bn in 2023, with the bulk traced to a $6.3 bn breach of Binance. They present the data without assigning blame, noting the unprecedented scale.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning coverage appears in the supplied material.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, the fallout means heightened risk to any crypto holdings and a reminder to scrutinize exchange security. Watch for regulatory statements or Binance&#39;s remedial actions in the next few days, as they will shape market confidence.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg\" alt=\"Shoppers line up for discounted copies of GTA 6 as the new title fuels a surge in UK retail sales.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Shoppers line up for discounted copies of GTA 6 as the new title fuels a surge in UK retail sales.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT piece frames Connecticut’s burgeoning Christmas‑movie set‑tourism as a cultural phenomenon that reshapes small towns, highlighting the community‑level benefits and the way these romances sell an idealized, consumer‑driven holiday experience. It leans into human‑interest stories, questioning whether the on‑screen fantasy lives up to residents’ realities.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC Business reports the concrete uplift in UK retail figures, noting a 0.3% month‑on‑month rise in November linked to Black Friday discounts and the launch of GTA 6. A separate story points to the blockbuster film slate’s potential to create new entry‑level jobs for young workers in the UK film sector, staying strictly factual.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet covered this particular topic in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For shoppers and local residents, the spike in GTA 6 sales signals stronger disposable income and a healthy retail outlook as the holidays approach, while the growing film‑tourism draw in Connecticut could boost small‑town economies. Keep an eye on next week’s UK retail sales report and tourism visitor numbers to gauge whether these entertainment‑driven gains sustain momentum.</p>"
         }
       ],
       "rawCount": 15
