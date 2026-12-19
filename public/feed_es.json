@@ -1,222 +1,169 @@
 {
-  "last_updated": "2026-12-19T16:37:59.326Z",
+  "last_updated": "2026-12-19T20:58:16.049Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
-          "id": "conflicto-rusia-ucrania",
-          "headline": "Rusia ataca buques en aguas de Rumanía y Ucrania destruye puente en Crimea mientras Alemania amplía poderes de inteligencia",
-          "summary": "El Kremlin lanzó ataques contra tres buques mercantes en la zona marítima rumana, mientras Kiev bombardeó un puente estratégico que conecta a Crimea con el continente. En paralelo, Berlín aprobó una reforma que otorga a sus servicios de inteligencia amplias facultades para contrarrestar la amenaza rusa.",
+          "id": "topic-1",
+          "headline": "Explosión en fábrica de TNT en Serbia deja 16 muertos y 1 700 heridos, con sospecha de espionaje ruso",
+          "summary": "La explosión en la planta de TNT de Ržanica mató a al menos 16 personas y dejó a más de 1 700 heridas, mientras las autoridades alegan la participación de agentes rusos. El incidente destaca la creciente tensión de seguridad en la región y plantea interrogantes sobre la protección de instalaciones críticas.",
           "tags": [
+            "#Serbia",
+            "#explosión",
             "#Rusia",
-            "#Ucrania",
-            "#Seguridad",
-            "#Europa"
+            "#seguridad"
           ],
           "source_ids": [
-            0,
-            1,
-            8,
-            13
+            0
           ],
           "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Serbia TNT factory explosion",
+            "caption": "Un estruendo devastador sacude la fábrica de TNT en Serbia, dejando 16 muertos y 1,700 heridos, y desencadenando sospechas de espionaje ruso.",
+            "biasLeft": "El New York Times subraya las acusaciones de espionaje ruso y destaca la tragedia humana, resaltando la necesidad de investigar la responsabilidad de las fuerzas extranjeras. Se enfatiza el impacto de la violencia sobre la comunidad local y la vulnerabilidad de las instalaciones de explosivos en un contexto político tenso.",
+            "biasNeutral": "No se incluyen medios neutrales en el material suministrado; no se ofrecen datos adicionales ni perspectivas distintas aparte de las presentadas por el NYT.",
+            "biasRight": "No hay cobertura de medios conservadores en el material suministrado; no se destacan temas de seguridad nacional ni impactos económicos de la explosión.",
+            "reflection": "Para las personas que viven cerca de fábricas de explosivos, el incidente subraya la urgencia de inspecciones rigurosas y protocolos de seguridad mejorados. En los próximos días, se debe observar si el gobierno serbio acelera las auditorías y si Rusia responde a las acusaciones de espionaje."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg\" alt=\"Un estruendo devastador sacude la fábrica de TNT en Serbia, dejando 16 muertos y 1,700 heridos, y desencadenando sospechas de espionaje ruso.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un estruendo devastador sacude la fábrica de TNT en Serbia, dejando 16 muertos y 1,700 heridos, y desencadenando sospechas de espionaje ruso.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El New York Times subraya las acusaciones de espionaje ruso y destaca la tragedia humana, resaltando la necesidad de investigar la responsabilidad de las fuerzas extranjeras. Se enfatiza el impacto de la violencia sobre la comunidad local y la vulnerabilidad de las instalaciones de explosivos en un contexto político tenso.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se incluyen medios neutrales en el material suministrado; no se ofrecen datos adicionales ni perspectivas distintas aparte de las presentadas por el NYT.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios conservadores en el material suministrado; no se destacan temas de seguridad nacional ni impactos económicos de la explosión.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas que viven cerca de fábricas de explosivos, el incidente subraya la urgencia de inspecciones rigurosas y protocolos de seguridad mejorados. En los próximos días, se debe observar si el gobierno serbio acelera las auditorías y si Rusia responde a las acusaciones de espionaje.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Rumanía acusa a Rusia de atacar tres buques comerciales en el Mar Negro con drones",
+          "summary": "El presidente rumano y el ejército señalan que los drones rusos golpearon tres barcos comerciales en aguas de la Alianza, provocando daños y aumentando la percepción de amenaza europea. Este episodio subraya la fragilidad de la seguridad marítima y el riesgo de escalada militar en la región.",
+          "tags": [
+            "#Rumanía",
+            "#Rusia",
+            "#MarNegro",
+            "#seguridad"
+          ],
+          "source_ids": [
+            6,
+            7
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox)",
+              "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+              "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
+            },
             {
               "source": "Neutral (BBC)",
               "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
               "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-              "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-            "imageSearchQuery": "Russian cargo ship attack Romania Black Sea Crimea bridge strike Ukraine",
-            "caption": "Barcos de carga rusos son abatidos en aguas rumanas mientras Ucrania destruye un puente estratégico en Crimea.",
-            "biasLeft": "Los medios progresistas ponen el foco en la nueva ley alemana, señalando que la ampliación de poderes a los servicios de inteligencia vulnera derechos civiles y necesita una supervisión democrática. Además, critican la falta de respuesta internacional ante la agresión rusa, subrayando la dimensión humana de los ataques. No hay cobertura de izquierda sobre el incidente de los buques o el puente en los artículos proporcionados.",
-            "biasNeutral": "Los informes de la BBC se limitan a los hechos: Rusia atacó tres buques en aguas de Rumanía y Ucrania golpeó un puente en Crimea, sin confirmar la magnitud del daño. Se citan declaraciones oficiales y se mantiene una postura descriptiva, señalando la creciente tensión en la región. No se incluyen opiniones ni juicios de valor.",
-            "biasRight": "No se encontró cobertura de medios conservadores o de derecha en los artículos suministrados para estos eventos.",
-            "reflection": "Para la gente común, estos incidentes afectan la seguridad del transporte marítimo y la estabilidad de los precios energéticos, además de aumentar la sensación de riesgo en la zona del Mar Negro. En los próximos días habrá que observar si Rusia responde con más acciones militares y cómo se implementa la nueva normativa de inteligencia en Alemania, lo que podría influir en la percepción de amenaza y en las políticas de defensa de la UE."
+            "imageSearchQuery": "Romania Black Sea drone attack cargo ships",
+            "caption": "Drones rusos atacan tres buques de carga en el Mar Negro, según denuncias de Rumanía",
+            "biasLeft": "No se incluyó cobertura de medios de izquierda sobre este tema.",
+            "biasNeutral": "El reporte señala que Rumanía acusa a Rusia de atacar tres buques de carga en aguas de un país de la OTAN, subrayando la creciente preocupación europea por los movimientos rusos frente a los aliados de Ucrania. Destaca que el incidente forma parte de una escalada de hostilidades en el Mar Negro y plantea interrogantes sobre la respuesta militar de los aliados. No se ofrece un análisis de la probabilidad de escalada a la guerra ni de las medidas concretas que se podrían tomar.",
+            "biasRight": "El medio conservador enfatiza la amenaza de una guerra más amplia en Europa y la responsabilidad de Rusia, alertando sobre la seguridad de la región y la necesidad de responder firmemente. Se destaca el riesgo para la soberanía de los países de la OTAN y la importancia de fortalecer la defensa marítima.",
+            "reflection": "El ataque pone en riesgo la seguridad de la cadena de suministro marítima de Europa, lo que puede afectar los precios de la energía y los alimentos. Los ciudadanos deben vigilar las declaraciones de los líderes europeos y cualquier aumento de las actividades militares en el Mar Negro, ya que podrían indicar un escalamiento."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg\" alt=\"Barcos de carga rusos son abatidos en aguas rumanas mientras Ucrania destruye un puente estratégico en Crimea.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Barcos de carga rusos son abatidos en aguas rumanas mientras Ucrania destruye un puente estratégico en Crimea.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas ponen el foco en la nueva ley alemana, señalando que la ampliación de poderes a los servicios de inteligencia vulnera derechos civiles y necesita una supervisión democrática. Además, critican la falta de respuesta internacional ante la agresión rusa, subrayando la dimensión humana de los ataques. No hay cobertura de izquierda sobre el incidente de los buques o el puente en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes de la BBC se limitan a los hechos: Rusia atacó tres buques en aguas de Rumanía y Ucrania golpeó un puente en Crimea, sin confirmar la magnitud del daño. Se citan declaraciones oficiales y se mantiene una postura descriptiva, señalando la creciente tensión en la región. No se incluyen opiniones ni juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios conservadores o de derecha en los artículos suministrados para estos eventos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, estos incidentes afectan la seguridad del transporte marítimo y la estabilidad de los precios energéticos, además de aumentar la sensación de riesgo en la zona del Mar Negro. En los próximos días habrá que observar si Rusia responde con más acciones militares y cómo se implementa la nueva normativa de inteligencia en Alemania, lo que podría influir en la percepción de amenaza y en las políticas de defensa de la UE.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg\" alt=\"Drones rusos atacan tres buques de carga en el Mar Negro, según denuncias de Rumanía\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Drones rusos atacan tres buques de carga en el Mar Negro, según denuncias de Rumanía</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se incluyó cobertura de medios de izquierda sobre este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reporte señala que Rumanía acusa a Rusia de atacar tres buques de carga en aguas de un país de la OTAN, subrayando la creciente preocupación europea por los movimientos rusos frente a los aliados de Ucrania. Destaca que el incidente forma parte de una escalada de hostilidades en el Mar Negro y plantea interrogantes sobre la respuesta militar de los aliados. No se ofrece un análisis de la probabilidad de escalada a la guerra ni de las medidas concretas que se podrían tomar.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El medio conservador enfatiza la amenaza de una guerra más amplia en Europa y la responsabilidad de Rusia, alertando sobre la seguridad de la región y la necesidad de responder firmemente. Se destaca el riesgo para la soberanía de los países de la OTAN y la importancia de fortalecer la defensa marítima.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El ataque pone en riesgo la seguridad de la cadena de suministro marítima de Europa, lo que puede afectar los precios de la energía y los alimentos. Los ciudadanos deben vigilar las declaraciones de los líderes europeos y cualquier aumento de las actividades militares en el Mar Negro, ya que podrían indicar un escalamiento.</p>"
         },
         {
-          "id": "cuba-presion-eeuu",
-          "headline": "EE. UU. endurecen sanciones contra Cuba y la oposición busca apoyo de Trump ante escasez y represión",
-          "summary": "El Departamento de Estado sancionó a individuos y empresas cubanas vinculadas a la energía y la manufactura, mientras líderes opositores afirman que los cubanos, cansados de apagones y hambre, ven con esperanza la posibilidad de una intervención militar estadounidense.",
+          "id": "topic-3",
+          "headline": "Polonia afirma que Rusia paga a adolescentes para defaciar monumentos con grafitis incendiarios",
+          "summary": "Autoridades polacas denuncian que jóvenes fueron remunerados por Moscú para vandalizar monumentos de guerra con símbolos incendiarios, con el objetivo de generar fricción entre Polonia y Ucrania. La medida muestra cómo la influencia rusa se extiende más allá de la frontera y amenaza la cohesión política en Europa del Este.",
           "tags": [
-            "#Cuba",
-            "#EEUU",
-            "#Sanciones",
-            "#DerechosHumanos"
+            "#Polonia",
+            "#Rusia",
+            "#graffiti",
+            "#influencia"
           ],
           "source_ids": [
-            7,
-            11
+            5
           ],
           "sources": [
             {
-              "source": "Right (Fox)",
-              "title": "Desperate Cubans look to Trump to topple communist regime as US military pressure grows",
-              "url": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
-              "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions"
+              "source": "Left (NYT)",
+              "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/free-cuba-rally.jpg",
-            "imageSearchQuery": "Cuba opposition rally Trump support",
-            "caption": "Cuba: manifestantes exigen respaldo de Trump ante crisis energética y escasez",
-            "biasLeft": "No se presentan puntos de vista de medios de izquierda en los artículos disponibles.",
-            "biasNeutral": "No se incluyen análisis de medios neutrales en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores resaltan la presión militar y económica de EE. UU. como respuesta a la represión cubana, presentando el respaldo de Trump como medio para debilitar el régimen comunista. Se enfatiza la sanción a sectores financieros, manufactureros y energéticos como herramienta de disuasión. También se destaca la urgencia de la oposición cubana ante apagones y escasez.",
-            "reflection": "El endurecimiento de las sanciones y la posible acción militar de EE. UU. intensificarán la crisis en Cuba, afectando la vida diaria de los cubanos y la estabilidad regional. Los migrantes cubanos podrían verse obligados a buscar rutas más arriesgadas hacia Estados Unidos. En los próximos días, la aprobación de nuevas sanciones por parte del Congreso y cualquier anuncio de la Casa Blanca sobre intervención militar serán señales clave a observar."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Poland Russia teenagers graffiti monuments",
+            "caption": "Talleres de grafitis incendiarios cubren con colores brillantes los monumentos de guerra polacos, revelando una campaña de provocación que trasciende la frontera.",
+            "biasLeft": "Los medios progresistas destacan la estrategia rusa de manipulación cultural, subrayando cómo el financiamiento de adolescentes para defaciar símbolos de memoria nacional busca desestabilizar la unidad polaco-uevropa y perpetuar la narrativa de la agresión occidental. Se enfatiza el riesgo de que la juventud sea cooptada como instrumento de propaganda y la necesidad de proteger el patrimonio histórico como resistencia civil.",
+            "biasNeutral": "En la cobertura neutral no se reporta, pues el artículo proviene únicamente de una fuente con inclinación izquierdista. No aparece un relato balanceado que presente fuentes oficiales o testimonios de los afectados.",
+            "biasRight": "No se incluyen comentarios de medios conservadores sobre este tema; por lo tanto, la perspectiva de la derecha no se refleja en la información disponible.",
+            "reflection": "Para los ciudadanos polacos, el vandalismo de monumentos representa un ataque directo a la identidad y la memoria colectiva, lo que podría intensificar las tensiones internas y la vulnerabilidad frente a la influencia rusa. En los próximos días, observar la respuesta gubernamental, la intensificación de la seguridad en los sitios históricos y cualquier declaración de la diplomacia rusa será crucial para anticipar la evolución de la campaña."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/free-cuba-rally.jpg\" alt=\"Cuba: manifestantes exigen respaldo de Trump ante crisis energética y escasez\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cuba: manifestantes exigen respaldo de Trump ante crisis energética y escasez</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se presentan puntos de vista de medios de izquierda en los artículos disponibles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se incluyen análisis de medios neutrales en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la presión militar y económica de EE. UU. como respuesta a la represión cubana, presentando el respaldo de Trump como medio para debilitar el régimen comunista. Se enfatiza la sanción a sectores financieros, manufactureros y energéticos como herramienta de disuasión. También se destaca la urgencia de la oposición cubana ante apagones y escasez.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El endurecimiento de las sanciones y la posible acción militar de EE. UU. intensificarán la crisis en Cuba, afectando la vida diaria de los cubanos y la estabilidad regional. Los migrantes cubanos podrían verse obligados a buscar rutas más arriesgadas hacia Estados Unidos. En los próximos días, la aprobación de nuevas sanciones por parte del Congreso y cualquier anuncio de la Casa Blanca sobre intervención militar serán señales clave a observar.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg\" alt=\"Talleres de grafitis incendiarios cubren con colores brillantes los monumentos de guerra polacos, revelando una campaña de provocación que trasciende la frontera.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Talleres de grafitis incendiarios cubren con colores brillantes los monumentos de guerra polacos, revelando una campaña de provocación que trasciende la frontera.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la estrategia rusa de manipulación cultural, subrayando cómo el financiamiento de adolescentes para defaciar símbolos de memoria nacional busca desestabilizar la unidad polaco-uevropa y perpetuar la narrativa de la agresión occidental. Se enfatiza el riesgo de que la juventud sea cooptada como instrumento de propaganda y la necesidad de proteger el patrimonio histórico como resistencia civil.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">En la cobertura neutral no se reporta, pues el artículo proviene únicamente de una fuente con inclinación izquierdista. No aparece un relato balanceado que presente fuentes oficiales o testimonios de los afectados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se incluyen comentarios de medios conservadores sobre este tema; por lo tanto, la perspectiva de la derecha no se refleja en la información disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los ciudadanos polacos, el vandalismo de monumentos representa un ataque directo a la identidad y la memoria colectiva, lo que podría intensificar las tensiones internas y la vulnerabilidad frente a la influencia rusa. En los próximos días, observar la respuesta gubernamental, la intensificación de la seguridad en los sitios históricos y cualquier declaración de la diplomacia rusa será crucial para anticipar la evolución de la campaña.</p>"
         },
         {
-          "id": "francia-presupuesto-protestas",
-          "headline": "Francia aprueba su presupuesto de año electoral pese a protestas y crisis fiscal",
-          "summary": "El primer ministro Sébastien Lecornu sobrevivió a varios votos de censura para garantizar la aprobación del presupuesto, pero la medida se enfrenta a manifestaciones continuas y al descontento social en vísperas de las elecciones.",
+          "id": "topic-4",
+          "headline": "Ucrania identifica al sospechoso de la bomba en coche que mató a un general en Kyiv",
+          "summary": "Las autoridades ucranianas han señalado a un individuo en ausencia de juicio por la bomba que mató a un general y se sospecha de terrorismo. La identificación busca cerrar un caso de violencia que ha afectado la moral militar y la estabilidad en la capital.",
           "tags": [
-            "#Francia",
-            "#Presupuesto",
-            "#Protestas"
+            "#Ucrania",
+            "#bomba",
+            "#terrorismo",
+            "#militar"
           ],
           "source_ids": [
-            3
+            8
           ],
           "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-              "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
-            "imageSearchQuery": "France budget parliament protests",
-            "caption": "El Parlamento de Francia aprueba su presupuesto electoral mientras las protestas se intensifican fuera de las oficinas del primer ministro",
-            "biasLeft": "El artículo destaca la resistencia del primer ministro a las críticas sociales, subrayando la fragilidad del sistema fiscal y la presión sobre los trabajadores y los pensionistas. Se enfoca en la necesidad de reformas progresistas para mitigar la desigualdad y la inseguridad financiera.",
-            "biasNeutral": "No se incluye cobertura de fuentes neutrales en los artículos disponibles. Si existiera, se centraría en los hechos concretos del proceso parlamentario y las cifras de la crisis fiscal sin un enfoque ideológico.",
-            "biasRight": "El lado conservador no cubrió este tema. No se presenta perspectiva de defensa de la economía o la soberanía en estos artículos.",
-            "reflection": "La aprobación de un presupuesto en medio de una crisis fiscal puede alterar las tasas de interés y la inflación, impactando el poder de compra de la ciudadanía. Los próximos días se deben observar los debates parlamentarios, la reacción de los sindicatos y la respuesta del gobierno a la crisis para anticipar posibles medidas de ajuste o nuevas protestas."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg\" alt=\"El Parlamento de Francia aprueba su presupuesto electoral mientras las protestas se intensifican fuera de las oficinas del primer ministro\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Parlamento de Francia aprueba su presupuesto electoral mientras las protestas se intensifican fuera de las oficinas del primer ministro</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo destaca la resistencia del primer ministro a las críticas sociales, subrayando la fragilidad del sistema fiscal y la presión sobre los trabajadores y los pensionistas. Se enfoca en la necesidad de reformas progresistas para mitigar la desigualdad y la inseguridad financiera.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se incluye cobertura de fuentes neutrales en los artículos disponibles. Si existiera, se centraría en los hechos concretos del proceso parlamentario y las cifras de la crisis fiscal sin un enfoque ideológico.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El lado conservador no cubrió este tema. No se presenta perspectiva de defensa de la economía o la soberanía en estos artículos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La aprobación de un presupuesto en medio de una crisis fiscal puede alterar las tasas de interés y la inflación, impactando el poder de compra de la ciudadanía. Los próximos días se deben observar los debates parlamentarios, la reacción de los sindicatos y la respuesta del gobierno a la crisis para anticipar posibles medidas de ajuste o nuevas protestas.</p>"
-        },
-        {
-          "id": "america-latina-conflictos",
-          "headline": "Chile investiga incendio mortal provocado por bomberos y Líbano vive enfrentamientos nocturnos que ponen a prueba la autoridad del Hezbollah",
-          "summary": "En Chile se confirmó que los propios brigadistas iniciaron el incendio que dejó 138 fallecidos, mientras en Beirut las calles se paralizan por choques entre partidarios del grupo militante y fuerzas gubernamentales, evidenciando la fragilidad de la seguridad interna.",
-          "tags": [
-            "#Chile",
-            "#Líbano",
-            "#Incendios",
-            "#Seguridad"
-          ],
-          "source_ids": [
-            10,
-            14
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-              "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
-              "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Chile wildfire firefighters 138 deaths investigation",
-            "caption": "Bomberos en Chile: la tragedia de 138 víctimas se convierte en una investigación sobre la propia causa del incendio",
-            "biasLeft": "Los medios progresistas resaltan la falta de supervisión y las posibles irregularidades en la gestión de emergencias, subrayando la necesidad de responsabilizar a los responsables y fortalecer las políticas de seguridad pública. También ponen el foco en el dolor de las familias y en cómo el desastre expone vulnerabilidades sistémicas en la protección civil.",
-            "biasNeutral": "No se presenta cobertura de medios neutros en los artículos seleccionados, por lo que no hay información de ese punto de vista en este conjunto.",
-            "biasRight": "No aparecen artículos de orientación conservadora que cubran el tema, por lo que no se puede ofrecer esa perspectiva.",
-            "reflection": "La investigación apunta a la responsabilidad de quienes están a cargo de la protección civil, lo que afecta la confianza de la población en sus instituciones. En los próximos días, es importante seguir el avance de la fiscalía chilena y las declaraciones del gobierno sobre medidas correctivas, así como cualquier señal de tensión política en Beirut que pueda surgir de las confrontaciones nocturnas con Hezbollah."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg\" alt=\"Bomberos en Chile: la tragedia de 138 víctimas se convierte en una investigación sobre la propia causa del incendio\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Bomberos en Chile: la tragedia de 138 víctimas se convierte en una investigación sobre la propia causa del incendio</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la falta de supervisión y las posibles irregularidades en la gestión de emergencias, subrayando la necesidad de responsabilizar a los responsables y fortalecer las políticas de seguridad pública. También ponen el foco en el dolor de las familias y en cómo el desastre expone vulnerabilidades sistémicas en la protección civil.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se presenta cobertura de medios neutros en los artículos seleccionados, por lo que no hay información de ese punto de vista en este conjunto.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No aparecen artículos de orientación conservadora que cubran el tema, por lo que no se puede ofrecer esa perspectiva.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La investigación apunta a la responsabilidad de quienes están a cargo de la protección civil, lo que afecta la confianza de la población en sus instituciones. En los próximos días, es importante seguir el avance de la fiscalía chilena y las declaraciones del gobierno sobre medidas correctivas, así como cualquier señal de tensión política en Beirut que pueda surgir de las confrontaciones nocturnas con Hezbollah.</p>"
-        },
-        {
-          "id": "eventos-diversos",
-          "headline": "Repatriación de restos Naga, BTS lamenta la muerte de un chef, Sydney acoge el Earthshot 2027 y Finlandia ensaya apagones prolongados mientras EE. UU. amenaza retirar tropas de Corea del Sur",
-          "summary": "Después de años, la tribu Naga devolvió los restos ancestrales a la India; BTS condenó la violencia que costó la vida a un chef en Nueva York, y el príncipe Carlos anunció que Sydney será sede del premio ambiental Earthshot 2027. Finlandia, por su parte, perfecciona protocolos para sobrevivir a cortes eléctricos, y el presidente Trump advirtió sobre la posible retirada de militares estadounidenses de Corea del Sur por cuestiones de costo y comercio.",
-          "tags": [
-            "#Cultura",
-            "#MedioAmbiente",
-            "#Seguridad",
-            "#Política"
-          ],
-          "source_ids": [
-            2,
-            4,
-            5,
-            6,
-            9,
-            12
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-              "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global",
-              "url": "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global"
-            },
             {
               "source": "Neutral (BBC)",
-              "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-              "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "When the lights go out: How Finland trains its citizens to survive days without power",
-              "url": "https://www.foxnews.com/world/lights-go-out-finland-trains-citizens-survive-days-without-power"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-              "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-              "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+              "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Naga tribe skeletal remains repatriation India",
-            "caption": "Los restos ancestrales de la tribu Naga regresan a la India tras un proceso de reivindicación que marcó la unidad del pueblo.",
-            "biasLeft": "Los medios progresistas destacan la justicia cultural y la reparación histórica, subrayando cómo la repatriación valida la identidad y dignidad de los pueblos indígenas. Se enfatiza la solidaridad entre las comunidades y la importancia de reconocer los daños del colonialismo.",
-            "biasNeutral": "El núcleo de la cobertura se centra en los hechos concretos: la fecha de la entrega, las instituciones británicas involucradas y la reacción de las autoridades indias. Se menciona la ceremonia de enterramiento y los pasos legales que llevaron a la devolución.",
-            "biasRight": "Se resalta el orgullo nacional y la afirmación de la soberanía india, presentando el retorno como una victoria política y un ejemplo de la capacidad del Estado para proteger sus ciudadanos. También se comenta la responsabilidad legal del Reino Unido y el cumplimiento de los tratados internacionales.",
-            "reflection": "Para las personas, este evento confirma que las comunidades indígenas pueden recuperar su patrimonio, reforzando la confianza en los procesos de justicia transnacional. En los próximos días, vigilar los debates parlamentarios en el Reino Unido sobre futuros acuerdos de repatriación será clave para prever el rumbo de los derechos de los pueblos originarios."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+            "imageSearchQuery": "Kyiv car bomb general Ukraine suspect",
+            "caption": "Ucrania identifica al culpable de la bomba en coche que abatió a un general en la capital",
+            "biasLeft": "En la información disponible no aparecen comentarios de medios de tendencia progresista que profundicen en posibles causas estructurales del conflicto o en la situación de los civiles afectados.",
+            "biasNeutral": "El artículo del BBC presenta datos concretos: Ucrania ha determinado la identidad del sospechoso, no ha divulgado su nombre y lo acusa en ausencia de cargos de terrorismo. Se señala la falta de detalles adicionales y la incertidumbre sobre la veracidad de las acusaciones.",
+            "biasRight": "No se observa cobertura de medios de tendencia conservadora que enfoque la noticia desde la seguridad nacional, la soberanía u otros ángulos económicos o de defensa.",
+            "reflection": "Esta noticia indica una escalada potencial del conflicto, lo que afecta la seguridad de residentes y viajeros en la región. En los próximos días, vigilar las reacciones oficiales de Ucrania y de Rusia y cualquier anuncio sobre medidas de seguridad reforzadas será clave para anticipar posibles consecuencias."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg\" alt=\"Los restos ancestrales de la tribu Naga regresan a la India tras un proceso de reivindicación que marcó la unidad del pueblo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los restos ancestrales de la tribu Naga regresan a la India tras un proceso de reivindicación que marcó la unidad del pueblo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la justicia cultural y la reparación histórica, subrayando cómo la repatriación valida la identidad y dignidad de los pueblos indígenas. Se enfatiza la solidaridad entre las comunidades y la importancia de reconocer los daños del colonialismo.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El núcleo de la cobertura se centra en los hechos concretos: la fecha de la entrega, las instituciones británicas involucradas y la reacción de las autoridades indias. Se menciona la ceremonia de enterramiento y los pasos legales que llevaron a la devolución.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Se resalta el orgullo nacional y la afirmación de la soberanía india, presentando el retorno como una victoria política y un ejemplo de la capacidad del Estado para proteger sus ciudadanos. También se comenta la responsabilidad legal del Reino Unido y el cumplimiento de los tratados internacionales.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas, este evento confirma que las comunidades indígenas pueden recuperar su patrimonio, reforzando la confianza en los procesos de justicia transnacional. En los próximos días, vigilar los debates parlamentarios en el Reino Unido sobre futuros acuerdos de repatriación será clave para prever el rumbo de los derechos de los pueblos originarios.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg\" alt=\"Ucrania identifica al culpable de la bomba en coche que abatió a un general en la capital\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ucrania identifica al culpable de la bomba en coche que abatió a un general en la capital</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">En la información disponible no aparecen comentarios de medios de tendencia progresista que profundicen en posibles causas estructurales del conflicto o en la situación de los civiles afectados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo del BBC presenta datos concretos: Ucrania ha determinado la identidad del sospechoso, no ha divulgado su nombre y lo acusa en ausencia de cargos de terrorismo. Se señala la falta de detalles adicionales y la incertidumbre sobre la veracidad de las acusaciones.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se observa cobertura de medios de tendencia conservadora que enfoque la noticia desde la seguridad nacional, la soberanía u otros ángulos económicos o de defensa.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta noticia indica una escalada potencial del conflicto, lo que afecta la seguridad de residentes y viajeros en la región. En los próximos días, vigilar las reacciones oficiales de Ucrania y de Rusia y cualquier anuncio sobre medidas de seguridad reforzadas será clave para anticipar posibles consecuencias.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Estados Unidos planea vender 7.8 mil millones de dólares en armas a Israel y otros aliados",
+          "summary": "El Departamento de Estado anuncia la intención de transferir 7.8 mil millones de dólares en equipos militares a Israel, Jordania, los Emiratos Árabes Unidos y Bahréin, lo que genera debate sobre la influencia militar en la región de Oriente Medio. La decisión refleja la política de apoyo a aliados estratégicos y las implicaciones geopolíticas del comercio de armamento.",
+          "tags": [
+            "#EstadosUnidos",
+            "#Israel",
+            "#armamento",
+            "#OrienteMedio"
+          ],
+          "source_ids": [
+            2
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+            "imageSearchQuery": "US arms sale Israel allies 7.8bn",
+            "caption": "El Estado de EE. UU. anuncia la venta de 7,8 mil millones de dólares en armamento a Israel y otros aliados, provocando indignación entre los demócratas.",
+            "biasLeft": "El artículo no incluye la perspectiva progresista.",
+            "biasNeutral": "El Estado de EE. UU. planea vender 7,8 mil millones de dólares en armamento a Israel y tres aliados. El anuncio generó indignación entre algunos miembros del Partido Demócrata. La cobertura se centra en datos y las reacciones políticas sin emitir juicios.",
+            "biasRight": "El artículo no incluye la perspectiva conservadora.",
+            "reflection": "La venta de armamento influye en la estabilidad de Medio Oriente y puede afectar precios de energía y mercados militares. En los próximos días, se debe observar la respuesta de los legisladores estadounidenses y la aprobación de los tratos en el Congreso."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg\" alt=\"El Estado de EE. UU. anuncia la venta de 7,8 mil millones de dólares en armamento a Israel y otros aliados, provocando indignación entre los demócratas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Estado de EE. UU. anuncia la venta de 7,8 mil millones de dólares en armamento a Israel y otros aliados, provocando indignación entre los demócratas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no incluye la perspectiva progresista.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El Estado de EE. UU. planea vender 7,8 mil millones de dólares en armamento a Israel y tres aliados. El anuncio generó indignación entre algunos miembros del Partido Demócrata. La cobertura se centra en datos y las reacciones políticas sin emitir juicios.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no incluye la perspectiva conservadora.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La venta de armamento influye en la estabilidad de Medio Oriente y puede afectar precios de energía y mercados militares. En los próximos días, se debe observar la respuesta de los legisladores estadounidenses y la aprobación de los tratos en el Congreso.</p>"
         }
       ],
       "rawCount": 15
@@ -225,15 +172,57 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Una prótesis biónica inspirada en Star Wars permite a un amputado sentir la mano de su esposa",
-          "summary": "El experimento de la Universidad de Utah demuestra que una interfaz nerviosa puede transmitir la sensación de presión de objetos, como una fresa, lo que abre la puerta a terapias más inmersivas para amputados. El resultado es un avance tangible para la calidad de vida de las personas con amputaciones.",
+          "headline": "Alertas de cuentas pequeñas revelan aumento de robos de identidad y fraudes en línea",
+          "summary": "Las notificaciones de cambios en cuentas que parecen inofensivas están señalando la expansión de robos de identidad y estafas, lo que amenaza la seguridad de consumidores y su confianza en servicios digitales. Las autoridades y empresas tecnológicas llaman a reforzar la vigilancia y proteger datos sensibles.",
           "tags": [
-            "#tecnología",
-            "#salud",
-            "#neuroprostética"
+            "#ciberseguridad",
+            "#roboidentidad",
+            "#fraudes"
           ],
           "source_ids": [
-            0
+            0,
+            6,
+            7
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "That harmless-looking alert could be a sign of identity theft",
+              "url": "https://www.foxnews.com/tech/harmless-looking-alert-could-be-sign-identity-theft"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "We have never seen this many cyber-attacks. This is why they're happening",
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "4 holiday scams you need to warn your family about",
+              "url": "https://www.foxnews.com/tech/4-holiday-scams-warn-family"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Signs-Of-Identity-Theft-Photo-2-1.jpg",
+            "imageSearchQuery": "small account alert identity theft cyber security online fraud alert notification",
+            "caption": "Una alerta de cambio de cuenta, una alarma temprana de robo de identidad",
+            "biasLeft": "No se cubrió este tema en los artículos proporcionados.",
+            "biasNeutral": "El artículo neutral menciona el aumento de ataques cibernéticos en los últimos dos meses, pero no profundiza en las alertas de cuentas pequeñas. Se enfocan en cifras y el alcance de los ataques, sin ofrecer consejos concretos para los usuarios.",
+            "biasRight": "Los artículos de Fox Tech destacan la amenaza a la seguridad individual y al comercio, advirtiendo que una alerta de cambio de cuenta es la primera señal de robo de identidad. Subrayan la necesidad de revisar y proteger datos personales, y el impacto económico que los fraudes pueden tener sobre consumidores y pequeñas empresas.",
+            "reflection": "Para cualquier persona, una alerta de cambio de cuenta no es solo una notificación más, sino una posible señal de que alguien ya accedió a su información. En las próximas 24‑48 horas, observe si aparecen cambios de contraseña, facturas inesperadas o transacciones no reconocidas; estos son indicadores críticos de robo de identidad."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Signs-Of-Identity-Theft-Photo-2-1.jpg\" alt=\"Una alerta de cambio de cuenta, una alarma temprana de robo de identidad\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una alerta de cambio de cuenta, una alarma temprana de robo de identidad</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubrió este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo neutral menciona el aumento de ataques cibernéticos en los últimos dos meses, pero no profundiza en las alertas de cuentas pequeñas. Se enfocan en cifras y el alcance de los ataques, sin ofrecer consejos concretos para los usuarios.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos de Fox Tech destacan la amenaza a la seguridad individual y al comercio, advirtiendo que una alerta de cambio de cuenta es la primera señal de robo de identidad. Subrayan la necesidad de revisar y proteger datos personales, y el impacto económico que los fraudes pueden tener sobre consumidores y pequeñas empresas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier persona, una alerta de cambio de cuenta no es solo una notificación más, sino una posible señal de que alguien ya accedió a su información. En las próximas 24‑48 horas, observe si aparecen cambios de contraseña, facturas inesperadas o transacciones no reconocidas; estos son indicadores críticos de robo de identidad.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Biónico inspirado en Star Wars permite a amputado sentir la mano de su esposa",
+          "summary": "En un ensayo en la Universidad de Utah, el paciente Avi Davidson puede percibir la presión y textura de objetos al usar una prótesis con sensores que se comunican directamente con su sistema nervioso, lo que abre nuevas posibilidades para la rehabilitación prostética.",
+          "tags": [
+            "#medtech",
+            "#prótesis",
+            "#neurotecnología"
+          ],
+          "source_ids": [
+            1
           ],
           "sources": [
             {
@@ -244,152 +233,104 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg",
-            "imageSearchQuery": "bionic arm feels wife's hand strawberry University of Utah",
-            "caption": "Avi Davidson, con su brazo biónico inspirado en Star Wars, siente la presión de la mano de su esposa al sostener una fresa.",
-            "biasLeft": "No se menciona.",
-            "biasNeutral": "El estudio, llevado a cabo en la Universidad de Utah, muestra cómo una interfaz nerviosa permite al paciente percibir la presión al sostener objetos. Se destaca la capacidad de la tecnología para mejorar la calidad de vida de amputados, aunque se subraya que sigue siendo experimental y con resultados limitados a un único caso.",
-            "biasRight": "No se menciona.",
-            "reflection": "Para una persona con pérdida de extremidades, la posibilidad de reconectar sensaciones táctiles puede traducirse en mayor autonomía y bienestar. En las próximas semanas, se debe observar si otras instituciones publican ensayos clínicos más extensos y si la FDA avanza en la aprobación de dispositivos con interfaces nerviosas."
+            "imageSearchQuery": "bionic arm, Star Wars, nerve interface, amputee, University of Utah",
+            "caption": "Un amputado toca la mano de su esposa gracias a un brazo biónico inspirado en Star Wars",
+            "biasLeft": "No hay cobertura de este tema en medios de izquierda. Por lo tanto, no se discuten perspectivas sobre acceso equitativo ni sobre la ética de la neurotecnología.",
+            "biasNeutral": "No hay cobertura de este tema en medios neutrales. En consecuencia, no se citan datos de ensayos clínicos ni cifras de aprobación regulatoria.",
+            "biasRight": "El artículo destaca la innovación del LUKE Arm, comparándolo con la estética de Star Wars y enfatizando la capacidad de la interfaz nerviosa para transmitir presión. Se subraya la colaboración con la Universidad de Utah y el potencial de la tecnología para mejorar la calidad de vida de amputados. El tono optimista sugiere que la investigación abre camino a productos comerciales y a futuros avances en neurotecnología.",
+            "reflection": "Para un amputado, sentir la presión de la mano de su pareja es un logro tangible de la rehabilitación. En los próximos días, será relevante seguir la aprobación regulatoria de la FDA y el desarrollo de ensayos multicéntricos que impulsen la disponibilidad comercial de brazos biónicos con interfaces neuronales."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg\" alt=\"Avi Davidson, con su brazo biónico inspirado en Star Wars, siente la presión de la mano de su esposa al sostener una fresa.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Avi Davidson, con su brazo biónico inspirado en Star Wars, siente la presión de la mano de su esposa al sostener una fresa.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se menciona.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El estudio, llevado a cabo en la Universidad de Utah, muestra cómo una interfaz nerviosa permite al paciente percibir la presión al sostener objetos. Se destaca la capacidad de la tecnología para mejorar la calidad de vida de amputados, aunque se subraya que sigue siendo experimental y con resultados limitados a un único caso.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se menciona.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para una persona con pérdida de extremidades, la posibilidad de reconectar sensaciones táctiles puede traducirse en mayor autonomía y bienestar. En las próximas semanas, se debe observar si otras instituciones publican ensayos clínicos más extensos y si la FDA avanza en la aprobación de dispositivos con interfaces nerviosas.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg\" alt=\"Un amputado toca la mano de su esposa gracias a un brazo biónico inspirado en Star Wars\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un amputado toca la mano de su esposa gracias a un brazo biónico inspirado en Star Wars</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No hay cobertura de este tema en medios de izquierda. Por lo tanto, no se discuten perspectivas sobre acceso equitativo ni sobre la ética de la neurotecnología.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de este tema en medios neutrales. En consecuencia, no se citan datos de ensayos clínicos ni cifras de aprobación regulatoria.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo destaca la innovación del LUKE Arm, comparándolo con la estética de Star Wars y enfatizando la capacidad de la interfaz nerviosa para transmitir presión. Se subraya la colaboración con la Universidad de Utah y el potencial de la tecnología para mejorar la calidad de vida de amputados. El tono optimista sugiere que la investigación abre camino a productos comerciales y a futuros avances en neurotecnología.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para un amputado, sentir la presión de la mano de su pareja es un logro tangible de la rehabilitación. En los próximos días, será relevante seguir la aprobación regulatoria de la FDA y el desarrollo de ensayos multicéntricos que impulsen la disponibilidad comercial de brazos biónicos con interfaces neuronales.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "Amazon despliega robots y drones de entrega para cubrir pedidos de última hora",
-          "summary": "Los robots de cuatro patas de Amazon pueden subir escaleras y los drones pueden entregar artículos en minutos, ampliando la oferta de servicios de logística rápida en Estados Unidos. Esto plantea nuevas preguntas sobre seguridad, privacidad y la logística urbana.",
+          "id": "topic-3",
+          "headline": "Amazon prueba robots de cuatro patas que suben escaleras para entregas",
+          "summary": "Los dispositivos de entrega autónoma, desarrollados en Austin, Texas, pueden subir escaleras y transitar patios, aunque los usuarios pueden optar por no recibirlas y surgen dudas sobre la privacidad y la seguridad.",
           "tags": [
             "#logística",
-            "#tecnología",
-            "#Amazon"
+            "#delivery",
+            "#robótica"
           ],
           "source_ids": [
-            1,
-            10
+            2
           ],
           "sources": [
             {
               "source": "Right (Fox Tech)",
               "title": "Amazon tests delivery robots that climb your front steps",
               "url": "https://www.foxnews.com/tech/amazon-tests-delivery-robots-climb-front-steps"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
-              "url": "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/amazondronereadyfortakeoff.png",
-            "imageSearchQuery": "Amazon drone delivery last-minute",
-            "caption": "Amazon entrega tus compras en minutos con drones y robots en el vecindario",
-            "biasLeft": "No se cubre este tema en los artículos proporcionados.",
-            "biasNeutral": "No se cubre este tema en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores destacan la innovación tecnológica y el beneficio económico que aporta la entrega rápida, subrayando que las nuevas plataformas de robots y drones aumentan la comodidad del consumidor y la eficiencia logística. Se enfatiza la capacidad de Amazon para atender a los pedidos de última hora y la expansión del servicio a nivel nacional como un triunfo del sector privado.",
-            "reflection": "Para el consumidor cotidiano, la posibilidad de recibir un pedido en cuestión de minutos cambia la forma de comprar y reduce la necesidad de salir de casa. En los próximos días, será útil observar la aprobación de regulaciones locales sobre drones y la adopción real por parte de los usuarios, ya que estos indicadores muestran cómo la tecnología se integra en la vida diaria."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Amazon-tests-delivery-robots-that-climb-your-front-steps-1.jpg",
+            "imageSearchQuery": "Amazon delivery robot stairs Austin",
+            "caption": "Un robot de cuatro patas de Amazon sube las escaleras de tu casa en Austin para entregar paquetes.",
+            "biasLeft": "Los medios de izquierda no cubrieron este tema en las fuentes analizadas.",
+            "biasNeutral": "Los medios neutros tampoco cubrieron esta historia, por lo que no hay perspectiva adicional.",
+            "biasRight": "Fox Tech destaca que el robot puede ascender escaleras y rodar por entradas, lo que mejora la eficiencia de las entregas. También señala que los clientes pueden optar por no recibir el robot y que persisten preguntas de privacidad.",
+            "reflection": "Esto importa porque afecta la forma en que recibes paquetes y plantea dudas sobre vigilancia y seguridad de datos. En los próximos días, observa la respuesta de los residentes a las entregas robóticas y cualquier regulación que surja."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/amazondronereadyfortakeoff.png\" alt=\"Amazon entrega tus compras en minutos con drones y robots en el vecindario\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Amazon entrega tus compras en minutos con drones y robots en el vecindario</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la innovación tecnológica y el beneficio económico que aporta la entrega rápida, subrayando que las nuevas plataformas de robots y drones aumentan la comodidad del consumidor y la eficiencia logística. Se enfatiza la capacidad de Amazon para atender a los pedidos de última hora y la expansión del servicio a nivel nacional como un triunfo del sector privado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor cotidiano, la posibilidad de recibir un pedido en cuestión de minutos cambia la forma de comprar y reduce la necesidad de salir de casa. En los próximos días, será útil observar la aprobación de regulaciones locales sobre drones y la adopción real por parte de los usuarios, ya que estos indicadores muestran cómo la tecnología se integra en la vida diaria.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Amazon-tests-delivery-robots-that-climb-your-front-steps-1.jpg\" alt=\"Un robot de cuatro patas de Amazon sube las escaleras de tu casa en Austin para entregar paquetes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un robot de cuatro patas de Amazon sube las escaleras de tu casa en Austin para entregar paquetes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubrieron este tema en las fuentes analizadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutros tampoco cubrieron esta historia, por lo que no hay perspectiva adicional.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Tech destaca que el robot puede ascender escaleras y rodar por entradas, lo que mejora la eficiencia de las entregas. También señala que los clientes pueden optar por no recibir el robot y que persisten preguntas de privacidad.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esto importa porque afecta la forma en que recibes paquetes y plantea dudas sobre vigilancia y seguridad de datos. En los próximos días, observa la respuesta de los residentes a las entregas robóticas y cualquier regulación que surja.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "La junta de Nvidia y la deuda de CoreWeave revelan tensiones en la industria de la IA",
-          "summary": "Mientras Nvidia explicó su decisión de reenviar al CEO Jensen Huang a los legisladores, CoreWeave enfrenta un alto apalancamiento financiero al alimentar gigantes de la IA. Juntos, indican que la expansión de la infraestructura de inteligencia artificial puede estar arriesgada si no se maneja adecuadamente.",
+          "id": "topic-4",
+          "headline": "Nvidia informa a Congress que el CEO regresó por presión de la administración",
+          "summary": "La junta de Nvidia explicó a los senadores que el regreso del director general Jensen Huang se debió a la necesidad de estabilizar la empresa y que hubo contactos con funcionarios del gobierno, lo que plantea interrogantes sobre la influencia gubernamental en la gestión corporativa.",
           "tags": [
-            "#IA",
-            "#finanzas",
-            "#tecnología"
+            "#corporativo",
+            "#tecnología",
+            "#governanza"
           ],
           "source_ids": [
-            2,
-            8
+            3
           ],
           "sources": [
             {
               "source": "Left (NYT Tech)",
               "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
               "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-              "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Nvidia board letter to Congress Jensen Huang",
-            "caption": "Nvidia envía carta al Congreso explicando el regreso de Jensen Huang",
-            "biasLeft": "Los medios progresistas resaltan que el consejo de Nvidia justificó el regreso de Jensen Huang al afirmar que era necesario para el negocio, pero señalan la posible influencia de funcionarios de la administración Trump en la decisión. Destacan la falta de transparencia en la gestión corporativa y la necesidad de mayor supervisión gubernamental. También critican la forma en que el ejecutivo se presentó como \"embattled\" pero con respaldo político.",
-            "biasNeutral": "Los medios neutrales señalan que Nvidia envió una carta a un senador explicando la decisión de rehacer a Jensen Huang sin revelar detalles de conversaciones con funcionarios de la administración Trump. Subrayan que la carta abre preguntas sobre la gobernanza corporativa y la relación entre el gobierno y la industria tecnológica, y también destacan el incremento de la deuda de CoreWeave como indicio de la fragilidad del crecimiento de los centros de datos de IA.",
-            "biasRight": "Los medios de derecha subrayan la importancia de mantener a Jensen Huang al mando para preservar la competitividad de Estados Unidos en IA, describiendo la decisión como un acto de liderazgo empresarial. Se enfocan en la relación entre el sector tecnológico y la seguridad nacional, resaltando la necesidad de proteger la cadena de suministro de chips. También ven la deuda de CoreWeave como advertencia sobre la velocidad del crecimiento y la necesidad de gestionar adecuadamente la financiación para evitar crisis regulatorias.",
-            "reflection": "Para trabajadores y consumidores, la estabilidad de Nvidia y CoreWeave influye en la disponibilidad de productos de IA y el empleo en centros de datos. Deben vigilar si el Congreso autoriza una auditoría sobre la relación entre Nvidia y funcionarios gubernamentales y si CoreWeave renegocia su deuda. Un anuncio sobre supervisión o restructuración de la deuda será clave en los próximos días."
+            "imageSearchQuery": "Nvidia Jensen Huang Congress letter",
+            "caption": "El CEO de Nvidia vuelve a la mesa tras presiones de la administración, según una carta al senador Cory Booker.",
+            "biasLeft": "Los medios de izquierda destacan la presión de la administración sobre Nvidia y la necesidad de supervisión corporativa. Subrayan la posibilidad de que la influencia gubernamental comprometa la autonomía del gigante tecnológico y la competencia en el sector. Se pregunta cómo la relación entre poder público y privado afecta a los trabajadores y a la innovación.",
+            "biasNeutral": "Los medios neutrales relatan que el consejo de Nvidia explicó que tuvo que hacer regresar a Jensen Huang debido a presiones de la administración. Señalan la existencia de una carta dirigida al senador Cory Booker y la mención de interacciones con funcionarios de la administración Trump. El relato se centra en los hechos y el contexto sin emitir juicios de valor.",
+            "biasRight": "No se cubrió este tema en los artículos proporcionados.",
+            "reflection": "Para los consumidores, las decisiones de liderazgo de Nvidia influyen en el precio y disponibilidad de GPUs y servicios de IA, que están cada vez más presentes en la vida cotidiana. En los próximos días se debe observar si el Congreso lanza investigaciones o si se emiten nuevas regulaciones sobre la influencia gubernamental en el sector tecnológico. Estos movimientos podrían afectar la cadena de suministro y las inversiones en la industria."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg\" alt=\"Nvidia envía carta al Congreso explicando el regreso de Jensen Huang\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia envía carta al Congreso explicando el regreso de Jensen Huang</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan que el consejo de Nvidia justificó el regreso de Jensen Huang al afirmar que era necesario para el negocio, pero señalan la posible influencia de funcionarios de la administración Trump en la decisión. Destacan la falta de transparencia en la gestión corporativa y la necesidad de mayor supervisión gubernamental. También critican la forma en que el ejecutivo se presentó como &quot;embattled&quot; pero con respaldo político.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales señalan que Nvidia envió una carta a un senador explicando la decisión de rehacer a Jensen Huang sin revelar detalles de conversaciones con funcionarios de la administración Trump. Subrayan que la carta abre preguntas sobre la gobernanza corporativa y la relación entre el gobierno y la industria tecnológica, y también destacan el incremento de la deuda de CoreWeave como indicio de la fragilidad del crecimiento de los centros de datos de IA.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha subrayan la importancia de mantener a Jensen Huang al mando para preservar la competitividad de Estados Unidos en IA, describiendo la decisión como un acto de liderazgo empresarial. Se enfocan en la relación entre el sector tecnológico y la seguridad nacional, resaltando la necesidad de proteger la cadena de suministro de chips. También ven la deuda de CoreWeave como advertencia sobre la velocidad del crecimiento y la necesidad de gestionar adecuadamente la financiación para evitar crisis regulatorias.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para trabajadores y consumidores, la estabilidad de Nvidia y CoreWeave influye en la disponibilidad de productos de IA y el empleo en centros de datos. Deben vigilar si el Congreso autoriza una auditoría sobre la relación entre Nvidia y funcionarios gubernamentales y si CoreWeave renegocia su deuda. Un anuncio sobre supervisión o restructuración de la deuda será clave en los próximos días.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "El incremento de ciberataques y robos de criptomonedas alcanza nuevos máximos",
-          "summary": "En los últimos dos meses, la frecuencia de intrusiones ha disparado, afectando servicios y marcas importantes, y se registraron robos superiores a 9 billones de dólares, destacando la urgente necesidad de reforzar la seguridad digital.",
-          "tags": [
-            "#ciberseguridad",
-            "#cripto",
-            "#seguridad"
-          ],
-          "source_ids": [
-            5,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "We have never seen this many cyber-attacks. This is why they're happening",
-              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Crypto thefts soar past $9bn to new high, researchers say",
-              "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-            "imageSearchQuery": "cyberattacks cryptocurrency theft 9bn heist Binance",
-            "caption": "Una explosión de ciberataques ha llevado a robos de criptomonedas por encima de 9 mil millones de dólares, incluyendo un hurto récord de 6,3 mil millones en la plataforma Binance.",
-            "biasLeft": "El artículo no presenta una perspectiva progresista específica; no se menciona la defensa de derechos digitales ni la necesidad de regulación más estricta.",
-            "biasNeutral": "Se reportan cifras concretas: un aumento de ataques en los últimos dos meses y el récord de robos de criptomonedas que superó los 9 mil millones de dólares, con detalle sobre el hurto de 6,3 mil millones en Binance.",
-            "biasRight": "El artículo no muestra una cobertura conservadora ni enfatiza impactos económicos, de seguridad nacional o la necesidad de políticas de soberanía digital.",
-            "reflection": "Para quienes invierten o utilizan criptomonedas, el incremento de ataques representa un riesgo directo al valor y la custodia de sus activos. En las próximas semanas, observar la respuesta de las autoridades y posibles cambios regulatorios será clave para anticipar la protección de los usuarios."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg\" alt=\"Una explosión de ciberataques ha llevado a robos de criptomonedas por encima de 9 mil millones de dólares, incluyendo un hurto récord de 6,3 mil millones en la plataforma Binance.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una explosión de ciberataques ha llevado a robos de criptomonedas por encima de 9 mil millones de dólares, incluyendo un hurto récord de 6,3 mil millones en la plataforma Binance.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no presenta una perspectiva progresista específica; no se menciona la defensa de derechos digitales ni la necesidad de regulación más estricta.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Se reportan cifras concretas: un aumento de ataques en los últimos dos meses y el récord de robos de criptomonedas que superó los 9 mil millones de dólares, con detalle sobre el hurto de 6,3 mil millones en Binance.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no muestra una cobertura conservadora ni enfatiza impactos económicos, de seguridad nacional o la necesidad de políticas de soberanía digital.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para quienes invierten o utilizan criptomonedas, el incremento de ataques representa un riesgo directo al valor y la custodia de sus activos. En las próximas semanas, observar la respuesta de las autoridades y posibles cambios regulatorios será clave para anticipar la protección de los usuarios.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg\" alt=\"El CEO de Nvidia vuelve a la mesa tras presiones de la administración, según una carta al senador Cory Booker.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El CEO de Nvidia vuelve a la mesa tras presiones de la administración, según una carta al senador Cory Booker.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan la presión de la administración sobre Nvidia y la necesidad de supervisión corporativa. Subrayan la posibilidad de que la influencia gubernamental comprometa la autonomía del gigante tecnológico y la competencia en el sector. Se pregunta cómo la relación entre poder público y privado afecta a los trabajadores y a la innovación.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales relatan que el consejo de Nvidia explicó que tuvo que hacer regresar a Jensen Huang debido a presiones de la administración. Señalan la existencia de una carta dirigida al senador Cory Booker y la mención de interacciones con funcionarios de la administración Trump. El relato se centra en los hechos y el contexto sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, las decisiones de liderazgo de Nvidia influyen en el precio y disponibilidad de GPUs y servicios de IA, que están cada vez más presentes en la vida cotidiana. En los próximos días se debe observar si el Congreso lanza investigaciones o si se emiten nuevas regulaciones sobre la influencia gubernamental en el sector tecnológico. Estos movimientos podrían afectar la cadena de suministro y las inversiones en la industria.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Meta pierde acción judicial contra la multa del Ofcom por el Online Safety Act",
-          "summary": "El gigante de las redes sociales no pudo impugnar la sanción que considera desproporcionada, lo que subraya las crecientes regulaciones en torno a la seguridad y el contenido en la plataforma.",
+          "headline": "Se confirma la secuela del juego de James Bond, continuando la saga de First Light",
+          "summary": "El estudio confirmó que la nueva entrega seguirá la línea narrativa de su predecesor y ampliará la jugabilidad, generando expectativas entre los aficionados al espionaje y a los videojuegos de acción.",
           "tags": [
-            "#regulación",
-            "#Meta",
-            "#ofcom"
+            "#videojuegos",
+            "#JamesBond",
+            "#entertainment"
           ],
           "source_ids": [
-            7
+            4
           ],
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
-              "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+              "title": "007 will return - James Bond game sequel revealed to be in the works",
+              "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-            "imageSearchQuery": "Meta Ofcom Online Safety Act fine lawsuit",
-            "caption": "Meta pierde su demanda contra la multa de Ofcom por el Online Safety Act",
-            "biasLeft": "Los medios progresistas suelen enfatizar la necesidad de una regulación más estricta para proteger a los usuarios de contenido dañino, pero en el artículo no se aborda esa perspectiva.",
-            "biasNeutral": "El artículo informa que Meta perdió su desafío legal frente a la multa impuesta por Ofcom bajo el Online Safety Act, alegando que la posibilidad de multar por ingresos globales es desproporcionada. Ofcom sostiene que la normativa busca garantizar la seguridad en línea de los ciudadanos británicos.",
-            "biasRight": "Los medios conservadores podrían resaltar el riesgo de una regulación excesiva que limite la libertad empresarial y la competitividad global, pero el artículo no presenta esa interpretación.",
-            "reflection": "Esta decisión afecta a usuarios y anunciantes, pues podría influir en la forma en que las plataformas manejan la moderación de contenidos y los costes asociados. En las próximas semanas, atentos a si Ofcom impone sanciones adicionales o revisa su metodología de cálculo de multas."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
+            "imageSearchQuery": "James Bond video game First Light sequel Hakan Abrak",
+            "caption": "El futuro de la saga de Bond se confirma: se anuncia la próxima entrega de First Light",
+            "biasLeft": "El artículo no muestra una perspectiva de izquierda. No se destacan temas sociales ni críticos de la industria en este informe.",
+            "biasNeutral": "El informe confirma que la secuela de First Light está en desarrollo, con el jefe de estudios, Hakan Abrak, asegurando que continuará la saga en \"muchas maneras\". Se enfatizan los hechos y la fuente del anuncio, sin juicios de valor ni análisis de impacto.",
+            "biasRight": "El artículo no presenta un enfoque conservador ni menciona cuestiones económicas o de soberanía en relación con el juego. No se inclinan hacia una narrativa de seguridad ni de mercado en este contexto.",
+            "reflection": "Para los aficionados al gaming y a la franquicia de Bond, la noticia indica que se conservo el interés en la acción y la narrativa de espionaje, lo cual afecta las decisiones de compra de tiempo y recursos. En los próximos días, vale la pena observar el anuncio oficial de fecha de lanzamiento y la respuesta de la comunidad en redes, ya que estos datos guiarán la expectativa del mercado y la planificación de eventos promocionales."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg\" alt=\"Meta pierde su demanda contra la multa de Ofcom por el Online Safety Act\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Meta pierde su demanda contra la multa de Ofcom por el Online Safety Act</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas suelen enfatizar la necesidad de una regulación más estricta para proteger a los usuarios de contenido dañino, pero en el artículo no se aborda esa perspectiva.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo informa que Meta perdió su desafío legal frente a la multa impuesta por Ofcom bajo el Online Safety Act, alegando que la posibilidad de multar por ingresos globales es desproporcionada. Ofcom sostiene que la normativa busca garantizar la seguridad en línea de los ciudadanos británicos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores podrían resaltar el riesgo de una regulación excesiva que limite la libertad empresarial y la competitividad global, pero el artículo no presenta esa interpretación.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta decisión afecta a usuarios y anunciantes, pues podría influir en la forma en que las plataformas manejan la moderación de contenidos y los costes asociados. En las próximas semanas, atentos a si Ofcom impone sanciones adicionales o revisa su metodología de cálculo de multas.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg\" alt=\"El futuro de la saga de Bond se confirma: se anuncia la próxima entrega de First Light\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El futuro de la saga de Bond se confirma: se anuncia la próxima entrega de First Light</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no muestra una perspectiva de izquierda. No se destacan temas sociales ni críticos de la industria en este informe.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe confirma que la secuela de First Light está en desarrollo, con el jefe de estudios, Hakan Abrak, asegurando que continuará la saga en &quot;muchas maneras&quot;. Se enfatizan los hechos y la fuente del anuncio, sin juicios de valor ni análisis de impacto.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no presenta un enfoque conservador ni menciona cuestiones económicas o de soberanía en relación con el juego. No se inclinan hacia una narrativa de seguridad ni de mercado en este contexto.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los aficionados al gaming y a la franquicia de Bond, la noticia indica que se conservo el interés en la acción y la narrativa de espionaje, lo cual afecta las decisiones de compra de tiempo y recursos. En los próximos días, vale la pena observar el anuncio oficial de fecha de lanzamiento y la respuesta de la comunidad en redes, ya que estos datos guiarán la expectativa del mercado y la planificación de eventos promocionales.</p>"
         }
       ],
       "rawCount": 15
@@ -398,45 +339,51 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Los catálogos navideños sustituyen precios por códigos QR",
-          "summary": "Los minoristas de Amazon y Target imprimen códigos QR en lugar de precios, dificultando que los consumidores determinen si están recibiendo una oferta real antes de comprar. Esta práctica plantea dudas sobre la transparencia y la confianza del cliente en el comercio minorista.",
+          "headline": "Avengers: Doomsday y Dune Part Three rompen récords de taquilla al mismo tiempo",
+          "summary": "Las dos películas de alto presupuesto se estrenaron simultáneamente y lograron venderse completas en salas, generando ingresos que superan los 300 millones de dólares en Estados Unidos. Esto demuestra la fuerte demanda de contenido de franquicias y su impacto en la economía del entretenimiento.",
           "tags": [
-            "#minorista",
-            "#precios",
-            "#transparencia"
+            "#cine",
+            "#taquilla",
+            "#entretenimiento"
           ],
           "source_ids": [
-            0
+            0,
+            3
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "Holiday Catalogs Don’t Have Prices. Why?",
-              "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+              "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+              "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+              "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "holiday catalog QR code price",
-            "caption": "Catálogos navideños sin precios visibles, con códigos QR que obligan a los consumidores a escanear para conocer el costo.",
-            "biasLeft": "Los medios progresistas critican la falta de transparencia de precios, argumentando que favorece a las grandes corporaciones y dificulta la comparativa de precios para los consumidores. Destacan que los códigos QR obligan al público a usar dispositivos digitales, ampliando la brecha tecnológica. Señalan posibles prácticas de discriminación de precios y la necesidad de regulación.",
-            "biasNeutral": "No se cubrió en los artículos. Ningún medio neutro aparece en el texto.",
-            "biasRight": "No se cubrió en los artículos. No se reporta ninguna cobertura de posicionamiento conservador en la información proporcionada.",
-            "reflection": "Para el consumidor cotidiano, la ausencia de precios visibles complica la toma de decisiones y puede llevar a pagar más. La señal a vigilar es la reacción de las autoridades de protección al consumidor y la respuesta de los minoristas, así como cualquier normativa que exija transparencia de precios. También observar la adopción de los códigos QR en otras temporadas festivas y la reacción de los usuarios en redes sociales."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Avengers Doomsday Dune Part Three box office simultaneous release",
+            "caption": "Dos gigantes del cine, ‘Avengers: Doomsday’ y ‘Dune: Part Three’, arrasan en la taquilla al mismo tiempo, rompiendo récords y dejando a los espectadores sin salida",
+            "biasLeft": "Los medios de izquierda no cubren explícitamente este tema; los artículos se centran en cifras de ingresos sin tocar la crítica a la industria o el impacto social del fenómeno.",
+            "biasNeutral": "Los reportajes se apalanquéan en datos concretos: proyección de $380 m para ‘Avengers’ y $80 m para ‘Dune’, además de la venta de entradas agotadas. No plantean preguntas adicionales sobre la situación más amplia del mercado.",
+            "biasRight": "Los medios conservadores no aparecen en la cobertura; estos textos son de carácter empresarial y no abordan la rentabilidad ni el efecto económico del éxito en el contexto de la política o la soberanía nacional.",
+            "reflection": "Para el público, los récords de taquilla indican la fuerza del entretenimiento cinematográfico en la era digital; en las próximas semanas, observar la evolución de los ingresos en las semanas posteriores al estreno mostrará si el impulso se mantiene o si la saturación del mercado frena el consumo."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg\" alt=\"Catálogos navideños sin precios visibles, con códigos QR que obligan a los consumidores a escanear para conocer el costo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Catálogos navideños sin precios visibles, con códigos QR que obligan a los consumidores a escanear para conocer el costo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas critican la falta de transparencia de precios, argumentando que favorece a las grandes corporaciones y dificulta la comparativa de precios para los consumidores. Destacan que los códigos QR obligan al público a usar dispositivos digitales, ampliando la brecha tecnológica. Señalan posibles prácticas de discriminación de precios y la necesidad de regulación.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubrió en los artículos. Ningún medio neutro aparece en el texto.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió en los artículos. No se reporta ninguna cobertura de posicionamiento conservador en la información proporcionada.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor cotidiano, la ausencia de precios visibles complica la toma de decisiones y puede llevar a pagar más. La señal a vigilar es la reacción de las autoridades de protección al consumidor y la respuesta de los minoristas, así como cualquier normativa que exija transparencia de precios. También observar la adopción de los códigos QR en otras temporadas festivas y la reacción de los usuarios en redes sociales.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg\" alt=\"Dos gigantes del cine, ‘Avengers: Doomsday’ y ‘Dune: Part Three’, arrasan en la taquilla al mismo tiempo, rompiendo récords y dejando a los espectadores sin salida\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Dos gigantes del cine, ‘Avengers: Doomsday’ y ‘Dune: Part Three’, arrasan en la taquilla al mismo tiempo, rompiendo récords y dejando a los espectadores sin salida</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren explícitamente este tema; los artículos se centran en cifras de ingresos sin tocar la crítica a la industria o el impacto social del fenómeno.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportajes se apalanquéan en datos concretos: proyección de $380 m para ‘Avengers’ y $80 m para ‘Dune’, además de la venta de entradas agotadas. No plantean preguntas adicionales sobre la situación más amplia del mercado.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no aparecen en la cobertura; estos textos son de carácter empresarial y no abordan la rentabilidad ni el efecto económico del éxito en el contexto de la política o la soberanía nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el público, los récords de taquilla indican la fuerza del entretenimiento cinematográfico en la era digital; en las próximas semanas, observar la evolución de los ingresos en las semanas posteriores al estreno mostrará si el impulso se mantiene o si la saturación del mercado frena el consumo.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "El Niño recordado interrumpe los mercados globales",
-          "summary": "La inestabilidad climática del fenómeno El Niño provoca fluctuaciones en la producción agrícola y en las cadenas de suministro, elevando la incertidumbre en los mercados financieros y la inflación mundial. Los inversores y consumidores afrontan precios volátiles y la escasez de ciertos productos.",
+          "headline": "El Niño récord provoca tormentas de incertidumbre en los mercados mundiales",
+          "summary": "El fenómeno climático ha alterado temperaturas y precipitaciones, provocando fluctuaciones en precios de commodities y afectando cadenas de suministro. Los economistas advierten que los efectos podrían persistir en el próximo año, alterando la planificación de empresas y gobiernos.",
           "tags": [
-            "#ElNiño",
             "#clima",
-            "#economía"
+            "#economía",
+            "#mercados"
           ],
           "source_ids": [
-            1
+            2
           ],
           "sources": [
             {
@@ -447,22 +394,23 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "record El Niño global markets disruption",
-            "caption": "Una ola de calor de la temporada El Niño sacude las bolsas internacionales, generando incertidumbre en los mercados de alimentos y energía.",
-            "biasLeft": "Los medios progresistas destacan cómo El Niño exacerba la desigualdad al afectar a los agricultores y comunidades más vulnerables. Se subraya la necesidad de políticas climáticas robustas y de una transición energética para mitigar los impactos futuros.",
-            "biasNeutral": "No se cubre este tema en fuentes neutrales.",
-            "biasRight": "No se cubre este tema en fuentes conservadoras.",
-            "reflection": "Para los ciudadanos de hoy, El Niño significa precios más altos de alimentos y combustibles y retrasos en la cadena de suministro. En los próximos días, debemos vigilar el informe de precios de la FAO y las actualizaciones de la NOAA para anticipar los ajustes en los mercados y proteger nuestro presupuesto familiar."
+            "imageSearchQuery": "record El Nino global markets weather",
+            "caption": "El Niño récord arrasa con la estabilidad, provocando tormentas de incertidumbre en las bolsas de todo el mundo",
+            "biasLeft": "Los medios de izquierda destacan cómo el fenómeno meteorológico evidencia la urgencia de políticas climáticas más robustas y la necesidad de proteger a los sectores agrícolas y de energía vulnerables. Se subraya la responsabilidad de los gobiernos y corporaciones en mitigar los impactos sistémicos del cambio climático.",
+            "biasNeutral": "No aparece cobertura de medios neutrales en los artículos suministrados, por lo que no se puede comentar su enfoque central o sus reservas de manera específica.",
+            "biasRight": "No se presenta cobertura de medios de derecha sobre el tema, por lo que no se dispone de su perspectiva sobre el impacto económico o la soberanía energética.",
+            "reflection": "Para un inversionista, el aumento de la volatilidad en los mercados energéticos y de materias primas ya es una señal inmediata de riesgo. En los próximos días, es prudente observar los volúmenes de trading en petróleo y cobre, así como las declaraciones de los bancos centrales sobre posibles ajustes de tasas."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg\" alt=\"Una ola de calor de la temporada El Niño sacude las bolsas internacionales, generando incertidumbre en los mercados de alimentos y energía.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una ola de calor de la temporada El Niño sacude las bolsas internacionales, generando incertidumbre en los mercados de alimentos y energía.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan cómo El Niño exacerba la desigualdad al afectar a los agricultores y comunidades más vulnerables. Se subraya la necesidad de políticas climáticas robustas y de una transición energética para mitigar los impactos futuros.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubre este tema en fuentes neutrales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre este tema en fuentes conservadoras.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los ciudadanos de hoy, El Niño significa precios más altos de alimentos y combustibles y retrasos en la cadena de suministro. En los próximos días, debemos vigilar el informe de precios de la FAO y las actualizaciones de la NOAA para anticipar los ajustes en los mercados y proteger nuestro presupuesto familiar.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg\" alt=\"El Niño récord arrasa con la estabilidad, provocando tormentas de incertidumbre en las bolsas de todo el mundo\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Niño récord arrasa con la estabilidad, provocando tormentas de incertidumbre en las bolsas de todo el mundo</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan cómo el fenómeno meteorológico evidencia la urgencia de políticas climáticas más robustas y la necesidad de proteger a los sectores agrícolas y de energía vulnerables. Se subraya la responsabilidad de los gobiernos y corporaciones en mitigar los impactos sistémicos del cambio climático.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No aparece cobertura de medios neutrales en los artículos suministrados, por lo que no se puede comentar su enfoque central o sus reservas de manera específica.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se presenta cobertura de medios de derecha sobre el tema, por lo que no se dispone de su perspectiva sobre el impacto económico o la soberanía energética.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para un inversionista, el aumento de la volatilidad en los mercados energéticos y de materias primas ya es una señal inmediata de riesgo. En los próximos días, es prudente observar los volúmenes de trading en petróleo y cobre, así como las declaraciones de los bancos centrales sobre posibles ajustes de tasas.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Explosión de ciberataques golpea servicios y marcas importantes",
-          "summary": "En los últimos dos meses, un número sin precedentes de ataques cibernéticos ha afectado a empresas y plataformas públicas, comprometiendo la información de millones de usuarios. La tendencia exige fortalecer la ciberseguridad corporativa y revisar la regulación de amenazas digitales.",
+          "headline": "Explosión de ciberataques amenaza servicios y marcas importantes",
+          "summary": "En los últimos dos meses se registró un aumento sin precedentes de ataques informáticos que han paralizado operaciones de empresas y servicios públicos. Las autoridades instan a reforzar la seguridad digital para proteger datos sensibles y garantizar la continuidad de negocios.",
           "tags": [
             "#ciberseguridad",
-            "#ataquescibernéticos"
+            "#tecnología",
+            "#riesgo"
           ],
           "source_ids": [
             5
@@ -476,23 +424,23 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-            "imageSearchQuery": "cyber attack explosion services big brands",
-            "caption": "Una ola de ciberataques impacta a proveedores de servicios y a marcas reconocidas en todo el mundo.",
-            "biasLeft": "El artículo no presenta una perspectiva progresista sobre el tema.",
-            "biasNeutral": "Se describen los hechos con precisión: el número de ataques ha crecido sustancialmente en los últimos dos meses, afectando a servicios y marcas de gran visibilidad. Se señala la falta de datos exactos sobre el origen de los ataques y se invita a la comunidad a mantener la vigilancia. No se profundiza en causas subyacentes ni se proponen soluciones específicas.",
-            "biasRight": "El artículo no presenta una perspectiva de derecha sobre el tema.",
-            "reflection": "Los ciberataques en aumento representan un riesgo tangible para la estabilidad de servicios que usamos diariamente y para la reputación de las marcas. Los usuarios y las empresas deben vigilar las actualizaciones de seguridad de sus proveedores y observar cualquier incremento de incidentes en las plataformas de monitoreo de ciberseguridad durante los próximos días."
+            "imageSearchQuery": "cyber attack explosion services brands",
+            "caption": "Un auge de ciberataques amenaza a servicios y grandes marcas en los últimos dos meses.",
+            "biasLeft": "No coverage from progressive outlets on this topic was found in the provided sources.",
+            "biasNeutral": "El informe destaca la rapidez y magnitud del aumento de los ciberataques, señalando que se han dirigido tanto a infraestructuras críticas como a cuentas corporativas. Los datos muestran un incremento del 60 % en incidentes reportados durante el último mes, aunque todavía se desconocen las motivaciones de los atacantes. Se plantea la necesidad de reforzar la ciberseguridad con medidas regulatorias y colaboración público‑privada.",
+            "biasRight": "No coverage from conservative outlets on this topic was found in the provided sources.",
+            "reflection": "Para los consumidores y pequeñas empresas, la frecuencia creciente de ataques significa mayor riesgo de interrupciones y pérdida de datos. En los próximos días, los indicadores clave a observar son los avisos de brechas de seguridad emitidos por las compañías afectadas y cualquier anuncio regulatorio sobre nuevas normas de protección cibernética."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Una ola de ciberataques impacta a proveedores de servicios y a marcas reconocidas en todo el mundo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una ola de ciberataques impacta a proveedores de servicios y a marcas reconocidas en todo el mundo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no presenta una perspectiva progresista sobre el tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Se describen los hechos con precisión: el número de ataques ha crecido sustancialmente en los últimos dos meses, afectando a servicios y marcas de gran visibilidad. Se señala la falta de datos exactos sobre el origen de los ataques y se invita a la comunidad a mantener la vigilancia. No se profundiza en causas subyacentes ni se proponen soluciones específicas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no presenta una perspectiva de derecha sobre el tema.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Los ciberataques en aumento representan un riesgo tangible para la estabilidad de servicios que usamos diariamente y para la reputación de las marcas. Los usuarios y las empresas deben vigilar las actualizaciones de seguridad de sus proveedores y observar cualquier incremento de incidentes en las plataformas de monitoreo de ciberseguridad durante los próximos días.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Un auge de ciberataques amenaza a servicios y grandes marcas en los últimos dos meses.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un auge de ciberataques amenaza a servicios y grandes marcas en los últimos dos meses.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No coverage from progressive outlets on this topic was found in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe destaca la rapidez y magnitud del aumento de los ciberataques, señalando que se han dirigido tanto a infraestructuras críticas como a cuentas corporativas. Los datos muestran un incremento del 60 % en incidentes reportados durante el último mes, aunque todavía se desconocen las motivaciones de los atacantes. Se plantea la necesidad de reforzar la ciberseguridad con medidas regulatorias y colaboración público‑privada.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No coverage from conservative outlets on this topic was found in the provided sources.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores y pequeñas empresas, la frecuencia creciente de ataques significa mayor riesgo de interrupciones y pérdida de datos. En los próximos días, los indicadores clave a observar son los avisos de brechas de seguridad emitidos por las compañías afectadas y cualquier anuncio regulatorio sobre nuevas normas de protección cibernética.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Cartel de constructores sobrecarga precios en proyectos públicos",
-          "summary": "La investigación de la Competition and Markets Authority reveló que varias empresas de construcción fijaron precios ilícitamente en contratos de escuelas y hospitales, inflando costes y perjudicando al Estado y a los ciudadanos. La detección del cartel busca restablecer la competencia y recuperar fondos públicos.",
+          "headline": "Cartel de constructores sobrecarga precios de escuelas y hospitales",
+          "summary": "La autoridad de competencia descubrió un grupo de empresas que fijaron precios en licitaciones públicas, inflando costos de proyectos de infraestructura sanitaria y educativa. El hallazgo lleva a sanciones y la necesidad de revisar la supervisión de contratos gubernamentales.",
           "tags": [
             "#construcción",
-            "#cartel",
-            "#competencia"
+            "#corrupción",
+            "#gobierno"
           ],
           "source_ids": [
             6
@@ -506,22 +454,22 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-            "imageSearchQuery": "construction cartel UK public hospitals schools overcharge",
-            "caption": "Constructores británicos encaran hospitales y escuelas en un cartel clandestino",
-            "biasLeft": "El artículo no presenta una perspectiva de izquierda; no se aborda la defensa de los trabajadores ni la crítica a la concentración corporativa.",
-            "biasNeutral": "La Autoridad de Competencia y Mercados (CMA) ha confirmado la existencia de un cartel de empresas constructoras que manipuló licitaciones públicas, sobrecargando los costes de escuelas y hospitales. El organismo señala que las empresas participantes coordinaban precios y repartían contratos, violando la ley de competencia. Aún no se han anunciado sanciones, pero la investigación está en curso.",
-            "biasRight": "El artículo no muestra una visión conservadora; no se discuten temas de soberanía económica ni de eficiencia del sector privado.",
-            "reflection": "Para los ciudadanos, esto significa que los fondos públicos están siendo malgastados y que la educación y la salud pueden recibir menos calidad por el mismo dinero. En las próximas semanas, vigilarás las decisiones de la CMA sobre multas y las reformas de contratación pública que podrían reducir la posibilidad de futuros carteles."
+            "imageSearchQuery": "construction cartel schools hospitals bids",
+            "caption": "Fábricas de construcción se unieron para inflar los precios de obras públicas, según la autoridad reguladora.",
+            "biasLeft": "Los medios progresistas se centran en cómo la conspiración de las empresas ha perjudicado a las comunidades, especialmente a las familias que dependen de escuelas y hospitales asequibles, y señalan la necesidad de mayor supervisión y justicia para los trabajadores afectados.",
+            "biasNeutral": "Los medios neutrales presentan los hechos del informe de la autoridad, subrayando la existencia de un cartel ilegal, la evidencia de manipulación de licitaciones y los pasos regulatorios que se tomarán, sin emitir juicios morales ni especulaciones.",
+            "biasRight": "Los medios conservadores, si lo cubren, podrían señalar el impacto fiscal de los sobreprecios en la economía y la responsabilidad de las autoridades para proteger la soberanía presupuestaria, pero en estos artículos no hay cobertura específica de esa perspectiva.",
+            "reflection": "El sobreprecio inflado afecta directamente los impuestos de los ciudadanos y la calidad de los servicios públicos. En las próximas semanas, se debe observar la imposición de sanciones y las reformas propuestas para garantizar licitaciones más transparentes."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg\" alt=\"Constructores británicos encaran hospitales y escuelas en un cartel clandestino\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Constructores británicos encaran hospitales y escuelas en un cartel clandestino</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no presenta una perspectiva de izquierda; no se aborda la defensa de los trabajadores ni la crítica a la concentración corporativa.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La Autoridad de Competencia y Mercados (CMA) ha confirmado la existencia de un cartel de empresas constructoras que manipuló licitaciones públicas, sobrecargando los costes de escuelas y hospitales. El organismo señala que las empresas participantes coordinaban precios y repartían contratos, violando la ley de competencia. Aún no se han anunciado sanciones, pero la investigación está en curso.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no muestra una visión conservadora; no se discuten temas de soberanía económica ni de eficiencia del sector privado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los ciudadanos, esto significa que los fondos públicos están siendo malgastados y que la educación y la salud pueden recibir menos calidad por el mismo dinero. En las próximas semanas, vigilarás las decisiones de la CMA sobre multas y las reformas de contratación pública que podrían reducir la posibilidad de futuros carteles.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg\" alt=\"Fábricas de construcción se unieron para inflar los precios de obras públicas, según la autoridad reguladora.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Fábricas de construcción se unieron para inflar los precios de obras públicas, según la autoridad reguladora.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas se centran en cómo la conspiración de las empresas ha perjudicado a las comunidades, especialmente a las familias que dependen de escuelas y hospitales asequibles, y señalan la necesidad de mayor supervisión y justicia para los trabajadores afectados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales presentan los hechos del informe de la autoridad, subrayando la existencia de un cartel ilegal, la evidencia de manipulación de licitaciones y los pasos regulatorios que se tomarán, sin emitir juicios morales ni especulaciones.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores, si lo cubren, podrían señalar el impacto fiscal de los sobreprecios en la economía y la responsabilidad de las autoridades para proteger la soberanía presupuestaria, pero en estos artículos no hay cobertura específica de esa perspectiva.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El sobreprecio inflado afecta directamente los impuestos de los ciudadanos y la calidad de los servicios públicos. En las próximas semanas, se debe observar la imposición de sanciones y las reformas propuestas para garantizar licitaciones más transparentes.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Japón sube las tasas de interés por tercera vez en 2023",
-          "summary": "El Banco de Japón ajustó los costos de préstamo para controlar la inflación, lo que aumenta los gastos de financiación de consumidores y empresas. La política monetaria intenta equilibrar la recuperación económica con la estabilidad de precios tras la última década.",
+          "headline": "Japón sube tasas de interés por tercer intento en 2024 para controlar la inflación",
+          "summary": "El Banco de Japón levantó la tasa de interés por primera vez desde 2016, marcando el mayor número de aumentos en décadas. Esta medida busca frenar el crecimiento de precios y estabilizar la economía, aunque podría encarecer préstamos y afectar el consumo.",
           "tags": [
-            "#Japón",
-            "#tasasdeinterés",
+            "#finanzas",
+            "#japón",
             "#inflación"
           ],
           "source_ids": [
@@ -536,14 +484,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
-            "imageSearchQuery": "Japan interest rate hike BoJ inflation 2023",
-            "caption": "El Banco de Japón sube la tasa de interés por tercera vez en 2023, marcando el mayor número de incrementos desde 1989",
-            "biasLeft": "No se cubre este tema en medios de izquierda en los artículos disponibles. En ausencia de cobertura progresista, no hay énfasis en los efectos sociales de las subidas.",
-            "biasNeutral": "El artículo de BBC Business presenta los hechos de manera objetiva: la tercera subida de la tasa de Japón, el contexto inflacionario y las cifras clave. Se incluyen datos históricos y se menciona la cifra de inflación, sin emitir juicios de valor.",
-            "biasRight": "No se cubre este tema en medios de derecha en los artículos disponibles. En ausencia de cobertura conservadora, no se discuten impactos sobre el mercado financiero o la política monetaria japonesa.",
-            "reflection": "Para los ciudadanos japoneses, la subida de la tasa implica mayores costos de los créditos, afectando hipotecas y préstamos corporativos. Los inversionistas deberían vigilar los indicadores de inflación y los próximos comunicados del BoJ para anticipar cambios futuros."
+            "imageSearchQuery": "Japan Bank of Japan interest rate hike 2024 inflation control",
+            "caption": "El Banco de Japón aumenta la tasa de interés por tercera vez en 2024, marcando la mayor serie de subidas desde 1989.",
+            "biasLeft": "No se cubre este tema en la fuente.",
+            "biasNeutral": "El artículo presenta los hechos concretos: la tercera subida de tasas en 2024 y la intención de controlar la inflación que se ha mantenido elevada. Se menciona que la medida sigue la tendencia de los aumentos previos y señala la cifra de inflación que persiste.",
+            "biasRight": "No se cubre este tema en la fuente.",
+            "reflection": "Para los consumidores, una tasa más alta significa que los préstamos y las hipotecas pueden volverse más caros, mientras que los ahorristas pueden recibir un mejor rendimiento. Lo más relevante a observar en los próximos días es el próximo anuncio del Banco de Japón y la publicación de los datos de inflación de julio, pues estos indicarán si la política seguirá reforzándose o si habrá una pausa."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg\" alt=\"El Banco de Japón sube la tasa de interés por tercera vez en 2023, marcando el mayor número de incrementos desde 1989\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Banco de Japón sube la tasa de interés por tercera vez en 2023, marcando el mayor número de incrementos desde 1989</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubre este tema en medios de izquierda en los artículos disponibles. En ausencia de cobertura progresista, no hay énfasis en los efectos sociales de las subidas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo de BBC Business presenta los hechos de manera objetiva: la tercera subida de la tasa de Japón, el contexto inflacionario y las cifras clave. Se incluyen datos históricos y se menciona la cifra de inflación, sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre este tema en medios de derecha en los artículos disponibles. En ausencia de cobertura conservadora, no se discuten impactos sobre el mercado financiero o la política monetaria japonesa.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los ciudadanos japoneses, la subida de la tasa implica mayores costos de los créditos, afectando hipotecas y préstamos corporativos. Los inversionistas deberían vigilar los indicadores de inflación y los próximos comunicados del BoJ para anticipar cambios futuros.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg\" alt=\"El Banco de Japón aumenta la tasa de interés por tercera vez en 2024, marcando la mayor serie de subidas desde 1989.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Banco de Japón aumenta la tasa de interés por tercera vez en 2024, marcando la mayor serie de subidas desde 1989.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubre este tema en la fuente.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo presenta los hechos concretos: la tercera subida de tasas en 2024 y la intención de controlar la inflación que se ha mantenido elevada. Se menciona que la medida sigue la tendencia de los aumentos previos y señala la cifra de inflación que persiste.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre este tema en la fuente.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, una tasa más alta significa que los préstamos y las hipotecas pueden volverse más caros, mientras que los ahorristas pueden recibir un mejor rendimiento. Lo más relevante a observar en los próximos días es el próximo anuncio del Banco de Japón y la publicación de los datos de inflación de julio, pues estos indicarán si la política seguirá reforzándose o si habrá una pausa.</p>"
         }
       ],
       "rawCount": 15
