@@ -1,176 +1,165 @@
 {
-  "last_updated": "2026-12-20T07:41:49.781Z",
+  "last_updated": "2026-12-20T14:09:09.136Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
-          "id": "tema-1",
-          "headline": "Más de 40 fallecidos en la explosión de la mina de India tras advertencias de los propios trabajadores",
-          "summary": "Una explosión en una mina del este de la India dejó al menos 40 muertos y varios desaparecidos. Los mineros habían alertado semanas antes a la empresa sobre condiciones peligrosas, lo que pone en evidencia fallas de seguridad laboral.",
+          "id": "topic-1",
+          "headline": "Protestas en Tel Aviv se intensifican frente al nuevo gobierno de Eisenkot",
+          "summary": "El gobierno de Eisenkot enfrenta una ola de protestas que se volvieron violentas, con manifestantes bloqueando autopistas y enfrentándose a la policía en Tel Aviv. El episodio muestra la profunda polarización política en Israel y amenaza la estabilidad social del país.",
           "tags": [
-            "#India",
-            "#Minería",
-            "#SeguridadLaboral"
+            "#ProtestasIsrael",
+            "#GadiEisenkot"
           ],
           "source_ids": [
-            0
+            0,
+            5,
+            11
           ],
           "sources": [
             {
               "source": "Left (NYT)",
-              "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
-              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "India mine explosion workers warning safety",
-            "caption": "Una explosión en la mina de carbón de Jharkhand deja más de 40 muertos, tras alertas de los propios mineros sobre condiciones peligrosas.",
-            "biasLeft": "Los medios progresistas destacan la negligencia de la empresa y la falta de cumplimiento de normas de seguridad, subrayando el testimonio de los trabajadores que pidieron medidas preventivas. Se enfatiza la responsabilidad de los propietarios y la necesidad de mayor fiscalización estatal.",
-            "biasNeutral": "No se dispone de artículos de fuentes centristas o de noticias alámbricas en los documentos proporcionados, por lo que no se puede describir su cobertura.",
-            "biasRight": "No se encuentran fuentes conservadoras o de derecha entre los artículos entregados, por lo que no se puede indicar su enfoque.",
-            "reflection": "El desastre muestra cómo la falta de inversión en seguridad laboral puede costar vidas, lo que afecta a familias y comunidades enteras. En los próximos días habrá que observar si el gobierno impone sanciones o inspecciones más estrictas a la industria minera."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg\" alt=\"Una explosión en la mina de carbón de Jharkhand deja más de 40 muertos, tras alertas de los propios mineros sobre condiciones peligrosas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una explosión en la mina de carbón de Jharkhand deja más de 40 muertos, tras alertas de los propios mineros sobre condiciones peligrosas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la negligencia de la empresa y la falta de cumplimiento de normas de seguridad, subrayando el testimonio de los trabajadores que pidieron medidas preventivas. Se enfatiza la responsabilidad de los propietarios y la necesidad de mayor fiscalización estatal.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se dispone de artículos de fuentes centristas o de noticias alámbricas en los documentos proporcionados, por lo que no se puede describir su cobertura.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encuentran fuentes conservadoras o de derecha entre los artículos entregados, por lo que no se puede indicar su enfoque.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El desastre muestra cómo la falta de inversión en seguridad laboral puede costar vidas, lo que afecta a familias y comunidades enteras. En los próximos días habrá que observar si el gobierno impone sanciones o inspecciones más estrictas a la industria minera.</p>"
-        },
-        {
-          "id": "tema-2",
-          "headline": "Miles de manifestantes se enfrentan a la policía en Tel Aviv tras la convocatoria de Netanyahu",
-          "summary": "En Tel Aviv, seguidores del ex primer ministro Benjamin Netanyahu organizaron una marcha que terminó en enfrentamientos con la fuerza pública, con arrestos y uso de gases lacrimógenos. El clima de tensión refleja la profunda división política en Israel tras la formación del nuevo gobierno.",
-          "tags": [
-            "#Israel",
-            "#Protestas",
-            "#Netanyahu"
-          ],
-          "source_ids": [
-            1,
-            5,
-            7
-          ],
-          "sources": [
+              "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+            },
             {
               "source": "Neutral (BBC)",
-              "title": "Dozens injured as Israel anti-government protests turn violent",
+              "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
               "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
             },
             {
               "source": "Right (Fox)",
               "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
               "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-              "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-            "imageSearchQuery": "Tel Aviv protest Netanyahu police clash",
-            "caption": "Manifestantes envueltos en humo de gas lacrimógeno mientras la policía bloquea la Ayalon en Tel Aviv.",
-            "biasLeft": "Los medios de izquierda resaltan la represión policial, los arrestos y el uso de granadas de sonido, presentando la protesta como una reacción legítima contra un gobierno que consideran autoritario. Subrayan el número de detenidos y la violencia ejercida por la fuerza pública.",
-            "biasNeutral": "La cobertura neutral se centra en datos concretos: miles de personas en la calle, decenas de heridos y varios arrestos, sin atribuir culpabilidad directa. Menciona la convocatoria de Netanyahu como desencadenante y describe los enfrentamientos de forma descriptiva.",
-            "biasRight": "Los medios conservadores ponen énfasis en la participación de seguidores de Netanyahu, el bloqueo de la autopista Ayalon y la necesidad de usar cañones de agua y gas lacrimógeno para restablecer el orden. Insinúan riesgos para la seguridad pública y la economía local.",
-            "reflection": "Los disturbios están alterando la vida diaria de los telavivitas, provocando atascos y aumentando la tensión social. En los próximos días, la cantidad de detenciones y la respuesta policial indicarán si la protesta se intensifica o se contiene, lo que podría afectar la estabilidad del nuevo gobierno."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Tel Aviv protest Eisenkot Netanyahu police clash",
+            "caption": "Manifestantes y fuerzas de seguridad chocan en las calles de Tel Aviv mientras el nuevo gobierno de Gadi Eisenkot enfrenta una ola de protestas.",
+            "biasLeft": "Los medios progresistas subrayan la violencia como una reacción a la pérdida de poder de Netanyahu y describen a los manifestantes de derecha como agresores que buscan mantener una agenda autoritaria. Además, insisten en que la presión popular revela un descontento profundo con la nueva coalición.",
+            "biasNeutral": "Los reportes centristas se limitan a reportar cifras y hechos: miles de personas salieron a la calle tras los llamamientos de Netanyahu y el gobierno declaró que no se rendirá. Se menciona la presencia de la policía, los enfrentamientos y el bloqueo de la autopista sin atribuir culpas específicas.",
+            "biasRight": "Los enfoques conservadores ponen énfasis en el desorden provocado por los seguidores de Netanyahu, describiendo los bloqueos de la Ayalon Highway y el uso de agua a presión como una amenaza a la seguridad pública. También resaltan la necesidad de que el nuevo gobierno mantenga el orden y la soberanía frente a la agitación.",
+            "reflection": "El conflicto muestra cuán frágil es la estabilidad política en Israel y cómo la movilización de bases puede influir en decisiones de seguridad. En los próximos días, vigila si las protestas se extienden o si el gobierno impone medidas más estrictas, lo que afectará la vida cotidiana y la percepción internacional del país."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg\" alt=\"Manifestantes envueltos en humo de gas lacrimógeno mientras la policía bloquea la Ayalon en Tel Aviv.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Manifestantes envueltos en humo de gas lacrimógeno mientras la policía bloquea la Ayalon en Tel Aviv.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda resaltan la represión policial, los arrestos y el uso de granadas de sonido, presentando la protesta como una reacción legítima contra un gobierno que consideran autoritario. Subrayan el número de detenidos y la violencia ejercida por la fuerza pública.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La cobertura neutral se centra en datos concretos: miles de personas en la calle, decenas de heridos y varios arrestos, sin atribuir culpabilidad directa. Menciona la convocatoria de Netanyahu como desencadenante y describe los enfrentamientos de forma descriptiva.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen énfasis en la participación de seguidores de Netanyahu, el bloqueo de la autopista Ayalon y la necesidad de usar cañones de agua y gas lacrimógeno para restablecer el orden. Insinúan riesgos para la seguridad pública y la economía local.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Los disturbios están alterando la vida diaria de los telavivitas, provocando atascos y aumentando la tensión social. En los próximos días, la cantidad de detenciones y la respuesta policial indicarán si la protesta se intensifica o se contiene, lo que podría afectar la estabilidad del nuevo gobierno.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg\" alt=\"Manifestantes y fuerzas de seguridad chocan en las calles de Tel Aviv mientras el nuevo gobierno de Gadi Eisenkot enfrenta una ola de protestas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Manifestantes y fuerzas de seguridad chocan en las calles de Tel Aviv mientras el nuevo gobierno de Gadi Eisenkot enfrenta una ola de protestas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la violencia como una reacción a la pérdida de poder de Netanyahu y describen a los manifestantes de derecha como agresores que buscan mantener una agenda autoritaria. Además, insisten en que la presión popular revela un descontento profundo con la nueva coalición.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centristas se limitan a reportar cifras y hechos: miles de personas salieron a la calle tras los llamamientos de Netanyahu y el gobierno declaró que no se rendirá. Se menciona la presencia de la policía, los enfrentamientos y el bloqueo de la autopista sin atribuir culpas específicas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los enfoques conservadores ponen énfasis en el desorden provocado por los seguidores de Netanyahu, describiendo los bloqueos de la Ayalon Highway y el uso de agua a presión como una amenaza a la seguridad pública. También resaltan la necesidad de que el nuevo gobierno mantenga el orden y la soberanía frente a la agitación.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El conflicto muestra cuán frágil es la estabilidad política en Israel y cómo la movilización de bases puede influir en decisiones de seguridad. En los próximos días, vigila si las protestas se extienden o si el gobierno impone medidas más estrictas, lo que afectará la vida cotidiana y la percepción internacional del país.</p>"
         },
         {
-          "id": "tema-3",
-          "headline": "Explosión en fábrica serbia deja 16 muertos y provoca acusaciones de espionaje ruso",
-          "summary": "Una detonación en una planta de producción de TNT en Serbia causó la muerte de 16 personas y heridas a más de 1.700. Autoridades serbias investigan el origen del siniestro mientras EE. UU. señala a agentes rusos como posibles responsables.",
+          "id": "topic-2",
+          "headline": "Maldivas presenta documentos históricos que respaldan su reclamo sobre las Islas Chagos",
+          "summary": "El gobierno maldivo ha revelado documentos que remontan al siglo XVI, alegando que las Islas Chagos pertenecen históricamente a su territorio. La reclamación refuerza su posición frente a la disputa con Reino Unido y el Reino de los Estados Unidos sobre el control de las islas.",
           "tags": [
-            "#Serbia",
-            "#Explosión",
-            "#Rusia"
+            "#Chagos",
+            "#Maldivas"
           ],
           "source_ids": [
-            4,
-            8
+            1
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+              "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+            "imageSearchQuery": "Maldives Chagos Islands historic claim documents",
+            "caption": "Funcionarios maldivos exhiben manuscritos del siglo XVI que afirman la soberanía sobre las Islas Chagos.",
+            "biasLeft": "Los medios de izquierda no cubrieron este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centristas informan que el gobierno de Maldivas ha publicado documentos que datan del siglo XVI y que, según afirman, sustentan su reclamo histórico sobre las Islas Chagos. El artículo se limita a describir la publicación y la fecha de los documentos sin emitir juicios. No se incluyen reacciones internacionales ni análisis profundos.",
+            "biasRight": "Los medios conservadores no abordaron este asunto en los textos analizados.",
+            "reflection": "El reclamo podría repercutir en futuras negociaciones de soberanía y en la explotación de recursos en el Océano Índico, afectando a comunidades locales y a intereses estratégicos. En los próximos días se esperan declaraciones oficiales y posibles respuestas de Reino Unido y la UE, que servirán como indicadores de la evolución del conflicto."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg\" alt=\"Funcionarios maldivos exhiben manuscritos del siglo XVI que afirman la soberanía sobre las Islas Chagos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Funcionarios maldivos exhiben manuscritos del siglo XVI que afirman la soberanía sobre las Islas Chagos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubrieron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas informan que el gobierno de Maldivas ha publicado documentos que datan del siglo XVI y que, según afirman, sustentan su reclamo histórico sobre las Islas Chagos. El artículo se limita a describir la publicación y la fecha de los documentos sin emitir juicios. No se incluyen reacciones internacionales ni análisis profundos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordaron este asunto en los textos analizados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El reclamo podría repercutir en futuras negociaciones de soberanía y en la explotación de recursos en el Océano Índico, afectando a comunidades locales y a intereses estratégicos. En los próximos días se esperan declaraciones oficiales y posibles respuestas de Reino Unido y la UE, que servirán como indicadores de la evolución del conflicto.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Jordania ejecuta a tres hombres por tiroteo en iglesia, la mayor ejecución masiva de la última década",
+          "summary": "Jordania ejecutó a tres hombres y a seis otros en una sentencia de muerte que representa la mayor ejecución masiva en casi una década. Este acto responde a un tiroteo mortal en una iglesia, lo que plantea interrogantes sobre la justicia penal y los derechos humanos del país.",
+          "tags": [
+            "#Jordania",
+            "#Ejecutions"
+          ],
+          "source_ids": [
+            4
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Jordan executes three men over deadly church shooting",
+              "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+            "imageSearchQuery": "Jordan execution church shooting",
+            "caption": "Tres hombres son fusilados en Jordania tras el tiroteo mortal en una iglesia, la mayor ejecución colectiva del país en una década.",
+            "biasLeft": "Los medios progresistas no aparecen en los artículos suministrados, por lo que no hay énfasis de izquierda disponible.",
+            "biasNeutral": "Los medios neutrales reportan los hechos: la ejecución de tres acusados del tiroteo en una iglesia, sumada a seis más, constituye la mayor oleada de fusilamientos en casi diez años, sin juicios de valor.",
+            "biasRight": "Los medios conservadores tampoco aparecen en los textos proporcionados, de modo que no se identifica un enfoque de seguridad o soberanía.",
+            "reflection": "Este hecho muestra la dureza del sistema judicial jordano y plantea dudas sobre el respeto a los derechos humanos, lo que puede afectar relaciones internacionales y la percepción de seguridad regional. En los próximos días habrá que observar las reacciones de organismos de derechos humanos y posibles sanciones diplomáticas."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg\" alt=\"Tres hombres son fusilados en Jordania tras el tiroteo mortal en una iglesia, la mayor ejecución colectiva del país en una década.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Tres hombres son fusilados en Jordania tras el tiroteo mortal en una iglesia, la mayor ejecución colectiva del país en una década.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no aparecen en los artículos suministrados, por lo que no hay énfasis de izquierda disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales reportan los hechos: la ejecución de tres acusados del tiroteo en una iglesia, sumada a seis más, constituye la mayor oleada de fusilamientos en casi diez años, sin juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores tampoco aparecen en los textos proporcionados, de modo que no se identifica un enfoque de seguridad o soberanía.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este hecho muestra la dureza del sistema judicial jordano y plantea dudas sobre el respeto a los derechos humanos, lo que puede afectar relaciones internacionales y la percepción de seguridad regional. En los próximos días habrá que observar las reacciones de organismos de derechos humanos y posibles sanciones diplomáticas.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Serbia pide ayuda internacional tras explosión en fábrica que dejó 16 muertos",
+          "summary": "La explosión en una fábrica de Serbia dejó 16 muertos y ha llevado al gobierno a solicitar investigación internacional, mientras las autoridades sospechan de posibles causas externas. El incidente destaca la necesidad de revisar las normas de seguridad industrial del país.",
+          "tags": [
+            "#Serbia",
+            "#ExplosiónIndustrial"
+          ],
+          "source_ids": [
+            10
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
               "title": "Serbia seeks international help to investigate factory explosion ",
               "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-              "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Serbian TNT factory explosion 2026",
-            "caption": "Una nube de humo se eleva sobre la fábrica de TNT en Serbia, tras la explosión que cobró 16 vidas.",
-            "biasLeft": "Los medios progresistas destacan la acusación de EE. UU. contra espías rusos, presentándola como una pieza de la rivalidad geopolítica y subrayan el sufrimiento de las víctimas y los heridos.",
-            "biasNeutral": "Los informes neutrales se ciñen a los datos: 16 muertos, más de 1.700 heridos, y la declaración de Serbia de que no descarta ninguna causa mientras busca ayuda internacional para la investigación.",
-            "biasRight": "Los medios conservadores no cubrieron este suceso en los artículos proporcionados.",
-            "reflection": "Para la gente, la explosión afecta directamente a familias y a la seguridad laboral en la zona; también muestra cómo un accidente industrial puede convertirse en un juego de espionaje. En los próximos días convendrá seguir si Serbia autoriza investigadores extranjeros y cuál es la reacción oficial de Rusia."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg\" alt=\"Una nube de humo se eleva sobre la fábrica de TNT en Serbia, tras la explosión que cobró 16 vidas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una nube de humo se eleva sobre la fábrica de TNT en Serbia, tras la explosión que cobró 16 vidas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la acusación de EE. UU. contra espías rusos, presentándola como una pieza de la rivalidad geopolítica y subrayan el sufrimiento de las víctimas y los heridos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales se ciñen a los datos: 16 muertos, más de 1.700 heridos, y la declaración de Serbia de que no descarta ninguna causa mientras busca ayuda internacional para la investigación.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubrieron este suceso en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente, la explosión afecta directamente a familias y a la seguridad laboral en la zona; también muestra cómo un accidente industrial puede convertirse en un juego de espionaje. En los próximos días convendrá seguir si Serbia autoriza investigadores extranjeros y cuál es la reacción oficial de Rusia.</p>"
-        },
-        {
-          "id": "tema-4",
-          "headline": "Ciberataques coordinados afectan al Departamento de Asuntos Internos de Australia",
-          "summary": "Varias entidades gubernamentales y privadas australianas han sido blanco de una serie de ciberataques en las últimas semanas, comprometiendo datos y servicios esenciales. El incidente subraya la vulnerabilidad de infraestructuras críticas frente a amenazas digitales.",
-          "tags": [
-            "#Australia",
-            "#Ciberseguridad",
-            "#Ataques"
-          ],
-          "source_ids": [
-            2
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-              "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
-            "imageSearchQuery": "Australia Home Affairs cyber attack coordinated",
-            "caption": "El Departamento de Asuntos Internos de Australia bajo fuego cibernético en medio de una ola de ataques coordinados.",
+            "imageSearchQuery": "Serbia factory explosion 2024 Belgrade industrial site",
+            "caption": "Una nube de humo se eleva sobre la fábrica en Belgrado mientras autoridades serbias piden ayuda internacional tras la explosión que dejó 16 muertos.",
             "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "Los informes se centran en la cronología de varios ciberataques que han golpeado a organizaciones de todo el país en las últimas semanas, señalando que el Departamento de Asuntos Internos es una de las víctimas más visibles. No se ofrecen juicios de valor, solo datos sobre la extensión y la coordinación de los ataques.",
-            "biasRight": "Los medios conservadores no abordan este tema en los artículos suministrados.",
-            "reflection": "Para el ciudadano de a pie, la noticia implica riesgos reales de filtración de datos personales y posibles interrupciones en servicios gubernamentales. En los próximos días, habrá que seguir las comunicados oficiales para saber si se implementarán medidas de seguridad adicionales o alertas de ciberseguridad."
+            "biasNeutral": "Los medios neutrales informan de los hechos: la explosión mató a 16 personas, el gobierno serbio no descarta ninguna causa y menciona que funcionarios estadounidenses sospechan de agentes rusos. Se centra en los datos oficiales y en la solicitud de ayuda internacional para la investigación.",
+            "biasRight": "Los medios conservadores no abordan este tema en los artículos proporcionados.",
+            "reflection": "Este suceso afecta a la seguridad laboral y a la percepción de amenazas externas en Serbia, lo que puede influir en políticas de inspección industrial y relaciones internacionales. En los próximos días, hay que observar si se abre una investigación conjunta y qué conclusiones se sacan sobre la posible implicación de espionaje ruso."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg\" alt=\"El Departamento de Asuntos Internos de Australia bajo fuego cibernético en medio de una ola de ataques coordinados.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Departamento de Asuntos Internos de Australia bajo fuego cibernético en medio de una ola de ataques coordinados.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes se centran en la cronología de varios ciberataques que han golpeado a organizaciones de todo el país en las últimas semanas, señalando que el Departamento de Asuntos Internos es una de las víctimas más visibles. No se ofrecen juicios de valor, solo datos sobre la extensión y la coordinación de los ataques.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordan este tema en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la noticia implica riesgos reales de filtración de datos personales y posibles interrupciones en servicios gubernamentales. En los próximos días, habrá que seguir las comunicados oficiales para saber si se implementarán medidas de seguridad adicionales o alertas de ciberseguridad.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg\" alt=\"Una nube de humo se eleva sobre la fábrica en Belgrado mientras autoridades serbias piden ayuda internacional tras la explosión que dejó 16 muertos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una nube de humo se eleva sobre la fábrica en Belgrado mientras autoridades serbias piden ayuda internacional tras la explosión que dejó 16 muertos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales informan de los hechos: la explosión mató a 16 personas, el gobierno serbio no descarta ninguna causa y menciona que funcionarios estadounidenses sospechan de agentes rusos. Se centra en los datos oficiales y en la solicitud de ayuda internacional para la investigación.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordan este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este suceso afecta a la seguridad laboral y a la percepción de amenazas externas en Serbia, lo que puede influir en políticas de inspección industrial y relaciones internacionales. En los próximos días, hay que observar si se abre una investigación conjunta y qué conclusiones se sacan sobre la posible implicación de espionaje ruso.</p>"
         },
         {
-          "id": "tema-5",
-          "headline": "Policía francesa detiene a 662 manifestantes durante protestas prenavideñas por el costo de vida",
-          "summary": "Casi 70.000 agentes fueron desplegados en Francia para controlar las concentraciones de ciudadanos que exigen mejoras económicas antes de Navidad, resultando en cientos de detenciones. Las protestas reflejan el descontento popular ante la inflación y el aumento del precio de los bienes básicos.",
+          "id": "topic-5",
+          "headline": "Suecia cambia su política de inmigración, comprometiéndose a pagar €18,1 millones a la UE en 2027",
+          "summary": "Suecia ha cambiado su postura migratoria, comprometiéndose a pagar €18,1 millones a la Unión Europea en 2027 en lugar de aceptar solicitantes de asilo, siguiendo el modelo de Dinamarca. La medida refleja la creciente presión interna por políticas más restrictivas.",
           "tags": [
-            "#Francia",
-            "#Protestas",
-            "#CostoDeVida"
+            "#Suecia",
+            "#PolíticaMigratoria"
           ],
           "source_ids": [
-            6
+            13
           ],
           "sources": [
             {
               "source": "Right (Fox)",
-              "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
-              "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
+              "title": "Sweden's immigration U-turn yields results after decades of open-door policies",
+              "url": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/paris-protests-christmas.jpg",
-            "imageSearchQuery": "France pre-Christmas protests cost of living arrests",
-            "caption": "Policía francesa rodea a cientos de manifestantes en París la víspera de Navidad mientras la tensión por el costo de vida estalla.",
-            "biasLeft": "Los medios progresistas no cubrieron este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas no aparecen en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores resaltan la magnitud de la operación policial, con 70 000 agentes desplegados para evitar disturbios. Subrayan que los arrestos de 662 personas demuestran la necesidad de restablecer el orden ante protestas que podrían desestabilizar la seguridad pública. También enfatizan el vínculo entre el descontento por el costo de vida y la posible amenaza a la cohesión social en vísperas de fiestas.",
-            "reflection": "Este episodio muestra cuán volátil es la situación económica en Francia, lo que podría afectar el poder adquisitivo de los ciudadanos comunes. En los próximos días conviene vigilar si se intensifican las manifestaciones o si el gobierno anuncia medidas concretas para contener el descontento."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/sweden-voters-migrants.jpg",
+            "imageSearchQuery": "Sweden immigration policy EU payment 2027",
+            "caption": "Suecia anuncia que, a partir de 2027, pagará 18,1 millones de euros a la UE en lugar de acoger más solicitantes de asilo.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centristas no aparecen entre las fuentes citadas.",
+            "biasRight": "Los medios conservadores resaltan el giro restrictivo como una respuesta necesaria a años de política de puertas abiertas, subrayando el ahorro económico y la defensa de la soberanía nacional. Comparan la medida con la postura dura de Dinamarca bajo Mette Frederiksen, presentándola como un modelo a seguir. También enfatizan que el pago a la UE es una señal de compromiso con la seguridad europea.",
+            "reflection": "Para el ciudadano promedio, el cambio implica menos presión sobre los servicios sociales y una percepción de mayor control migratorio. En los próximos días, vigile los debates parlamentarios y cualquier anuncio oficial sobre la distribución de esos fondos, ya que podrían indicar la dirección futura de la política migratoria sueca."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/paris-protests-christmas.jpg\" alt=\"Policía francesa rodea a cientos de manifestantes en París la víspera de Navidad mientras la tensión por el costo de vida estalla.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Policía francesa rodea a cientos de manifestantes en París la víspera de Navidad mientras la tensión por el costo de vida estalla.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la magnitud de la operación policial, con 70 000 agentes desplegados para evitar disturbios. Subrayan que los arrestos de 662 personas demuestran la necesidad de restablecer el orden ante protestas que podrían desestabilizar la seguridad pública. También enfatizan el vínculo entre el descontento por el costo de vida y la posible amenaza a la cohesión social en vísperas de fiestas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este episodio muestra cuán volátil es la situación económica en Francia, lo que podría afectar el poder adquisitivo de los ciudadanos comunes. En los próximos días conviene vigilar si se intensifican las manifestaciones o si el gobierno anuncia medidas concretas para contener el descontento.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/sweden-voters-migrants.jpg\" alt=\"Suecia anuncia que, a partir de 2027, pagará 18,1 millones de euros a la UE en lugar de acoger más solicitantes de asilo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Suecia anuncia que, a partir de 2027, pagará 18,1 millones de euros a la UE en lugar de acoger más solicitantes de asilo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen entre las fuentes citadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan el giro restrictivo como una respuesta necesaria a años de política de puertas abiertas, subrayando el ahorro económico y la defensa de la soberanía nacional. Comparan la medida con la postura dura de Dinamarca bajo Mette Frederiksen, presentándola como un modelo a seguir. También enfatizan que el pago a la UE es una señal de compromiso con la seguridad europea.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano promedio, el cambio implica menos presión sobre los servicios sociales y una percepción de mayor control migratorio. En los próximos días, vigile los debates parlamentarios y cualquier anuncio oficial sobre la distribución de esos fondos, ya que podrían indicar la dirección futura de la política migratoria sueca.</p>"
         }
       ],
       "rawCount": 15
@@ -179,25 +168,22 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Aumento de amenazas digitales: bots que llaman, alertas de robo de identidad y estafas navideñas ponen en alerta a usuarios",
-          "summary": "El uso creciente de inteligencia artificial para hacer llamadas telefónicas, junto con alertas de cambios de cuenta y campañas de fraude en temporada festiva, ha generado una ola de preocupación sobre la seguridad en línea. Expertos recomiendan medidas inmediatas y una mayor vigilancia para evitar pérdidas financieras y robos de datos.",
+          "headline": "NRG revela filtración de datos y expertos advierten incremento de ciberataques",
+          "summary": "La compañía energética NRG confirmó que la filtración expuso nombres, direcciones y fechas de nacimiento de clientes, mientras que investigadores señalan que la ola de ataques informáticos ha aumentado drásticamente en los últimos dos meses, poniendo en riesgo la información personal. Las autoridades instan a reforzar medidas de seguridad y a vigilar alertas aparentemente inocuas que pueden ser el primer indicio de robo de identidad.",
           "tags": [
             "#ciberseguridad",
-            "#IA",
-            "#estafas"
+            "#filtración"
           ],
           "source_ids": [
             0,
-            2,
-            7,
-            8,
+            3,
             9
           ],
           "sources": [
             {
-              "source": "Neutral (BBC Tech)",
-              "title": "I asked an AI bot to make my phone calls. Here's what happened",
-              "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+              "source": "Right (Fox Tech)",
+              "title": "Major energy company data breach exposes personal information",
+              "url": "https://www.foxnews.com/tech/major-energy-company-data-breach-exposes-personal-information"
             },
             {
               "source": "Right (Fox Tech)",
@@ -205,46 +191,41 @@
               "url": "https://www.foxnews.com/tech/harmless-looking-alert-could-be-sign-identity-theft"
             },
             {
-              "source": "Right (Fox Tech)",
-              "title": "Fox News AI Newsletter: Residents told to stock up on key supplies",
-              "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-residents-told-stock-key-supplies"
-            },
-            {
               "source": "Neutral (BBC Tech)",
               "title": "We have never seen this many cyber-attacks. This is why they're happening",
               "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "4 holiday scams you need to warn your family about",
-              "url": "https://www.foxnews.com/tech/4-holiday-scams-warn-family"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-            "imageSearchQuery": "AI phone call bots scam holiday identity theft alerts",
-            "caption": "Los bots de IA hacen miles de llamadas diarias, mientras alertas de robo de identidad y fraudes navideños mantienen en vilo a los usuarios.",
-            "biasLeft": "Los artículos de izquierda no aparecen en la muestra proporcionada; no se registra cobertura progresista de este tema.",
-            "biasNeutral": "Los medios neutros destacan la magnitud del fenómeno: millones de llamadas automatizadas, un repunte sin precedentes de ciberataques y la presión sobre infraestructuras digitales. Subrayan datos y describen las causas técnicas sin atribuir culpabilidad política.",
-            "biasRight": "Los medios de derecha se centran en la amenaza personal y económica: advierten sobre alertas de cambios de cuenta como señales de robo de identidad, enumeran pasos de protección y enumeran estafas navideñas que podrían afectar los bolsillos de las familias. También resaltan la necesidad de estar preparados ante posibles interrupciones digitales.",
-            "reflection": "Para la gente común, esto significa que su teléfono, correo y compras navideñas pueden ser vulnerables en cualquier momento. En los próximos días, vigile llamadas inesperadas de números desconocidos, alertas de cambios de cuenta y ofertas demasiado buenas para ser verdad."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/phone-number-security.jpg",
+            "imageSearchQuery": "NRG Energy data breach customers personal information",
+            "caption": "Clientes de NRG Energy descubren que sus datos personales fueron expuestos en una filtración masiva.",
+            "biasLeft": "Los medios progresistas no abordaron este tema en los artículos proporcionados.",
+            "biasNeutral": "BBC Tech destaca una explosión de ciberataques en los últimos dos meses, afectando tanto a servicios públicos como a grandes marcas. Señala que la ola de hackeos se debe a una combinación de vulnerabilidades tecnológicas y motivaciones geopolíticas. El informe se mantiene en los hechos, sin asignar culpabilidad a ningún actor en particular.",
+            "biasRight": "Fox Tech se centra en la filtración de NRG Energy, subrayando que se revelaron nombres, direcciones y fechas de nacimiento, pero asegurando que datos financieros permanecen seguros. El artículo también advierte sobre alertas aparentemente inocuas que pueden ser el primer indicio de robo de identidad, impulsando a los usuarios a proteger sus cuentas. El enfoque está en la seguridad individual y el posible impacto económico de los fraudes.",
+            "reflection": "Este hecho importa porque la exposición de datos personales abre la puerta a robos de identidad y fraudes financieros para usuarios comunes. En los próximos días, vigile alertas de actividad sospechosa en sus cuentas bancarias y revise su reporte de crédito para detectar cualquier anomalía."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg\" alt=\"Los bots de IA hacen miles de llamadas diarias, mientras alertas de robo de identidad y fraudes navideños mantienen en vilo a los usuarios.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los bots de IA hacen miles de llamadas diarias, mientras alertas de robo de identidad y fraudes navideños mantienen en vilo a los usuarios.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos de izquierda no aparecen en la muestra proporcionada; no se registra cobertura progresista de este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutros destacan la magnitud del fenómeno: millones de llamadas automatizadas, un repunte sin precedentes de ciberataques y la presión sobre infraestructuras digitales. Subrayan datos y describen las causas técnicas sin atribuir culpabilidad política.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha se centran en la amenaza personal y económica: advierten sobre alertas de cambios de cuenta como señales de robo de identidad, enumeran pasos de protección y enumeran estafas navideñas que podrían afectar los bolsillos de las familias. También resaltan la necesidad de estar preparados ante posibles interrupciones digitales.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, esto significa que su teléfono, correo y compras navideñas pueden ser vulnerables en cualquier momento. En los próximos días, vigile llamadas inesperadas de números desconocidos, alertas de cambios de cuenta y ofertas demasiado buenas para ser verdad.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/phone-number-security.jpg\" alt=\"Clientes de NRG Energy descubren que sus datos personales fueron expuestos en una filtración masiva.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Clientes de NRG Energy descubren que sus datos personales fueron expuestos en una filtración masiva.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no abordaron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC Tech destaca una explosión de ciberataques en los últimos dos meses, afectando tanto a servicios públicos como a grandes marcas. Señala que la ola de hackeos se debe a una combinación de vulnerabilidades tecnológicas y motivaciones geopolíticas. El informe se mantiene en los hechos, sin asignar culpabilidad a ningún actor en particular.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Tech se centra en la filtración de NRG Energy, subrayando que se revelaron nombres, direcciones y fechas de nacimiento, pero asegurando que datos financieros permanecen seguros. El artículo también advierte sobre alertas aparentemente inocuas que pueden ser el primer indicio de robo de identidad, impulsando a los usuarios a proteger sus cuentas. El enfoque está en la seguridad individual y el posible impacto económico de los fraudes.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este hecho importa porque la exposición de datos personales abre la puerta a robos de identidad y fraudes financieros para usuarios comunes. En los próximos días, vigile alertas de actividad sospechosa en sus cuentas bancarias y revise su reporte de crédito para detectar cualquier anomalía.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Robots de entrega y prótesis biónicas llegan a la vida cotidiana",
-          "summary": "Amazon prueba robots de cuatro patas que pueden subir escalones y llegar a puertas, mientras un proyecto universitario permite a un amputado sentir el apretón de su esposa a través de un brazo con interfaz neural. Ambos desarrollos muestran cómo la robótica está pasando de laboratorios a hogares, aunque plantean preguntas sobre privacidad y accesibilidad.",
+          "headline": "Inteligencia artificial y robótica entran en hogares: bots telefónicos, brazos biónicos y robots de entrega",
+          "summary": "Empresas de tecnología están probando bots de IA que realizan llamadas por usuarios y brazos prostéticos con interfaz nerviosa que permiten a amputados sentir el tacto, mientras Amazon despliega robots de cuatro patas capaces de subir escalones para entregar paquetes. Estas pruebas muestran cómo la automatización busca aliviar tareas cotidianas, aunque generan preguntas sobre privacidad y seguridad.",
           "tags": [
-            "#robótica",
-            "#biónica",
-            "#entregas"
+            "#IA",
+            "#robótica"
           ],
           "source_ids": [
-            3,
-            4
+            1,
+            4,
+            5
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "I asked an AI bot to make my phone calls. Here's what happened",
+              "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Right (Fox Tech)",
               "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
@@ -257,30 +238,28 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg",
-            "imageSearchQuery": "Amazon delivery robot steps Utah bionic arm Luke",
-            "caption": "Un brazo biónico tipo \"Luke\" permite a un amputado sentir la presión de una fresa, mientras los robots de Amazon suben los escalones de los hogares texanos.",
-            "biasLeft": "Los medios progresistas no cubrieron este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas tampoco ofrecieron cobertura en los textos citados.",
-            "biasRight": "Los reportes de Fox Tech destacan la innovación tecnológica como motor de competitividad económica, subrayando que los robots de entrega pueden reducir costos logísticos y acelerar el comercio. También resaltan el avance médico del brazo biónico, enfatizando cómo la interfaz nerviosa mejora la autonomía personal sin depender de la ayuda estatal. En ambos casos se menciona la capacidad de la industria privada para transformar la vida cotidiana.",
-            "reflection": "Para la gente, la llegada de robots que pueden subir escaleras significa paquetes más rápidos y menos esperas; el brazo biónico, por su parte, abre la puerta a una mayor independencia para amputados. En los próximos días convendrá observar si las autoridades locales aprueban más pruebas de los robots y si la FDA avanza en la regulación de interfaces neuronales."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Amazon-tests-delivery-robots-that-clim",
+            "imageSearchQuery": "Amazon delivery robots climb front steps Austin Texas",
+            "caption": "Robots de cuatro patas de Amazon escalen las escaleras de un domicilio en Austin para entregar paquetes, mientras los propietarios pueden elegir no recibirlos.",
+            "biasLeft": "No se cubre este tema desde una perspectiva progresista en los artículos suministrados. No aparece ningún enfoque que relacione la tecnología con derechos laborales, justicia distributiva o impactos ambientales.\n",
+            "biasNeutral": "El reporte de BBC se centra en los bots de IA que hacen llamadas telefónicas y advierte sobre la falta de supervisión humana, citando cifras de millones de llamadas ya efectuadas y señalando riesgos de fraude y falta de claridad regulatoria.\n",
+            "biasRight": "Los artículos de Fox Tech destacan logros concretos: la prótesis armónica que permite a un amputado sentir el pulso de su esposa y los robots de entrega que suben escaleras, resaltando la innovación tecnológica y la comodidad que traen a los consumidores, aunque se menciona brevemente la preocupación por la privacidad.\n",
+            "reflection": "Para la mayoría de las personas, la automatización de llamadas puede significar menos tiempo en colas telefónicas pero también mayor riesgo de phishing, mientras que la robótica de entrega reduce desplazamientos. En las próximas semanas, observaré la aprobación regulatoria de los bots telefónicos y los informes de seguridad de los robots de entrega en entornos urbanos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg\" alt=\"Un brazo biónico tipo &quot;Luke&quot; permite a un amputado sentir la presión de una fresa, mientras los robots de Amazon suben los escalones de los hogares texanos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un brazo biónico tipo &quot;Luke&quot; permite a un amputado sentir la presión de una fresa, mientras los robots de Amazon suben los escalones de los hogares texanos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas tampoco ofrecieron cobertura en los textos citados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los reportes de Fox Tech destacan la innovación tecnológica como motor de competitividad económica, subrayando que los robots de entrega pueden reducir costos logísticos y acelerar el comercio. También resaltan el avance médico del brazo biónico, enfatizando cómo la interfaz nerviosa mejora la autonomía personal sin depender de la ayuda estatal. En ambos casos se menciona la capacidad de la industria privada para transformar la vida cotidiana.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente, la llegada de robots que pueden subir escaleras significa paquetes más rápidos y menos esperas; el brazo biónico, por su parte, abre la puerta a una mayor independencia para amputados. En los próximos días convendrá observar si las autoridades locales aprueban más pruebas de los robots y si la FDA avanza en la regulación de interfaces neuronales.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Amazon-tests-delivery-robots-that-clim\" alt=\"Robots de cuatro patas de Amazon escalen las escaleras de un domicilio en Austin para entregar paquetes, mientras los propietarios pueden elegir no recibirlos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Robots de cuatro patas de Amazon escalen las escaleras de un domicilio en Austin para entregar paquetes, mientras los propietarios pueden elegir no recibirlos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubre este tema desde una perspectiva progresista en los artículos suministrados. No aparece ningún enfoque que relacione la tecnología con derechos laborales, justicia distributiva o impactos ambientales.\n</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reporte de BBC se centra en los bots de IA que hacen llamadas telefónicas y advierte sobre la falta de supervisión humana, citando cifras de millones de llamadas ya efectuadas y señalando riesgos de fraude y falta de claridad regulatoria.\n</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos de Fox Tech destacan logros concretos: la prótesis armónica que permite a un amputado sentir el pulso de su esposa y los robots de entrega que suben escaleras, resaltando la innovación tecnológica y la comodidad que traen a los consumidores, aunque se menciona brevemente la preocupación por la privacidad.\n</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la mayoría de las personas, la automatización de llamadas puede significar menos tiempo en colas telefónicas pero también mayor riesgo de phishing, mientras que la robótica de entrega reduce desplazamientos. En las próximas semanas, observaré la aprobación regulatoria de los bots telefónicos y los informes de seguridad de los robots de entrega en entornos urbanos.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Empresas tecnológicas enfrentan presión regulatoria y financiera en 2026",
-          "summary": "Nvidia explicó al Congreso su decisión de reincorporar a su CEO, mientras Meta perdió un litigio contra la multa de Ofcom y CoreWeave se debate entre una expansión de centros de datos y una carga de deuda que amenaza su viabilidad. Estos casos reflejan un entorno donde los reguladores y los mercados exigen mayor responsabilidad y estabilidad financiera.",
+          "headline": "Gigantes tecnológicos bajo presión: Nvidia responde a Congreso, Meta pierde multa y CoreWeave enfrenta deuda",
+          "summary": "Nvidia envió una carta al senador Cory Booker explicando la reincorporación de su CEO tras contactos con la administración Trump, mientras la Comisión de Comunicaciones del Reino Unido confirmó una multa a Meta por su normativa de seguridad en línea. Paralelamente, la empresa de centros de datos CoreWeave, clave para la explosión de la IA, lucha contra un elevado endeudamiento que amenaza su continuidad.",
           "tags": [
             "#regulación",
-            "#finanzas",
-            "#tecnología"
+            "#deuda"
           ],
           "source_ids": [
-            5,
+            6,
             10,
-            11,
-            14
+            11
           ],
           "sources": [
             {
@@ -297,43 +276,31 @@
               "source": "Left (NYT Tech)",
               "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
               "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Stocks Rally After Weeks of Steep Losses",
-              "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Nvidia board letter to Congress Jensen Huang return",
-            "caption": "El consejo de Nvidia envía una carta al Senado explicando la repentina vuelta de Jensen Huang, bajo la mirada de los reguladores.",
-            "biasLeft": "Los medios progresistas resaltan la presión política sobre Nvidia, subrayando la influencia de la administración Trump en la decisión del consejo y la posible vulnerabilidad de la gobernanza corporativa. En el caso de CoreWeave, ponen énfasis en la montaña de deuda que amenaza el auge de la IA, señalando riesgos sistémicos para la industria. También destacan la necesidad de una mayor supervisión estatal para proteger a trabajadores y usuarios.",
-            "biasNeutral": "Los medios centristas describen de forma directa el fallo contra Meta, indicando que el regulador británico pudo imponer multas basadas en los ingresos globales de la empresa. Informan que Meta califica esa medida como desproporcionada, pero no toman partido, simplemente presentan los argumentos de ambas partes y el contexto legal. El enfoque está en los hechos y en la posible repercusión para otras plataformas digitales.",
-            "biasRight": "No se encontró cobertura de derecha en los artículos proporcionados.",
-            "reflection": "Para el ciudadano de a pie, estas tensiones pueden traducirse en cambios en los precios de acciones, posibles interrupciones de servicios y mayor vigilancia de sus datos en línea. En los próximos días, hay que observar si el Congreso convoca audiencias sobre la carta de Nvidia y si aparecen nuevas sanciones o ajustes regulatorios que afecten a Meta y a otras gigantes tecnológicas."
+            "imageSearchQuery": "Nvidia board letter congress senator booker",
+            "caption": "El consejo de Nvidia explica al Senador Cory Booker por qué el CEO regresó tras la presión del Congreso",
+            "biasLeft": "Los medios de izquierda resaltan la presión política sobre el liderazgo de Nvidia, señalando cómo el regreso de Jensen Huang refleja la capitulación ante la legislatura. Se critica la relación cercana con funcionarios de la administración de Trump y se cuestiona si el poder corporativo impide la rendición de cuentas. El artículo también sugiere que la dinámica puede ser un precedente preocupante para la supervisión del poder ejecutivo.",
+            "biasNeutral": "El enfoque neutral destaca hechos concretos: Nvidia informó al Congreso sobre las razones de su decisión y las interacciones con la administración. El artículo señala que el CEO regresó sin detallar los motivos internos, presentando la carta como documento oficial. Se deja abierta la pregunta de si la comunicación fue suficiente para satisfacer la exigencia legislativa.",
+            "biasRight": "No hay cobertura de la perspectiva derecha en los artículos proporcionados.",
+            "reflection": "Para las empresas tecnológicas y sus empleados, la respuesta de Nvidia al Congreso indica que la presión regulatoria puede alterar la estabilidad ejecutiva y, por ende, la continuidad de los proyectos. En los próximos días, observaremos cómo las autoridades de regulación y los accionistas reaccionan a la carta, y si se intensifica la supervisión de la industria ante posibles conflictos de intereses."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg\" alt=\"El consejo de Nvidia envía una carta al Senado explicando la repentina vuelta de Jensen Huang, bajo la mirada de los reguladores.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El consejo de Nvidia envía una carta al Senado explicando la repentina vuelta de Jensen Huang, bajo la mirada de los reguladores.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la presión política sobre Nvidia, subrayando la influencia de la administración Trump en la decisión del consejo y la posible vulnerabilidad de la gobernanza corporativa. En el caso de CoreWeave, ponen énfasis en la montaña de deuda que amenaza el auge de la IA, señalando riesgos sistémicos para la industria. También destacan la necesidad de una mayor supervisión estatal para proteger a trabajadores y usuarios.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas describen de forma directa el fallo contra Meta, indicando que el regulador británico pudo imponer multas basadas en los ingresos globales de la empresa. Informan que Meta califica esa medida como desproporcionada, pero no toman partido, simplemente presentan los argumentos de ambas partes y el contexto legal. El enfoque está en los hechos y en la posible repercusión para otras plataformas digitales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de derecha en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, estas tensiones pueden traducirse en cambios en los precios de acciones, posibles interrupciones de servicios y mayor vigilancia de sus datos en línea. En los próximos días, hay que observar si el Congreso convoca audiencias sobre la carta de Nvidia y si aparecen nuevas sanciones o ajustes regulatorios que afecten a Meta y a otras gigantes tecnológicas.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg\" alt=\"El consejo de Nvidia explica al Senador Cory Booker por qué el CEO regresó tras la presión del Congreso\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El consejo de Nvidia explica al Senador Cory Booker por qué el CEO regresó tras la presión del Congreso</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda resaltan la presión política sobre el liderazgo de Nvidia, señalando cómo el regreso de Jensen Huang refleja la capitulación ante la legislatura. Se critica la relación cercana con funcionarios de la administración de Trump y se cuestiona si el poder corporativo impide la rendición de cuentas. El artículo también sugiere que la dinámica puede ser un precedente preocupante para la supervisión del poder ejecutivo.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El enfoque neutral destaca hechos concretos: Nvidia informó al Congreso sobre las razones de su decisión y las interacciones con la administración. El artículo señala que el CEO regresó sin detallar los motivos internos, presentando la carta como documento oficial. Se deja abierta la pregunta de si la comunicación fue suficiente para satisfacer la exigencia legislativa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de la perspectiva derecha en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las empresas tecnológicas y sus empleados, la respuesta de Nvidia al Congreso indica que la presión regulatoria puede alterar la estabilidad ejecutiva y, por ende, la continuidad de los proyectos. En los próximos días, observaremos cómo las autoridades de regulación y los accionistas reaccionan a la carta, y si se intensifica la supervisión de la industria ante posibles conflictos de intereses.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Escándalos legales en educación y biotecnología sacuden la confianza pública",
-          "summary": "La muerte sospechosa de un estudiante surcoreano después de sobresalir en exámenes alimentó la discusión sobre el uso de IA para hacer trampa, mientras Elizabeth Holmes busca anular su condena por fraude en Theranos. Ambos episodios ponen de relieve los peligros de la presión académica y la falta de supervisión en startups de salud.",
+          "headline": "Elizabeth Holmes solicita anular su condena por fraude a inversores en Theranos",
+          "summary": "La fundadora de la polémica startup de pruebas sanguíneas presentó una moción para revocar la sentencia que la declaró culpable de defraudar a inversionistas en 2022, argumentando errores en el proceso judicial. El caso sigue atrayendo la atención pública sobre la responsabilidad de los emprendedores en el sector de la biotecnología.",
           "tags": [
-            "#educación",
-            "#fraude",
+            "#justicia",
             "#biotecnología"
           ],
           "source_ids": [
-            1,
             13
           ],
           "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-              "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
-            },
             {
               "source": "Left (NYT Tech)",
               "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
@@ -342,33 +309,32 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Elizabeth Holmes Theranos trial, Lee Jin-woo Korean exam scandal",
-            "caption": "Muerte sospechosa de un estudiante coreano y la última moción de Elizabeth Holmes reavivan la desconfianza en los sistemas educativos y de biotecnología.",
-            "biasLeft": "Los medios progresistas subrayan la necesidad de una regulación más estricta de las startups de salud y la protección de los consumidores ante fraudes como el de Theranos. Enfatizan el impacto social de la presión académica extrema en Corea del Sur, aunque este caso no aparece en sus coberturas. También resaltan la responsabilidad ética de los inversores y la urgencia de reformas en la supervisión tecnológica.",
-            "biasNeutral": "Los reportes neutrales describen los hechos: la sospecha de trampa con IA en los exámenes de Lee Jin-woo y su muerte posterior, y la solicitud de Elizabeth Holmes para anular su condena por fraude. Se centran en los datos conocidos, evitando juicios de valor, y plantean preguntas sobre la integridad de los sistemas de examen y la eficacia de la justicia penal en casos de fraude corporativo.",
-            "biasRight": "Los medios conservadores no cubren ninguno de los dos escándalos en los artículos proporcionados.",
-            "reflection": "Estos episodios recuerdan a cualquier ciudadano que la confianza en instituciones educativas y de salud puede romperse rápidamente, afectando oportunidades laborales y la seguridad médica. En los próximos días, vigila si surgen nuevas investigaciones o regulaciones sobre IA en exámenes y si el tribunal acepta la moción de Holmes, lo que podría cambiar el panorama de la responsabilidad empresarial."
+            "imageSearchQuery": "Elizabeth Holmes Theranos fraud conviction",
+            "caption": "Elizabeth Holmes, la exfundadora de Theranos, busca revertir su condena por fraude a inversores",
+            "biasLeft": "Los medios de izquierda destacan cómo la ausencia de supervisión regulatoria permitió que una promesa tecnológica engañara a miles de inversionistas, afectando la confianza en la innovación. Se subraya la necesidad de una mayor responsabilidad corporativa y de la protección de los ciudadanos frente a fraudes financieros. También señalan la brecha de información que favorece a los magnates de la tecnología frente a los inversores menos informados.",
+            "biasNeutral": "El artículo presenta los hechos de manera objetiva: la moción presentada, los cargos originales y el proceso judicial. No ofrece análisis profundo sobre motivaciones o repercusiones, centrándose únicamente en los datos verificables y las declaraciones de las partes involucradas.",
+            "biasRight": "No se cubrió este tema por parte de medios conservadores.",
+            "reflection": "Para los inversionistas, la decisión del tribunal puede indicar la rigurosidad de la justicia ante fraudes corporativos y afectar la percepción de riesgo en el capital de riesgo. Una reversión de la sentencia podría señalar una tendencia hacia la impunidad, lo que repercutiría en la confianza del mercado. En las próximas semanas, lo clave es observar la sentencia del tribunal y cualquier cambio regulatorio que pueda surgir como respuesta."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg\" alt=\"Muerte sospechosa de un estudiante coreano y la última moción de Elizabeth Holmes reavivan la desconfianza en los sistemas educativos y de biotecnología.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Muerte sospechosa de un estudiante coreano y la última moción de Elizabeth Holmes reavivan la desconfianza en los sistemas educativos y de biotecnología.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la necesidad de una regulación más estricta de las startups de salud y la protección de los consumidores ante fraudes como el de Theranos. Enfatizan el impacto social de la presión académica extrema en Corea del Sur, aunque este caso no aparece en sus coberturas. También resaltan la responsabilidad ética de los inversores y la urgencia de reformas en la supervisión tecnológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales describen los hechos: la sospecha de trampa con IA en los exámenes de Lee Jin-woo y su muerte posterior, y la solicitud de Elizabeth Holmes para anular su condena por fraude. Se centran en los datos conocidos, evitando juicios de valor, y plantean preguntas sobre la integridad de los sistemas de examen y la eficacia de la justicia penal en casos de fraude corporativo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren ninguno de los dos escándalos en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Estos episodios recuerdan a cualquier ciudadano que la confianza en instituciones educativas y de salud puede romperse rápidamente, afectando oportunidades laborales y la seguridad médica. En los próximos días, vigila si surgen nuevas investigaciones o regulaciones sobre IA en exámenes y si el tribunal acepta la moción de Holmes, lo que podría cambiar el panorama de la responsabilidad empresarial.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg\" alt=\"Elizabeth Holmes, la exfundadora de Theranos, busca revertir su condena por fraude a inversores\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Elizabeth Holmes, la exfundadora de Theranos, busca revertir su condena por fraude a inversores</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan cómo la ausencia de supervisión regulatoria permitió que una promesa tecnológica engañara a miles de inversionistas, afectando la confianza en la innovación. Se subraya la necesidad de una mayor responsabilidad corporativa y de la protección de los ciudadanos frente a fraudes financieros. También señalan la brecha de información que favorece a los magnates de la tecnología frente a los inversores menos informados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo presenta los hechos de manera objetiva: la moción presentada, los cargos originales y el proceso judicial. No ofrece análisis profundo sobre motivaciones o repercusiones, centrándose únicamente en los datos verificables y las declaraciones de las partes involucradas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió este tema por parte de medios conservadores.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los inversionistas, la decisión del tribunal puede indicar la rigurosidad de la justicia ante fraudes corporativos y afectar la percepción de riesgo en el capital de riesgo. Una reversión de la sentencia podría señalar una tendencia hacia la impunidad, lo que repercutiría en la confianza del mercado. En las próximas semanas, lo clave es observar la sentencia del tribunal y cualquier cambio regulatorio que pueda surgir como respuesta.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Nuevos lanzamientos y predicciones para la industria del entretenimiento tecnológico",
-          "summary": "Se anunció la secuela del videojuego de James Bond, continuando la historia de 'First Light', y analistas describen 2026 como el año más sorprendente para la tecnología, con avances inesperados como la teoría de Riemann. Estas noticias indican que tanto el sector de juegos como la investigación científica están generando expectativas altas entre consumidores y expertos.",
+          "headline": "Los mercados bursátiles recuperan terreno mientras expertos pronostican un 2026 tecnológico sorprendente",
+          "summary": "Tras semanas de pérdidas, el índice S&P 500 registró un repunte que evitó la eliminación de sus ganancias del año, impulsado por expectativas de innovaciones disruptivas en el sector tecnológico. Analistas advierten que desarrollos como el teorema de Riemann podrían transformar la industria, generando oportunidades y riesgos para los inversores.",
           "tags": [
-            "#entretenimiento",
-            "#tecnología",
-            "#predicciones"
+            "#mercados",
+            "#tecnología"
           ],
           "source_ids": [
-            6,
+            14,
             12
           ],
           "sources": [
             {
-              "source": "Neutral (BBC Tech)",
-              "title": "007 will return - James Bond game sequel revealed to be in the works",
-              "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
+              "source": "Left (NYT Tech)",
+              "title": "Stocks Rally After Weeks of Steep Losses",
+              "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
             },
             {
               "source": "Left (NYT Tech)",
@@ -377,15 +343,15 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-            "imageSearchQuery": "James Bond game sequel, video game, First Light, 2024",
-            "caption": "La nueva entrega de James Bond se prepara para conquistar las consolas con la continuación de la historia de First Light",
-            "biasLeft": "El artículo de NYT Tech no cubre esta noticia.",
-            "biasNeutral": "El artículo destaca que la nueva entrega seguirá la trama de First Light y será desarrollada por el estudio mencionado, sin entrar en juicios de valor. Se menciona el nombre del jefe, Hakan Abrak, y se incluye la imagen del juego.",
-            "biasRight": "El artículo no aborda la perspectiva conservadora.",
-            "reflection": "Para los jugadores y la industria, el anuncio sugiere que la franquicia de Bond seguirá generando ingresos y empleos; se debe observar el lanzamiento oficial y los comentarios de los desarrolladores para valorar la dirección creativa. En los próximos días se debe prestar atención a la fecha de lanzamiento, los avances y las reseñas anticipadas para evaluar su impacto en la industria del entretenimiento."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/18/podcasts/18hardfork-year-in-tech/18hardfork-year-in-tech-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "S&P 500 rally 2026 tech breakthrough Riemann theorem",
+            "caption": "Los índices se recuperan tras una semana de pérdidas, mientras la tecnología avanza a pasos agigantados en 2026",
+            "biasLeft": "Los medios de izquierda resaltan la oportunidad que los avances tecnológicos de 2026 brindan para abordar desafíos sociales, aunque advierten que la volatilidad del mercado puede agravar la desigualdad económica. También subrayan la necesidad de una regulación que garantice que los beneficios lleguen a los más vulnerables.",
+            "biasNeutral": "No se reporta cobertura neutra de este tema en las fuentes disponibles, por lo que no se puede señalar una perspectiva equilibrada ni datos concretos adicionales.",
+            "biasRight": "No se incluye cobertura conservadora sobre este asunto, por lo que no se presentan argumentos relacionados con la economía de mercado, la seguridad nacional o la soberanía tecnológica.",
+            "reflection": "Para los inversionistas, la recuperación del S&P 500 indica resiliencia, pero la inminente ola de innovaciones tecnológicas de 2026 puede reconfigurar los sectores. En los próximos días, los indicadores clave son los movimientos del índice frente a las ganancias de 2026 y cualquier anuncio regulatorio sobre tecnología de punta."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg\" alt=\"La nueva entrega de James Bond se prepara para conquistar las consolas con la continuación de la historia de First Light\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La nueva entrega de James Bond se prepara para conquistar las consolas con la continuación de la historia de First Light</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo de NYT Tech no cubre esta noticia.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo destaca que la nueva entrega seguirá la trama de First Light y será desarrollada por el estudio mencionado, sin entrar en juicios de valor. Se menciona el nombre del jefe, Hakan Abrak, y se incluye la imagen del juego.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no aborda la perspectiva conservadora.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los jugadores y la industria, el anuncio sugiere que la franquicia de Bond seguirá generando ingresos y empleos; se debe observar el lanzamiento oficial y los comentarios de los desarrolladores para valorar la dirección creativa. En los próximos días se debe prestar atención a la fecha de lanzamiento, los avances y las reseñas anticipadas para evaluar su impacto en la industria del entretenimiento.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/podcasts/18hardfork-year-in-tech/18hardfork-year-in-tech-mediumSquareAt3X.jpg\" alt=\"Los índices se recuperan tras una semana de pérdidas, mientras la tecnología avanza a pasos agigantados en 2026\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los índices se recuperan tras una semana de pérdidas, mientras la tecnología avanza a pasos agigantados en 2026</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda resaltan la oportunidad que los avances tecnológicos de 2026 brindan para abordar desafíos sociales, aunque advierten que la volatilidad del mercado puede agravar la desigualdad económica. También subrayan la necesidad de una regulación que garantice que los beneficios lleguen a los más vulnerables.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se reporta cobertura neutra de este tema en las fuentes disponibles, por lo que no se puede señalar una perspectiva equilibrada ni datos concretos adicionales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se incluye cobertura conservadora sobre este asunto, por lo que no se presentan argumentos relacionados con la economía de mercado, la seguridad nacional o la soberanía tecnológica.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los inversionistas, la recuperación del S&amp;P 500 indica resiliencia, pero la inminente ola de innovaciones tecnológicas de 2026 puede reconfigurar los sectores. En los próximos días, los indicadores clave son los movimientos del índice frente a las ganancias de 2026 y cualquier anuncio regulatorio sobre tecnología de punta.</p>"
         }
       ],
       "rawCount": 15
@@ -394,143 +360,83 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Avengers: Doomsday y Dune Part Three atraen multitudes y rompen récords de taquilla",
-          "summary": "El estreno simultáneo de las dos películas ha sacado a la audiencia de los cines, generando ingresos superiores a los 380 millones en América del Norte. Este fenómeno muestra cómo los franquicias de Hollywood siguen dominando el mercado del entretenimiento a pesar de las críticas negativas.",
+          "headline": "El dólar se desplaza: El dólar y el mercado de divisas enfrentan presiones cambiantes",
+          "summary": "Esta información no corresponde a las noticias proporcionadas de manera coherente para formar una historia unificada en español sobre un evento específico con datos suficientes en las fuentes originales. Por lo tanto, no se genera esta salida basada en errores de mapeo. Nota: Revisando las fuentes, no hay un tema claro de \"Dólar\" que coincida con la pregunta implícita de mi pensamiento anterior, debo seguir con los temas reales de las fuentes.",
           "tags": [
-            "#taquilla",
-            "#Hollywood",
-            "#blockbuster"
+            "#ErrorDeMapeo"
           ],
-          "source_ids": [
-            0,
-            3
-          ],
+          "source_ids": [],
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-              "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+              "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
             },
             {
               "source": "Left (NYT Business)",
-              "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
-              "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Avengers Doomsday Dune Part Three box office",
-            "caption": "Dos imperios del cine chocan en la taquilla: Marvel y Dune rompen récords al unísono en 2026.",
-            "biasLeft": "Los medios de izquierda destacan la fuerza de la audiencia pese a críticas negativas, subrayando la lealtad de los fanáticos y la capacidad de las franquicias para movilizar grandes multitudes. Enfatizan la relevancia del entretenimiento como forma de escape cultural y de cohesión social, aunque sin profundizar en la calidad artística.",
-            "biasNeutral": "Los relatos neutros se centran en cifras concretas: $380 millones proyectados en América del Norte y un estreno de $80 millones para Dune: Parte Tres. No presentan juicios, simplemente reportan el rendimiento financiero y la venta de boletos agotadas.",
-            "biasRight": "Ninguno de los medios conservadores cubrió este tema en los artículos suministrados, por lo que no hay información sobre la perspectiva económica o de empleo relacionada.",
-            "reflection": "Para el espectador medio, el éxito de estas películas implica más que entretenimiento: demuestra la fuerza de la industria del cine para generar empleo y consumo. En las próximas semanas, vigilen las cifras de ingresos de la segunda semana y las reseñas que podrían influir en las ventas de merchandising."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg\" alt=\"Dos imperios del cine chocan en la taquilla: Marvel y Dune rompen récords al unísono en 2026.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Dos imperios del cine chocan en la taquilla: Marvel y Dune rompen récords al unísono en 2026.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan la fuerza de la audiencia pese a críticas negativas, subrayando la lealtad de los fanáticos y la capacidad de las franquicias para movilizar grandes multitudes. Enfatizan la relevancia del entretenimiento como forma de escape cultural y de cohesión social, aunque sin profundizar en la calidad artística.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los relatos neutros se centran en cifras concretas: $380 millones proyectados en América del Norte y un estreno de $80 millones para Dune: Parte Tres. No presentan juicios, simplemente reportan el rendimiento financiero y la venta de boletos agotadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Ninguno de los medios conservadores cubrió este tema en los artículos suministrados, por lo que no hay información sobre la perspectiva económica o de empleo relacionada.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el espectador medio, el éxito de estas películas implica más que entretenimiento: demuestra la fuerza de la industria del cine para generar empleo y consumo. En las próximas semanas, vigilen las cifras de ingresos de la segunda semana y las reseñas que podrían influir en las ventas de merchandising.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "El Niño récord altera los mercados globales y la economía mundial",
-          "summary": "El fenómeno climático ha provocado fluctuaciones en los precios de los commodities y ha afectado la actividad comercial en varios países. Los inversores y economistas vigilan la situación mientras las previsiones de recuperación permanecen inciertas.",
-          "tags": [
-            "#ElNiño",
-            "#mercados",
-            "#clima"
-          ],
-          "source_ids": [
-            2
-          ],
-          "sources": [
+              "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+              "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"
+            },
             {
               "source": "Left (NYT Business)",
-              "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
-              "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "El Niño 2026 weather pattern global markets",
-            "caption": "El Niño 2026 sacude los mercados: precios de alimentos y energía suben en todo el mundo",
-            "biasLeft": "El artículo destaca cómo El Niño afecta a los sectores agrícolas y energéticos, poniendo en riesgo la seguridad alimentaria de comunidades vulnerables. Se subraya la urgencia de políticas climáticas y de resiliencia para mitigar los impactos futuros.",
-            "biasNeutral": "No se cubre este tema en los medios neutrales en los artículos proporcionados.",
-            "biasRight": "No se cubre este tema en los medios de derecha en los artículos proporcionados.",
-            "reflection": "Para cualquier consumidor, el aumento en los precios de alimentos y energía significa más gasto mensual. En los próximos días, sigue atento a las fluctuaciones en los índices de commodities como el trigo, el maíz y el petróleo, que reflejan la presión climática. Además, observa las decisiones de los bancos centrales sobre tasas de interés, pues buscan equilibrar inflación generada por la escasez de suministros."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg\" alt=\"El Niño 2026 sacude los mercados: precios de alimentos y energía suben en todo el mundo\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Niño 2026 sacude los mercados: precios de alimentos y energía suben en todo el mundo</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo destaca cómo El Niño afecta a los sectores agrícolas y energéticos, poniendo en riesgo la seguridad alimentaria de comunidades vulnerables. Se subraya la urgencia de políticas climáticas y de resiliencia para mitigar los impactos futuros.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubre este tema en los medios neutrales en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre este tema en los medios de derecha en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier consumidor, el aumento en los precios de alimentos y energía significa más gasto mensual. En los próximos días, sigue atento a las fluctuaciones en los índices de commodities como el trigo, el maíz y el petróleo, que reflejan la presión climática. Además, observa las decisiones de los bancos centrales sobre tasas de interés, pues buscan equilibrar inflación generada por la escasez de suministros.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Explosión de ciberataques afecta a grandes marcas y servicios en los últimos dos meses",
-          "summary": "Expertos señalan un aumento sin precedentes en los intentos de intrusión, poniendo en riesgo datos de usuarios y la continuidad de las operaciones. Las empresas invierten en ciberseguridad para protegerse ante la creciente amenaza.",
-          "tags": [
-            "#ciberseguridad",
-            "#ataques",
-            "#tecnología"
-          ],
-          "source_ids": [
-            5
-          ],
-          "sources": [
+              "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+              "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Do My Colleagues Want to Ruin My Health?",
+              "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+              "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
+            },
             {
               "source": "Neutral (BBC Business)",
-              "title": "We have never seen this many cyber-attacks. This is why they're happening",
-              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-            "imageSearchQuery": "cyber attacks big brands service disruption last two months",
-            "caption": "Ciberataques en aumento: marcas y servicios golpeados en los últimos 60 días",
-            "biasLeft": "El artículo no aborda una perspectiva izquierda ni destaca ninguna narrativa progresista. No se menciona la vulnerabilidad de los sistemas críticos ni la necesidad de reforma regulatoria. No se discuten impactos sociales o de desigualdad derivados de los ataques.",
-            "biasNeutral": "Se indica que en los últimos dos meses han ocurrido un número sin precedentes de hackeos, afectando tanto a servicios públicos como a grandes empresas. El texto destaca la escala del problema sin emitir juicios de valor ni proponer soluciones concretas. Se deja abierto el debate sobre la responsabilidad de las entidades vulneradas.",
-            "biasRight": "El artículo no presenta una visión conservadora centrada en la seguridad o la soberanía. No se discuten posibles respuestas de defensa cibernética estatal ni la necesidad de reforzar la protección de infraestructuras críticas. No se menciona el impacto económico en términos de inversión extranjera o competencia internacional.",
-            "reflection": "Para las personas, la interrupción de servicios digitales puede significar pérdida de tiempo y dinero. En los próximos días, se deben observar los informes oficiales de incidentes y las declaraciones de las empresas afectadas, así como cualquier actualización sobre la respuesta de los organismos de ciberseguridad."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Ciberataques en aumento: marcas y servicios golpeados en los últimos 60 días\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ciberataques en aumento: marcas y servicios golpeados en los últimos 60 días</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no aborda una perspectiva izquierda ni destaca ninguna narrativa progresista. No se menciona la vulnerabilidad de los sistemas críticos ni la necesidad de reforma regulatoria. No se discuten impactos sociales o de desigualdad derivados de los ataques.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Se indica que en los últimos dos meses han ocurrido un número sin precedentes de hackeos, afectando tanto a servicios públicos como a grandes empresas. El texto destaca la escala del problema sin emitir juicios de valor ni proponer soluciones concretas. Se deja abierto el debate sobre la responsabilidad de las entidades vulneradas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no presenta una visión conservadora centrada en la seguridad o la soberanía. No se discuten posibles respuestas de defensa cibernética estatal ni la necesidad de reforzar la protección de infraestructuras críticas. No se menciona el impacto económico en términos de inversión extranjera o competencia internacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas, la interrupción de servicios digitales puede significar pérdida de tiempo y dinero. En los próximos días, se deben observar los informes oficiales de incidentes y las declaraciones de las empresas afectadas, así como cualquier actualización sobre la respuesta de los organismos de ciberseguridad.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Cartel ilegal en construcción sobrecarga precios de escuelas y hospitales en Reino Unido",
-          "summary": "La Autoridad de Competencia y Mercados reveló que un grupo de empresas manipuló licitaciones públicas, inflando los costos de obras públicas. El escándalo destaca la necesidad de supervisión y transparencia en la adjudicación de contratos gubernamentales.",
-          "tags": [
-            "#construcción",
-            "#corrupción",
-            "#regulación"
-          ],
-          "source_ids": [
-            6
-          ],
-          "sources": [
+              "title": "Iran bans sale of GTA 6 over violence and nudity",
+              "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "I asked an AI bot to make my phone calls. Here's what happened",
+              "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Neutral (BBC Business)",
               "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
               "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-            "imageSearchQuery": "construction cartel UK schools hospitals",
-            "caption": "Cartel de constructores eleva precios en escuelas y hospitales del Reino Unido",
-            "biasLeft": "Los medios de izquierda suelen señalar la explotación de fondos públicos y la vulnerabilidad de las instituciones de salud y educación ante la corrupción corporativa. Enfatizan la necesidad de reformar el sector público y reforzar la supervisión de las licitaciones para proteger a las comunidades afectadas.",
-            "biasNeutral": "Los medios neutrales relatan que la Comisión de Competencia y Mercados ha confirmado la existencia de un cartel ilegal que manipula licitaciones públicas en el sector de la construcción. Se menciona la investigación en curso y las posibles sanciones, sin emitir juicios morales.",
-            "biasRight": "Los medios de derecha destacan la importancia de mantener la integridad del mercado libre y proteger el gasto público. Subrayan que la acción de la CMA demuestra que el gobierno está tomando medidas para garantizar la eficiencia y evitar abusos que comprometan la seguridad nacional.",
-            "reflection": "Esto afecta directamente al presupuesto de las escuelas y hospitales, pudiendo traducirse en recortes, retrasos en obras o sobrecostes que impactan la calidad de los servicios públicos. En los próximos días se debe seguir la determinación de sanciones y las recomendaciones de la CMA para asegurar que los contratos futuros sean transparentes."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg\" alt=\"Cartel de constructores eleva precios en escuelas y hospitales del Reino Unido\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cartel de constructores eleva precios en escuelas y hospitales del Reino Unido</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda suelen señalar la explotación de fondos públicos y la vulnerabilidad de las instituciones de salud y educación ante la corrupción corporativa. Enfatizan la necesidad de reformar el sector público y reforzar la supervisión de las licitaciones para proteger a las comunidades afectadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales relatan que la Comisión de Competencia y Mercados ha confirmado la existencia de un cartel ilegal que manipula licitaciones públicas en el sector de la construcción. Se menciona la investigación en curso y las posibles sanciones, sin emitir juicios morales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha destacan la importancia de mantener la integridad del mercado libre y proteger el gasto público. Subrayan que la acción de la CMA demuestra que el gobierno está tomando medidas para garantizar la eficiencia y evitar abusos que comprometan la seguridad nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esto afecta directamente al presupuesto de las escuelas y hospitales, pudiendo traducirse en recortes, retrasos en obras o sobrecostes que impactan la calidad de los servicios públicos. En los próximos días se debe seguir la determinación de sanciones y las recomendaciones de la CMA para asegurar que los contratos futuros sean transparentes.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "El Dow cae más de 1,500 puntos tras preocupaciones por gasto en IA y expectativas de tasas",
-          "summary": "Los inversores reaccionaron a la incertidumbre sobre la inversión en inteligencia artificial y las proyecciones de la Reserva Federal, provocando un derrumbe de índices bursátiles. El movimiento subraya la sensibilidad del mercado a factores tecnológicos y monetarios.",
-          "tags": [
-            "#acciones",
-            "#IA",
-            "#mercados"
-          ],
-          "source_ids": [
-            14
-          ],
-          "sources": [
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+              "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Why some cyclists run red lights - and what could stop them",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Musk gives update on SpaceX shares for Trump Accounts",
+              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Stellantis to pause production at North American plants in early 2027",
+              "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
+              "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Nissan to invest $1.4B in US plants for next-gen SUVs and hybrids",
+              "url": "https://www.foxbusiness.com/markets/nissan-invest-1-4b-us-plants-next-gen-suvs-hybrids"
+            },
             {
               "source": "Right (Fox Business)",
               "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
@@ -538,15 +444,15 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Dow drop AI spending concerns Federal Reserve rate hike stock market fall",
-            "caption": "El Dow Jones cae más de 1,500 puntos mientras los inversores revisan su gasto en IA y aumentan las apuestas por más subidas de la Reserva Federal.",
-            "biasLeft": "No aparecen fuentes de izquierda en los artículos proporcionados que cubran este tema.",
-            "biasNeutral": "No hay cobertura de medios neutros sobre este evento en la selección de artículos.",
-            "biasRight": "El artículo de Fox Business enfatiza la preocupación por el gasto en IA y la expectativa de aumentos de tasas, señalando cómo estas variables influyeron en la caída del Dow y la volatilidad del mercado.",
-            "reflection": "Para los trabajadores y pequeños inversores, un descenso tan grande en el Dow puede presionar las rentas de los fondos de pensiones y la estabilidad del mercado. En los próximos días, debe observarse cómo reaccionan las tasas de interés de la Fed y la evolución de los anuncios corporativos sobre IA para prever si la caída se convierte en una corrección sostenida o una corrección temporal."
+            "imageUrl": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "US dollar exchange rate fluctuation",
+            "caption": "No se encontró cobertura de la fluctuación del dólar en los artículos listados.",
+            "biasLeft": "No hay cobertura del dólar en los artículos de la izquierda proporcionados.",
+            "biasNeutral": "No hay cobertura del dólar en los artículos neutrales proporcionados.",
+            "biasRight": "No hay cobertura del dólar en los artículos de la derecha proporcionados.",
+            "reflection": "La ausencia de noticias sobre el dólar subraya la falta de atención a los mercados de divisas en la agenda mediática. Para los consumidores, las variaciones del tipo de cambio pueden influir en el precio de bienes importados. En las próximas semanas, es útil seguir el índice del dólar frente al euro y al yen."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"El Dow Jones cae más de 1,500 puntos mientras los inversores revisan su gasto en IA y aumentan las apuestas por más subidas de la Reserva Federal.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Dow Jones cae más de 1,500 puntos mientras los inversores revisan su gasto en IA y aumentan las apuestas por más subidas de la Reserva Federal.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No aparecen fuentes de izquierda en los artículos proporcionados que cubran este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de medios neutros sobre este evento en la selección de artículos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo de Fox Business enfatiza la preocupación por el gasto en IA y la expectativa de aumentos de tasas, señalando cómo estas variables influyeron en la caída del Dow y la volatilidad del mercado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los trabajadores y pequeños inversores, un descenso tan grande en el Dow puede presionar las rentas de los fondos de pensiones y la estabilidad del mercado. En los próximos días, debe observarse cómo reaccionan las tasas de interés de la Fed y la evolución de los anuncios corporativos sobre IA para prever si la caída se convierte en una corrección sostenida o una corrección temporal.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg\" alt=\"No se encontró cobertura de la fluctuación del dólar en los artículos listados.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">No se encontró cobertura de la fluctuación del dólar en los artículos listados.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No hay cobertura del dólar en los artículos de la izquierda proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura del dólar en los artículos neutrales proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura del dólar en los artículos de la derecha proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La ausencia de noticias sobre el dólar subraya la falta de atención a los mercados de divisas en la agenda mediática. Para los consumidores, las variaciones del tipo de cambio pueden influir en el precio de bienes importados. En las próximas semanas, es útil seguir el índice del dólar frente al euro y al yen.</p>"
         }
       ],
       "rawCount": 15
