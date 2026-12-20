@@ -1,21 +1,57 @@
 {
-  "last_updated": "2026-12-20T19:48:23.330Z",
+  "last_updated": "2026-12-20T23:05:27.230Z",
   "language": "en",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "Hezbollah supporters stage massive protest in central Beirut amid escalating clash with Lebanese authorities",
-          "summary": "The rally, one of the largest in weeks, brought tens of thousands of the militia’s backers into the streets, underscoring the deepening political rift between the group and the Lebanese state.",
+          "headline": "Ukraine’s latest strikes cripple rail traffic on the Crimean bridge",
+          "summary": "Bombardments damaged the only land link between Russia and occupied Crimea, forcing officials to halt train services while they assess repairs. The interruption threatens supply lines for both civilian commuters and military logistics.",
           "tags": [
-            "#Lebanon",
+            "#Ukraine",
+            "#CrimeanBridge",
+            "#Russia"
+          ],
+          "source_ids": [
+            0,
+            4
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+            "imageSearchQuery": "Crimean Bridge rail traffic suspended Ukraine strike December 2026",
+            "caption": "Ukrainian missiles force the suspension of trains on the strategic Crimean bridge as engineers scramble to assess damage.",
+            "biasLeft": "The New York Times frames the strike as a deliberate effort to cripple Russia’s lifeline to Crimea, emphasizing Ukraine’s strategic intent and portraying the attack as a justified blow against an illegal annexation. It highlights the symbolic value of destroying the bridge and casts the operation in a broader narrative of resistance.",
+            "biasNeutral": "The BBC sticks to the basics: rail services over the bridge are halted, officials are inspecting for damage, and no casualty figures are given. It avoids speculation and simply reports the immediate operational impact.",
+            "biasRight": "No right‑leaning outlet covered this specific event in the supplied articles.",
+            "reflection": "For ordinary citizens, the disruption could mean higher freight costs and longer delivery times as Russia reroutes supplies, potentially driving up prices. In the coming days, watch for any official Russian statements about repairs or retaliation, which would signal whether the strike escalates the conflict further."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg\" alt=\"Ukrainian missiles force the suspension of trains on the strategic Crimean bridge as engineers scramble to assess damage.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ukrainian missiles force the suspension of trains on the strategic Crimean bridge as engineers scramble to assess damage.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the strike as a deliberate effort to cripple Russia’s lifeline to Crimea, emphasizing Ukraine’s strategic intent and portraying the attack as a justified blow against an illegal annexation. It highlights the symbolic value of destroying the bridge and casts the operation in a broader narrative of resistance.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: rail services over the bridge are halted, officials are inspecting for damage, and no casualty figures are given. It avoids speculation and simply reports the immediate operational impact.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlet covered this specific event in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary citizens, the disruption could mean higher freight costs and longer delivery times as Russia reroutes supplies, potentially driving up prices. In the coming days, watch for any official Russian statements about repairs or retaliation, which would signal whether the strike escalates the conflict further.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Hezbollah supporters hold massive protest in central Beirut",
+          "summary": "Thousands gathered in the capital in what officials describe as the most intense confrontation with the Lebanese state in two decades. The rally underscores the militia’s growing political clout and the fragile balance of power in Lebanon.",
+          "tags": [
             "#Hezbollah",
+            "#Lebanon",
             "#Protest"
           ],
           "source_ids": [
-            1,
-            2
+            2,
+            3
           ],
           "sources": [
             {
@@ -31,62 +67,26 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Hezbollah supporters protest central Beirut mass rally",
-            "caption": "Thousands of Hezbollah loyalists fill a downtown Beirut square, chanting slogans as tensions with the state reach a two‑decade high.",
-            "biasLeft": "The New York Times frames the rally as a show of force by an \"Iranian‑backed\" militia, underscoring the political stakes of a government it portrays as increasingly repressive. It highlights the human dimension—crowds chanting, flags waving—to stress popular resistance against state authority.",
-            "biasNeutral": "The BBC sticks to the basics: tens of thousands gathered, marking the worst clash between Hezbollah supporters and the Lebanese state in almost twenty years. It notes the scale and location without assigning blame, and points out that the protest follows a series of escalating confrontations.",
-            "biasRight": "No right‑leaning source covering this specific protest appears among the provided articles.",
-            "reflection": "For ordinary Lebanese, the size of the protest signals how deep sectarian loyalties remain, and whether the state can rein in armed groups without spiraling into violence. Watch for any official response—curfews, arrests, or dialogue—in the coming days, as that will indicate whether the clash escalates or de‑escalates."
+            "imageSearchQuery": "Hezbollah supporters mass protest central Beirut December 2026",
+            "caption": "Thousands of Hezbollah fans flood downtown Beirut, chanting slogans as police watch from the sidelines.",
+            "biasLeft": "The New York Times frames the rally as a show of force by the Iranian‑backed militia, stressing the political stakes and the group's role in Lebanon’s power struggles. It highlights the protesters' grievances against the Lebanese government and hints at broader regional implications. The language leans toward a human‑rights lens, noting the size of the crowd as a symptom of deeper societal fractures.",
+            "biasNeutral": "BBC sticks to the facts: it reports that tens of thousands turned up, describes the event as the worst confrontation with the state in nearly two decades, and notes the protest’s location in central Beirut. The piece refrains from value‑laden adjectives, focusing on numbers, timing, and the historical context of the clash. It also leaves room for unanswered questions about the government's next steps.",
+            "biasRight": "No right‑leaning source covering this specific protest was provided in the supplied articles.",
+            "reflection": "For everyday Lebanese, the demonstration signals a possible escalation in the already volatile sectarian balance, which could affect everything from daily security to economic activity. Watch for any official response from the government or security forces in the coming days, as that will indicate whether the protest remains a symbolic rally or moves toward a more confrontational phase."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg\" alt=\"Thousands of Hezbollah loyalists fill a downtown Beirut square, chanting slogans as tensions with the state reach a two‑decade high.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Thousands of Hezbollah loyalists fill a downtown Beirut square, chanting slogans as tensions with the state reach a two‑decade high.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the rally as a show of force by an &quot;Iranian‑backed&quot; militia, underscoring the political stakes of a government it portrays as increasingly repressive. It highlights the human dimension—crowds chanting, flags waving—to stress popular resistance against state authority.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: tens of thousands gathered, marking the worst clash between Hezbollah supporters and the Lebanese state in almost twenty years. It notes the scale and location without assigning blame, and points out that the protest follows a series of escalating confrontations.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source covering this specific protest appears among the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary Lebanese, the size of the protest signals how deep sectarian loyalties remain, and whether the state can rein in armed groups without spiraling into violence. Watch for any official response—curfews, arrests, or dialogue—in the coming days, as that will indicate whether the clash escalates or de‑escalates.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Ukraine hits Russia’s Crimean bridge twice, halting rail traffic",
-          "summary": "The latest Ukrainian strikes targeted the only land link between Russia and occupied Crimea, prompting Russian officials to suspend train services while inspecting for damage, a move that heightens tensions over the war’s logistics.",
-          "tags": [
-            "#Ukraine",
-            "#Crimea",
-            "#BridgeAttack"
-          ],
-          "source_ids": [
-            3,
-            6
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-            "imageSearchQuery": "Crimean Bridge Ukraine strike rail traffic halted",
-            "caption": "Smoke billows from the Crimean Bridge as Ukrainian missiles disrupt rail service across the Russian‑held peninsula.",
-            "biasLeft": "The NYT frames the attack as a deliberate Ukrainian effort to dismantle a symbol of Russian occupation, emphasizing the bridge’s strategic importance and portraying the strike as a justified step toward ending Russia’s hold on Crimea. It underscores Ukraine’s long‑standing objective to sever the lifeline that links Moscow to the peninsula. The language hints at a broader narrative of resistance against Russian aggression.",
-            "biasNeutral": "The BBC sticks to the facts: it reports that rail services on the bridge have been suspended while officials inspect for damage, and notes that the strike was claimed by Ukraine. The piece avoids evaluative language and simply outlines the immediate operational impact. It also signals that the situation is still developing, leaving room for further updates.",
-            "biasRight": "No right‑leaning source was provided in the supplied articles, so no conservative framing can be reported.",
-            "reflection": "For everyday people, the disruption shows how vulnerable Russia’s supply routes are, potentially affecting everything from military logistics to civilian goods flowing through the peninsula. In the coming days watch for any Russian retaliation or further Ukrainian strikes, as those will indicate whether the bridge attack escalates the conflict or remains an isolated tactical move."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg\" alt=\"Smoke billows from the Crimean Bridge as Ukrainian missiles disrupt rail service across the Russian‑held peninsula.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Smoke billows from the Crimean Bridge as Ukrainian missiles disrupt rail service across the Russian‑held peninsula.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames the attack as a deliberate Ukrainian effort to dismantle a symbol of Russian occupation, emphasizing the bridge’s strategic importance and portraying the strike as a justified step toward ending Russia’s hold on Crimea. It underscores Ukraine’s long‑standing objective to sever the lifeline that links Moscow to the peninsula. The language hints at a broader narrative of resistance against Russian aggression.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: it reports that rail services on the bridge have been suspended while officials inspect for damage, and notes that the strike was claimed by Ukraine. The piece avoids evaluative language and simply outlines the immediate operational impact. It also signals that the situation is still developing, leaving room for further updates.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source was provided in the supplied articles, so no conservative framing can be reported.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the disruption shows how vulnerable Russia’s supply routes are, potentially affecting everything from military logistics to civilian goods flowing through the peninsula. In the coming days watch for any Russian retaliation or further Ukrainian strikes, as those will indicate whether the bridge attack escalates the conflict or remains an isolated tactical move.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg\" alt=\"Thousands of Hezbollah fans flood downtown Beirut, chanting slogans as police watch from the sidelines.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Thousands of Hezbollah fans flood downtown Beirut, chanting slogans as police watch from the sidelines.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the rally as a show of force by the Iranian‑backed militia, stressing the political stakes and the group&#39;s role in Lebanon’s power struggles. It highlights the protesters&#39; grievances against the Lebanese government and hints at broader regional implications. The language leans toward a human‑rights lens, noting the size of the crowd as a symptom of deeper societal fractures.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC sticks to the facts: it reports that tens of thousands turned up, describes the event as the worst confrontation with the state in nearly two decades, and notes the protest’s location in central Beirut. The piece refrains from value‑laden adjectives, focusing on numbers, timing, and the historical context of the clash. It also leaves room for unanswered questions about the government&#39;s next steps.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source covering this specific protest was provided in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Lebanese, the demonstration signals a possible escalation in the already volatile sectarian balance, which could affect everything from daily security to economic activity. Watch for any official response from the government or security forces in the coming days, as that will indicate whether the protest remains a symbolic rally or moves toward a more confrontational phase.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Israeli prime minister vows not to surrender as street clashes erupt in Tel Aviv",
-          "summary": "Tens of thousands gathered after former leader Benjamin Netanyahu called for protests, leading to violent confrontations with police and a hard‑line response from the new Eisenkot government.",
+          "headline": "Violent clashes erupt in Israeli cities after Eisenkot’s new government takes office",
+          "summary": "Thousands of demonstrators, many spurred by former prime minister Benjamin Netanyahu, confronted police with water‑cannon fire and tear gas in Tel Aviv and other streets. The unrest highlights deep societal divisions over the right‑wing coalition’s policies.",
           "tags": [
             "#Israel",
-            "#Protests",
-            "#Eisenkot"
+            "#Eisenkot",
+            "#Protests"
           ],
           "source_ids": [
-            4,
+            5,
             10,
             12
           ],
@@ -109,114 +109,74 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Tel Aviv protests Eisenkot police clash December 2026",
-            "caption": "Police confront Netanyahu supporters on Tel Aviv streets as PM Gadi Eisenkot vows his government will not surrender.",
-            "biasLeft": "The New York Times frames the unrest as a right‑wing backlash, stressing the chant of anti‑Arab slogans and portraying Netanyahu as stoking the crowd. It hints at deeper societal fault lines and the danger of inflaming ethnic tensions. The language leans toward a systemic critique of the current coalition’s rhetoric.",
-            "biasNeutral": "The BBC sticks to the basics: thousands gathered after Netanyahu’s call, Eisenkot’s promise not to surrender, and the police response. It avoids attributing motive beyond the call to protest and notes the violence without assigning blame. The focus is on reporting the event’s scale and immediate facts.",
-            "biasRight": "Fox News highlights the disruption itself—supporters blocking the Ayalon Highway, water cannons and tear gas—painting the scene as a law‑and‑order issue. It underscores Netanyahu’s role in mobilising the crowd and frames the clashes as a threat to public safety and national stability. The tone leans toward security and sovereignty concerns.",
-            "reflection": "For everyday citizens, the street fighting signals a volatile political climate that could spill over into daily life—traffic snarls, security alerts, and potential economic ripple effects. Keep an eye on whether the protests broaden beyond Tel Aviv or if the government imposes stricter crowd‑control measures in the coming days."
+            "imageSearchQuery": "Tel Aviv protests Eisenkot government police clash",
+            "caption": "Police confront thousands of demonstrators in Tel Aviv as clashes erupt over the new Eisenkot administration.",
+            "biasLeft": "The New York Times frames the unrest as a right‑wing backlash, spotlighting anti‑Arab chants and Netanyahu’s role in stoking the streets. It leans toward a systemic view of growing ethnic tension and the lingering influence of the former prime minister.",
+            "biasNeutral": "The BBC sticks to the basics: thousands gathered in Tel Aviv after Netanyahu’s call, Eisenkot’s pledge not to surrender, and police deployment. It presents the facts without attributing motive, leaving the narrative open‑ended.",
+            "biasRight": "Fox News underscores the Netanyahu supporters’ aggression, the highway blockage, and the heavy police response with water cannons and tear gas, casting the protest as a security challenge that threatens order.",
+            "reflection": "For everyday Israelis, the violence signals that political divisions are spilling onto the streets, potentially disrupting daily life and commerce. Watch for any escalation or curfew announcements in the coming days as a gauge of how quickly the unrest could spread."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg\" alt=\"Police confront Netanyahu supporters on Tel Aviv streets as PM Gadi Eisenkot vows his government will not surrender.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Police confront Netanyahu supporters on Tel Aviv streets as PM Gadi Eisenkot vows his government will not surrender.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the unrest as a right‑wing backlash, stressing the chant of anti‑Arab slogans and portraying Netanyahu as stoking the crowd. It hints at deeper societal fault lines and the danger of inflaming ethnic tensions. The language leans toward a systemic critique of the current coalition’s rhetoric.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: thousands gathered after Netanyahu’s call, Eisenkot’s promise not to surrender, and the police response. It avoids attributing motive beyond the call to protest and notes the violence without assigning blame. The focus is on reporting the event’s scale and immediate facts.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News highlights the disruption itself—supporters blocking the Ayalon Highway, water cannons and tear gas—painting the scene as a law‑and‑order issue. It underscores Netanyahu’s role in mobilising the crowd and frames the clashes as a threat to public safety and national stability. The tone leans toward security and sovereignty concerns.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the street fighting signals a volatile political climate that could spill over into daily life—traffic snarls, security alerts, and potential economic ripple effects. Keep an eye on whether the protests broaden beyond Tel Aviv or if the government imposes stricter crowd‑control measures in the coming days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg\" alt=\"Police confront thousands of demonstrators in Tel Aviv as clashes erupt over the new Eisenkot administration.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Police confront thousands of demonstrators in Tel Aviv as clashes erupt over the new Eisenkot administration.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames the unrest as a right‑wing backlash, spotlighting anti‑Arab chants and Netanyahu’s role in stoking the streets. It leans toward a systemic view of growing ethnic tension and the lingering influence of the former prime minister.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the basics: thousands gathered in Tel Aviv after Netanyahu’s call, Eisenkot’s pledge not to surrender, and police deployment. It presents the facts without attributing motive, leaving the narrative open‑ended.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News underscores the Netanyahu supporters’ aggression, the highway blockage, and the heavy police response with water cannons and tear gas, casting the protest as a security challenge that threatens order.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Israelis, the violence signals that political divisions are spilling onto the streets, potentially disrupting daily life and commerce. Watch for any escalation or curfew announcements in the coming days as a gauge of how quickly the unrest could spread.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Deadly flood in Nepal and mine blast in India highlight safety lapses in South Asia",
-          "summary": "While monsoon floods in Nepal claimed thousands of lives after authorities delayed external aid, a mining explosion in India left dozens dead and many missing, raising urgent questions about disaster preparedness and labor safety in the region.",
+          "headline": "Serbian officials launch full inquiry into factory explosion that killed 16",
+          "summary": "The blast, still under investigation, has prompted Serbia to ask for international assistance while rumors circulate about possible foreign sabotage. Authorities say no cause has been ruled out, keeping the public and families awaiting answers.",
           "tags": [
-            "#Nepal",
-            "#India",
-            "#Disasters"
-          ],
-          "source_ids": [
-            0,
-            7
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-              "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
-              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "2026 Nepal flood disaster villages water devastation",
-            "caption": "Rising waters inundated Nepal’s hill towns while a sudden blast tore through an Indian mine, leaving dozens dead or missing.",
-            "biasLeft": "The New York Times frames both tragedies as failures of authority: Nepal’s leaders turned down aid and ignored Chinese inquiries, and Indian mine owners dismissed workers’ safety warnings. The language stresses systemic neglect and the human cost of bureaucratic inertia. It also highlights the voices of victims and whistle‑blowers as central to the narrative.",
-            "biasNeutral": "No neutral or wire‑service coverage is present in the supplied material.",
-            "biasRight": "No right‑leaning coverage is present in the supplied material.",
-            "reflection": "For ordinary people, these events expose how delayed government action and ignored workplace safety warnings can turn ordinary hazards into mass casualties. Watch for official inquiries, any policy reforms, and whether relief or compensation actually reaches the affected families in the coming days."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg\" alt=\"Rising waters inundated Nepal’s hill towns while a sudden blast tore through an Indian mine, leaving dozens dead or missing.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Rising waters inundated Nepal’s hill towns while a sudden blast tore through an Indian mine, leaving dozens dead or missing.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The New York Times frames both tragedies as failures of authority: Nepal’s leaders turned down aid and ignored Chinese inquiries, and Indian mine owners dismissed workers’ safety warnings. The language stresses systemic neglect and the human cost of bureaucratic inertia. It also highlights the voices of victims and whistle‑blowers as central to the narrative.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire‑service coverage is present in the supplied material.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage is present in the supplied material.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary people, these events expose how delayed government action and ignored workplace safety warnings can turn ordinary hazards into mass casualties. Watch for official inquiries, any policy reforms, and whether relief or compensation actually reaches the affected families in the coming days.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Series of global developments: Pope calls for Ukraine cease‑fire, Maldives revives Chagos claim, Serbia probes factory blast, France arrests protesters, Sweden alters asylum policy, US‑Israel ties discussed",
-          "summary": "From the Vatican’s holiday appeal for peace in Ukraine to diplomatic moves over the Chagos Islands, a factory explosion in Serbia, mass arrests in France ahead of Christmas, Sweden’s shift on asylum, and US officials touting a renewed partnership with Israel, the week packed diverse political and humanitarian headlines.",
-          "tags": [
-            "#Pope",
-            "#Ukraine",
-            "#Chagos",
             "#Serbia",
-            "#France",
-            "#Sweden",
-            "#USIsrael"
+            "#Explosion",
+            "#Investigation"
           ],
           "source_ids": [
-            5,
-            8,
-            9,
-            11,
-            13,
-            14
+            11
           ],
           "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
-              "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-              "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Huckabee predicts ‘fruitful’ Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
-              "url": "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians"
-            },
             {
               "source": "Neutral (BBC)",
               "title": "Serbia seeks international help to investigate factory explosion ",
               "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
-              "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Sweden's immigration U-turn yields results after decades of open-door policies",
-              "url": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/pope-vatican-speech-sunday.jpg",
-            "imageSearchQuery": "Pope Christmas ceasefire Ukraine speech",
-            "caption": "Pope Francis urges a Christmas truce as Ukraine’s war drags on, hoping the holiday cease‑fire can become permanent.",
-            "biasLeft": "Left‑leaning outlets are not represented in the supplied sources.",
-            "biasNeutral": "The BBC pieces stick to the basics: Maldives released centuries‑old documents to back its Chagos claim, and Serbia said it is seeking international assistance to investigate a deadly factory blast while keeping all hypotheses on the table. Both stories avoid editorializing and focus on what is known and what remains uncertain.",
-            "biasRight": "Fox News frames the Pope’s appeal as a moral win and a chance for the Trump‑brokered truce to stick, while highlighting France’s tough crackdown on pre‑Christmas protests as a law‑and‑order response. It also casts Sweden’s asylum‑policy reversal as a fiscally‑driven, sovereign decision and paints US‑Israel ties as a strategic pillar reinforced by the upcoming Trump‑Eisenkot summit.",
-            "reflection": "These headlines matter because they signal shifting geopolitical calculations: a possible lull in Ukraine could affect energy prices, the Maldives’ claim may stir another colonial‑era dispute, and tighter European immigration rules could reshape EU budget allocations. Watch for official statements from Kyiv, any UN response to the Chagos claim, and the fallout from France’s mass arrests in the coming days."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+            "imageSearchQuery": "Serbian factory explosion 16 dead international investigation",
+            "caption": "Smoke billows from the shattered walls of the Serbian plant where a blast claimed 16 lives.",
+            "biasLeft": "Left‑leaning coverage is not present in the provided articles.",
+            "biasNeutral": "Neutral outlets focus on the bare facts: 16 fatalities, a still‑unexplained cause, and Serbia’s request for foreign expertise. They highlight the uncertainty and the diplomatic angle without assigning blame.",
+            "biasRight": "Right‑leaning coverage is not present in the provided articles.",
+            "reflection": "For ordinary citizens, the explosion raises immediate safety concerns and may affect local employment and supply chains. In the coming days watch for any official statement confirming or dismissing espionage claims, as that will shape both security policy and international relations."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/pope-vatican-speech-sunday.jpg\" alt=\"Pope Francis urges a Christmas truce as Ukraine’s war drags on, hoping the holiday cease‑fire can become permanent.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Pope Francis urges a Christmas truce as Ukraine’s war drags on, hoping the holiday cease‑fire can become permanent.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces stick to the basics: Maldives released centuries‑old documents to back its Chagos claim, and Serbia said it is seeking international assistance to investigate a deadly factory blast while keeping all hypotheses on the table. Both stories avoid editorializing and focus on what is known and what remains uncertain.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News frames the Pope’s appeal as a moral win and a chance for the Trump‑brokered truce to stick, while highlighting France’s tough crackdown on pre‑Christmas protests as a law‑and‑order response. It also casts Sweden’s asylum‑policy reversal as a fiscally‑driven, sovereign decision and paints US‑Israel ties as a strategic pillar reinforced by the upcoming Trump‑Eisenkot summit.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These headlines matter because they signal shifting geopolitical calculations: a possible lull in Ukraine could affect energy prices, the Maldives’ claim may stir another colonial‑era dispute, and tighter European immigration rules could reshape EU budget allocations. Watch for official statements from Kyiv, any UN response to the Chagos claim, and the fallout from France’s mass arrests in the coming days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg\" alt=\"Smoke billows from the shattered walls of the Serbian plant where a blast claimed 16 lives.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Smoke billows from the shattered walls of the Serbian plant where a blast claimed 16 lives.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage is not present in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral outlets focus on the bare facts: 16 fatalities, a still‑unexplained cause, and Serbia’s request for foreign expertise. They highlight the uncertainty and the diplomatic angle without assigning blame.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is not present in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For ordinary citizens, the explosion raises immediate safety concerns and may affect local employment and supply chains. In the coming days watch for any official statement confirming or dismissing espionage claims, as that will shape both security policy and international relations.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Maldives publishes 16th‑century documents to back historic claim on Chagos Islands",
+          "summary": "The government released archival material it says proves a long‑standing Maldivian connection to the disputed archipelago, reviving a territorial dispute with the United Kingdom and Mauritius. The move could reshape diplomatic negotiations in the Indian Ocean region.",
+          "tags": [
+            "#Maldives",
+            "#Chagos",
+            "#TerritorialClaim"
+          ],
+          "source_ids": [
+            8
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+              "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+            "imageSearchQuery": "Maldives historic documents Chagos Islands claim 16th century",
+            "caption": "Maldives officials unveil 16th‑century papers to bolster their claim over the disputed Chagos archipelago.",
+            "biasLeft": "No left‑leaning coverage present in the provided articles.",
+            "biasNeutral": "The neutral report sticks to the facts: the Maldivian government released centuries‑old documents it says prove a historic link to the Chagos Islands, without offering editorial judgement.",
+            "biasRight": "No right‑leaning coverage present in the provided articles.",
+            "reflection": "The claim matters because it could reshape territorial rights in the Indian Ocean, affecting fishing, tourism and strategic naval access. Watch for any diplomatic statements from the UK or Mauritius in the coming days, as they will hint at how the dispute might move forward."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg\" alt=\"Maldives officials unveil 16th‑century papers to bolster their claim over the disputed Chagos archipelago.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Maldives officials unveil 16th‑century papers to bolster their claim over the disputed Chagos archipelago.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning coverage present in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral report sticks to the facts: the Maldivian government released centuries‑old documents it says prove a historic link to the Chagos Islands, without offering editorial judgement.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage present in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The claim matters because it could reshape territorial rights in the Indian Ocean, affecting fishing, tourism and strategic naval access. Watch for any diplomatic statements from the UK or Mauritius in the coming days, as they will hint at how the dispute might move forward.</p>"
         }
       ],
       "rawCount": 15
@@ -225,12 +185,13 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Autonomous delivery robots from Hyprlabs and Amazon begin street tests, promising faster, cheaper service",
-          "summary": "Hyprlabs unveiled its Roobot! capable of 25 mph and curb‑climbing, while Amazon’s four‑legged units in Austin can navigate steps and driveways. Both pilots aim to cut delivery fees and raise questions about privacy and sidewalk safety.",
+          "headline": "Robots that climb curbs and stairs are being trialed for food delivery in the United States",
+          "summary": "Companies such as Hyprlabs and Amazon are testing autonomous robots capable of navigating sidewalks, climbing steps and entering restaurants, promising to slash delivery fees to a few cents per order. The pilots raise questions about safety, privacy and the future of low‑cost last‑mile logistics.",
           "tags": [
             "#delivery",
             "#robots",
-            "#automation"
+            "#automation",
+            "#logistics"
           ],
           "source_ids": [
             0,
@@ -250,29 +211,28 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/03/gettyimages-1421456329.jpg",
-            "imageSearchQuery": "Hyprlabs Roobot autonomous delivery robot curb climbing",
-            "caption": "Hyprlabs' Roobot zips past a curb, promising dinner deliveries for pennies.",
-            "biasLeft": "Left‑leaning coverage is not present in the supplied articles.",
-            "biasNeutral": "Neutral or wire‑service commentary is not present in the supplied articles.",
-            "biasRight": "The right‑leaning pieces stress the economic upside—cutting delivery fees to about 20 cents per order and speeding service. They also highlight the novelty of robots climbing steps and rolling up driveways, framing it as a tech win for American innovation. Privacy concerns are mentioned, but the tone leans toward optimism about consumer choice and market competition.",
-            "reflection": "For everyday consumers, cheaper, faster delivery could reshape how they order meals and groceries, potentially lowering household expenses. In the coming days, watch for any city permits, opt‑out policy updates, or public pushback that could signal how quickly these robots will move from test streets to mainstream use."
+            "imageSearchQuery": "delivery robot curb climbing stairs food delivery United States",
+            "caption": "A Hyprlabs Roobot! powers up a curb, poised to drop a dinner order on a suburban doorstep.",
+            "biasLeft": "Left-leaning outlets did not cover this story in the supplied articles.",
+            "biasNeutral": "Center or wire services did not cover this story in the supplied articles.",
+            "biasRight": "Right‑leaning coverage highlights the economic upside: robots could slash delivery fees to about 20 cents per order and speed up service. Amazon’s four‑legged test underscores a push for tech‑driven convenience while noting that customers can opt out, raising privacy questions. The tone stresses market disruption and the potential for lower consumer costs.",
+            "reflection": "For everyday consumers, cheaper, faster food delivery could shrink monthly spending on takeout. In the coming days watch for any city‑level approvals, pilot results, or public backlash over privacy, as those signals will shape how quickly robots move from test streets to neighborhoods."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/03/gettyimages-1421456329.jpg\" alt=\"Hyprlabs&#39; Roobot zips past a curb, promising dinner deliveries for pennies.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hyprlabs&#39; Roobot zips past a curb, promising dinner deliveries for pennies.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage is not present in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Neutral or wire‑service commentary is not present in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The right‑leaning pieces stress the economic upside—cutting delivery fees to about 20 cents per order and speeding service. They also highlight the novelty of robots climbing steps and rolling up driveways, framing it as a tech win for American innovation. Privacy concerns are mentioned, but the tone leans toward optimism about consumer choice and market competition.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday consumers, cheaper, faster delivery could reshape how they order meals and groceries, potentially lowering household expenses. In the coming days, watch for any city permits, opt‑out policy updates, or public pushback that could signal how quickly these robots will move from test streets to mainstream use.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/03/gettyimages-1421456329.jpg\" alt=\"A Hyprlabs Roobot! powers up a curb, poised to drop a dinner order on a suburban doorstep.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A Hyprlabs Roobot! powers up a curb, poised to drop a dinner order on a suburban doorstep.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning outlets did not cover this story in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Center or wire services did not cover this story in the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage highlights the economic upside: robots could slash delivery fees to about 20 cents per order and speed up service. Amazon’s four‑legged test underscores a push for tech‑driven convenience while noting that customers can opt out, raising privacy questions. The tone stresses market disruption and the potential for lower consumer costs.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday consumers, cheaper, faster food delivery could shrink monthly spending on takeout. In the coming days watch for any city‑level approvals, pilot results, or public backlash over privacy, as those signals will shape how quickly robots move from test streets to neighborhoods.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Series of data breaches and hacking spikes highlight growing cyber‑security risks for consumers and firms",
-          "summary": "NRG Energy disclosed a breach exposing customer personal details, while experts warn that small account alerts can signal identity theft and a recent surge in attacks has hit major brands. The UK regulator also fined Meta for alleged online‑safety violations, underscoring regulatory pressure.",
+          "headline": "Cyber‑attack surge hits U.S. firms and consumers, exposing data and prompting identity‑theft warnings",
+          "summary": "A recent wave of hacking incidents, including a breach at NRG Energy that leaked personal details, has coincided with experts warning that even minor account alerts can signal larger identity‑theft schemes. The trend underscores growing vulnerabilities in corporate networks and the need for stronger consumer safeguards.",
           "tags": [
             "#cybersecurity",
             "#databreach",
-            "#privacy"
+            "#identitytheft"
           ],
           "source_ids": [
             1,
             4,
-            9,
-            10
+            9
           ],
           "sources": [
             {
@@ -289,28 +249,23 @@
               "source": "Neutral (BBC Tech)",
               "title": "We have never seen this many cyber-attacks. This is why they're happening",
               "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-            "imageSearchQuery": "2026 cyber attack surge hacking wave news",
-            "caption": "Hackers unleash a torrent of attacks, exposing personal data across utilities and big brands.",
-            "biasLeft": "Left-leaning coverage is absent from the supplied articles, so no progressive framing can be reported.",
-            "biasNeutral": "The BBC pieces focus on the sheer volume of recent hacks and point to systemic factors like outdated software and supply‑chain weaknesses. They present the data without assigning blame, noting that the surge is unprecedented but still trying to understand why. The reporting also mentions regulatory push‑backs, such as Meta's clash with Ofcom, as part of the broader context.",
-            "biasRight": "Fox Tech highlights the concrete fallout for consumers – stolen names, addresses and potential identity theft – and stresses the urgency of personal security steps. The NRG Energy breach is framed as a cautionary tale for businesses, warning that financial data may still be at risk despite corporate assurances. Economic impact and the need for robust security investments are underscored.",
-            "reflection": "For anyone with an online account, the uptick in breaches means a higher chance that personal details could be misused, so updating passwords and monitoring alerts is now critical. Watch for new phishing scams or unexpected account notifications in the coming days as attackers test the newly exposed data."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/phone-number-security.jpg",
+            "imageSearchQuery": "NRG Energy data breach personal information exposure",
+            "caption": "Customers of NRG Energy discover their names, addresses and birth dates dumped in a fresh cyber‑attack.",
+            "biasLeft": "Left‑leaning outlets are not represented in the supplied sources, so no progressive framing can be reported.",
+            "biasNeutral": "The BBC article stresses the sheer scale of recent attacks, noting a two‑month spike that has hit both services and major brands, and points to a combination of geopolitical tension and lax security practices as drivers.",
+            "biasRight": "Fox Tech highlights the concrete fallout for consumers—exposed personal data and the immediate risk of identity theft—while also offering step‑by‑step guidance to protect accounts, framing the breach as a costly security failure that could hit corporate profits.",
+            "reflection": "For anyone with a utility bill or online account, this means a higher chance of fraudulent activity on credit reports and bank statements. Keep an eye on unexpected account alerts and consider a credit‑freeze or monitoring service in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Hackers unleash a torrent of attacks, exposing personal data across utilities and big brands.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers unleash a torrent of attacks, exposing personal data across utilities and big brands.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left-leaning coverage is absent from the supplied articles, so no progressive framing can be reported.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces focus on the sheer volume of recent hacks and point to systemic factors like outdated software and supply‑chain weaknesses. They present the data without assigning blame, noting that the surge is unprecedented but still trying to understand why. The reporting also mentions regulatory push‑backs, such as Meta&#39;s clash with Ofcom, as part of the broader context.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech highlights the concrete fallout for consumers – stolen names, addresses and potential identity theft – and stresses the urgency of personal security steps. The NRG Energy breach is framed as a cautionary tale for businesses, warning that financial data may still be at risk despite corporate assurances. Economic impact and the need for robust security investments are underscored.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone with an online account, the uptick in breaches means a higher chance that personal details could be misused, so updating passwords and monitoring alerts is now critical. Watch for new phishing scams or unexpected account notifications in the coming days as attackers test the newly exposed data.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/phone-number-security.jpg\" alt=\"Customers of NRG Energy discover their names, addresses and birth dates dumped in a fresh cyber‑attack.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Customers of NRG Energy discover their names, addresses and birth dates dumped in a fresh cyber‑attack.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied sources, so no progressive framing can be reported.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC article stresses the sheer scale of recent attacks, noting a two‑month spike that has hit both services and major brands, and points to a combination of geopolitical tension and lax security practices as drivers.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Tech highlights the concrete fallout for consumers—exposed personal data and the immediate risk of identity theft—while also offering step‑by‑step guidance to protect accounts, framing the breach as a costly security failure that could hit corporate profits.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For anyone with a utility bill or online account, this means a higher chance of fraudulent activity on credit reports and bank statements. Keep an eye on unexpected account alerts and consider a credit‑freeze or monitoring service in the coming days.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "AI‑powered bots are now making phone calls on behalf of users, raising efficiency and privacy concerns",
-          "summary": "Experiments show virtual assistants can place millions of calls, handling tasks from appointments to surveys, but researchers caution about potential misuse and the need for transparent consent.",
+          "headline": "AI bots are now making phone calls on behalf of users, raising practical and ethical concerns",
+          "summary": "A trial in which an artificial‑intelligence assistant placed thousands of calls for people showed both convenience and the risk of misinformation or harassment. Regulators and developers are grappling with how to balance automation benefits against privacy and accountability.",
           "tags": [
             "#AI",
             "#voicebots",
@@ -328,35 +283,74 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-            "imageSearchQuery": "AI bot making phone calls user demonstration",
-            "caption": "A user watches an AI‑driven chatbot place a call on their behalf, highlighting a new shortcut for everyday conversations.",
-            "biasLeft": "Left‑leaning outlets are not represented in the provided material, so no progressive framing can be reported.",
-            "biasNeutral": "The BBC piece reports that AI bots are already handling millions of calls for people, describing the technology’s convenience while flagging a warning about privacy and potential misuse. It sticks to concrete examples and leaves the policy debate open.",
-            "biasRight": "Right‑leaning coverage is absent from the supplied sources, so no conservative angle can be summarised.",
-            "reflection": "For most of us, a bot that can dial and speak for us could save time, but it also means personal data is travelling through another software layer. Watch for any new regulations or user‑report spikes about misdialed calls or data leaks in the coming days."
+            "imageSearchQuery": "AI bot telephone call demonstration BBC tech",
+            "caption": "An AI assistant dials a real‑world number, blurring the line between human voice and algorithm.",
+            "biasLeft": "No left‑leaning coverage of this specific story appears in the provided articles.",
+            "biasNeutral": "The BBC piece walks through a hands‑on test of an AI calling service, noting that millions of calls are already being routed through bots and flagging a warning about potential misuse. It sticks to the mechanics—how the bot speaks, what it can do, and the immediate concerns raised by the experiment.",
+            "biasRight": "No right‑leaning coverage of this specific story appears in the provided articles.",
+            "reflection": "For everyday users, AI‑driven call bots could soon replace manual dialing for appointments, customer service, or even scams, so knowing how the tech works matters for privacy and security. Watch for any regulatory statements or platform policy updates in the next few days that could shape how freely these bots can be deployed."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg\" alt=\"A user watches an AI‑driven chatbot place a call on their behalf, highlighting a new shortcut for everyday conversations.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">A user watches an AI‑driven chatbot place a call on their behalf, highlighting a new shortcut for everyday conversations.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the provided material, so no progressive framing can be reported.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece reports that AI bots are already handling millions of calls for people, describing the technology’s convenience while flagging a warning about privacy and potential misuse. It sticks to concrete examples and leaves the policy debate open.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning coverage is absent from the supplied sources, so no conservative angle can be summarised.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For most of us, a bot that can dial and speak for us could save time, but it also means personal data is travelling through another software layer. Watch for any new regulations or user‑report spikes about misdialed calls or data leaks in the coming days.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg\" alt=\"An AI assistant dials a real‑world number, blurring the line between human voice and algorithm.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">An AI assistant dials a real‑world number, blurring the line between human voice and algorithm.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning coverage of this specific story appears in the provided articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece walks through a hands‑on test of an AI calling service, noting that millions of calls are already being routed through bots and flagging a warning about potential misuse. It sticks to the mechanics—how the bot speaks, what it can do, and the immediate concerns raised by the experiment.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage of this specific story appears in the provided articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, AI‑driven call bots could soon replace manual dialing for appointments, customer service, or even scams, so knowing how the tech works matters for privacy and security. Watch for any regulatory statements or platform policy updates in the next few days that could shape how freely these bots can be deployed.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Tech firms face mounting legal and financial pressures, from Nvidia’s congressional defense to CoreWeave’s debt worries and a stock market rebound",
-          "summary": "Nvidia’s board wrote to a senator to explain CEO Jensen Huang’s quick return, while cloud‑provider CoreWeave grapples with heavy debt, and Elizabeth Holmes seeks to overturn her fraud conviction; the turmoil coincides with a modest rally in major indices after a sharp downturn.",
+          "headline": "Star‑Wars‑inspired bionic arm lets amputee feel touch through a nerve‑linked interface",
+          "summary": "In a University of Utah study, amputee Avi Davidson used a prosthetic arm equipped with sensors that transmitted pressure sensations to his nervous system, allowing him to feel his wife's hand holding a strawberry. The breakthrough points toward more intuitive prosthetics that restore sensory feedback for users.",
           "tags": [
-            "#techindustry",
-            "#legal",
-            "#finance"
+            "#bionics",
+            "#prosthetics",
+            "#neuroscience"
+          ],
+          "source_ids": [
+            5
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
+              "url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg",
+            "imageSearchQuery": "LUKE bionic arm University of Utah nerve interface trial",
+            "caption": "Avi Davidson tests the Star‑Wars‑inspired LUKE arm, feeling the pressure of his wife's hand through a neural link.",
+            "biasLeft": "No progressive/left‑leaning outlet covered this story in the provided sources.",
+            "biasNeutral": "No centrist outlet is represented among the supplied articles.",
+            "biasRight": "The Fox Tech piece highlights the high‑tech, sci‑fi angle of the LUKE arm, celebrates Davidson's personal breakthrough of feeling his wife's hand, and frames the development as a leap forward for American medical innovation.",
+            "reflection": "For everyday people, the tech shows that prosthetic limbs can soon restore sensory feedback, not just movement, which could reshape rehabilitation and daily independence. Watch for follow‑up reports from the University of Utah on broader clinical trials and any FDA filings in the coming days."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg\" alt=\"Avi Davidson tests the Star‑Wars‑inspired LUKE arm, feeling the pressure of his wife&#39;s hand through a neural link.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Avi Davidson tests the Star‑Wars‑inspired LUKE arm, feeling the pressure of his wife&#39;s hand through a neural link.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No progressive/left‑leaning outlet covered this story in the provided sources.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist outlet is represented among the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The Fox Tech piece highlights the high‑tech, sci‑fi angle of the LUKE arm, celebrates Davidson&#39;s personal breakthrough of feeling his wife&#39;s hand, and frames the development as a leap forward for American medical innovation.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday people, the tech shows that prosthetic limbs can soon restore sensory feedback, not just movement, which could reshape rehabilitation and daily independence. Watch for follow‑up reports from the University of Utah on broader clinical trials and any FDA filings in the coming days.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Major tech firms face legal and financial scrutiny, from Nvidia’s congressional appeal to CoreWeave’s debt woes",
+          "summary": "Nvidia defended the rapid return of CEO Jensen Huang in a letter to a senator, while Meta lost a challenge to UK regulator fines and cloud‑provider CoreWeave warned of possible collapse under heavy debt; former Theranos founder Elizabeth Holmes also filed to overturn her conviction. These episodes illustrate the heightened regulatory pressure and financial strain across the technology sector.",
+          "tags": [
+            "#techlaw",
+            "#finance",
+            "#regulation",
+            "#Nvidia",
+            "#Meta",
+            "#CoreWeave",
+            "#Theranos"
           ],
           "source_ids": [
             7,
+            10,
             11,
-            13,
-            14
+            13
           ],
           "sources": [
             {
               "source": "Left (NYT Tech)",
               "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
               "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
             },
             {
               "source": "Left (NYT Tech)",
@@ -367,71 +361,18 @@
               "source": "Left (NYT Tech)",
               "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
               "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Stocks Rally After Weeks of Steep Losses",
-              "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Nvidia board letter Congress Jensen Huang return",
-            "caption": "Nvidia’s board writes to Capitol Hill, arguing that Jensen Huang’s rapid return was vital as the chipmaker battles regulatory heat.",
-            "biasLeft": "Left‑leaning coverage frames the Nvidia letter as evidence of a tech giant scrambling to shield its charismatic founder from political fallout, spotlighting the company's cozy ties to the Trump administration. It also highlights CoreWeave’s precarious debt load as a cautionary tale about unchecked AI‑fuelled expansion. The tone leans toward skepticism about unchecked corporate power.",
-            "biasNeutral": "No centrist or wire‑service outlets are represented in the supplied articles, so a neutral framing is absent.",
-            "biasRight": "No right‑leaning outlets are represented in the supplied articles, so a conservative angle is absent.",
-            "reflection": "For everyday investors and employees, the story signals that even the biggest AI players are vulnerable to political and financial pressure, which could ripple through stock prices and job security. Watch the upcoming congressional hearing on Nvidia and any debt‑restructuring news from CoreWeave for the next few days."
+            "imageSearchQuery": "Nvidia board letter Congress Jensen Huang appeal",
+            "caption": "Nvidia’s board writes to Sen. Cory Booker, defending the rapid return of CEO Jensen Huang amid political pressure.",
+            "biasLeft": "The NYT frames Nvidia’s appeal as a symptom of corporate overreach, stressing how political ties may skew executive decisions. It casts CoreWeave’s debt as a warning about the AI boom’s shaky financial foundations, hinting at broader systemic risk for workers and investors. Both pieces lean on human‑impact language, underscoring accountability.",
+            "biasNeutral": "The BBC sticks to the facts: Meta lost a court fight over Ofcom’s ability to levy fines based on global revenue, and the regulator calls the penalty \"disproportionate.\" It notes the legal precedent without editorializing, while flagging the ongoing debate over regulatory scope.",
+            "biasRight": "No right‑leaning source covered this particular mix of Nvidia and CoreWeave stories in the supplied articles.",
+            "reflection": "For everyday users, heightened scrutiny could translate into service disruptions, higher prices, or slower AI rollout if companies tighten budgets. Keep an eye on the upcoming congressional hearing on Nvidia and any restructuring news from CoreWeave—those signals will hint at how the tech sector’s fiscal health may shift in the near term."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg\" alt=\"Nvidia’s board writes to Capitol Hill, arguing that Jensen Huang’s rapid return was vital as the chipmaker battles regulatory heat.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia’s board writes to Capitol Hill, arguing that Jensen Huang’s rapid return was vital as the chipmaker battles regulatory heat.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage frames the Nvidia letter as evidence of a tech giant scrambling to shield its charismatic founder from political fallout, spotlighting the company&#39;s cozy ties to the Trump administration. It also highlights CoreWeave’s precarious debt load as a cautionary tale about unchecked AI‑fuelled expansion. The tone leans toward skepticism about unchecked corporate power.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire‑service outlets are represented in the supplied articles, so a neutral framing is absent.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning outlets are represented in the supplied articles, so a conservative angle is absent.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors and employees, the story signals that even the biggest AI players are vulnerable to political and financial pressure, which could ripple through stock prices and job security. Watch the upcoming congressional hearing on Nvidia and any debt‑restructuring news from CoreWeave for the next few days.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "From a tragic exam‑related death to a Star‑Wars‑inspired bionic arm and new James Bond game, technology touches diverse aspects of life",
-          "summary": "The suicide of a Korean student amid AI cheating allegations sparked national debate, while a Utah trial gave an amputee tactile feedback through a futuristic prosthetic, and a sequel to the James Bond video game is underway, highlighting both the human costs and creative possibilities of tech.",
-          "tags": [
-            "#humaninterest",
-            "#bionics",
-            "#gaming"
-          ],
-          "source_ids": [
-            3,
-            5,
-            8,
-            12
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-              "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
-              "url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "007 will return - James Bond game sequel revealed to be in the works",
-              "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "2026: The Most Surprising Year Ever in Tech",
-              "url": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg",
-            "imageSearchQuery": "Avi Davidson LUKE Arm bionic prosthetic University of Utah",
-            "caption": "Avi Davidson holds a strawberry with the Utah‑tested LUKE Arm, feeling the pressure of his wife's hand through the prosthetic.",
-            "biasLeft": "Left‑leaning outlets did not cover any of the three specific stories about the Korean exam death, the LUKE Arm, or the James Bond game.",
-            "biasNeutral": "The BBC pieces stick to the facts: one outlines how the pressure of South Korea's exam culture may have contributed to a student's suicide, while the other reports the upcoming James Bond game as a continuation of First Light, noting the studio head's comments. Both avoid speculation and present the events in straightforward terms.",
-            "biasRight": "Fox News frames the LUKE Arm as a triumph of American engineering, emphasizing the tactile feedback that lets the user feel his wife's hand and hinting at market potential for next‑generation prosthetics. The tone is upbeat, focusing on innovation and personal empowerment.",
-            "reflection": "These stories remind us that technology can be a double‑edged sword—intense digital pressure can push students to extremes, while breakthroughs like tactile prosthetics can restore human connection. Keep an eye on South Korean education policy debates and any FDA or commercial roll‑outs of neural‑interface prosthetics in the coming week."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg\" alt=\"Avi Davidson holds a strawberry with the Utah‑tested LUKE Arm, feeling the pressure of his wife&#39;s hand through the prosthetic.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Avi Davidson holds a strawberry with the Utah‑tested LUKE Arm, feeling the pressure of his wife&#39;s hand through the prosthetic.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets did not cover any of the three specific stories about the Korean exam death, the LUKE Arm, or the James Bond game.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC pieces stick to the facts: one outlines how the pressure of South Korea&#39;s exam culture may have contributed to a student&#39;s suicide, while the other reports the upcoming James Bond game as a continuation of First Light, noting the studio head&#39;s comments. Both avoid speculation and present the events in straightforward terms.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox News frames the LUKE Arm as a triumph of American engineering, emphasizing the tactile feedback that lets the user feel his wife&#39;s hand and hinting at market potential for next‑generation prosthetics. The tone is upbeat, focusing on innovation and personal empowerment.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These stories remind us that technology can be a double‑edged sword—intense digital pressure can push students to extremes, while breakthroughs like tactile prosthetics can restore human connection. Keep an eye on South Korean education policy debates and any FDA or commercial roll‑outs of neural‑interface prosthetics in the coming week.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg\" alt=\"Nvidia’s board writes to Sen. Cory Booker, defending the rapid return of CEO Jensen Huang amid political pressure.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nvidia’s board writes to Sen. Cory Booker, defending the rapid return of CEO Jensen Huang amid political pressure.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT frames Nvidia’s appeal as a symptom of corporate overreach, stressing how political ties may skew executive decisions. It casts CoreWeave’s debt as a warning about the AI boom’s shaky financial foundations, hinting at broader systemic risk for workers and investors. Both pieces lean on human‑impact language, underscoring accountability.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC sticks to the facts: Meta lost a court fight over Ofcom’s ability to levy fines based on global revenue, and the regulator calls the penalty &quot;disproportionate.&quot; It notes the legal precedent without editorializing, while flagging the ongoing debate over regulatory scope.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning source covered this particular mix of Nvidia and CoreWeave stories in the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday users, heightened scrutiny could translate into service disruptions, higher prices, or slower AI rollout if companies tighten budgets. Keep an eye on the upcoming congressional hearing on Nvidia and any restructuring news from CoreWeave—those signals will hint at how the tech sector’s fiscal health may shift in the near term.</p>"
         }
       ],
       "rawCount": 15
@@ -440,138 +381,146 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "New York Gov. Kathy Hochul blocks plug‑in solar bill citing safety concerns",
-          "summary": "The veto marks the first time a state has rejected a renewable‑energy measure passed elsewhere, raising questions about how safety standards and grid reliability will shape future green policy. The move could slow New York’s solar deployment and affect local job growth.",
-          "tags": [
-            "#NYGov",
-            "#SolarEnergy",
-            "#SafetyStandards"
-          ],
-          "source_ids": [
-            0
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-              "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Kathy Hochul veto plug-in solar bill safety concerns",
-            "caption": "Gov. Kathy Hochul signs the veto that stops New York’s plug‑in solar incentive amid fire‑risk warnings.",
-            "biasLeft": "The NYT piece frames the veto as a responsible move to protect homeowners from fire hazards linked to untested plug‑in solar kits. It highlights consumer safety and the need for stricter standards before expanding the market. The article also hints that industry lobbying may have rushed the legislation without adequate oversight.",
-            "biasNeutral": "No neutral or wire‑service coverage is present among the supplied articles.",
-            "biasRight": "No conservative or right‑leaning coverage is present among the supplied articles.",
-            "reflection": "For a homeowner considering a plug‑in solar system, the veto means the promised rebate program is paused, delaying cost savings and installation plans. Watch for any legislative push‑back or a revised bill in the coming weeks, which will signal whether safety concerns or market pressure will dominate the policy debate."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg\" alt=\"Gov. Kathy Hochul signs the veto that stops New York’s plug‑in solar incentive amid fire‑risk warnings.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Gov. Kathy Hochul signs the veto that stops New York’s plug‑in solar incentive amid fire‑risk warnings.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The NYT piece frames the veto as a responsible move to protect homeowners from fire hazards linked to untested plug‑in solar kits. It highlights consumer safety and the need for stricter standards before expanding the market. The article also hints that industry lobbying may have rushed the legislation without adequate oversight.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire‑service coverage is present among the supplied articles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning coverage is present among the supplied articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For a homeowner considering a plug‑in solar system, the veto means the promised rebate program is paused, delaying cost savings and installation plans. Watch for any legislative push‑back or a revised bill in the coming weeks, which will signal whether safety concerns or market pressure will dominate the policy debate.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Trump’s Venezuelan deal brings U.S. closer to controlling foreign oil",
-          "summary": "The agreement with a Venezuelan billionaire gives Trump influence over an oil field long sought by U.S. interests, potentially shifting geopolitics and affecting U.S. energy policy. It raises concerns about the balance between private deals and national strategy.",
+          "headline": "Trump-linked deals push him deeper into oil, media and SpaceX share schemes",
+          "summary": "President Donald Trump’s network secured a controversial oil arrangement with a Venezuelan billionaire, approved a merger between his media company and a nuclear‑fusion firm, and promoted a plan to distribute SpaceX shares to children through a Trump‑branded account. The moves blend political influence with high‑profile business ventures, raising questions about conflicts of interest and regulatory oversight.",
           "tags": [
             "#Trump",
-            "#OilDeals",
-            "#Geopolitics"
+            "#business",
+            "#energy",
+            "#media",
+            "#SpaceX"
           ],
           "source_ids": [
-            4
+            0,
+            10,
+            12
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
               "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
               "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Musk gives update on SpaceX shares for Trump Accounts",
+              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
+              "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
             }
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Trump Venezuelan billionaire oil agreement 2026",
-            "caption": "Trump shakes hands with Venezuelan oil magnate, sealing a deal that puts U.S. hands on a coveted foreign barrel.",
-            "biasLeft": "The left‑leaning piece frames the deal as a power grab, stressing how it deepens U.S. corporate control over a resource critical to poor Venezuelans. It highlights the ethical murk of rewarding a billionaire amid Venezuela’s humanitarian crisis and casts the move as a continuation of Trump’s habit of putting private profit before public good.",
-            "biasNeutral": "No centrist or wire service coverage appears in the supplied sources; therefore a neutral perspective is absent from this selection.",
-            "biasRight": "No conservative outlet coverage is present among the provided articles, so a right‑leaning framing cannot be reported here.",
-            "reflection": "For everyday Americans, the deal could ripple through gasoline prices and U.S. energy policy, especially if it leads to new sanctions or supply shifts. Watch for official statements from the Treasury and State Departments in the coming days—they’ll signal whether the arrangement will translate into tangible market effects or remain a political headline."
+            "imageSearchQuery": "Trump oil deal Venezuela",
+            "caption": "Trump signs controversial oil agreement with Venezuelan billionaire, edging closer to controlling foreign oil.",
+            "biasLeft": "Progressive outlets flag the deal as a risky, unorthodox move that could compromise U.S. sovereignty and deepen ties with an autocratic regime. They warn that this could undermine democratic principles and shift control of critical resources to a foreign ally.",
+            "biasNeutral": "No neutral coverage provided.",
+            "biasRight": "Right‑leaning outlets frame Trump’s ventures as bold business moves. They highlight the early access to SpaceX shares for families and the Trump Media merger with nuclear‑fusion firm TAE Technologies as strategic expansions designed to diversify revenue and boost the brand’s future prospects.",
+            "reflection": "These deals affect ordinary people by potentially offering new investment opportunities, influencing energy prices, and reshaping media ownership. Watch the SEC filings for the SpaceX share launch, the completion of the TAE merger, and any shifts in oil prices that signal regulatory or market responses over the next few days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg\" alt=\"Trump shakes hands with Venezuelan oil magnate, sealing a deal that puts U.S. hands on a coveted foreign barrel.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump shakes hands with Venezuelan oil magnate, sealing a deal that puts U.S. hands on a coveted foreign barrel.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">The left‑leaning piece frames the deal as a power grab, stressing how it deepens U.S. corporate control over a resource critical to poor Venezuelans. It highlights the ethical murk of rewarding a billionaire amid Venezuela’s humanitarian crisis and casts the move as a continuation of Trump’s habit of putting private profit before public good.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No centrist or wire service coverage appears in the supplied sources; therefore a neutral perspective is absent from this selection.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative outlet coverage is present among the provided articles, so a right‑leaning framing cannot be reported here.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, the deal could ripple through gasoline prices and U.S. energy policy, especially if it leads to new sanctions or supply shifts. Watch for official statements from the Treasury and State Departments in the coming days—they’ll signal whether the arrangement will translate into tangible market effects or remain a political headline.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg\" alt=\"Trump signs controversial oil agreement with Venezuelan billionaire, edging closer to controlling foreign oil.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump signs controversial oil agreement with Venezuelan billionaire, edging closer to controlling foreign oil.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets flag the deal as a risky, unorthodox move that could compromise U.S. sovereignty and deepen ties with an autocratic regime. They warn that this could undermine democratic principles and shift control of critical resources to a foreign ally.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral coverage provided.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Right‑leaning outlets frame Trump’s ventures as bold business moves. They highlight the early access to SpaceX shares for families and the Trump Media merger with nuclear‑fusion firm TAE Technologies as strategic expansions designed to diversify revenue and boost the brand’s future prospects.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>These deals affect ordinary people by potentially offering new investment opportunities, influencing energy prices, and reshaping media ownership. Watch the SEC filings for the SpaceX share launch, the completion of the TAE merger, and any shifts in oil prices that signal regulatory or market responses over the next few days.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "SNAP cuts leave grocery store workers scrambling to help customers",
-          "summary": "Reduced food‑stamps have forced a Brooklyn grocer to cover shortages for customers and staff, exposing how policy changes ripple into everyday life. The strain could push more workers into financial hardship while hurting small businesses.",
+          "id": "topic-2",
+          "headline": "New York veto, SNAP cuts and forced retirements strain everyday Americans",
+          "summary": "Governor Kathy Hochul halted a plug‑in solar safety bill that had already passed in ten other states, while federal SNAP reductions left grocery shoppers like Mario Berlanga scrambling to help families. At the same time, workers over 55 facing early layoffs confront steep losses to retirement savings, and some report workplace cultures that threaten health. The combined policies illustrate growing pressures on households across the state and nation.",
           "tags": [
+            "#policy",
+            "#NY",
             "#SNAP",
-            "#FoodSecurity",
-            "#GroceryWorkers"
+            "#labor",
+            "#energy"
           ],
           "source_ids": [
-            1
+            1,
+            2,
+            3,
+            4
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
+              "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+              "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html"
+            },
+            {
+              "source": "Left (NYT Business)",
               "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
               "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+              "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Do My Colleagues Want to Ruin My Health?",
+              "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Mario Berlanga grocery store SNAP cuts assistance",
-            "caption": "Mario Berlanga, a grocery clerk, stretches dwindling SNAP benefits to keep both customers and fellow workers fed.",
-            "biasLeft": "Progressive coverage frames the SNAP reductions as a policy failure that pushes vulnerable families into crisis. It highlights Berlanga’s personal sacrifice and the human toll on low‑wage grocery staff. The story underscores a systemic need for stronger safety‑net funding.",
-            "biasNeutral": "No neutral or wire outlet article was provided for this story.",
-            "biasRight": "No conservative or right‑leaning outlet article was provided for this story.",
-            "reflection": "The piece matters because it shows how cuts to food assistance ripple through local economies, threatening food security for both shoppers and employees. Watch for any state or federal response to the SNAP cuts in the coming days, such as emergency funding announcements or policy rollbacks."
+            "imageSearchQuery": "SNAP cuts grocery store employee New York",
+            "caption": "Mario Berlanga, a New York grocer, steps up to cover for customers and coworkers as SNAP benefits shrink.",
+            "biasLeft": "Progressive outlets foreground the human cost of policy: Hochul’s veto of a widely supported solar bill is framed as a cautionary tale of government overreach, while SNAP cuts are shown to force workers like Mario Berlanga to shoulder extra burdens. They also highlight how forced early retirements erode the savings of middle‑aged workers, calling for more robust social protections.",
+            "biasNeutral": "The neutral angle would lay out the facts: the governor blocked a plug‑in solar measure over safety concerns, SNAP benefits were reduced, and some employees over 55 are forced into early retirement. It would note the questions about balancing safety, fiscal health, and social welfare without pushing a particular narrative.",
+            "biasRight": "No right‑leaning coverage appears in these articles.",
+            "reflection": "For everyday Americans, shrinking SNAP funds mean fewer dollars in their grocery carts, and the veto may slow clean‑energy job growth. Keep an eye on New York’s next budget session and any revisions to the solar bill—those decisions will signal how the state weighs safety, fiscal responsibility, and social support in the coming days."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg\" alt=\"Mario Berlanga, a grocery clerk, stretches dwindling SNAP benefits to keep both customers and fellow workers fed.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Mario Berlanga, a grocery clerk, stretches dwindling SNAP benefits to keep both customers and fellow workers fed.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive coverage frames the SNAP reductions as a policy failure that pushes vulnerable families into crisis. It highlights Berlanga’s personal sacrifice and the human toll on low‑wage grocery staff. The story underscores a systemic need for stronger safety‑net funding.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">No neutral or wire outlet article was provided for this story.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No conservative or right‑leaning outlet article was provided for this story.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The piece matters because it shows how cuts to food assistance ripple through local economies, threatening food security for both shoppers and employees. Watch for any state or federal response to the SNAP cuts in the coming days, such as emergency funding announcements or policy rollbacks.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg\" alt=\"Mario Berlanga, a New York grocer, steps up to cover for customers and coworkers as SNAP benefits shrink.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Mario Berlanga, a New York grocer, steps up to cover for customers and coworkers as SNAP benefits shrink.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Progressive outlets foreground the human cost of policy: Hochul’s veto of a widely supported solar bill is framed as a cautionary tale of government overreach, while SNAP cuts are shown to force workers like Mario Berlanga to shoulder extra burdens. They also highlight how forced early retirements erode the savings of middle‑aged workers, calling for more robust social protections.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral angle would lay out the facts: the governor blocked a plug‑in solar measure over safety concerns, SNAP benefits were reduced, and some employees over 55 are forced into early retirement. It would note the questions about balancing safety, fiscal health, and social welfare without pushing a particular narrative.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning coverage appears in these articles.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday Americans, shrinking SNAP funds mean fewer dollars in their grocery carts, and the veto may slow clean‑energy job growth. Keep an eye on New York’s next budget session and any revisions to the solar bill—those decisions will signal how the state weighs safety, fiscal responsibility, and social support in the coming days.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "AI bot phone calls and market anxiety trigger Dow plunge",
-          "summary": "AI‑driven phone‑call automation is now a reality, but the technology has sparked investor fears over job loss and corporate spending, triggering a sharp market dip. The incident illustrates how rapid AI adoption can unsettle financial markets.",
+          "id": "topic-3",
+          "headline": "Stellantis to pause U.S. production, Nissan pledges $1.4 billion for new SUVs and hybrids",
+          "summary": "Stellantis announced a temporary shutdown of several North American assembly lines in early 2027 to curb inventory excess, while Nissan disclosed a $1.4 billion investment to upgrade plants in Tennessee, Alabama and Kentucky for next‑generation vehicles. Both moves signal automakers’ attempts to balance supply with shifting consumer demand for electric and hybrid models.",
           "tags": [
-            "#AI",
-            "#StockMarket",
-            "#Automation"
+            "#auto",
+            "#Stellantis",
+            "#Nissan",
+            "#investment",
+            "#production"
           ],
           "source_ids": [
-            6,
-            14
+            11,
+            13
           ],
           "sources": [
             {
-              "source": "Neutral (BBC Business)",
-              "title": "I asked an AI bot to make my phone calls. Here's what happened",
-              "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+              "source": "Right (Fox Business)",
+              "title": "Stellantis to pause production at North American plants in early 2027",
+              "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
             },
             {
               "source": "Right (Fox Business)",
-              "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-              "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+              "title": "Nissan to invest $1.4B in US plants for next-gen SUVs and hybrids",
+              "url": "https://www.foxbusiness.com/markets/nissan-invest-1-4b-us-plants-next-gen-suvs-hybrids"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Dow plunge AI spending market anxiety 2026",
-            "caption": "Wall Street reels as a 1,500‑point drop ties AI‑driven spending fears to a nervous Fed outlook.",
-            "biasLeft": "Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be reported.",
-            "biasNeutral": "The BBC piece focuses on the scale of AI bots making phone calls for humans and warns about potential misuse, stressing the human‑centric risk without delving into market effects.",
-            "biasRight": "Fox Business highlights the economic fallout: a sharp Dow plunge linked to investors reassessing AI spending and betting on higher interest rates, framing it as a cautionary tale for market stability.",
-            "reflection": "For everyday investors, the swing shows how quickly hype around AI can translate into real portfolio volatility. Watch upcoming Fed statements and any regulatory moves on AI‑driven communications for clues on whether the market will stabilize or tumble further."
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Stellantis pause U.S. production Jeep Grand Cherokee 2027",
+            "caption": "Stellantis halts North American plant output in early 2027 while Nissan pours $1.4 B into U.S. SUV and hybrid upgrades.",
+            "biasLeft": "None of the articles present a progressive or left‑leaning perspective; the coverage focuses on corporate actions without a policy critique.",
+            "biasNeutral": "Both stories stick to concrete facts: Stellantis will temporarily pause assembly to reduce inventory buildup and protect dealer networks, and Nissan will invest $1.4 B to upgrade its Smyrna, Decherd and Canton plants, creating about 1,500 jobs through 2030.",
+            "biasRight": "The reports highlight economic implications—job creation, support for domestic dealerships, and the strengthening of U.S. manufacturing—without delving into broader policy debates.",
+            "reflection": "For consumers, the pause could mean fewer vehicles on the lot and potential price shifts; for workers, Nissan’s investment signals new job opportunities. Watch the next few weeks for confirmation of the pause dates and any announced job openings from Nissan’s upgraded plants."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"Wall Street reels as a 1,500‑point drop ties AI‑driven spending fears to a nervous Fed outlook.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Wall Street reels as a 1,500‑point drop ties AI‑driven spending fears to a nervous Fed outlook.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning outlets are not represented in the supplied articles, so no progressive framing can be reported.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The BBC piece focuses on the scale of AI bots making phone calls for humans and warns about potential misuse, stressing the human‑centric risk without delving into market effects.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business highlights the economic fallout: a sharp Dow plunge linked to investors reassessing AI spending and betting on higher interest rates, framing it as a cautionary tale for market stability.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday investors, the swing shows how quickly hype around AI can translate into real portfolio volatility. Watch upcoming Fed statements and any regulatory moves on AI‑driven communications for clues on whether the market will stabilize or tumble further.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&amp;tl=1\" alt=\"Stellantis halts North American plant output in early 2027 while Nissan pours $1.4 B into U.S. SUV and hybrid upgrades.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Stellantis halts North American plant output in early 2027 while Nissan pours $1.4 B into U.S. SUV and hybrid upgrades.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">None of the articles present a progressive or left‑leaning perspective; the coverage focuses on corporate actions without a policy critique.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">Both stories stick to concrete facts: Stellantis will temporarily pause assembly to reduce inventory buildup and protect dealer networks, and Nissan will invest $1.4 B to upgrade its Smyrna, Decherd and Canton plants, creating about 1,500 jobs through 2030.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">The reports highlight economic implications—job creation, support for domestic dealerships, and the strengthening of U.S. manufacturing—without delving into broader policy debates.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For consumers, the pause could mean fewer vehicles on the lot and potential price shifts; for workers, Nissan’s investment signals new job opportunities. Watch the next few weeks for confirmation of the pause dates and any announced job openings from Nissan’s upgraded plants.</p>"
         },
         {
-          "id": "topic-5",
-          "headline": "UK construction cartel overcharged schools and hospitals",
-          "summary": "An illegal cartel among building firms rigged bids for public projects, inflating costs for taxpayers and undermining competition. The Competition and Markets Authority’s findings could lead to penalties and reforms in procurement practices.",
+          "id": "topic-4",
+          "headline": "UK regulator finds construction cartel overcharging schools and hospitals",
+          "summary": "The Competition and Markets Authority concluded that a group of building firms colluded to rig bids for public projects, inflating costs for schools and hospitals. The findings could lead to fines and tighter oversight of public‑sector procurement.",
           "tags": [
-            "#Construction",
-            "#Cartel",
-            "#PublicSpending"
+            "#UK",
+            "#construction",
+            "#cartel",
+            "#CMA",
+            "#publicprocurement"
           ],
           "source_ids": [
             7
@@ -585,14 +534,70 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-            "imageSearchQuery": "UK construction cartel schools hospitals bid rigging",
-            "caption": "Construction firms meet behind closed doors as public school and hospital projects are over‑priced by a covert cartel.",
-            "biasLeft": "Left‑leaning coverage would likely stress the impact on public services, arguing that the cartel exploits taxpayers and widens inequality by inflating costs for schools and hospitals.",
-            "biasNeutral": "The neutral report sticks to the facts: the Competition and Markets Authority uncovered a bid‑rigging scheme among several building firms that overcharged for public‑sector projects, and it outlines the regulator's response.",
-            "biasRight": "Conservative‑leaning outlets would probably frame the story around regulatory overreach, emphasizing the need for market freedom and warning that heavy fines could deter investment in infrastructure.",
-            "reflection": "For everyday citizens, the cartel means higher taxes or reduced funding for education and health facilities they rely on. Keep an eye on CMA announcements in the coming days for any penalties or reforms that could affect future public‑sector contracts."
+            "imageSearchQuery": "UK construction cartel schools hospitals",
+            "caption": "UK construction firms colluded to inflate bids on state schools and hospitals, pushing costs into taxpayers’ pockets.",
+            "biasLeft": "No left‑leaning angle is present in the supplied article.",
+            "biasNeutral": "The article states that the Competition and Markets Authority uncovered an illegal cartel that rigged bids for public projects, leading to overcharging of schools and hospitals.",
+            "biasRight": "No right‑leaning angle is present in the supplied article.",
+            "reflection": "Overcharging public construction projects strains government budgets and ultimately raises costs for taxpayers. In the coming days, keep an eye on the CMA’s enforcement decisions and any court rulings that could set precedent for future procurement practices."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg\" alt=\"Construction firms meet behind closed doors as public school and hospital projects are over‑priced by a covert cartel.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Construction firms meet behind closed doors as public school and hospital projects are over‑priced by a covert cartel.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">Left‑leaning coverage would likely stress the impact on public services, arguing that the cartel exploits taxpayers and widens inequality by inflating costs for schools and hospitals.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The neutral report sticks to the facts: the Competition and Markets Authority uncovered a bid‑rigging scheme among several building firms that overcharged for public‑sector projects, and it outlines the regulator&#39;s response.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Conservative‑leaning outlets would probably frame the story around regulatory overreach, emphasizing the need for market freedom and warning that heavy fines could deter investment in infrastructure.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>For everyday citizens, the cartel means higher taxes or reduced funding for education and health facilities they rely on. Keep an eye on CMA announcements in the coming days for any penalties or reforms that could affect future public‑sector contracts.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg\" alt=\"UK construction firms colluded to inflate bids on state schools and hospitals, pushing costs into taxpayers’ pockets.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">UK construction firms colluded to inflate bids on state schools and hospitals, pushing costs into taxpayers’ pockets.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning angle is present in the supplied article.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">The article states that the Competition and Markets Authority uncovered an illegal cartel that rigged bids for public projects, leading to overcharging of schools and hospitals.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">No right‑leaning angle is present in the supplied article.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>Overcharging public construction projects strains government budgets and ultimately raises costs for taxpayers. In the coming days, keep an eye on the CMA’s enforcement decisions and any court rulings that could set precedent for future procurement practices.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "GTA VI sales surge amid Iran ban, AI bots make calls and Dow slides on AI‑spending worries",
+          "summary": "Despite Iran’s decision to block Grand Theft Auto VI over its content, the game’s global demand lifted retailer sales in November. AI‑driven phone‑call bots are handling millions of interactions, prompting consumer‑protection warnings, while a study on cyclists running red lights suggests behavioral‑science solutions could improve safety. Meanwhile, the Dow dropped more than 1,500 points as investors reassessed AI spending and related rate‑hop expectations, underscoring the volatility of rapid tech adoption.",
+          "tags": [
+            "#gaming",
+            "#AI",
+            "#stockmarket",
+            "#Iran",
+            "#transportation"
+          ],
+          "source_ids": [
+            5,
+            6,
+            8,
+            9,
+            14
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Iran bans sale of GTA 6 over violence and nudity",
+              "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "I asked an AI bot to make my phone calls. Here's what happened",
+              "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+              "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Why some cyclists run red lights - and what could stop them",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+              "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+            "imageSearchQuery": "GTA VI sales surge November Black Friday discount",
+            "caption": "Retailers see a surge in Grand Theft Auto VI purchases during November, even as Iran bans the game over concerns about violence and nudity.",
+            "biasLeft": "No left‑leaning outlets covered this topic in the sources provided. Consequently, there is no left perspective presented here.",
+            "biasNeutral": "BBC Business reports the facts: Iran has banned GTA VI citing violence, nudity and unconventional relationships unsuitable for children. It also notes that sales rose 0.3% in November, helped by Black Friday discounts. An article about AI bots making phone calls shows that millions of calls are being made automatically, but warns of potential issues.",
+            "biasRight": "Fox Business focuses on the market fallout, reporting a 1,500‑point Dow drop as investors rethink AI spending and rate‑hike expectations. It highlights the link between AI‑investment fears and broader economic sentiment, suggesting a cautious approach for tech stocks.",
+            "reflection": "The mix of booming video‑game sales, a restrictive ban, and AI‑driven phone calls shows how technology can stir both consumer excitement and regulatory pushback. Investors should watch AI‑spending sentiment and AI‑bot regulatory announcements over the next week, as they can move tech indices sharply."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg\" alt=\"Retailers see a surge in Grand Theft Auto VI purchases during November, even as Iran bans the game over concerns about violence and nudity.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Retailers see a surge in Grand Theft Auto VI purchases during November, even as Iran bans the game over concerns about violence and nudity.</div>\n</div>\n<h2>How Each Side Frames It</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Progressive Lens</div>\n    <div class=\"bias-content\">No left‑leaning outlets covered this topic in the sources provided. Consequently, there is no left perspective presented here.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Center & Wire Lens</div>\n    <div class=\"bias-content\">BBC Business reports the facts: Iran has banned GTA VI citing violence, nudity and unconventional relationships unsuitable for children. It also notes that sales rose 0.3% in November, helped by Black Friday discounts. An article about AI bots making phone calls shows that millions of calls are being made automatically, but warns of potential issues.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Conservative Lens</div>\n    <div class=\"bias-content\">Fox Business focuses on the market fallout, reporting a 1,500‑point Dow drop as investors rethink AI spending and rate‑hike expectations. It highlights the link between AI‑investment fears and broader economic sentiment, suggesting a cautious approach for tech stocks.</div>\n  </div>\n</div>\n<h2>Why It Actually Matters</h2>\n<p>The mix of booming video‑game sales, a restrictive ban, and AI‑driven phone calls shows how technology can stir both consumer excitement and regulatory pushback. Investors should watch AI‑spending sentiment and AI‑bot regulatory announcements over the next week, as they can move tech indices sharply.</p>"
         }
       ],
       "rawCount": 15
