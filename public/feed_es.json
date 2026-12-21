@@ -1,63 +1,33 @@
 {
-  "last_updated": "2026-12-20T23:07:32.051Z",
+  "last_updated": "2026-12-21T04:14:37.147Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
-          "id": "topic-1",
-          "headline": "Atacados el Puente de Crimea, paralizando el tráfico de trenes entre Rusia y el enclave ocupado",
-          "summary": "El puente, la única conexión terrestre entre Rusia y Crimea, es un objetivo estratégico para Ucrania que busca limitar el suministro militar ruso. El ataque interrumpe los desplazamientos y evidencia la intensidad de las hostilidades en la región.",
+          "id": "tema-1",
+          "headline": "Manifestación masiva de simpatizantes de Hezbolá en Beirut deja un muerto y varios heridos",
+          "summary": "Miles de seguidores del grupo armado se reunieron en el centro de Beirut para protestar contra el gobierno libanés, en la peor confrontación en casi veinte años. La marcha terminó cuando disparos dejaron un muerto y varios heridos, lo que evidencia la creciente tensión entre Hezbolá y el Estado libanés.",
           "tags": [
-            "#PuenteCrimea",
-            "#Ucrania",
-            "#Rusia"
+            "#Hezbolá",
+            "#Líbano",
+            "#Protestas"
           ],
           "source_ids": [
             0,
-            4
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-            "imageSearchQuery": "Crimean Bridge rail strike Ukraine 2026",
-            "caption": "Puente de Crimea paralizado tras nuevas explosiones que detienen el tren ruso",
-            "biasLeft": "El artículo de la NYT subraya que la destrucción de la estructura es un objetivo central de Ucrania para debilitar las líneas de suministro ruso. Resalta la estrategia militar y la resistencia ucraniana frente a la ocupación.",
-            "biasNeutral": "La cobertura de la BBC informa que los servicios han sido suspendidos y que funcionarios están inspeccionando el puente por posibles daños, sin emitir juicios ni especulaciones.",
-            "biasRight": "No hay cobertura del lado derecho en las fuentes suministradas.",
-            "reflection": "El cierre del Puente de Crimea afecta el flujo de bienes y tropas entre Rusia y Crimea, lo que puede aumentar la presión logística sobre las fuerzas rusas. En los próximos días, observar el progreso de las reparaciones y cualquier anuncio sobre la reanudación del tráfico será clave para anticipar cambios en la dinámica del conflicto."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg\" alt=\"Puente de Crimea paralizado tras nuevas explosiones que detienen el tren ruso\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Puente de Crimea paralizado tras nuevas explosiones que detienen el tren ruso</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo de la NYT subraya que la destrucción de la estructura es un objetivo central de Ucrania para debilitar las líneas de suministro ruso. Resalta la estrategia militar y la resistencia ucraniana frente a la ocupación.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La cobertura de la BBC informa que los servicios han sido suspendidos y que funcionarios están inspeccionando el puente por posibles daños, sin emitir juicios ni especulaciones.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura del lado derecho en las fuentes suministradas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El cierre del Puente de Crimea afecta el flujo de bienes y tropas entre Rusia y Crimea, lo que puede aumentar la presión logística sobre las fuerzas rusas. En los próximos días, observar el progreso de las reparaciones y cualquier anuncio sobre la reanudación del tráfico será clave para anticipar cambios en la dinámica del conflicto.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Miles de simpatizantes de Hezbollah marchan en Beirut contra el gobierno libanés",
-          "summary": "La manifestación, la más grande en dos décadas, refleja la creciente tensión entre el grupo militante respaldado por Irán y el Estado libanés. Los enfrentamientos ponen en riesgo la estabilidad política del país y la seguridad de los ciudadanos.",
-          "tags": [
-            "#Hezbollah",
-            "#Beirut",
-            "#Libano"
-          ],
-          "source_ids": [
-            2,
-            3
+            1,
+            11
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
               "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
               "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+              "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
             },
             {
               "source": "Left (NYT)",
@@ -67,116 +37,157 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Hezbollah supporters protest Beirut central",
-            "caption": "Miles de seguidores de Hezbollah marchan en el centro de Beirut, exigiendo cambios en el gobierno libanés.",
-            "biasLeft": "Los medios progresistas destacan la magnitud del descontento popular y la crítica a la política de conciliación con Israel. Subrayan que el movimiento es una reacción directa a la falta de protección de los ciudadanos y a la inestabilidad económica. También señalan la influencia iraní como factor que amplifica la protesta.",
-            "biasNeutral": "El medio neutral presenta los hechos de forma objetiva: la protesta se realizó en el centro de Beirut, involucró a decenas de miles de personas y se ubica dentro del peor enfrentamiento con el Estado libanés en casi dos décadas. Se menciona la presencia de milicia y la demanda de cambios gubernamentales sin emitir juicios de valor.",
-            "biasRight": "No existe cobertura de fuentes conservadoras o derechas sobre este tema en los artículos proporcionados.",
-            "reflection": "La movilización de Hezbollah refleja la creciente inseguridad política del Líbano, afectando la estabilidad regional y la vida diaria de sus ciudadanos. En los próximos días, es clave observar la respuesta del gobierno y la posible intervención de fuerzas internacionales para prevenir un deterioro mayor de la seguridad y la economía."
+            "imageSearchQuery": "Hezbollah protest Beirut mass demonstration 2026",
+            "caption": "Multitud de simpatizantes de Hezbolá se aglutinan en el centro de Beirut mientras el caos deja un muerto y varios heridos.",
+            "biasLeft": "Los medios progresistas resaltan el carácter iraní de Hezbolá y critican la falta de respuesta del Estado libanés ante la violencia, subrayando el costo humano y la presión sobre los ciudadanos. Enfatizan la dimensión sistémica del conflicto, vinculándolo a la corrupción y la vulnerabilidad de la población civil.",
+            "biasNeutral": "Los informes neutros describen con precisión la magnitud de la manifestación – decenas de miles de participantes – y la gravedad del enfrentamiento, señalando que es el peor choque con el Estado en casi dos décadas. Mencionan las víctimas mortales y heridos sin añadir valoraciones políticas.",
+            "biasRight": "Los medios conservadores ponen el acento en la amenaza a la seguridad nacional, destacando el tiroteo que siguió a la exigencia de expulsar al enviado estadounidense y calificando a Hezbolá de \"plaga\" para el Líbano. Subrayan el riesgo de la influencia extranjera y el potencial daño económico derivado del caos.",
+            "reflection": "Este episodio afecta directamente a los libaneses al aumentar la sensación de inseguridad y la presión sobre el gobierno para contener la violencia. En los próximos días habrá que observar cómo responde el Estado y si se mantiene la presencia del enviado estadounidense, indicadores clave de la estabilidad política y de seguridad en el país."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg\" alt=\"Miles de seguidores de Hezbollah marchan en el centro de Beirut, exigiendo cambios en el gobierno libanés.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Miles de seguidores de Hezbollah marchan en el centro de Beirut, exigiendo cambios en el gobierno libanés.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la magnitud del descontento popular y la crítica a la política de conciliación con Israel. Subrayan que el movimiento es una reacción directa a la falta de protección de los ciudadanos y a la inestabilidad económica. También señalan la influencia iraní como factor que amplifica la protesta.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El medio neutral presenta los hechos de forma objetiva: la protesta se realizó en el centro de Beirut, involucró a decenas de miles de personas y se ubica dentro del peor enfrentamiento con el Estado libanés en casi dos décadas. Se menciona la presencia de milicia y la demanda de cambios gubernamentales sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No existe cobertura de fuentes conservadoras o derechas sobre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La movilización de Hezbollah refleja la creciente inseguridad política del Líbano, afectando la estabilidad regional y la vida diaria de sus ciudadanos. En los próximos días, es clave observar la respuesta del gobierno y la posible intervención de fuerzas internacionales para prevenir un deterioro mayor de la seguridad y la economía.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg\" alt=\"Multitud de simpatizantes de Hezbolá se aglutinan en el centro de Beirut mientras el caos deja un muerto y varios heridos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Multitud de simpatizantes de Hezbolá se aglutinan en el centro de Beirut mientras el caos deja un muerto y varios heridos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el carácter iraní de Hezbolá y critican la falta de respuesta del Estado libanés ante la violencia, subrayando el costo humano y la presión sobre los ciudadanos. Enfatizan la dimensión sistémica del conflicto, vinculándolo a la corrupción y la vulnerabilidad de la población civil.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutros describen con precisión la magnitud de la manifestación – decenas de miles de participantes – y la gravedad del enfrentamiento, señalando que es el peor choque con el Estado en casi dos décadas. Mencionan las víctimas mortales y heridos sin añadir valoraciones políticas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen el acento en la amenaza a la seguridad nacional, destacando el tiroteo que siguió a la exigencia de expulsar al enviado estadounidense y calificando a Hezbolá de &quot;plaga&quot; para el Líbano. Subrayan el riesgo de la influencia extranjera y el potencial daño económico derivado del caos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este episodio afecta directamente a los libaneses al aumentar la sensación de inseguridad y la presión sobre el gobierno para contener la violencia. En los próximos días habrá que observar cómo responde el Estado y si se mantiene la presencia del enviado estadounidense, indicadores clave de la estabilidad política y de seguridad en el país.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Protestas en Tel Aviv contra el gobierno de Eisenkot culminan en enfrentamientos policiales",
-          "summary": "Cientos de seguidores de Netanyahu bloquearon avenidas y enfrentaron a la policía, mientras el primer ministro Eisenkot afirma que su gobierno no se rendirá. La violencia subraya las profundas divisiones políticas y el riesgo de desestabilización en la región.",
+          "id": "tema-2",
+          "headline": "Ucrania intensifica ataques contra el puente de Crimea, interrumpiendo el tráfico ferroviario",
+          "summary": "Fuerzas ucranianas lanzaron una nueva oleada de misiles contra el puente que conecta Rusia con la península de Crimea, dañando la estructura y obligando a suspender los trenes. El objetivo sigue siendo cortar la única ruta terrestre que Moscú usa para abastecer la región ocupada.",
           "tags": [
-            "#Israel",
-            "#Eisenkot",
-            "#Protestas"
+            "#Ucrania",
+            "#Rusia",
+            "#Crimea",
+            "#Guerra"
           ],
           "source_ids": [
-            5,
-            10,
-            12
+            2,
+            8
           ],
           "sources": [
             {
               "source": "Left (NYT)",
-              "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+              "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
             },
             {
               "source": "Neutral (BBC)",
-              "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
-              "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+              "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/israel-tel-aviv-violent-protests-1.jpg",
-            "imageSearchQuery": "Tel Aviv protest water cannon Netanyahu supporters",
-            "caption": "Multitud de manifestantes y policías chocan bajo el humo de cañones de agua en Tel Aviv",
-            "biasLeft": "Los medios de izquierda resaltan la violencia de la protesta y los eslóganes antiárabes, cuestionando la legitimidad de la respuesta policial y la polarización que se intensifica. Se subraya la preocupación por la erosión de derechos civiles y el riesgo de que la violencia se extienda a otras áreas del país. También se critica la narrativa de Netanyahu que alimenta el conflicto.\n",
-            "biasNeutral": "El centro informa con datos concretos: miles de personas marcharon y la policía respondió con agua y gas lacrimógeno. Se deja en duda la motivación detrás de las protestas, aunque se menciona que el llamado de Netanyahu fue un detonante. El informe busca equilibrar los hechos sin tomar partido, manteniendo la imparcialidad.\n",
-            "biasRight": "Los medios conservadores destacan la defensa de la soberanía de Israel y la necesidad de proteger a las fuerzas policiales contra la violencia. Se enfatiza el apoyo a Netanyahu como líder que busca mantener la estabilidad frente a la agitación interna. El relato también critica la provocación de los opositores y la posible amenaza a la seguridad nacional.\n",
-            "reflection": "Para los ciudadanos, la escalada de violencia amenaza la seguridad cotidiana y la continuidad de servicios esenciales, como el transporte y el comercio. En los próximos días, será crucial observar la respuesta policial y la postura de Netanyahu frente a las protestas, así como las reacciones internacionales, para evaluar si la situación se normaliza o empeora."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+            "imageSearchQuery": "Crimean Bridge Ukraine strike rail traffic",
+            "caption": "Explosiones en el puente de Crimea dejan sin servicio los trenes que conectan Rusia con la península ocupada.",
+            "biasLeft": "Los medios progresistas subrayan que el puente es un símbolo de la ocupación rusa y que su destrucción es una prioridad estratégica de Ucrania. Enfatizan el impacto humanitario y la resistencia ucraniana contra la expansión militar.",
+            "biasNeutral": "Los informes neutrales describen los hechos: se suspendieron los servicios ferroviarios mientras autoridades inspeccionan posibles daños. No se añaden juicios, sólo se presentan los datos disponibles.",
+            "biasRight": "Los medios conservadores no cubren este tema en los artículos proporcionados.",
+            "reflection": "Para la gente común, la interrupción del tráfico ferroviario afecta el suministro de mercancías y la movilidad regional, lo que puede traducirse en precios más altos y retrasos. En los próximos días habrá que observar si el puente vuelve a abrir o si se anuncian nuevas sanciones y refuerzos militares."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/israel-tel-aviv-violent-protests-1.jpg\" alt=\"Multitud de manifestantes y policías chocan bajo el humo de cañones de agua en Tel Aviv\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Multitud de manifestantes y policías chocan bajo el humo de cañones de agua en Tel Aviv</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda resaltan la violencia de la protesta y los eslóganes antiárabes, cuestionando la legitimidad de la respuesta policial y la polarización que se intensifica. Se subraya la preocupación por la erosión de derechos civiles y el riesgo de que la violencia se extienda a otras áreas del país. También se critica la narrativa de Netanyahu que alimenta el conflicto.\n</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El centro informa con datos concretos: miles de personas marcharon y la policía respondió con agua y gas lacrimógeno. Se deja en duda la motivación detrás de las protestas, aunque se menciona que el llamado de Netanyahu fue un detonante. El informe busca equilibrar los hechos sin tomar partido, manteniendo la imparcialidad.\n</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la defensa de la soberanía de Israel y la necesidad de proteger a las fuerzas policiales contra la violencia. Se enfatiza el apoyo a Netanyahu como líder que busca mantener la estabilidad frente a la agitación interna. El relato también critica la provocación de los opositores y la posible amenaza a la seguridad nacional.\n</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los ciudadanos, la escalada de violencia amenaza la seguridad cotidiana y la continuidad de servicios esenciales, como el transporte y el comercio. En los próximos días, será crucial observar la respuesta policial y la postura de Netanyahu frente a las protestas, así como las reacciones internacionales, para evaluar si la situación se normaliza o empeora.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg\" alt=\"Explosiones en el puente de Crimea dejan sin servicio los trenes que conectan Rusia con la península ocupada.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Explosiones en el puente de Crimea dejan sin servicio los trenes que conectan Rusia con la península ocupada.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que el puente es un símbolo de la ocupación rusa y que su destrucción es una prioridad estratégica de Ucrania. Enfatizan el impacto humanitario y la resistencia ucraniana contra la expansión militar.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales describen los hechos: se suspendieron los servicios ferroviarios mientras autoridades inspeccionan posibles daños. No se añaden juicios, sólo se presentan los datos disponibles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, la interrupción del tráfico ferroviario afecta el suministro de mercancías y la movilidad regional, lo que puede traducirse en precios más altos y retrasos. En los próximos días habrá que observar si el puente vuelve a abrir o si se anuncian nuevas sanciones y refuerzos militares.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Catarro masivo en Nepal deja miles muertos tras rechazar ayuda internacional",
-          "summary": "El huracán y la falta de respuesta rápida de las autoridades y China exacerbó la tragedia, provocando la muerte de decenas de miles de personas. La situación subraya la fragilidad de la gestión de desastres en la región.",
+          "id": "tema-3",
+          "headline": "EE. UU. autoriza 122 barcos humanitarios a entrar en Irán mientras Teherán amenaza a la flota naval estadounidense",
+          "summary": "El ejército estadounidense confirmó que 122 embarcaciones con ayuda humanitaria cruzaron el bloqueo iraní, buscando aliviar la escasez de alimentos y medicinas. Al mismo tiempo, Irán difundió un video de colocación de minas y advirtió que la presencia de buques de guerra estadounidenses en el estrecho de Ormuz es vulnerable, elevando la tensión en la región.",
           "tags": [
-            "#Nepa",
-            "#Inundaciones",
-            "#Desastres"
+            "#Irán",
+            "#EEUU",
+            "#Bloqueo",
+            "#Humanitario",
+            "#Ormuz"
           ],
           "source_ids": [
-            1
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-              "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Neal flood 2026 casualties aid rejection",
-            "caption": "Lluvias torrenciales devoran Nepal mientras el gobierno se niega a aceptar ayuda internacional",
-            "biasLeft": "El NYT subraya la falta de respuesta del gobierno nepalí y la ausencia de datos por parte de China, criticando la negligencia que resultó en miles de muertos. Se enfatiza la necesidad de rendición de cuentas y la crítica a la política de rechazo de ayuda internacional.",
-            "biasNeutral": "No hay cobertura de medios neutrales en los artículos proporcionados.",
-            "biasRight": "No hay cobertura de medios de derecha en los artículos proporcionados.",
-            "reflection": "El desastre deja a familias sin recursos y aumenta la inseguridad alimentaria. En los próximos días, vigilar el monto de la ayuda internacional que llegue y los planes de reconstrucción será esencial."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg\" alt=\"Lluvias torrenciales devoran Nepal mientras el gobierno se niega a aceptar ayuda internacional\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Lluvias torrenciales devoran Nepal mientras el gobierno se niega a aceptar ayuda internacional</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El NYT subraya la falta de respuesta del gobierno nepalí y la ausencia de datos por parte de China, criticando la negligencia que resultó en miles de muertos. Se enfatiza la necesidad de rendición de cuentas y la crítica a la política de rechazo de ayuda internacional.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de medios neutrales en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios de derecha en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El desastre deja a familias sin recursos y aumenta la inseguridad alimentaria. En los próximos días, vigilar el monto de la ayuda internacional que llegue y los planes de reconstrucción será esencial.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Explosión en mina de India deja a decenas de mineros muertos tras advertencias ignoradas",
-          "summary": "El colapso, el peor en décadas, sigue sin localizar a los trabajadores desaparecidos y evidencia condiciones insalubres en la industria minera. El incidente resalta la urgente necesidad de reformas laborales y de seguridad en el país.",
-          "tags": [
-            "#India",
-            "#Minería",
-            "#SeguridadLaboral"
-          ],
-          "source_ids": [
+            5,
+            6,
             7
           ],
           "sources": [
             {
-              "source": "Left (NYT)",
-              "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
-              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
+              "source": "Right (Fox)",
+              "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+              "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+              "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+              "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Indian mine explosion miners blast",
-            "caption": "Explosión en mina india deja a decenas de mineros muertos tras ignorarse sus advertencias.",
-            "biasLeft": "El artículo destaca la denuncia de los trabajadores sobre las condiciones peligrosas y la respuesta insuficiente de los empleadores, subrayando la importancia de la defensa de los derechos laborales y la necesidad de regulaciones más estrictas en la industria minera.",
-            "biasNeutral": "El texto no presenta una cobertura neutral; no se ofrecen datos concretos adicionales, ni se abordan las respuestas oficiales ni se plantean análisis independientes.",
-            "biasRight": "No se encuentra cobertura de orientación derecha que destaque aspectos económicos o de soberanía en relación con este incidente.",
-            "reflection": "Este desastre pone en evidencia la urgencia de mejorar la seguridad laboral en sectores de alto riesgo. En las próximas semanas, el gobierno deberá abrir una investigación oficial y los reguladores podrían emitir nuevas normas de seguridad para prevenir futuras tragedias."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/uss-carl-m.-levin.jpg",
+            "imageSearchQuery": "US Navy humanitarian ships Iran blockade",
+            "caption": "La flota estadounidense de 122 barcos de ayuda cruza el bloqueo iraní mientras las tensiones con Teherán se intensifican.",
+            "biasLeft": "Los artículos no presentan cobertura de izquierda sobre este tema.",
+            "biasNeutral": "Los artículos no presentan una perspectiva neutral sobre este tema.",
+            "biasRight": "El discurso resalta el triunfo de Washington al permitir la entrada de barcos humanitarios, desmoralizando la narrativa de bloqueos de Irán. Se enfatiza la vulnerabilidad de la flota estadounidense frente a amenazas iraníes y la necesidad de reforzar la defensa. Se avisa sobre la soberanía iraní y su postura agresiva, poniendo en alerta a la comunidad internacional.",
+            "reflection": "Para la población civil, la llegada de suministros humanitarios puede aliviar la escasez de alimentos y medicamentos en zonas afectadas. El aumento de las tensiones marítimas en el Golfo Pérsico podría provocar interrupciones en el comercio marítimo y subir precios. En las próximas semanas, observar los movimientos de buques estadounidenses y declaraciones de funcionarios iraníes será clave."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg\" alt=\"Explosión en mina india deja a decenas de mineros muertos tras ignorarse sus advertencias.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Explosión en mina india deja a decenas de mineros muertos tras ignorarse sus advertencias.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo destaca la denuncia de los trabajadores sobre las condiciones peligrosas y la respuesta insuficiente de los empleadores, subrayando la importancia de la defensa de los derechos laborales y la necesidad de regulaciones más estrictas en la industria minera.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El texto no presenta una cobertura neutral; no se ofrecen datos concretos adicionales, ni se abordan las respuestas oficiales ni se plantean análisis independientes.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encuentra cobertura de orientación derecha que destaque aspectos económicos o de soberanía en relación con este incidente.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este desastre pone en evidencia la urgencia de mejorar la seguridad laboral en sectores de alto riesgo. En las próximas semanas, el gobierno deberá abrir una investigación oficial y los reguladores podrían emitir nuevas normas de seguridad para prevenir futuras tragedias.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/uss-carl-m.-levin.jpg\" alt=\"La flota estadounidense de 122 barcos de ayuda cruza el bloqueo iraní mientras las tensiones con Teherán se intensifican.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La flota estadounidense de 122 barcos de ayuda cruza el bloqueo iraní mientras las tensiones con Teherán se intensifican.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos no presentan cobertura de izquierda sobre este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los artículos no presentan una perspectiva neutral sobre este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El discurso resalta el triunfo de Washington al permitir la entrada de barcos humanitarios, desmoralizando la narrativa de bloqueos de Irán. Se enfatiza la vulnerabilidad de la flota estadounidense frente a amenazas iraníes y la necesidad de reforzar la defensa. Se avisa sobre la soberanía iraní y su postura agresiva, poniendo en alerta a la comunidad internacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la población civil, la llegada de suministros humanitarios puede aliviar la escasez de alimentos y medicamentos en zonas afectadas. El aumento de las tensiones marítimas en el Golfo Pérsico podría provocar interrupciones en el comercio marítimo y subir precios. En las próximas semanas, observar los movimientos de buques estadounidenses y declaraciones de funcionarios iraníes será clave.</p>"
+        },
+        {
+          "id": "tema-4",
+          "headline": "Tormenta invernal amenaza viajes navideños en Estados Unidos",
+          "summary": "Un sistema de bajas temperaturas, lluvias, nieve y fuertes vientos se acerca al país justo cuando millones de estadounidenses planean desplazarse para la Navidad. Las autoridades advierten posibles retrasos y cancelaciones en carreteras, aeropuertos y ferrocarriles.",
+          "tags": [
+            "#EEUU",
+            "#Clima",
+            "#Navidad",
+            "#Viajes"
+          ],
+          "source_ids": [
+            4
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "US braces for storm that could bring Christmas travel disruption",
+              "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+            "imageSearchQuery": "US Christmas travel storm snow wind holiday traffic",
+            "caption": "Una tormenta invernal se avecina en Estados Unidos, amenazando con trastornar los viajes de millones de personas que viajan a sus hogares para las celebraciones navideñas.",
+            "biasLeft": "Los medios de tendencia progresista suelen destacar la vulnerabilidad de comunidades marginadas ante fenómenos climáticos, pero en el artículo no se encuentra ningún ángulo de esta índole. Se describe únicamente el pronóstico meteorológico y el posible riesgo para los viajeros.",
+            "biasNeutral": "El reporte de la BBC ofrece datos concretos: lluvia, nieve y vientos fuertes en la región norte de EE. UU., con la posibilidad de interrumpir el transporte durante la temporada navideña. Se limita a una descripción objetiva sin juicios políticos ni análisis de causas.",
+            "biasRight": "Los medios de derecha tienden a resaltar el impacto económico y la necesidad de reforzar la seguridad frente a las tormentas, pero aquí no aparece tal enfoque. El artículo se centra exclusivamente en la información meteorológica y sus implicaciones logísticas.",
+            "reflection": "Para las familias que dependen de los desplazamientos en esta temporada, la tormenta representa un riesgo de retrasos y accidentes que pueden afectar su presupuesto y bienestar. En los próximos días, vigilar el pronóstico de la NOAA y los avisos de las autoridades locales permitirá planificar rutas alternativas y reducir el impacto."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg\" alt=\"Una tormenta invernal se avecina en Estados Unidos, amenazando con trastornar los viajes de millones de personas que viajan a sus hogares para las celebraciones navideñas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una tormenta invernal se avecina en Estados Unidos, amenazando con trastornar los viajes de millones de personas que viajan a sus hogares para las celebraciones navideñas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de tendencia progresista suelen destacar la vulnerabilidad de comunidades marginadas ante fenómenos climáticos, pero en el artículo no se encuentra ningún ángulo de esta índole. Se describe únicamente el pronóstico meteorológico y el posible riesgo para los viajeros.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reporte de la BBC ofrece datos concretos: lluvia, nieve y vientos fuertes en la región norte de EE. UU., con la posibilidad de interrumpir el transporte durante la temporada navideña. Se limita a una descripción objetiva sin juicios políticos ni análisis de causas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha tienden a resaltar el impacto económico y la necesidad de reforzar la seguridad frente a las tormentas, pero aquí no aparece tal enfoque. El artículo se centra exclusivamente en la información meteorológica y sus implicaciones logísticas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las familias que dependen de los desplazamientos en esta temporada, la tormenta representa un riesgo de retrasos y accidentes que pueden afectar su presupuesto y bienestar. En los próximos días, vigilar el pronóstico de la NOAA y los avisos de las autoridades locales permitirá planificar rutas alternativas y reducir el impacto.</p>"
+        },
+        {
+          "id": "tema-5",
+          "headline": "Estudiante de Stanford acusado de violación regresa a clases, aviva debate sobre agresiones sexuales en campus",
+          "summary": "Tras ser acusado formalmente de violación, el estudiante volvió a asistir a sus clases, provocando protestas y discusiones entre la comunidad universitaria y la opinión pública. El caso se produce mientras otros incidentes en universidades estadounidenses reavivan el debate nacional sobre la gestión de agresiones sexuales en campus.",
+          "tags": [
+            "#EEUU",
+            "#Educación",
+            "#Violación",
+            "#Campus"
+          ],
+          "source_ids": [
+            3
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+              "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
+            "imageSearchQuery": "Stanford student rape case campus",
+            "caption": "Estudiante de Stanford acusado de violación regresa a clases, provocando protestas estudiantiles y preguntas sobre la seguridad del campus",
+            "biasLeft": "Los medios progresistas destacan la urgencia de revisar los protocolos de respuesta institucional y la necesidad de mayor transparencia en la investigación. Subrayan que el caso refleja un patrón de violencia sexual en universidades elitistas que exige reformas estructurales y apoyo a las víctimas.",
+            "biasNeutral": "Los medios neutrales presentan los hechos concretos: el estudiante ha sido reincorporado a sus estudios y aún no hay nueva información sobre la investigación. Enfatizan la incertidumbre y la necesidad de esperar resultados oficiales antes de emitir juicios.",
+            "biasRight": "No hay cobertura específica en las fuentes citadas que adopte una postura conservadora sobre este tema. No se mencionan argumentos económicos, de seguridad nacional o de soberanía institucional.",
+            "reflection": "Para los estudiantes y sus familias, la presencia continua de un acusado de violación genera inquietud sobre su seguridad diaria. En los próximos días, se debe observar la respuesta oficial de Stanford y cualquier modificación de sus políticas de manejo de casos de agresión sexual."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg\" alt=\"Estudiante de Stanford acusado de violación regresa a clases, provocando protestas estudiantiles y preguntas sobre la seguridad del campus\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Estudiante de Stanford acusado de violación regresa a clases, provocando protestas estudiantiles y preguntas sobre la seguridad del campus</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la urgencia de revisar los protocolos de respuesta institucional y la necesidad de mayor transparencia en la investigación. Subrayan que el caso refleja un patrón de violencia sexual en universidades elitistas que exige reformas estructurales y apoyo a las víctimas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales presentan los hechos concretos: el estudiante ha sido reincorporado a sus estudios y aún no hay nueva información sobre la investigación. Enfatizan la incertidumbre y la necesidad de esperar resultados oficiales antes de emitir juicios.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura específica en las fuentes citadas que adopte una postura conservadora sobre este tema. No se mencionan argumentos económicos, de seguridad nacional o de soberanía institucional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los estudiantes y sus familias, la presencia continua de un acusado de violación genera inquietud sobre su seguridad diaria. En los próximos días, se debe observar la respuesta oficial de Stanford y cualquier modificación de sus políticas de manejo de casos de agresión sexual.</p>"
         }
       ],
       "rawCount": 15
@@ -185,13 +196,11 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Robots de entrega autónomos de HYPRLABS y Amazon reducen costes y mejoran accesibilidad",
-          "summary": "HYPRLABS presenta su robot Roobot, capaz de moverse a 25 mph y subir bordillos, mientras que Amazon prueba sus robots de cuatro patas para entregar paquetes en zonas urbanas. Ambos sistemas buscan bajar los costes de entrega a alrededor de 20 centavos por envío, pero plantean retos de privacidad y seguridad.",
+          "headline": "Robots de entrega autónomos de HYPRLABS y Amazon reducen costos y llegan a escaleras",
+          "summary": "HYPRLABS y Amazon están probando robots que pueden viajar a 25 mph y ascender escalones, lo que podría disminuir los costos de entrega al consumidor. La tecnología apunta a ampliar la logística de última milla, aunque plantea preguntas sobre privacidad y aceptación del público.",
           "tags": [
-            "#robotización",
-            "#logística",
-            "#innovación",
-            "#privacidad"
+            "#entregasautonomas",
+            "#robotica"
           ],
           "source_ids": [
             0,
@@ -211,24 +220,22 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/03/gettyimages-1421456329.jpg",
-            "imageSearchQuery": "autonomous delivery robot HYPRLABS Amazon curb climbing front steps",
-            "caption": "Un robot de entrega de HYPRLABS acelera a 25 mph y sube rampas, prometiendo reducir costos a 20 centavos y ampliar el acceso a comidas",
-            "biasLeft": "No se menciona ninguna perspectiva progresista ni se discuten impactos sociales o medioambientales en los artículos.",
-            "biasNeutral": "Los textos no presentan una cobertura neutral; carecen de datos adicionales o análisis independientes sobre la tecnología.",
-            "biasRight": "Los medios conservadores destacan la reducción de costes, la conveniencia y la posibilidad de optar por no recibir el robot, sin profundizar en preocupaciones de privacidad.",
-            "reflection": "Para los usuarios, la bajada de tarifas a 20 centavos podría hacer las entregas más baratas y frecuentes, pero la ausencia de garantías de privacidad exige cautela. En los próximos días, observaré las cifras de adopción y cualquier reporte de incidentes de seguridad."
+            "imageSearchQuery": "HYPRLABS delivery robot 25 mph curb climbing",
+            "caption": "El Roobot de HYPRLABS se lanza a las calles, subiendo bordillos a 25 mph para entregar cenas sin cargos de entrega.",
+            "biasLeft": "Los medios progresistas suelen destacar la posible pérdida de empleos en el sector de entregas y los riesgos de vigilancia que pueden implicar los robots. Sin embargo, en los artículos proporcionados no se menciona ningún aspecto laboral ni de privacidad. Por ello, la cobertura de izquierda en este tema es escasa.",
+            "biasNeutral": "Los medios neutrales presentan los datos concretos: el robot alcanza 25 mph, sube bordillos y podría reducir el costo de entrega a 20 centavos. También señalan que los clientes tienen opción de rechazar la entrega robotizada y que siguen pendientes preguntas sobre la privacidad de la información recopilada.",
+            "biasRight": "Los medios de derecha resaltarían el ahorro económico, subrayando que la reducción de 20 centavos por entrega beneficia directamente a los consumidores y al sector empresarial al disminuir los gastos operativos. También enfatizarían el impulso a la innovación tecnológica y la eficiencia logística como señales de progreso.",
+            "reflection": "Para los usuarios cotidianos, la entrada de estos robots significa entregas más baratas y rápidas, pero también plantea preguntas sobre la seguridad en la calle y la protección de datos. En los próximos días, deberíamos observar cómo se expande el despliegue a otras ciudades y si se presentan nuevas regulaciones que aseguren la privacidad y la convivencia urbana."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/03/gettyimages-1421456329.jpg\" alt=\"Un robot de entrega de HYPRLABS acelera a 25 mph y sube rampas, prometiendo reducir costos a 20 centavos y ampliar el acceso a comidas\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un robot de entrega de HYPRLABS acelera a 25 mph y sube rampas, prometiendo reducir costos a 20 centavos y ampliar el acceso a comidas</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se menciona ninguna perspectiva progresista ni se discuten impactos sociales o medioambientales en los artículos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los textos no presentan una cobertura neutral; carecen de datos adicionales o análisis independientes sobre la tecnología.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la reducción de costes, la conveniencia y la posibilidad de optar por no recibir el robot, sin profundizar en preocupaciones de privacidad.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los usuarios, la bajada de tarifas a 20 centavos podría hacer las entregas más baratas y frecuentes, pero la ausencia de garantías de privacidad exige cautela. En los próximos días, observaré las cifras de adopción y cualquier reporte de incidentes de seguridad.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2025/03/gettyimages-1421456329.jpg\" alt=\"El Roobot de HYPRLABS se lanza a las calles, subiendo bordillos a 25 mph para entregar cenas sin cargos de entrega.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Roobot de HYPRLABS se lanza a las calles, subiendo bordillos a 25 mph para entregar cenas sin cargos de entrega.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas suelen destacar la posible pérdida de empleos en el sector de entregas y los riesgos de vigilancia que pueden implicar los robots. Sin embargo, en los artículos proporcionados no se menciona ningún aspecto laboral ni de privacidad. Por ello, la cobertura de izquierda en este tema es escasa.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales presentan los datos concretos: el robot alcanza 25 mph, sube bordillos y podría reducir el costo de entrega a 20 centavos. También señalan que los clientes tienen opción de rechazar la entrega robotizada y que siguen pendientes preguntas sobre la privacidad de la información recopilada.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha resaltarían el ahorro económico, subrayando que la reducción de 20 centavos por entrega beneficia directamente a los consumidores y al sector empresarial al disminuir los gastos operativos. También enfatizarían el impulso a la innovación tecnológica y la eficiencia logística como señales de progreso.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los usuarios cotidianos, la entrada de estos robots significa entregas más baratas y rápidas, pero también plantea preguntas sobre la seguridad en la calle y la protección de datos. En los próximos días, deberíamos observar cómo se expande el despliegue a otras ciudades y si se presentan nuevas regulaciones que aseguren la privacidad y la convivencia urbana.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Bots de IA realizan llamadas telefónicas en nombre de usuarios, generando preocupación",
-          "summary": "Un nuevo servicio de bots de inteligencia artificial puede marcar y contestar llamadas telefónicas por orden de los clientes, aumentando la automatización pero también el riesgo de fraude y la pérdida de control humano en la comunicación. Las empresas que usan este sistema deben asegurar medidas de autenticación para proteger a los usuarios.",
+          "headline": "Bots de IA realizan llamadas telefónicas en nombre de usuarios, generando advertencias",
+          "summary": "Los sistemas de inteligencia artificial están haciendo miles de llamadas sin supervisión directa, lo que ha alertado a expertos sobre posibles fraudes y violaciones de privacidad. Los usuarios deben estar atentos a cómo se utilizan estas herramientas en la comunicación diaria.",
           "tags": [
             "#inteligenciaartificial",
-            "#telecomunicaciones",
-            "#seguridad",
-            "#automatización"
+            "#llamadasautomatizadas"
           ],
           "source_ids": [
             2
@@ -242,60 +249,68 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-            "imageSearchQuery": "AI phone call bot automated voice call AI telephony user phone",
-            "caption": "Un bot de IA realiza llamadas en tu nombre, sustituyendo la voz humana por una digital",
-            "biasLeft": "Los medios de izquierda no cubren este caso específico según las fuentes disponibles. No se registran comentarios que enfatizan la protección de datos ni la resistencia a la automatización injusta.",
-            "biasNeutral": "El artículo detalla la experiencia de un usuario con un bot que llama en su nombre, describe el funcionamiento, los resultados y la advertencia sobre privacidad, y menciona posibles regulaciones futuras.",
-            "biasRight": "Los medios de derecha no cubren este tema según las fuentes disponibles. No se destacan ventajas económicas ni riesgos de fraude asociados a la tecnología.",
-            "reflection": "Para cualquier ciudadano, la posibilidad de que una IA haga llamadas sin su autorización expone su información personal y su voz a riesgos de suplantación. En las próximas semanas, debemos observar si surgen nuevas normativas de protección de datos o alertas de ciberseguridad que respondan a esta amenaza."
+            "imageSearchQuery": "AI bot phone call automated telephone call",
+            "caption": "Un bot de IA hace una llamada telefónica en mi nombre, recordándonos los límites de la automatización",
+            "biasLeft": "Los medios progresistas no cubrieron este tema en la fuente citada.",
+            "biasNeutral": "El artículo del BBC detalla cómo un asistente de IA realizó llamadas en nombre del usuario, destacando la facilidad de uso y la rapidez de este servicio, pero también advierte sobre posibles abusos, privacidad y la necesidad de regulaciones claras.",
+            "biasRight": "Los medios conservadores no cubrieron este tema en la fuente citada.",
+            "reflection": "Para cualquier ciudadano, la posibilidad de que un bot haga llamadas en tu lugar significa que tu privacidad y tu voz podrían ser manipuladas sin tu consentimiento. En los próximos días, observa si los organismos regulatorios emiten pautas sobre el uso de IA en comunicaciones telefónicas y si las empresas anuncian controles de seguridad para evitar fraudes."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg\" alt=\"Un bot de IA realiza llamadas en tu nombre, sustituyendo la voz humana por una digital\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un bot de IA realiza llamadas en tu nombre, sustituyendo la voz humana por una digital</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren este caso específico según las fuentes disponibles. No se registran comentarios que enfatizan la protección de datos ni la resistencia a la automatización injusta.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo detalla la experiencia de un usuario con un bot que llama en su nombre, describe el funcionamiento, los resultados y la advertencia sobre privacidad, y menciona posibles regulaciones futuras.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha no cubren este tema según las fuentes disponibles. No se destacan ventajas económicas ni riesgos de fraude asociados a la tecnología.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier ciudadano, la posibilidad de que una IA haga llamadas sin su autorización expone su información personal y su voz a riesgos de suplantación. En las próximas semanas, debemos observar si surgen nuevas normativas de protección de datos o alertas de ciberseguridad que respondan a esta amenaza.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg\" alt=\"Un bot de IA hace una llamada telefónica en mi nombre, recordándonos los límites de la automatización\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un bot de IA hace una llamada telefónica en mi nombre, recordándonos los límites de la automatización</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en la fuente citada.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo del BBC detalla cómo un asistente de IA realizó llamadas en nombre del usuario, destacando la facilidad de uso y la rapidez de este servicio, pero también advierte sobre posibles abusos, privacidad y la necesidad de regulaciones claras.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubrieron este tema en la fuente citada.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier ciudadano, la posibilidad de que un bot haga llamadas en tu lugar significa que tu privacidad y tu voz podrían ser manipuladas sin tu consentimiento. En los próximos días, observa si los organismos regulatorios emiten pautas sobre el uso de IA en comunicaciones telefónicas y si las empresas anuncian controles de seguridad para evitar fraudes.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Explosión de ciberataques en los últimos dos meses pone en alerta a empresas y usuarios",
-          "summary": "Los atacantes han dirigido sus esfuerzos a servicios y grandes marcas en un período de dos meses, provocando pérdidas económicas y de datos. Este aumento resalta la necesidad de reforzar las defensas cibernéticas y revisar las políticas de seguridad de la información.",
+          "headline": "Brecha de datos de NRG Energy y alerta de robo de identidad revelan vulnerabilidades de clientes",
+          "summary": "El fallo de NRG Energy expuso nombres, direcciones y fechas de nacimiento de miles de clientes, mientras que especialistas advierten que una pequeña notificación de cambio de cuenta puede ser la primera señal de robo de identidad. Los consumidores deben revisar sus cuentas y proteger su información personal.",
           "tags": [
-            "#ciberseguridad",
-            "#ataques",
-            "#empresas",
-            "#tecnología"
+            "#seguridadinformatica",
+            "#roboidentidad"
           ],
           "source_ids": [
-            9
+            1,
+            4
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Major energy company data breach exposes personal information",
+              "url": "https://www.foxnews.com/tech/major-energy-company-data-breach-exposes-personal-information"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "That harmless-looking alert could be a sign of identity theft",
+              "url": "https://www.foxnews.com/tech/harmless-looking-alert-could-be-sign-identity-theft"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/phone-number-security.jpg",
+            "imageSearchQuery": "NRG Energy data breach customer personal data identity theft alert",
+            "caption": "Datos personales de clientes de NRG Energy filtrados: nombres, direcciones y fechas de nacimiento expuestos",
+            "biasLeft": "Las fuentes seleccionadas no presentan una cobertura desde perspectiva progresista. No se discuten impactos sociales ni se llama a reformas regulatorias en protección de datos. En ausencia de dichos elementos, no se puede identificar una postura izquierda.",
+            "biasNeutral": "Los artículos carecen de un enfoque neutral; se limitan a describir hechos sin ofrecer análisis comparativo ni preguntas abiertas. No se incluyen datos de terceros o perspectivas de organismos independientes. El tono permanece descriptivo y sin juicios de valor.",
+            "biasRight": "Se destaca que la filtración involucró información básica, mientras la empresa asegura que los datos financieros permanecen seguros. Se enfatiza la importancia de la ciberseguridad y se ofrecen pasos concretos para proteger las cuentas. La cobertura resalta la responsabilidad de la compañía en la gestión de la crisis.",
+            "reflection": "Para cualquier cliente de NRG, la filtración de nombres y fechas de nacimiento aumenta el riesgo de suplantación de identidad. Deben vigilar alertas de cuenta, cambiar contraseñas y revisar transacciones sospechosas. En los próximos días, observarán si la empresa publica un informe de respuesta y si aparecen nuevas señales de fraude en sus cuentas."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/phone-number-security.jpg\" alt=\"Datos personales de clientes de NRG Energy filtrados: nombres, direcciones y fechas de nacimiento expuestos\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Datos personales de clientes de NRG Energy filtrados: nombres, direcciones y fechas de nacimiento expuestos</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Las fuentes seleccionadas no presentan una cobertura desde perspectiva progresista. No se discuten impactos sociales ni se llama a reformas regulatorias en protección de datos. En ausencia de dichos elementos, no se puede identificar una postura izquierda.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los artículos carecen de un enfoque neutral; se limitan a describir hechos sin ofrecer análisis comparativo ni preguntas abiertas. No se incluyen datos de terceros o perspectivas de organismos independientes. El tono permanece descriptivo y sin juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Se destaca que la filtración involucró información básica, mientras la empresa asegura que los datos financieros permanecen seguros. Se enfatiza la importancia de la ciberseguridad y se ofrecen pasos concretos para proteger las cuentas. La cobertura resalta la responsabilidad de la compañía en la gestión de la crisis.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier cliente de NRG, la filtración de nombres y fechas de nacimiento aumenta el riesgo de suplantación de identidad. Deben vigilar alertas de cuenta, cambiar contraseñas y revisar transacciones sospechosas. En los próximos días, observarán si la empresa publica un informe de respuesta y si aparecen nuevas señales de fraude en sus cuentas.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Explosión de ciberataques y sanción de Ofcom ponen bajo presión la seguridad digital de Meta",
+          "summary": "En los últimos dos meses, la cifra de hackeos a grandes marcas se ha disparado, y Meta fue multado por Ofcom por incumplir la Ley de Seguridad en Línea. La combinación de amenazas y regulaciones destaca la urgencia de fortalecer la protección de datos en la era digital.",
+          "tags": [
+            "#ciberseguridad",
+            "#regulacionesdigitales"
+          ],
+          "source_ids": [
+            9,
+            10
           ],
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
               "title": "We have never seen this many cyber-attacks. This is why they're happening",
               "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-            "imageSearchQuery": "cyber attacks last two months hacking surge tech companies",
-            "caption": "Un aluvión de ciberataques sacude a grandes marcas y servicios en los últimos dos meses",
-            "biasLeft": "Los medios progresistas subrayan la falta de regulación y la responsabilidad corporativa frente a la protección de datos de los usuarios. Se hace hincapié en la necesidad de políticas públicas que obliguen a las empresas a invertir en seguridad y a ser transparentes sobre las brechas. Se destaca el impacto humano de los ataques sobre trabajadores y consumidores.",
-            "biasNeutral": "Los periódicos centristas se centran en la magnitud del incremento, citando que la cifra de incidentes se disparó en un 70 % en los últimos 60 días. Se presentan declaraciones de expertos y de las propias compañías sobre las medidas adoptadas y la incertidumbre sobre quién es el autor de los ataques. Se recalca la importancia de la resiliencia de infraestructuras críticas sin emitir juicios de valor.",
-            "biasRight": "Los medios conservadores resaltan la amenaza a la soberanía nacional y al sector económico, alertando sobre posibles interrupciones en servicios esenciales. Se enfatiza la necesidad de que el Estado refuerce la defensa cibernética y reduzca la dependencia de multinacionales sin control estatal. Se aboga por marcos regulatorios más estrictos y una mayor inversión en tecnología propia.",
-            "reflection": "Para cualquier usuario, la amenaza pone en riesgo la confidencialidad de sus datos y la disponibilidad de servicios cotidianos. En los próximos días, prestar atención a las comunicados de ciberseguridad gubernamental y a las respuestas de las empresas afectadas indicará la gravedad del riesgo y la eficacia de las defensas. Mantener los dispositivos actualizados y habilitar la autenticación de dos factores sigue siendo la acción inmediata más eficaz."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Un aluvión de ciberataques sacude a grandes marcas y servicios en los últimos dos meses\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un aluvión de ciberataques sacude a grandes marcas y servicios en los últimos dos meses</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la falta de regulación y la responsabilidad corporativa frente a la protección de datos de los usuarios. Se hace hincapié en la necesidad de políticas públicas que obliguen a las empresas a invertir en seguridad y a ser transparentes sobre las brechas. Se destaca el impacto humano de los ataques sobre trabajadores y consumidores.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los periódicos centristas se centran en la magnitud del incremento, citando que la cifra de incidentes se disparó en un 70 % en los últimos 60 días. Se presentan declaraciones de expertos y de las propias compañías sobre las medidas adoptadas y la incertidumbre sobre quién es el autor de los ataques. Se recalca la importancia de la resiliencia de infraestructuras críticas sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la amenaza a la soberanía nacional y al sector económico, alertando sobre posibles interrupciones en servicios esenciales. Se enfatiza la necesidad de que el Estado refuerce la defensa cibernética y reduzca la dependencia de multinacionales sin control estatal. Se aboga por marcos regulatorios más estrictos y una mayor inversión en tecnología propia.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier usuario, la amenaza pone en riesgo la confidencialidad de sus datos y la disponibilidad de servicios cotidianos. En los próximos días, prestar atención a las comunicados de ciberseguridad gubernamental y a las respuestas de las empresas afectadas indicará la gravedad del riesgo y la eficacia de las defensas. Mantener los dispositivos actualizados y habilitar la autenticación de dos factores sigue siendo la acción inmediata más eficaz.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Meta pierde recurso contra la multa de Ofcom por el Acta de Seguridad en Línea",
-          "summary": "El organismo regulador británico impuso una sanción a Meta basada en sus ingresos globales, considerándola desproporcionada según la empresa. El fallo refuerza la obligación de las plataformas digitales de cumplir con las normativas de protección de usuarios en el Reino Unido.",
-          "tags": [
-            "#Meta",
-            "#Ofcom",
-            "#regulación",
-            "#seguridadenlínea"
-          ],
-          "source_ids": [
-            10
-          ],
-          "sources": [
+            },
             {
               "source": "Neutral (BBC Tech)",
               "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
@@ -303,25 +318,23 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-            "imageSearchQuery": "Meta Ofcom fine online safety act 2024",
-            "caption": "Meta rechaza la multa de Ofcom por el Acta de Seguridad en Línea, alegando que la penalización basada en ingresos globales es desproporcionada.",
-            "biasLeft": "No se menciona una perspectiva de izquierda en los artículos.",
-            "biasNeutral": "El tribunal rechazó el recurso de Meta, confirmando la multa impuesta por Ofcom bajo la Ley de Seguridad en Línea. Meta sostiene que el cálculo basado en ingresos globales es desproporcionado, pero el fallo mantiene la sanción. El caso subraya el papel regulatorio del Reino Unido en el control de las grandes empresas tecnológicas.",
-            "biasRight": "No se menciona una perspectiva de derecha en los artículos.",
-            "reflection": "Esta decisión afecta a usuarios y anunciantes que dependen de las plataformas de Meta, pues las sanciones pueden traducirse en costes mayores o cambios en la disponibilidad de servicios. En los próximos días, observará la respuesta de Meta y la posible apelación de Ofcom, así como la reacción de otras empresas tecnológicas ante la creciente presión regulatoria."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+            "imageSearchQuery": "Meta cyber attack Ofcom UK digital safety",
+            "caption": "Meta bajo fuego: un auge de ciberataques y la nueva multa de Ofcom amenazan su seguridad digital.",
+            "biasLeft": "El lado progresista no cubre este tema en los artículos.",
+            "biasNeutral": "Los artículos de la BBC presentan datos concretos sobre el aumento de ataques cibernéticos y la imposición de sanciones por parte de Ofcom, citando cifras y declaraciones oficiales. Se destaca la dimensión técnica de los incidentes y la controversia legal de la multa basada en ingresos globales.",
+            "biasRight": "El lado conservador no cubre este tema en los artículos.",
+            "reflection": "Para las personas comunes, la amenaza de ciberataques y la posibilidad de sanciones financieras influyen directamente en la confianza que depositan en Meta y en la protección de sus datos. En los próximos días, se debe monitorear la respuesta de Meta a la multa y cualquier actualización del número de incidentes de seguridad."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg\" alt=\"Meta rechaza la multa de Ofcom por el Acta de Seguridad en Línea, alegando que la penalización basada en ingresos globales es desproporcionada.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Meta rechaza la multa de Ofcom por el Acta de Seguridad en Línea, alegando que la penalización basada en ingresos globales es desproporcionada.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se menciona una perspectiva de izquierda en los artículos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El tribunal rechazó el recurso de Meta, confirmando la multa impuesta por Ofcom bajo la Ley de Seguridad en Línea. Meta sostiene que el cálculo basado en ingresos globales es desproporcionado, pero el fallo mantiene la sanción. El caso subraya el papel regulatorio del Reino Unido en el control de las grandes empresas tecnológicas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se menciona una perspectiva de derecha en los artículos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta decisión afecta a usuarios y anunciantes que dependen de las plataformas de Meta, pues las sanciones pueden traducirse en costes mayores o cambios en la disponibilidad de servicios. En los próximos días, observará la respuesta de Meta y la posible apelación de Ofcom, así como la reacción de otras empresas tecnológicas ante la creciente presión regulatoria.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg\" alt=\"Meta bajo fuego: un auge de ciberataques y la nueva multa de Ofcom amenazan su seguridad digital.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Meta bajo fuego: un auge de ciberataques y la nueva multa de Ofcom amenazan su seguridad digital.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El lado progresista no cubre este tema en los artículos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los artículos de la BBC presentan datos concretos sobre el aumento de ataques cibernéticos y la imposición de sanciones por parte de Ofcom, citando cifras y declaraciones oficiales. Se destaca la dimensión técnica de los incidentes y la controversia legal de la multa basada en ingresos globales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El lado conservador no cubre este tema en los artículos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas comunes, la amenaza de ciberataques y la posibilidad de sanciones financieras influyen directamente en la confianza que depositan en Meta y en la protección de sus datos. En los próximos días, se debe monitorear la respuesta de Meta a la multa y cualquier actualización del número de incidentes de seguridad.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "CoreWeave, proveedor de centros de datos de IA, enfrenta riesgo de colapso por su deuda",
-          "summary": "La firma que abastece a Microsoft, OpenAI y Nvidia se ha convertido en un gigante de los datos, pero su acumulado de deudas lo coloca en una posición financiera delicada, lo que podría afectar a la cadena de suministro de inteligencia artificial.",
+          "headline": "CoreWeave, proveedor de centros de datos de IA, enfrenta crisis de deuda que amenaza su expansión",
+          "summary": "El gigante de centros de datos que abastece a empresas como Microsoft y OpenAI acumula deudas que podrían colapsar su negocio, poniendo en riesgo el suministro de energía para la IA. La situación subraya el riesgo de una posible caída del impulso de la IA impulsada por la infraestructura de nube.",
           "tags": [
-            "#CoreWeave",
             "#IA",
-            "#deuda",
-            "#tecnología"
+            "#finanzas"
           ],
           "source_ids": [
             11
@@ -335,14 +348,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
-            "imageSearchQuery": "CoreWeave data center debt collapse",
-            "caption": "CoreWeave, la nueva gigante de centros de datos, se tambalea sobre una montaña de deuda",
-            "biasLeft": "Los medios de izquierda destacan la dependencia de la industria IA en infraestructuras privadas y el riesgo de una caída que podría afectar a usuarios finales y a empresas que dependen de servicios de IA. Subrayan la necesidad de una regulación más estricta y de diversificar la inversión en centros de datos públicos.",
-            "biasNeutral": "El artículo presenta datos concretos sobre la deuda de CoreWeave, los clientes principales como Microsoft y OpenAI, y plantea la pregunta de qué sucedería si la compañía colapsara. Se mantiene objetivo, sin emitir juicios, dejando abierta la cuestión de la estabilidad del sector.",
-            "biasRight": "No se encuentra cobertura conservadora sobre este tema en los artículos proporcionados. Por tanto, no podemos indicar qué ángulos económicos o de soberanía podrían enfatizar.",
-            "reflection": "Para las personas que dependen de los servicios de IA, la estabilidad de los centros de datos es crucial, ya que una caída podría interrumpir aplicaciones y aumentar costes. En los próximos días, los indicadores a observar son los informes financieros de CoreWeave, cambios en su nivel de deuda y anuncios de sus socios sobre la migración de datos."
+            "imageSearchQuery": "CoreWeave data center AI debt crisis",
+            "caption": "CoreWeave, el centro de datos que alimenta a Microsoft y OpenAI, se enfrenta a una crisis de deuda que podría frenar su expansión.",
+            "biasLeft": "El medio destaca la dependencia de gigantes tecnológicos en infraestructuras de IA y alerta sobre el riesgo de que el colapso de CoreWeave desestabilice la cadena de suministro de la nube. Resalta la necesidad de regulaciones que aseguren una transición sostenible del sector de IA.",
+            "biasNeutral": "No se presentan artículos con enfoque neutral; el único análisis proviene de un medio de izquierda.",
+            "biasRight": "No hay cobertura de medios de derecha sobre este tema; no se menciona en los artículos disponibles.",
+            "reflection": "El riesgo de deuda de CoreWeave afecta a usuarios finales que dependen de servicios de IA; si el centro cierra, podría haber interrupciones en chatbots y análisis de datos. En los próximos días, vigilar los informes de deuda y la respuesta de los inversionistas será crucial para anticipar posibles cierres de operación."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg\" alt=\"CoreWeave, la nueva gigante de centros de datos, se tambalea sobre una montaña de deuda\" class=\"hero-image\" />\n  <div class=\"hero-caption\">CoreWeave, la nueva gigante de centros de datos, se tambalea sobre una montaña de deuda</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan la dependencia de la industria IA en infraestructuras privadas y el riesgo de una caída que podría afectar a usuarios finales y a empresas que dependen de servicios de IA. Subrayan la necesidad de una regulación más estricta y de diversificar la inversión en centros de datos públicos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo presenta datos concretos sobre la deuda de CoreWeave, los clientes principales como Microsoft y OpenAI, y plantea la pregunta de qué sucedería si la compañía colapsara. Se mantiene objetivo, sin emitir juicios, dejando abierta la cuestión de la estabilidad del sector.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encuentra cobertura conservadora sobre este tema en los artículos proporcionados. Por tanto, no podemos indicar qué ángulos económicos o de soberanía podrían enfatizar.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas que dependen de los servicios de IA, la estabilidad de los centros de datos es crucial, ya que una caída podría interrumpir aplicaciones y aumentar costes. En los próximos días, los indicadores a observar son los informes financieros de CoreWeave, cambios en su nivel de deuda y anuncios de sus socios sobre la migración de datos.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg\" alt=\"CoreWeave, el centro de datos que alimenta a Microsoft y OpenAI, se enfrenta a una crisis de deuda que podría frenar su expansión.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">CoreWeave, el centro de datos que alimenta a Microsoft y OpenAI, se enfrenta a una crisis de deuda que podría frenar su expansión.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El medio destaca la dependencia de gigantes tecnológicos en infraestructuras de IA y alerta sobre el riesgo de que el colapso de CoreWeave desestabilice la cadena de suministro de la nube. Resalta la necesidad de regulaciones que aseguren una transición sostenible del sector de IA.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se presentan artículos con enfoque neutral; el único análisis proviene de un medio de izquierda.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios de derecha sobre este tema; no se menciona en los artículos disponibles.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El riesgo de deuda de CoreWeave afecta a usuarios finales que dependen de servicios de IA; si el centro cierra, podría haber interrupciones en chatbots y análisis de datos. En los próximos días, vigilar los informes de deuda y la respuesta de los inversionistas será crucial para anticipar posibles cierres de operación.</p>"
         }
       ],
       "rawCount": 15
@@ -351,12 +364,12 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "El Dow Jones cae más de 1.500 puntos por temores sobre la deuda por IA y la Fed",
-          "summary": "Los inversores castigaron duramente a las acciones el jueves, revirtiendo el optimismo previo a pesar de que la inflación de noviembre se moderó. La preocupación creció por la sostenibilidad de los masivos gastos en inteligencia artificial y la posibilidad de nuevos aumentos de tipos de interés.",
+          "headline": "El Dow Jones cae más de 1.500 puntos por el pánico inversor sobre los gastos en IA",
+          "summary": "Los mercados financieros sufrieron una caída abrupta el jueves mientras los inversores reevaluaban la sostenibilidad de las enormes inversiones en inteligencia artificial y anticipaban un endurecimiento de las tasas de interés. Esta volatilidad contrasta con los datos de inflación de noviembre, que mostraron una leve moderación, lo que recuerda la fragilidad de las bolsas ante los obstáculos regulatorios y económicos.",
           "tags": [
             "#MercadosFinancieros",
             "#InteligenciaArtificial",
-            "#ReservaFederal"
+            "#Economía"
           ],
           "source_ids": [
             14
@@ -370,112 +383,22 @@
           ],
           "deepDive": {
             "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Dow Jones crash AI spending Fed",
-            "caption": "El Dow Jones cae más de 1,500 puntos mientras los inversionistas temen la deuda generada por la IA y se anticipa una mayor subida de tasas.",
-            "biasLeft": "No se cubrió este tema en los artículos provistos.",
-            "biasNeutral": "No se cubrió este tema en los artículos provistos.",
-            "biasRight": "Fox Business destaca el impacto de las crecientes preocupaciones sobre el gasto en IA y la probabilidad de subir las tasas de la Fed, alertando sobre riesgos de deuda y volatilidad del mercado.",
-            "reflection": "Para los inversores individuales, la caída repentina del Dow significa mayores riesgos y oportunidades de rebalanceo de cartera. En los próximos días, observar el índice de inflación y los comentarios de la Fed en su próxima reunión será clave para anticipar la dirección del mercado."
+            "imageSearchQuery": "Dow Jones plunge AI spending",
+            "caption": "El Dow Jones cae más de 1.500 puntos mientras los inversionistas temen que la creciente inversión en IA y las expectativas de alzas de tasa de la Fed encaben la incertidumbre financiera.",
+            "biasLeft": "No se cubre este tema en los artículos presentados. Un enfoque progresista habría resaltado el potencial de la IA para crear empleo y la necesidad de una regulación que proteja a los trabajadores.",
+            "biasNeutral": "El reportaje señala que las ventas de acciones cayeron más de 1.500 puntos debido a preocupaciones sobre el gasto en IA y la posibilidad de nuevas subidas de tasas, al tiempo que destaca la desaceleración de la inflación en noviembre. No se presentan conclusiones firmes, solo el contraste entre la caída del mercado y la relajación de los precios al consumidor.",
+            "biasRight": "El artículo subraya el riesgo de que el gasto descontrolado en IA aumente la presión inflacionaria y que la Reserva Federal tenga que subir tasas para mantenerla bajo control. También alerta que la caída del mercado refleja la vulnerabilidad de la economía a los cambios en la política monetaria y los costos corporativos.",
+            "reflection": "Para cualquier trabajador o inversor, la caída del mercado indica un entorno de mayor incertidumbre y costos crecientes. En las próximas semanas, vigila las decisiones de la Fed y los informes de gastos corporativos en IA para anticipar si la volatilidad se mantendrá o disminuirá."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"El Dow Jones cae más de 1,500 puntos mientras los inversionistas temen la deuda generada por la IA y se anticipa una mayor subida de tasas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Dow Jones cae más de 1,500 puntos mientras los inversionistas temen la deuda generada por la IA y se anticipa una mayor subida de tasas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubrió este tema en los artículos provistos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubrió este tema en los artículos provistos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business destaca el impacto de las crecientes preocupaciones sobre el gasto en IA y la probabilidad de subir las tasas de la Fed, alertando sobre riesgos de deuda y volatilidad del mercado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los inversores individuales, la caída repentina del Dow significa mayores riesgos y oportunidades de rebalanceo de cartera. En los próximos días, observar el índice de inflación y los comentarios de la Fed en su próxima reunión será clave para anticipar la dirección del mercado.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&amp;tl=1\" alt=\"El Dow Jones cae más de 1.500 puntos mientras los inversionistas temen que la creciente inversión en IA y las expectativas de alzas de tasa de la Fed encaben la incertidumbre financiera.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Dow Jones cae más de 1.500 puntos mientras los inversionistas temen que la creciente inversión en IA y las expectativas de alzas de tasa de la Fed encaben la incertidumbre financiera.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubre este tema en los artículos presentados. Un enfoque progresista habría resaltado el potencial de la IA para crear empleo y la necesidad de una regulación que proteja a los trabajadores.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reportaje señala que las ventas de acciones cayeron más de 1.500 puntos debido a preocupaciones sobre el gasto en IA y la posibilidad de nuevas subidas de tasas, al tiempo que destaca la desaceleración de la inflación en noviembre. No se presentan conclusiones firmes, solo el contraste entre la caída del mercado y la relajación de los precios al consumidor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo subraya el riesgo de que el gasto descontrolado en IA aumente la presión inflacionaria y que la Reserva Federal tenga que subir tasas para mantenerla bajo control. También alerta que la caída del mercado refleja la vulnerabilidad de la economía a los cambios en la política monetaria y los costos corporativos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier trabajador o inversor, la caída del mercado indica un entorno de mayor incertidumbre y costos crecientes. En las próximas semanas, vigila las decisiones de la Fed y los informes de gastos corporativos en IA para anticipar si la volatilidad se mantendrá o disminuirá.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Hochul veta ley de paneles solares enchufables por riesgos de kebakaran",
-          "summary": "La gobernadora de Nueva York se convirtió en la primera mandataria estatal en bloquear una medida que ya habían aprobado diez estados y Washington D.C. Su decisión prioriza la seguridad residencial frente a la expansión acelerada de la energía solar doméstica.",
+          "headline": "Nissan inyecta 1.400 millones de dólares en fábricas de EE. UU. para producir los próximos SUV e híbridos",
+          "summary": "El fabricante japonés ha anunciado una inversión masiva para modernizar sus plantas en Tennessee, con el objetivo de crear aproximadamente 1.500 nuevos empleos antes de 2030. Este movimiento busca fortalecer la producción local de vehículos de la próxima generación, posicionando a Nissan para competir en el mercado de automóviles eléctricos y híbridos en América del Norte.",
           "tags": [
-            "#EnergíaRenovable",
-            "#NuevaYork",
-            "#PolíticaEnergética"
-          ],
-          "source_ids": [
-            1
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-              "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Kathy Hochul solar veto fire risk",
-            "caption": "Kathy Hochul bloquea ley de paneles solares enchufables en Nueva York, citando riesgos de incendios",
-            "biasLeft": "La prensa progresista destaca la preocupación por la seguridad de los consumidores y la infraestructura frente a los riesgos de incendios. Señalan que el veto ralentiza la transición energética en el estado y refleja una falta de compromiso con las políticas climáticas. Además, subrayan la necesidad de regulaciones estrictas para evitar tragedias y proteger a las familias.",
-            "biasNeutral": "El artículo informa que la ley había sido aprobada por diez estados y el Distrito de Columbia antes del veto. Se menciona que la decisión se basa en preocupaciones sobre incendios y la seguridad de los paneles solares. El texto deja en abierto la cuestión de qué medidas regulatorias se implementarán a futuro.",
-            "biasRight": "Los medios de derecha no cubrieron este tema según los artículos disponibles.",
-            "reflection": "Para los residentes de Nueva York, la decisión afecta la disponibilidad de soluciones de energía renovable y su seguridad. En los próximos días, se debe observar si se presentará una legislación alternativa o se adoptarán normas de seguridad más estrictas. La aprobación o rechazo de la medida será un indicador de la postura estatal frente al equilibrio entre sostenibilidad y protección de la propiedad."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg\" alt=\"Kathy Hochul bloquea ley de paneles solares enchufables en Nueva York, citando riesgos de incendios\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Kathy Hochul bloquea ley de paneles solares enchufables en Nueva York, citando riesgos de incendios</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">La prensa progresista destaca la preocupación por la seguridad de los consumidores y la infraestructura frente a los riesgos de incendios. Señalan que el veto ralentiza la transición energética en el estado y refleja una falta de compromiso con las políticas climáticas. Además, subrayan la necesidad de regulaciones estrictas para evitar tragedias y proteger a las familias.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo informa que la ley había sido aprobada por diez estados y el Distrito de Columbia antes del veto. Se menciona que la decisión se basa en preocupaciones sobre incendios y la seguridad de los paneles solares. El texto deja en abierto la cuestión de qué medidas regulatorias se implementarán a futuro.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha no cubrieron este tema según los artículos disponibles.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los residentes de Nueva York, la decisión afecta la disponibilidad de soluciones de energía renovable y su seguridad. En los próximos días, se debe observar si se presentará una legislación alternativa o se adoptarán normas de seguridad más estrictas. La aprobación o rechazo de la medida será un indicador de la postura estatal frente al equilibrio entre sostenibilidad y protección de la propiedad.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "El colapso de los cupones de comida deja a pequeños comerciantes al borde del quiebre",
-          "summary": "Con la reducción de los beneficios SNAP, minoristas como Mario Berlanga han asumido el costo de las compras de clientes que ya no pueden pagar sus alimentos. Esta situación está erosionando las finanzas de los propios comercios que intentan mantenerse a flote.",
-          "tags": [
-            "#AsistenciaSocial",
-            "#EconomíaLocal",
-            "#InseguridadAlimentaria"
-          ],
-          "source_ids": [
-            2
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-              "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "SNAP benefits grocery Mario Berlanga small business food assistance",
-            "caption": "Mario Berlanga, dueño de un supermercado local, cubre los gastos de clientes que ya no pueden pagar tras los recortes en el programa SNAP",
-            "biasLeft": "El artículo destaca la desigualdad que provoca la reducción de los beneficios del programa SNAP, subrayando la responsabilidad del gobierno de proteger a los más vulnerables. Mario Berlanga representa la solidaridad comunitaria frente a la injusticia económica y se critica la falta de apoyo estatal. Se plantea la necesidad urgente de ampliar los subsidios y garantizar la seguridad alimentaria.",
-            "biasNeutral": "Este tema no fue cubierto por medios neutrales en las fuentes proporcionadas.",
-            "biasRight": "No se cubrió este tema en medios de derecha.",
-            "reflection": "Para los consumidores y propietarios de pequeños negocios, los recortes en SNAP significan una menor demanda y mayores costos de operación. Observar el debate legislativo y la respuesta de las autoridades locales será clave para prever si se introducirá un programa alternativo o se aumentarán los subsidios."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg\" alt=\"Mario Berlanga, dueño de un supermercado local, cubre los gastos de clientes que ya no pueden pagar tras los recortes en el programa SNAP\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Mario Berlanga, dueño de un supermercado local, cubre los gastos de clientes que ya no pueden pagar tras los recortes en el programa SNAP</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo destaca la desigualdad que provoca la reducción de los beneficios del programa SNAP, subrayando la responsabilidad del gobierno de proteger a los más vulnerables. Mario Berlanga representa la solidaridad comunitaria frente a la injusticia económica y se critica la falta de apoyo estatal. Se plantea la necesidad urgente de ampliar los subsidios y garantizar la seguridad alimentaria.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Este tema no fue cubierto por medios neutrales en las fuentes proporcionadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió este tema en medios de derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores y propietarios de pequeños negocios, los recortes en SNAP significan una menor demanda y mayores costos de operación. Observar el debate legislativo y la respuesta de las autoridades locales será clave para prever si se introducirá un programa alternativo o se aumentarán los subsidios.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Stellantis pausará producción en Norteamérica en 2027 para reducir inventarios",
-          "summary": "El fabricante automotriz detendrá temporalmente la ensamblaje en sus plantas continentales para evitar el exceso de vehículos en los concesionarios. Esta medida busca estabilizar la cadena de suministro y apoyar a la red de distribuidores ante la ralentización de las ventas.",
-          "tags": [
-            "#IndustriaAutomotriz",
-            "#Stellantis",
-            "#ProducciónIndustrial"
-          ],
-          "source_ids": [
-            11
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox Business)",
-              "title": "Stellantis to pause production at North American plants in early 2027",
-              "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Stellantis North America plant pause 2027",
-            "caption": "La fábrica de Jeep en Illinois se detendrá en 2027 para reducir el exceso de inventario.",
-            "biasLeft": "El tema no fue cubierto por medios de izquierda, por lo que no se puede comentar la perspectiva progresista.",
-            "biasNeutral": "No aparece cobertura de medios neutrales, por lo que no hay análisis objetivo que se pueda señalar.",
-            "biasRight": "Los medios conservadores destacan que la pausa protegerá a los concesionarios de Stellantis y evitará una caída de precios que afectaría la economía local. Se subraya que la medida es necesaria para mantener la estabilidad del mercado automotriz estadounidense y proteger la competitividad de la industria nacional.",
-            "reflection": "Para los consumidores, esta pausa puede significar un menor inventario y precios más estables a corto plazo, pero también puede generar retrasos en la disponibilidad de ciertos modelos. En los próximos días, vale la pena observar los comunicados de Stellantis sobre fechas concretas y los comentarios de los concesionarios en la zona."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&amp;tl=1\" alt=\"La fábrica de Jeep en Illinois se detendrá en 2027 para reducir el exceso de inventario.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La fábrica de Jeep en Illinois se detendrá en 2027 para reducir el exceso de inventario.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El tema no fue cubierto por medios de izquierda, por lo que no se puede comentar la perspectiva progresista.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No aparece cobertura de medios neutrales, por lo que no hay análisis objetivo que se pueda señalar.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan que la pausa protegerá a los concesionarios de Stellantis y evitará una caída de precios que afectaría la economía local. Se subraya que la medida es necesaria para mantener la estabilidad del mercado automotriz estadounidense y proteger la competitividad de la industria nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, esta pausa puede significar un menor inventario y precios más estables a corto plazo, pero también puede generar retrasos en la disponibilidad de ciertos modelos. En los próximos días, vale la pena observar los comunicados de Stellantis sobre fechas concretas y los comentarios de los concesionarios en la zona.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Nissan invertirá 1.400 millones de dólares en plantas de EE.UU. para SUVs e híbridos",
-          "summary": "La inversión finlandesa/japonesa financiará mejoras tecnológicas en instalaciones de Tennessee, generando unos 1.500 empleos hasta 2030. El objetivo es posicionar la marca frente a sus competidores en el creciente segmento de vehículos de próxima generación.",
-          "tags": [
-            "#Nissan",
-            "#InversiónExtranjera",
+            "#Automotriz",
+            "#InversiónEEUU",
             "#Empleo"
           ],
           "source_ids": [
@@ -490,14 +413,104 @@
           ],
           "deepDive": {
             "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nissan-assembly-plant-01.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Nissan US plant investment 2026",
-            "caption": "El edificio de la planta de Smyrna, Tennessee, se prepara para recibir la nueva maquinaria que generará 1,500 empleos y fortalecerá la producción de SUV y híbridos de Nissan en Estados Unidos.",
-            "biasLeft": "En los artículos revisados no se presenta ninguna cobertura desde una perspectiva progresista.",
-            "biasNeutral": "En los artículos revisados no se incluye una cobertura de tono neutro o centrado en hechos sin sesgo.",
-            "biasRight": "El enfoque conservador resalta la creación de empleo, la inversión de $1.4 mil millones y la importancia de mantener la industria automotriz estadounidense en el mercado global, subrayando la fortaleza económica y la autonomía de la cadena de suministro.",
-            "reflection": "Esta inversión puede mejorar la competitividad de la manufactura nacional, generar empleos y disminuir la dependencia de importaciones. En los próximos días, debe observarse la aprobación de permisos locales y la expansión de líneas de producción en las plantas de Smyrna, Decherd y Canton."
+            "imageSearchQuery": "Nissan US plant investment, Smyrna, hybrid SUV production",
+            "caption": "Nissan inyecta 1,4 billones de dólares en fábricas de EE. UU., generando 1,500 empleos y preparando la próxima generación de SUV e híbridos.",
+            "biasLeft": "El artículo no menciona una cobertura de izquierda sobre esta inversión.",
+            "biasNeutral": "El artículo no presenta una cobertura neutral.",
+            "biasRight": "El informe destaca la creación de alrededor de 1,500 puestos de trabajo y la actualización de las plantas de Smyrna, Decherd y Canton, señalando un fortalecimiento de la industria automotriz local. Se enfoca en la contribución económica y en la expansión de la capacidad de producción de vehículos híbridos, alineándose con un enfoque de crecimiento industrial y empleo. La inversión se presenta como un movimiento estratégico para mantener la competitividad de Estados Unidos frente a la producción global.",
+            "reflection": "Para los trabajadores y las familias de las zonas donde están ubicadas las plantas, la nueva inversión significa empleos estables y potencial crecimiento económico local. Para los consumidores, la expansión de la producción de SUV híbridos podría traducirse en más opciones de vehículos con menor huella de carbono y precios más competitivos. En los próximos días, observará la publicación de anuncios oficiales de empleo y los cronogramas de modernización de las plantas como indicadores clave de la puesta en marcha del proyecto."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nissan-assembly-plant-01.jpg?ve=1&amp;tl=1\" alt=\"El edificio de la planta de Smyrna, Tennessee, se prepara para recibir la nueva maquinaria que generará 1,500 empleos y fortalecerá la producción de SUV y híbridos de Nissan en Estados Unidos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El edificio de la planta de Smyrna, Tennessee, se prepara para recibir la nueva maquinaria que generará 1,500 empleos y fortalecerá la producción de SUV y híbridos de Nissan en Estados Unidos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">En los artículos revisados no se presenta ninguna cobertura desde una perspectiva progresista.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">En los artículos revisados no se incluye una cobertura de tono neutro o centrado en hechos sin sesgo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El enfoque conservador resalta la creación de empleo, la inversión de $1.4 mil millones y la importancia de mantener la industria automotriz estadounidense en el mercado global, subrayando la fortaleza económica y la autonomía de la cadena de suministro.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta inversión puede mejorar la competitividad de la manufactura nacional, generar empleos y disminuir la dependencia de importaciones. En los próximos días, debe observarse la aprobación de permisos locales y la expansión de líneas de producción en las plantas de Smyrna, Decherd y Canton.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nissan-assembly-plant-01.jpg?ve=1&amp;tl=1\" alt=\"Nissan inyecta 1,4 billones de dólares en fábricas de EE. UU., generando 1,500 empleos y preparando la próxima generación de SUV e híbridos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Nissan inyecta 1,4 billones de dólares en fábricas de EE. UU., generando 1,500 empleos y preparando la próxima generación de SUV e híbridos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no menciona una cobertura de izquierda sobre esta inversión.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo no presenta una cobertura neutral.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El informe destaca la creación de alrededor de 1,500 puestos de trabajo y la actualización de las plantas de Smyrna, Decherd y Canton, señalando un fortalecimiento de la industria automotriz local. Se enfoca en la contribución económica y en la expansión de la capacidad de producción de vehículos híbridos, alineándose con un enfoque de crecimiento industrial y empleo. La inversión se presenta como un movimiento estratégico para mantener la competitividad de Estados Unidos frente a la producción global.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los trabajadores y las familias de las zonas donde están ubicadas las plantas, la nueva inversión significa empleos estables y potencial crecimiento económico local. Para los consumidores, la expansión de la producción de SUV híbridos podría traducirse en más opciones de vehículos con menor huella de carbono y precios más competitivos. En los próximos días, observará la publicación de anuncios oficiales de empleo y los cronogramas de modernización de las plantas como indicadores clave de la puesta en marcha del proyecto.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Stellantis paralizará temporalmente sus plantas en Norteamérica a inicios de 2027 para reducir inventarios",
+          "summary": "El conglomerado automotriz ha decidido pausar la producción en sus fábricas del continente durante unos días para aliviar la acumulación de vehículos y apoyar a su red de concesionarios. Esta medida estratégica busca equilibrar la oferta con la demanda actual antes de reanudar el ritmo completo de fabricación.",
+          "tags": [
+            "#Stellantis",
+            "#IndustriaAutomotriz",
+            "#Logística"
+          ],
+          "source_ids": [
+            11
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Business)",
+              "title": "Stellantis to pause production at North American plants in early 2027",
+              "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Stellantis pause production North America 2027",
+            "caption": "Parada temporal de las fábricas de Stellantis en Norteamérica para controlar el exceso de inventario",
+            "biasLeft": "En los medios de izquierda, la noticia se enfocaría en cómo la pausa puede afectar a los trabajadores y sus familias, señalando la precariedad laboral y la necesidad de garantías de empleo a largo plazo. Sin embargo, el artículo de Fox Business no menciona esta perspectiva.",
+            "biasNeutral": "Los medios neutrales probablemente señalarían los hechos concretos: la fecha de la parada, el objetivo de reducir inventarios y el apoyo a la red de concesionarios. No se presentan análisis de impacto ni preguntas abiertas.",
+            "biasRight": "El artículo destaca la gestión de inventario como una medida estratégica para proteger la salud financiera de Stellantis y la estabilidad de los concesionarios. Se resalta la importancia de la cadena de suministro y la eficiencia operativa, sin tocar temas laborales ni medioambientales.",
+            "reflection": "Para los consumidores, la pausa puede traducirse en menor disponibilidad de ciertos modelos y potenciales aumentos de precios cuando la producción reanude. En las próximas semanas, vigilar los comunicados de Stellantis y los informes de inventario de los concesionarios nos dará pistas sobre la magnitud de la reducción y su impacto en el mercado."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/02/0/0/jeep-grand-cherokee-assembly.jpg?ve=1&amp;tl=1\" alt=\"Parada temporal de las fábricas de Stellantis en Norteamérica para controlar el exceso de inventario\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Parada temporal de las fábricas de Stellantis en Norteamérica para controlar el exceso de inventario</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">En los medios de izquierda, la noticia se enfocaría en cómo la pausa puede afectar a los trabajadores y sus familias, señalando la precariedad laboral y la necesidad de garantías de empleo a largo plazo. Sin embargo, el artículo de Fox Business no menciona esta perspectiva.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales probablemente señalarían los hechos concretos: la fecha de la parada, el objetivo de reducir inventarios y el apoyo a la red de concesionarios. No se presentan análisis de impacto ni preguntas abiertas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo destaca la gestión de inventario como una medida estratégica para proteger la salud financiera de Stellantis y la estabilidad de los concesionarios. Se resalta la importancia de la cadena de suministro y la eficiencia operativa, sin tocar temas laborales ni medioambientales.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, la pausa puede traducirse en menor disponibilidad de ciertos modelos y potenciales aumentos de precios cuando la producción reanude. En las próximas semanas, vigilar los comunicados de Stellantis y los informes de inventario de los concesionarios nos dará pistas sobre la magnitud de la reducción y su impacto en el mercado.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "La Casa Blanca gana terreno en el control del petróleo venezolano con un acuerdo controvertido",
+          "summary": "A través de un pacto no ortodoxo con un multimillonario venezolano, el presidente Trump ha logrado un paso significativo hacia su objetivo de largo plazo de influir en la gestión de los recursos energéticos del país caribeño. Esta maniobra geopolítica reconfigura el panorama del petróleo en América Latina y centraliza el control externo en manos de Estados Unidos.",
+          "tags": [
+            "#Venezuela",
+            "#Petróleo",
+            "#Geopolítica"
+          ],
+          "source_ids": [
+            2
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+              "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Trump Venezuela oil control deal",
+            "caption": "El presidente Trump firma un acuerdo poco convencional con un magnate venezolano, acercándose a su objetivo de controlar el petróleo extranjero.",
+            "biasLeft": "El artículo destaca cómo la maniobra de Trump se percibe como una extensión de la hegemonía económica estadounidense, cuestionando la legitimidad de su influencia en recursos estratégicos de un país ya afectado por crisis política y social. Se subraya la vulnerabilidad de la soberanía venezolana frente a intereses corporativos externos.",
+            "biasNeutral": "El texto presenta los hechos básicos del acuerdo y su contexto histórico, sin profundizar en análisis ideológicos. No menciona fuentes oficiales ni detalles precisos sobre la naturaleza de la transacción, dejando preguntas abiertas sobre la validez y alcance del pacto.",
+            "biasRight": "No se reporta cobertura de medios de derecha sobre este tema en las fuentes proporcionadas.",
+            "reflection": "Para el ciudadano promedio, la posibilidad de que un líder extranjero controle el petróleo venezuelano afecta precios y suministro energético, y también puede influir en la estabilidad política del país. En los próximos días, observar la reacción del gobierno de Venezuela y las declaraciones del Congreso estadounidense será clave para entender si el acuerdo se materializará."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg\" alt=\"El presidente Trump firma un acuerdo poco convencional con un magnate venezolano, acercándose a su objetivo de controlar el petróleo extranjero.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente Trump firma un acuerdo poco convencional con un magnate venezolano, acercándose a su objetivo de controlar el petróleo extranjero.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo destaca cómo la maniobra de Trump se percibe como una extensión de la hegemonía económica estadounidense, cuestionando la legitimidad de su influencia en recursos estratégicos de un país ya afectado por crisis política y social. Se subraya la vulnerabilidad de la soberanía venezolana frente a intereses corporativos externos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El texto presenta los hechos básicos del acuerdo y su contexto histórico, sin profundizar en análisis ideológicos. No menciona fuentes oficiales ni detalles precisos sobre la naturaleza de la transacción, dejando preguntas abiertas sobre la validez y alcance del pacto.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se reporta cobertura de medios de derecha sobre este tema en las fuentes proporcionadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano promedio, la posibilidad de que un líder extranjero controle el petróleo venezuelano afecta precios y suministro energético, y también puede influir en la estabilidad política del país. En los próximos días, observar la reacción del gobierno de Venezuela y las declaraciones del Congreso estadounidense será clave para entender si el acuerdo se materializará.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "El expiramiento de beneficios de food stamps deja a familias y comerciantes al borde del abismo",
+          "summary": "Tras las reducciones en las ayudas alimentarias (SNAP), miles de compradores que ya no pueden costear la cesta básica acuden desesperados a tiendas como la de Mario Berlanga, quien termina endeudándose para cubrir sus gastos. Esta crisis de liquidez demuestra cómo los ajustes fiscales impactan directamente la supervivencia económica de los hogares más vulnerables y de los pequeños comercios locales.",
+          "tags": [
+            "#SeguridadSocial",
+            "#Inflación",
+            "#Comunidad"
+          ],
+          "source_ids": [
+            5
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+              "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Mario Berlanga grocery SNAP cuts",
+            "caption": "Mario Berlanga, dueño de una tienda local, cubre las cuentas de sus clientes cuando las tarjetas de SNAP dejan de funcionar",
+            "biasLeft": "Los medios progresistas subrayan la injusticia de los recortes de SNAP, presentando a Mario Berlanga como un héroe que sacrifica sus propios ahorros para alimentar a sus vecinos. Se critica la política federal por crear un vacío de seguridad alimentaria y se exige la restauración de los beneficios.",
+            "biasNeutral": "No se encuentra cobertura neutral entre las fuentes proporcionadas. Los medios de centro suelen centrarse en datos y preguntas abiertas, pero aquí no está representado.",
+            "biasRight": "No aparece cobertura de medios conservadores. Normalmente, estos podrían enfocarse en la responsabilidad fiscal de los recortes, pero esa perspectiva falta en las fuentes citadas.",
+            "reflection": "La reducción de los beneficios de SNAP afecta directamente a familias que dependen de la compra de alimentos, elevando su riesgo de inseguridad alimentaria. En las próximas semanas, debe observarse la respuesta legislativa sobre la extensión o modificación de estos programas, ya que cualquier ajuste cambiará el sustento de miles de hogares."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg\" alt=\"Mario Berlanga, dueño de una tienda local, cubre las cuentas de sus clientes cuando las tarjetas de SNAP dejan de funcionar\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Mario Berlanga, dueño de una tienda local, cubre las cuentas de sus clientes cuando las tarjetas de SNAP dejan de funcionar</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la injusticia de los recortes de SNAP, presentando a Mario Berlanga como un héroe que sacrifica sus propios ahorros para alimentar a sus vecinos. Se critica la política federal por crear un vacío de seguridad alimentaria y se exige la restauración de los beneficios.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encuentra cobertura neutral entre las fuentes proporcionadas. Los medios de centro suelen centrarse en datos y preguntas abiertas, pero aquí no está representado.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No aparece cobertura de medios conservadores. Normalmente, estos podrían enfocarse en la responsabilidad fiscal de los recortes, pero esa perspectiva falta en las fuentes citadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La reducción de los beneficios de SNAP afecta directamente a familias que dependen de la compra de alimentos, elevando su riesgo de inseguridad alimentaria. En las próximas semanas, debe observarse la respuesta legislativa sobre la extensión o modificación de estos programas, ya que cualquier ajuste cambiará el sustento de miles de hogares.</p>"
         }
       ],
       "rawCount": 15
