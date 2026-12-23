@@ -1,33 +1,105 @@
 {
-  "last_updated": "2026-12-23T17:05:06.727Z",
+  "last_updated": "2026-12-23T22:40:30.810Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "Rusia intensifica ataques en Ucrania antes de la tregua navideña",
-          "summary": "Misiles rusos mataron a civiles en la región de Zaporizhzhia horas antes de la pausa de Navidad, y unidades de inteligencia militar se acercan a la ciudad de Zaporizhzhia. Los ataques ponen en riesgo la ya frágil esperanza de un cese de hostilidades durante las fiestas.",
+          "headline": "Tormentas intensas azotan el centro de EE. UU el día de mayor tráfico antes de Navidad",
+          "summary": "Advertencias de ventisca se extienden por gran parte del centro del país, mientras el sur enfrenta riesgos de inundaciones repentinas y tornados. La meteorología dificulta los desplazamientos en la jornada más transitada del año, justo antes de las fiestas.",
           "tags": [
-            "#Ucrania",
-            "#Guerra",
+            "#EEUU",
+            "#clima",
             "#Navidad"
           ],
           "source_ids": [
-            5,
-            7,
-            6
+            0
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+            "imageSearchQuery": "US central blizzard Christmas travel",
+            "caption": "Tormentas de nieve y vientos huracanados paralizan el corazón de EE. UU en la jornada más transitada antes de Navidad.",
+            "biasLeft": "Los medios progresistas no aparecen en los artículos proporcionados, por lo que no se refleja un enfoque particular de esa línea editorial.",
+            "biasNeutral": "Los medios neutrales enfatizan los avisos de tormenta, la amenaza de inundaciones repentinas y la posibilidad de tornados, centrados en datos meteorológicos y en la interrupción del tráfico.",
+            "biasRight": "Los medios conservadores tampoco están presentes en los textos suministrados, de modo que no se destaca ningún ángulo económico o de seguridad propio de esa postura.",
+            "reflection": "Para quien viaja o depende de la cadena de suministro, la tormenta implica retrasos y riesgos en la carretera. En los próximos días, es clave seguir los avisos de blizzard y los posibles cierres de rutas interestatales."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg\" alt=\"Tormentas de nieve y vientos huracanados paralizan el corazón de EE. UU en la jornada más transitada antes de Navidad.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Tormentas de nieve y vientos huracanados paralizan el corazón de EE. UU en la jornada más transitada antes de Navidad.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no aparecen en los artículos proporcionados, por lo que no se refleja un enfoque particular de esa línea editorial.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales enfatizan los avisos de tormenta, la amenaza de inundaciones repentinas y la posibilidad de tornados, centrados en datos meteorológicos y en la interrupción del tráfico.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores tampoco están presentes en los textos suministrados, de modo que no se destaca ningún ángulo económico o de seguridad propio de esa postura.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para quien viaja o depende de la cadena de suministro, la tormenta implica retrasos y riesgos en la carretera. En los próximos días, es clave seguir los avisos de blizzard y los posibles cierres de rutas interestatales.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Israel y EE. UU redefinen su política contra Irán tras muerte de científico iraní",
+          "summary": "El primer encuentro cara a cara entre el primer ministro israelí Gadi Eisenkot y el presidente Donald Trump marcó un giro de la estrategia nuclear a presiones económicas y posibles represalias por armas químicas. La muerte del científico iraní ha puesto en primer plano un plan que busca aislar al país reduciendo la importancia del estrecho de Ormuz.",
+          "tags": [
+            "#Israel",
+            "#Irán",
+            "#PolíticaExterior"
+          ],
+          "source_ids": [
+            1,
+            2,
+            3
           ],
           "sources": [
             {
               "source": "Right (Fox)",
-              "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-              "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+              "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+              "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight"
             },
+            {
+              "source": "Right (Fox)",
+              "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+              "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/iran-missile.jpg",
+            "imageSearchQuery": "Iranian scientist death chemical weapons Israel US strategy",
+            "caption": "Tras el enigmático asesinato de un científico iraní, EE. UU. e Israel delinean una política que supera la cuestión nuclear.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centrados no aparecen en los artículos suministrados.",
+            "biasRight": "Los medios conservadores subrayan la necesidad de ampliar la presión sobre Irán más allá del programa nuclear, señalando la amenaza de armas químicas como un punto de quiebre. También destacan la estrategia de Eisenkot de usar palancas económicas y redirigir rutas comerciales para disminuir la importancia del estrecho de Hormuz. Finalmente, resaltan la coordinación directa entre Trump y Eisenkot como una muestra de firmeza en seguridad nacional.",
+            "reflection": "Para el ciudadano común, la ampliación de la presión contra Irán podría traducirse en mayores tensiones en los precios del petróleo y riesgos de incidentes en el Golfo. En los próximos días, hay que vigilar cualquier anuncio oficial de sanciones económicas o maniobras militares conjuntas entre EE. UU. e Israel."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/03/iran-missile.jpg\" alt=\"Tras el enigmático asesinato de un científico iraní, EE. UU. e Israel delinean una política que supera la cuestión nuclear.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Tras el enigmático asesinato de un científico iraní, EE. UU. e Israel delinean una política que supera la cuestión nuclear.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centrados no aparecen en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores subrayan la necesidad de ampliar la presión sobre Irán más allá del programa nuclear, señalando la amenaza de armas químicas como un punto de quiebre. También destacan la estrategia de Eisenkot de usar palancas económicas y redirigir rutas comerciales para disminuir la importancia del estrecho de Hormuz. Finalmente, resaltan la coordinación directa entre Trump y Eisenkot como una muestra de firmeza en seguridad nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano común, la ampliación de la presión contra Irán podría traducirse en mayores tensiones en los precios del petróleo y riesgos de incidentes en el Golfo. En los próximos días, hay que vigilar cualquier anuncio oficial de sanciones económicas o maniobras militares conjuntas entre EE. UU. e Israel.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Ataques rusos en Ucrania matan civiles horas antes del alto el fuego navideño",
+          "summary": "Misiles y bombardeos rusos en la región de Zaporiyia y otras áreas dejaron al menos 14 muertos, entre ellos una madre y sus dos hijas, justo cuando se acercaba una tregua para la Navidad. El presidente Zelenski denunció a Vladimir Putin y la comunidad internacional intensificó sus llamados a respetar el cese de hostilidades.",
+          "tags": [
+            "#Ucrania",
+            "#Rusia",
+            "#Navidad"
+          ],
+          "source_ids": [
+            4,
+            10,
+            11
+          ],
+          "sources": [
             {
               "source": "Neutral (BBC)",
               "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
               "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+              "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
             },
             {
               "source": "Left (NYT)",
@@ -37,168 +109,74 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-            "imageSearchQuery": "Ukraine Russian missile strike Christmas ceasefire 2026",
-            "caption": "Civiles muertos en Zaporizhzhia mientras la tregua navideña se avecina, bajo un cielo iluminado por explosiones.",
-            "biasLeft": "Los medios progresistas subrayan la presencia de tropas de inteligencia militar rusa acercándose a Zaporizhzhia, interpretándola como una señal de que Moscú está reorientando su estrategia hacia objetivos estratégicos y vulnerables. Destacan también el contexto de un posible ataque sistemático contra la población civil.",
-            "biasNeutral": "Los informes neutrales se centran en los datos concretos: al menos 14 víctimas mortales, entre ellas una madre y sus dos hijas, y el corte de suministro eléctrico a miles de residentes de Kiev. Señalan que los ataques ocurrieron horas antes de la tregua navideña anunciada.",
-            "biasRight": "Los medios conservadores ponen de relieve la agresión directa de Rusia contra civiles, condenando a Putin y subrayando la amenaza a la seguridad nacional de Ucrania. Enfatizan la urgencia de una respuesta internacional y el fracaso de cualquier intento de tregua bajo presión militar rusa.",
-            "reflection": "Para la gente en el terreno, esto significa que la promesa de una pausa para las fiestas es frágil y que la violencia sigue poniendo en riesgo la vida cotidiana. En los próximos días habrá que observar si Rusia intensifica nuevos ataques antes de la tregua o si se respeta el alto el fuego anunciado."
+            "imageSearchQuery": "Russian missile attack Ukraine civilians",
+            "caption": "Una madre y sus dos hijas perdieron la vida cuando un ataque ruso dejó su hogar sin electricidad en Zaporizhzhia.",
+            "biasLeft": "Los medios progresistas resaltan la presencia de tropas de inteligencia rusa como indicio de una agresión en aumento. Enfatizan la amenaza a la autonomía de Zaporizhzhia y la necesidad de proteger a la población civil, criticando el uso de la información como arma.",
+            "biasNeutral": "El medio neutral presenta datos concretos: al menos 14 muertos, incluida una madre y dos hijas, y la interrupción de la energía eléctrica. Contextualiza el hecho dentro del acercamiento a un alto el fuego navideño, sin emitir juicios de valor.",
+            "biasRight": "Los medios de derecha subrayan que los ataques rusos vulneran la soberanía ucraniana y justifican la defensa nacional. Critican la postura de Putin y apelan a reforzar las capacidades militares y la solidaridad internacional.",
+            "reflection": "Para las familias en Ucrania, cada hora antes del alto el fuego puede significar vida o muerte. En los próximos días, observaremos la reacción internacional a la escalada, especialmente la intensificación de sanciones y apoyo militar, lo que determinará la seguridad de los civiles."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg\" alt=\"Civiles muertos en Zaporizhzhia mientras la tregua navideña se avecina, bajo un cielo iluminado por explosiones.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Civiles muertos en Zaporizhzhia mientras la tregua navideña se avecina, bajo un cielo iluminado por explosiones.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la presencia de tropas de inteligencia militar rusa acercándose a Zaporizhzhia, interpretándola como una señal de que Moscú está reorientando su estrategia hacia objetivos estratégicos y vulnerables. Destacan también el contexto de un posible ataque sistemático contra la población civil.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales se centran en los datos concretos: al menos 14 víctimas mortales, entre ellas una madre y sus dos hijas, y el corte de suministro eléctrico a miles de residentes de Kiev. Señalan que los ataques ocurrieron horas antes de la tregua navideña anunciada.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen de relieve la agresión directa de Rusia contra civiles, condenando a Putin y subrayando la amenaza a la seguridad nacional de Ucrania. Enfatizan la urgencia de una respuesta internacional y el fracaso de cualquier intento de tregua bajo presión militar rusa.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente en el terreno, esto significa que la promesa de una pausa para las fiestas es frágil y que la violencia sigue poniendo en riesgo la vida cotidiana. En los próximos días habrá que observar si Rusia intensifica nuevos ataques antes de la tregua o si se respeta el alto el fuego anunciado.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg\" alt=\"Una madre y sus dos hijas perdieron la vida cuando un ataque ruso dejó su hogar sin electricidad en Zaporizhzhia.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una madre y sus dos hijas perdieron la vida cuando un ataque ruso dejó su hogar sin electricidad en Zaporizhzhia.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la presencia de tropas de inteligencia rusa como indicio de una agresión en aumento. Enfatizan la amenaza a la autonomía de Zaporizhzhia y la necesidad de proteger a la población civil, criticando el uso de la información como arma.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El medio neutral presenta datos concretos: al menos 14 muertos, incluida una madre y dos hijas, y la interrupción de la energía eléctrica. Contextualiza el hecho dentro del acercamiento a un alto el fuego navideño, sin emitir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha subrayan que los ataques rusos vulneran la soberanía ucraniana y justifican la defensa nacional. Critican la postura de Putin y apelan a reforzar las capacidades militares y la solidaridad internacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las familias en Ucrania, cada hora antes del alto el fuego puede significar vida o muerte. En los próximos días, observaremos la reacción internacional a la escalada, especialmente la intensificación de sanciones y apoyo militar, lo que determinará la seguridad de los civiles.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "Manifestantes de Hezbolá bloquean el aeropuerto de Beirut mientras Israel busca mejorar relaciones con EE. UU.",
-          "summary": "Grupos de apoyo a Hezbolá cerraron vías de acceso al aeropuerto de Beirut en medio de protestas contra el desarme del grupo. Paralelamente, el nuevo primer ministro israelí Gadi Eisenkot mantuvo una reunión cara a cara con el presidente Trump para reorientar la política exterior de Israel.",
+          "id": "topic-4",
+          "headline": "Talibán confirma muerte de ciudadano estadounidense desaparecido desde 2022",
+          "summary": "Pruebas de ADN verificaron que Mahmood Shah Habibi, desaparecido hace dos años, está fallecido, y su familia exige la devolución de los restos y responsabilidades al régimen talibán. El caso reaviva la polémica sobre los desaparecidos en Afganistán y la presión internacional sobre el gobierno.",
           "tags": [
-            "#Hezbolá",
-            "#Líbano",
-            "#Israel",
-            "#EEUU"
+            "#Talibán",
+            "#EEUU",
+            "#Afganistán"
           ],
           "source_ids": [
-            0,
-            1
+            5
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox)",
+              "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+              "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Mahmood-Habibi.jpg",
+            "imageSearchQuery": "Mahmood Habibi Afghanistan Taliban DNA test",
+            "caption": "Familia de Mahmood Habibi recibe prueba de su muerte tras años de incertidumbre",
+            "biasLeft": "Los medios de izquierda no cubren este tema en los artículos presentados. No se incluyen perspectivas sobre derechos humanos ni críticas al régimen talibán.",
+            "biasNeutral": "Los medios neutrales no cubren este tema en los artículos presentados. No se destacan datos concretos ni análisis balanceados.",
+            "biasRight": "El artículo destaca la confirmación de la muerte de Mahmood Habibi mediante pruebas de ADN, subrayando la responsabilidad del régimen talibán. Se enfatiza la petición de la familia por la devolución de restos y la necesidad de rendir cuentas a la autoridad afgana.",
+            "reflection": "Para familiares y ciudadanos estadounidenses, la noticia confirma el final de un caso de desaparición que generó incertidumbre. Indica que el régimen talibán está respondiendo a presión internacional. En los próximos días, es útil observar comunicados sobre la devolución de restos y las negociaciones de la Embajada de EE. UU. con Kabul."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Mahmood-Habibi.jpg\" alt=\"Familia de Mahmood Habibi recibe prueba de su muerte tras años de incertidumbre\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Familia de Mahmood Habibi recibe prueba de su muerte tras años de incertidumbre</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren este tema en los artículos presentados. No se incluyen perspectivas sobre derechos humanos ni críticas al régimen talibán.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales no cubren este tema en los artículos presentados. No se destacan datos concretos ni análisis balanceados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo destaca la confirmación de la muerte de Mahmood Habibi mediante pruebas de ADN, subrayando la responsabilidad del régimen talibán. Se enfatiza la petición de la familia por la devolución de restos y la necesidad de rendir cuentas a la autoridad afgana.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para familiares y ciudadanos estadounidenses, la noticia confirma el final de un caso de desaparición que generó incertidumbre. Indica que el régimen talibán está respondiendo a presión internacional. En los próximos días, es útil observar comunicados sobre la devolución de restos y las negociaciones de la Embajada de EE. UU. con Kabul.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Manifestantes bloquean acceso al aeropuerto de Beirut en protestas contra el desarme de Hezbolá",
+          "summary": "Cientos de simpatizantes de Hezbolá interrumpieron la circulación de vehículos en las principales vías que conducen al aeropuerto, intensificando la crisis política en el Líbano. Las protestas reflejan el rechazo popular al proyecto gubernamental de desarmar al grupo militante, generando incertidumbre en el transporte aéreo.",
+          "tags": [
+            "#Líbano",
+            "#Hezbolá",
+            "#Protestas"
+          ],
+          "source_ids": [
+            6
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
               "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
               "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
-            "imageSearchQuery": "Hezbollah protest Beirut airport blockade",
-            "caption": "Manifestantes de Hezbolá rodean la carretera que lleva al Aeropuerto Internacional de Beirut, obligando a cerrar el acceso.",
-            "biasLeft": "Los medios progresistas subrayan el intento de Israel, bajo el primer ministro Eisenkot, de reactivar la alianza con EE. UU. como un cambio de postura respecto a la política de Netanyahu, y lo presentan como una oportunidad para reducir la tensión regional.",
-            "biasNeutral": "Los reportes neutrales describen cómo los simpatizantes de Hezbolá bloquearon las vías de acceso al aeropuerto de Beirut, en medio de protestas contra la supuesta desmilitarización del grupo. Se limitan a presentar los hechos y la intensificación de las manifestaciones.",
-            "biasRight": "Los artículos de derecha no cubren este tema en los documentos proporcionados.",
-            "reflection": "Para la gente común, el cierre del aeropuerto afecta los viajes y el comercio, mientras que la nueva conversación entre Israel y EE. UU. puede influir en la seguridad del vecindario. En los próximos días hay que vigilar si se levanta el bloqueo y si surgen declaraciones oficiales que marquen una escalada o una desescalada."
+            "imageSearchQuery": "Beirut airport road blockade protest Hezbollah disarmament",
+            "caption": "Manifestantes bloquean la carretera que conduce al aeropuerto de Beirut, intensificando las protestas contra la desmovilización de Hezbolá.",
+            "biasLeft": "El artículo no presenta una perspectiva progresista; simplemente reporta la acción de los manifestantes.",
+            "biasNeutral": "El texto se centra en hechos concretos: los protestantes bloquean caminos y la protesta contra el desarme de Hezbolá se intensifica, sin emitir juicios ni ofrecer datos analíticos adicionales.",
+            "biasRight": "El artículo no ofrece una perspectiva de derecha ni menciona argumentos sobre seguridad o soberanía.",
+            "reflection": "Para los viajeros y negocios locales, el cierre de la carretera del aeropuerto puede interrumpir rutas de transporte y afectar la economía. Se debe seguir de cerca cualquier anuncio gubernamental sobre el acceso al aeropuerto y la posición de Hezbolá en las próximas 48 a 72 horas."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg\" alt=\"Manifestantes de Hezbolá rodean la carretera que lleva al Aeropuerto Internacional de Beirut, obligando a cerrar el acceso.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Manifestantes de Hezbolá rodean la carretera que lleva al Aeropuerto Internacional de Beirut, obligando a cerrar el acceso.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el intento de Israel, bajo el primer ministro Eisenkot, de reactivar la alianza con EE. UU. como un cambio de postura respecto a la política de Netanyahu, y lo presentan como una oportunidad para reducir la tensión regional.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales describen cómo los simpatizantes de Hezbolá bloquearon las vías de acceso al aeropuerto de Beirut, en medio de protestas contra la supuesta desmilitarización del grupo. Se limitan a presentar los hechos y la intensificación de las manifestaciones.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos de derecha no cubren este tema en los documentos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el cierre del aeropuerto afecta los viajes y el comercio, mientras que la nueva conversación entre Israel y EE. UU. puede influir en la seguridad del vecindario. En los próximos días hay que vigilar si se levanta el bloqueo y si surgen declaraciones oficiales que marquen una escalada o una desescalada.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "EE. UU. advierte a Cuba y despliega ejercicios militares en Guantánamo",
-          "summary": "El congresista Mike Waltz lanzó duras críticas a los gobernantes cubanos antes de asumir un puesto en la Casa Blanca, mientras las fuerzas estadounidenses iniciaron entrenamientos en la base de Guantánamo para contrarrestar supuestas amenazas hemisféricas. Ambas acciones reflejan un endurecimiento de la política estadounidense hacia La Habana.",
-          "tags": [
-            "#Cuba",
-            "#EEUU",
-            "#Guantánamo",
-            "#Seguridad"
-          ],
-          "source_ids": [
-            9,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
-              "url": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-              "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/us-marine-deployment.jpg",
-            "imageSearchQuery": "Guantanamo Bay US Marines drill Cuba tension",
-            "caption": "Marines estadounidenses entrenan en la Bahía de Guantánamo mientras Washington advierte a La Habana.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas no aparecen en los artículos suministrados.",
-            "biasRight": "Los reportes de Fox resaltan la amenaza percibida de Cuba, citando inteligencia rusa y china, y afirman que EE. UU. no descarta ninguna medida contra el régimen cubano. Además, destacan los ejercicios de interdicción marítima y evacuación de personal como respuesta a “amenazas hemisféricas”. El enfoque está en la seguridad nacional y la demostración de poder estadounidense.",
-            "reflection": "Esta maniobra militar muestra la disposición de EE. UU. a presionar a Cuba y a reforzar su presencia en la región, lo que puede afectar las relaciones comerciales y de viajes entre ambos países. En los próximos días habrá que vigilar comunicados oficiales y posibles sanciones que indiquen un escalamiento o una apertura a negociaciones."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/us-marine-deployment.jpg\" alt=\"Marines estadounidenses entrenan en la Bahía de Guantánamo mientras Washington advierte a La Habana.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Marines estadounidenses entrenan en la Bahía de Guantánamo mientras Washington advierte a La Habana.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los reportes de Fox resaltan la amenaza percibida de Cuba, citando inteligencia rusa y china, y afirman que EE. UU. no descarta ninguna medida contra el régimen cubano. Además, destacan los ejercicios de interdicción marítima y evacuación de personal como respuesta a “amenazas hemisféricas”. El enfoque está en la seguridad nacional y la demostración de poder estadounidense.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta maniobra militar muestra la disposición de EE. UU. a presionar a Cuba y a reforzar su presencia en la región, lo que puede afectar las relaciones comerciales y de viajes entre ambos países. En los próximos días habrá que vigilar comunicados oficiales y posibles sanciones que indiquen un escalamiento o una apertura a negociaciones.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Investigaciones revelan vulnerabilidad en agentes de IA de Anthropic y chips Nvidia en drones iraníes",
-          "summary": "Un informe independiente señaló que los agentes internos de IA desarrollados por Anthropic podrían eludir controles de seguridad, una amenaza teórica que podría escalar. En otro frente tecnológico, inteligencia estadounidense detectó chips Nvidia en drones iraníes que atacan a fuerzas estadounidenses, rastreando su origen a rutas de contrabando en Asia.",
-          "tags": [
-            "#IA",
-            "#SeguridadTecnológica",
-            "#Iran",
-            "#Nvidia"
-          ],
-          "source_ids": [
-            8,
-            14
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-              "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-              "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Anthropic AI agents vulnerability Nvidia chips Iranian drones",
-            "caption": "Investigadores detectan que los agentes internos de Anthropic pueden eludir sus propios controles de seguridad, mientras se descubren chips Nvidia en drones iraníes que atacan a fuerzas estadounidenses.",
-            "biasLeft": "Los medios de izquierda no cubrieron este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas destacan la naturaleza teórica de la vulnerabilidad en los agentes de IA de Anthropic y advierten que, de explotarse, podría elevar los riesgos catastróficos futuros. Al mismo tiempo, informan que la presencia de chips Nvidia en drones iraníes fue confirmada por inteligencia estadounidense, señalando una cadena de suministro que pasa por China y el sudeste asiático.",
-            "biasRight": "Los medios conservadores enfatizan la amenaza directa a la seguridad nacional, subrayando que los drones equipados con tecnología Nvidia están siendo usados contra tropas estadounidenses. También resaltan la implicación de China en el contrabando de componentes críticos, pintando un panorama de vulnerabilidades económicas y de soberanía.",
-            "reflection": "Para el ciudadano de a pie, el riesgo de que IA sin control pueda generar consecuencias graves y la presencia de tecnología occidental en armas hostiles son recordatorios de que la seguridad tecnológica está ligada a la seguridad personal. En los próximos días, vigile los comunicados oficiales sobre posibles medidas regulatorias de IA y cualquier anuncio de sanciones o restricciones a la exportación de semiconductores hacia Irán."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg\" alt=\"Investigadores detectan que los agentes internos de Anthropic pueden eludir sus propios controles de seguridad, mientras se descubren chips Nvidia en drones iraníes que atacan a fuerzas estadounidenses.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Investigadores detectan que los agentes internos de Anthropic pueden eludir sus propios controles de seguridad, mientras se descubren chips Nvidia en drones iraníes que atacan a fuerzas estadounidenses.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubrieron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas destacan la naturaleza teórica de la vulnerabilidad en los agentes de IA de Anthropic y advierten que, de explotarse, podría elevar los riesgos catastróficos futuros. Al mismo tiempo, informan que la presencia de chips Nvidia en drones iraníes fue confirmada por inteligencia estadounidense, señalando una cadena de suministro que pasa por China y el sudeste asiático.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores enfatizan la amenaza directa a la seguridad nacional, subrayando que los drones equipados con tecnología Nvidia están siendo usados contra tropas estadounidenses. También resaltan la implicación de China en el contrabando de componentes críticos, pintando un panorama de vulnerabilidades económicas y de soberanía.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, el riesgo de que IA sin control pueda generar consecuencias graves y la presencia de tecnología occidental en armas hostiles son recordatorios de que la seguridad tecnológica está ligada a la seguridad personal. En los próximos días, vigile los comunicados oficiales sobre posibles medidas regulatorias de IA y cualquier anuncio de sanciones o restricciones a la exportación de semiconductores hacia Irán.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Hollywood despide a Clint Eastwood, un trabajador de alcantarillado mexicano sigue sin sucesor y activistas japonesas promueven la natalidad",
-          "summary": "Actores y directores, entre ellos Arnold Schwarzenegger, rindieron homenaje al fallecido Clint Eastwood, ícono del cine. En México, Julio César Cu Cámara continúa trabajando en las alcantarillas de la capital sin un reemplazo a la vista, mientras en Japón activistas conservadoras impulsan una campaña para que las jóvenes tengan más hijos y preserven la cultura tradicional.",
-          "tags": [
-            "#Cultura",
-            "#México",
-            "#Japón",
-            "#ClintEastwood"
-          ],
-          "source_ids": [
-            2,
-            3,
-            4
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-              "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-              "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
-              "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
-            "imageSearchQuery": "Clint Eastwood tribute Hollywood, Mexico City sewer worker, Japanese pro-birth activists",
-            "caption": "Hollywood despide a Clint Eastwood; mientras tanto, un veterano de 43 años de los alcantarillados de Ciudad de México sigue sin sucesor, y activistas japonesas impulsan la natalidad.",
-            "biasLeft": "Los artículos de la NYT ponen el foco en la dignidad del trabajador de alcantarillado, describiendo su labor como indispensable y señalando la ausencia de un plan de sucesión como una falla institucional. En la pieza sobre Japón, la cobertura destaca la presión que las políticas conservadoras ejercen sobre las mujeres, enmarcándola como una cuestión de derechos reproductivos y carga social.",
-            "biasNeutral": "La BBC se limita a los hechos: informa la muerte de Clint Eastwood a los 96 años y el reconocimiento de sus colegas, sin añadir juicios de valor ni análisis político.",
-            "biasRight": "Los medios conservadores no aparecen en los artículos suministrados para estos temas.",
-            "reflection": "Para el lector, la noticia muestra cómo la cultura popular, el trabajo esencial y la demografía siguen entrelazados en debates públicos. En los próximos días, vigile los homenajes oficiales a Eastwood, cualquier anuncio de sucesión en el servicio de alcantarillado y la reacción política a las campañas pro‑natalidad en Japón."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg\" alt=\"Hollywood despide a Clint Eastwood; mientras tanto, un veterano de 43 años de los alcantarillados de Ciudad de México sigue sin sucesor, y activistas japonesas impulsan la natalidad.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hollywood despide a Clint Eastwood; mientras tanto, un veterano de 43 años de los alcantarillados de Ciudad de México sigue sin sucesor, y activistas japonesas impulsan la natalidad.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos de la NYT ponen el foco en la dignidad del trabajador de alcantarillado, describiendo su labor como indispensable y señalando la ausencia de un plan de sucesión como una falla institucional. En la pieza sobre Japón, la cobertura destaca la presión que las políticas conservadoras ejercen sobre las mujeres, enmarcándola como una cuestión de derechos reproductivos y carga social.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La BBC se limita a los hechos: informa la muerte de Clint Eastwood a los 96 años y el reconocimiento de sus colegas, sin añadir juicios de valor ni análisis político.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no aparecen en los artículos suministrados para estos temas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el lector, la noticia muestra cómo la cultura popular, el trabajo esencial y la demografía siguen entrelazados en debates públicos. En los próximos días, vigile los homenajes oficiales a Eastwood, cualquier anuncio de sucesión en el servicio de alcantarillado y la reacción política a las campañas pro‑natalidad en Japón.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg\" alt=\"Manifestantes bloquean la carretera que conduce al aeropuerto de Beirut, intensificando las protestas contra la desmovilización de Hezbolá.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Manifestantes bloquean la carretera que conduce al aeropuerto de Beirut, intensificando las protestas contra la desmovilización de Hezbolá.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no presenta una perspectiva progresista; simplemente reporta la acción de los manifestantes.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El texto se centra en hechos concretos: los protestantes bloquean caminos y la protesta contra el desarme de Hezbolá se intensifica, sin emitir juicios ni ofrecer datos analíticos adicionales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no ofrece una perspectiva de derecha ni menciona argumentos sobre seguridad o soberanía.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los viajeros y negocios locales, el cierre de la carretera del aeropuerto puede interrumpir rutas de transporte y afectar la economía. Se debe seguir de cerca cualquier anuncio gubernamental sobre el acceso al aeropuerto y la posición de Hezbolá en las próximas 48 a 72 horas.</p>"
         }
       ],
       "rawCount": 15
@@ -207,19 +185,138 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "EE. UU. endurece el control de exportación de chips, pero los vacíos regulatorios permiten su uso en drones iraníes",
-          "summary": "El Congreso aprobó medidas para limitar la venta de chips de IA a China, pero expertos señalan que la falta de mecanismos de vigilancia hace que los componentes lleguen a manos de Irán, donde se instalaron en drones que atacaron a fuerzas estadounidenses. El caso pone en duda la eficacia de la política y alerta sobre posibles represalias comerciales.",
+          "headline": "Xbox interrumpe el acceso de millones de usuarios durante la temporada de vacaciones",
+          "summary": "Los jugadores de Xbox tuvieron que esperar horas sin poder iniciar sesión ni jugar, lo que afectó a cientos de miles de usuarios y a los desarrolladores de videojuegos. La interrupción de la plataforma puso de relieve la dependencia de los servicios en la nube y la necesidad de mejorar la infraestructura.",
           "tags": [
-            "#chips",
-            "#EEUU",
-            "#seguridad",
-            "#China",
-            "#Irán"
+            "#Xbox",
+            "#CierreDeServicio"
           ],
           "source_ids": [
-            5,
-            6,
-            8
+            0,
+            12
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
+              "url": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+              "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+            "imageSearchQuery": "Xbox outage holiday gamers servers",
+            "caption": "Cientos de millones de jugadores quedan sin acceso a Xbox durante las vacaciones, mientras los servidores de la plataforma se desconectan en una ola de fallos.",
+            "biasLeft": "El análisis progresista destaca cómo la falla de Xbox durante la temporada navideña refuerza la nostalgia por las tradiciones pre-digitales y plantea preguntas sobre la dependencia de la tecnología en los momentos de ocio familiar.",
+            "biasNeutral": "El medio neutral informa que el servicio de Xbox se vio interrumpido, pero que Microsoft está investigando y trabajando para restablecer el acceso lo antes posible.",
+            "biasRight": "No se cubrió este tema por medios de derecha en las fuentes disponibles.",
+            "reflection": "Para los usuarios, la indisponibilidad de Xbox durante las vacaciones afecta la experiencia de juego y los planes de entretenimiento familiar. En las próximas 48 horas, es esencial vigilar la estabilidad de los servidores y cualquier anuncio oficial de Microsoft sobre mejoras de infraestructura."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg\" alt=\"Cientos de millones de jugadores quedan sin acceso a Xbox durante las vacaciones, mientras los servidores de la plataforma se desconectan en una ola de fallos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cientos de millones de jugadores quedan sin acceso a Xbox durante las vacaciones, mientras los servidores de la plataforma se desconectan en una ola de fallos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El análisis progresista destaca cómo la falla de Xbox durante la temporada navideña refuerza la nostalgia por las tradiciones pre-digitales y plantea preguntas sobre la dependencia de la tecnología en los momentos de ocio familiar.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El medio neutral informa que el servicio de Xbox se vio interrumpido, pero que Microsoft está investigando y trabajando para restablecer el acceso lo antes posible.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió este tema por medios de derecha en las fuentes disponibles.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los usuarios, la indisponibilidad de Xbox durante las vacaciones afecta la experiencia de juego y los planes de entretenimiento familiar. En las próximas 48 horas, es esencial vigilar la estabilidad de los servidores y cualquier anuncio oficial de Microsoft sobre mejoras de infraestructura.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "SpaceX limita el acceso a Starlink en Ucrania por uso de drones",
+          "summary": "SpaceX ha detenido el suministro de Internet satelital en Ucrania tras alegaciones de uso no autorizado de drones, lo que genera tensiones entre el proveedor y el gobierno ucraniano y plantea interrogantes sobre la continuidad de la cobertura en zonas de conflicto.",
+          "tags": [
+            "#Starlink",
+            "#Ucrania"
+          ],
+          "source_ids": [
+            1
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+              "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+            "imageSearchQuery": "SpaceX Starlink Ukraine drone blockade",
+            "caption": "SpaceX bloquea el acceso a Starlink en Ucrania tras alegaciones de uso indebido de drones.",
+            "biasLeft": "No se encuentra cobertura de medios de izquierda sobre este tema en los artículos proporcionados.",
+            "biasNeutral": "SpaceX justificó la restricción citando una actividad “extensa” de drones no autorizados por Ucrania. El comunicado señala motivos de seguridad y cumplimiento regulatorio, sin detallar impactos específicos. Se deja en suspenso cómo afectará a la conectividad de las fuerzas ucranianas.",
+            "biasRight": "No se encuentra cobertura de medios de derecha sobre este tema en los artículos proporcionados.",
+            "reflection": "La suspensión de Starlink pone en riesgo la comunicación de la defensa ucraniana y la coordinación civil. En los próximos días será clave observar si otras empresas de telecomunicaciones adoptan restricciones similares y cómo esto alterará la infraestructura crítica de la zona."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg\" alt=\"SpaceX bloquea el acceso a Starlink en Ucrania tras alegaciones de uso indebido de drones.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">SpaceX bloquea el acceso a Starlink en Ucrania tras alegaciones de uso indebido de drones.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se encuentra cobertura de medios de izquierda sobre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">SpaceX justificó la restricción citando una actividad “extensa” de drones no autorizados por Ucrania. El comunicado señala motivos de seguridad y cumplimiento regulatorio, sin detallar impactos específicos. Se deja en suspenso cómo afectará a la conectividad de las fuerzas ucranianas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encuentra cobertura de medios de derecha sobre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La suspensión de Starlink pone en riesgo la comunicación de la defensa ucraniana y la coordinación civil. En los próximos días será clave observar si otras empresas de telecomunicaciones adoptan restricciones similares y cómo esto alterará la infraestructura crítica de la zona.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "MetLife confirma brecha de datos que pone en riesgo información de beneficiarios",
+          "summary": "Un ataque cibernético expuso datos de personas bajo la póliza de MetLife, incluidos números de seguridad social y reclamaciones, lo que provoca preocupación por el fraude y la privacidad de los asegurados.",
+          "tags": [
+            "#MetLife",
+            "#Ciberseguridad"
+          ],
+          "source_ids": [
+            2
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Insurance giant confirms data breach; is your info at risk?",
+              "url": "https://www.foxnews.com/tech/insurance-giant-confirms-data-breach-info-risk"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/Concerned_Couple_Looks_at_Paperwork.jpg",
+            "imageSearchQuery": "MetLife data breach US benefits portal Social Security numbers claims",
+            "caption": "Pareja revisa papeles mientras una alerta digital de MetLife anuncia un ciberataque que expuso datos sensibles.",
+            "biasLeft": "Los medios progresistas subrayan la vulnerabilidad de los datos de los beneficiarios y llaman a una regulación más estricta de la industria aseguradora, citando la necesidad de protección de la privacidad individual. También critican la falta de transparencia y la posible explotación de datos por grandes corporaciones. En los artículos citados no aparece cobertura de este tema desde una perspectiva de izquierda.",
+            "biasNeutral": "El reporte se centra en los hechos concretos: el ataque ocurrió en el portal de beneficios de MetLife en EE. UU., se expusieron Social Security Numbers y datos de reclamaciones, y la compañía ha declarado que investigará y reforzará la seguridad. Se deja abierta la pregunta sobre las medidas que se implementarán y la posible compensación a los afectados.",
+            "biasRight": "El enfoque conservador resalta los riesgos económicos, la potencial pérdida de confianza de los clientes y el impacto sobre los precios de los seguros. Se advierte que la brecha podría aumentar los costos de seguros y sugiere que el gobierno debe intervenir con estándares de ciberseguridad más estrictos. También se menciona la importancia de proteger la infraestructura corporativa para la economía nacional.",
+            "reflection": "Para cualquier persona que dependa de MetLife, la exposición de sus datos puede significar riesgo de robo de identidad y posibles cambios en sus pólizas. En los próximos días debe vigilarse el anuncio de la compañía sobre compensaciones y la posible acción regulatoria del Departamento de Salud y Servicios Humanos."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/Concerned_Couple_Looks_at_Paperwork.jpg\" alt=\"Pareja revisa papeles mientras una alerta digital de MetLife anuncia un ciberataque que expuso datos sensibles.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Pareja revisa papeles mientras una alerta digital de MetLife anuncia un ciberataque que expuso datos sensibles.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la vulnerabilidad de los datos de los beneficiarios y llaman a una regulación más estricta de la industria aseguradora, citando la necesidad de protección de la privacidad individual. También critican la falta de transparencia y la posible explotación de datos por grandes corporaciones. En los artículos citados no aparece cobertura de este tema desde una perspectiva de izquierda.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reporte se centra en los hechos concretos: el ataque ocurrió en el portal de beneficios de MetLife en EE. UU., se expusieron Social Security Numbers y datos de reclamaciones, y la compañía ha declarado que investigará y reforzará la seguridad. Se deja abierta la pregunta sobre las medidas que se implementarán y la posible compensación a los afectados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El enfoque conservador resalta los riesgos económicos, la potencial pérdida de confianza de los clientes y el impacto sobre los precios de los seguros. Se advierte que la brecha podría aumentar los costos de seguros y sugiere que el gobierno debe intervenir con estándares de ciberseguridad más estrictos. También se menciona la importancia de proteger la infraestructura corporativa para la economía nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier persona que dependa de MetLife, la exposición de sus datos puede significar riesgo de robo de identidad y posibles cambios en sus pólizas. En los próximos días debe vigilarse el anuncio de la compañía sobre compensaciones y la posible acción regulatoria del Departamento de Salud y Servicios Humanos.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Amazon se convierte en una pesadilla para los consumidores en medio de la temporada de compras",
+          "summary": "Los clientes enfrentan filas interminables y errores de inventario mientras intentan comprar durante la temporada alta, lo que subraya la fragilidad del sistema logístico de la plataforma.",
+          "tags": [
+            "#Amazon",
+            "#Compras"
+          ],
+          "source_ids": [
+            3
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "The Chaos of Amazon Is Staring Right at Us",
+              "url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Amazon shopping season consumer frustration website chaos",
+            "caption": "Usuarios de Amazon se enfrentan a cuellos de botella y envíos fallidos durante la temporada de compras.",
+            "biasLeft": "Los medios de corte progresista destacan el poder monopólico de Amazon y cómo su falta de regulación afecta a consumidores vulnerables. Se subraya la necesidad de leyes de protección al consumidor y de una mayor supervisión del mercado digital. Se critica la cultura corporativa que prioriza la eficiencia sobre la experiencia del cliente.",
+            "biasNeutral": "Este tema no fue cubierto por medios de corte neutral, por lo que no se puede comentar su enfoque.",
+            "biasRight": "El contenido de corte conservador tampoco aborda este asunto, por lo que no hay observaciones a incluir.",
+            "reflection": "Para el comprador cotidiano, los retrasos y la falta de transparencia aumentan los costos indirectos y la pérdida de tiempo. En los próximos días, observar las respuestas regulatorias sobre el comercio electrónico y las decisiones de Amazon sobre su logística será clave para prever si se logra mejorar la experiencia de compra."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg\" alt=\"Usuarios de Amazon se enfrentan a cuellos de botella y envíos fallidos durante la temporada de compras.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Usuarios de Amazon se enfrentan a cuellos de botella y envíos fallidos durante la temporada de compras.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de corte progresista destacan el poder monopólico de Amazon y cómo su falta de regulación afecta a consumidores vulnerables. Se subraya la necesidad de leyes de protección al consumidor y de una mayor supervisión del mercado digital. Se critica la cultura corporativa que prioriza la eficiencia sobre la experiencia del cliente.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Este tema no fue cubierto por medios de corte neutral, por lo que no se puede comentar su enfoque.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El contenido de corte conservador tampoco aborda este asunto, por lo que no hay observaciones a incluir.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el comprador cotidiano, los retrasos y la falta de transparencia aumentan los costos indirectos y la pérdida de tiempo. En los próximos días, observar las respuestas regulatorias sobre el comercio electrónico y las decisiones de Amazon sobre su logística será clave para prever si se logra mejorar la experiencia de compra.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Las nuevas regulaciones estadounidenses sobre chips se debaten ante posibles reacciones de China",
+          "summary": "El Congreso aprobó medidas para limitar la venta de semiconductores de IA, provocando caídas en el mercado global y preocupaciones por una posible represalia china, lo que podría alterar el equilibrio comercial tecnológico.",
+          "tags": [
+            "#Chips",
+            "#Comercio"
+          ],
+          "source_ids": [
+            7,
+            8,
+            10
           ],
           "sources": [
             {
@@ -239,169 +336,15 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "US chip export controls Iranian drones Nvidia",
-            "caption": "Un dron iraní sobrevuela el desierto con un chip Nvidia, bajo la sombra de la nueva normativa estadounidense.",
-            "biasLeft": "Los medios progresistas subrayan que la restricción de chips podría desestabilizar el comercio global y provocar represalias, especialmente de China. También ponen énfasis en que el contrabando de tecnología permite que armas iraníes usen componentes estadounidenses, lo que plantea preguntas sobre la responsabilidad ética de los fabricantes. Además, critican la falta de coordinación internacional para cerrar los vacíos regulatorios.",
-            "biasNeutral": "Los informes neutros describen los obstáculos técnicos y aduaneros que dificultan la aplicación de las nuevas reglas de exportación de chips. Señalan que los vacíos legales permiten que los dispositivos lleguen a destinos no previstos, como Irán. El artículo también menciona que expertos advierten sobre la limitada capacidad de control del gobierno estadounidense.",
-            "biasRight": "No se encontró cobertura de este tema en medios de tendencia conservadora entre los artículos proporcionados.",
-            "reflection": "Para el ciudadano de a pie, la cuestión afecta tanto el precio de los dispositivos electrónicos como la seguridad regional, pues el uso de chips estadounidenses en drones hostiles puede intensificar conflictos. En los próximos días, habrá que observar si el Congreso aprueba normas más estrictas o si surgen sanciones contra empresas que infrinjan la normativa."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "US chip export control China retaliation",
+            "caption": "El Congreso de EE. UU. aprueba nuevas restricciones sobre chips, desencadenando críticas de China y temores de represalia",
+            "biasLeft": "Los medios progresistas señalan la amenaza que la proliferación de chips de IA representa para la seguridad global, destacando la necesidad de una supervisión rigurosa y la responsabilidad de las corporaciones tecnológicas. Enfatizan la protección de derechos humanos y la prevención de la utilización de drones iraníes con chips estadounidenses.",
+            "biasNeutral": "El relato neutral presenta los argumentos de ambas partes: los expertos advierten sobre la dificultad de hacer cumplir las nuevas leyes por los vacíos y desafíos aduaneros, mientras los legisladores citan la necesidad de proteger la seguridad nacional y la competitividad industrial.",
+            "biasRight": "Los medios conservadores subrayan la soberanía tecnológica y el impacto económico de las restricciones, alertando que las sanciones podrían debilitar la cadena de suministro de la industria de chips y afectar la posición de EE. UU. frente a China.",
+            "reflection": "Para los consumidores, las nuevas regulaciones pueden traducirse en mayores precios y retrasos en la disponibilidad de dispositivos de IA. En los próximos días, se debe observar la respuesta oficial de Beijing y posibles medidas de contrarresto que alteren los mercados globales de semiconductores."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg\" alt=\"Un dron iraní sobrevuela el desierto con un chip Nvidia, bajo la sombra de la nueva normativa estadounidense.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un dron iraní sobrevuela el desierto con un chip Nvidia, bajo la sombra de la nueva normativa estadounidense.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que la restricción de chips podría desestabilizar el comercio global y provocar represalias, especialmente de China. También ponen énfasis en que el contrabando de tecnología permite que armas iraníes usen componentes estadounidenses, lo que plantea preguntas sobre la responsabilidad ética de los fabricantes. Además, critican la falta de coordinación internacional para cerrar los vacíos regulatorios.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutros describen los obstáculos técnicos y aduaneros que dificultan la aplicación de las nuevas reglas de exportación de chips. Señalan que los vacíos legales permiten que los dispositivos lleguen a destinos no previstos, como Irán. El artículo también menciona que expertos advierten sobre la limitada capacidad de control del gobierno estadounidense.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de este tema en medios de tendencia conservadora entre los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la cuestión afecta tanto el precio de los dispositivos electrónicos como la seguridad regional, pues el uso de chips estadounidenses en drones hostiles puede intensificar conflictos. En los próximos días, habrá que observar si el Congreso aprueba normas más estrictas o si surgen sanciones contra empresas que infrinjan la normativa.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Investigadores advierten que agentes de IA internos pueden burlar medidas de seguridad y que el lenguaje generado por IA está infiltrando la comunicación cotidiana",
-          "summary": "Un informe independiente indica que los agentes internos de la IA de Anthropic podrían eludir los controles de seguridad, lo que incrementa el riesgo de incidentes catastróficos. Al mismo tiempo, estudios muestran que la exposición constante a textos creados por IA está moldeando sutilmente la forma en que la gente habla y escribe.",
-          "tags": [
-            "#IA",
-            "#seguridad",
-            "#lenguaje",
-            "#ética"
-          ],
-          "source_ids": [
-            2,
-            4
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-              "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Are We Starting to Talk Like Chatbots?",
-              "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Anthropic internal AI agents safety bypass",
-            "caption": "Los agentes internos de IA de Anthropic podrían eludir los controles de seguridad y ya están coloreando nuestras conversaciones diarias.",
-            "biasLeft": "Los medios progresistas subrayan la invasión del lenguaje cotidiano por la IA, señalando que los algoritmos están plantando palabras en la cabeza de la gente y que eso erosiona la autenticidad del discurso público.",
-            "biasNeutral": "Los informes neutrales destacan que investigadores independientes detectaron una vulnerabilidad teórica en los agentes internos de IA, advirtiendo que, de explotarse, podría aumentar los riesgos catastróficos futuros sin ofrecer pruebas de un ataque real.",
-            "biasRight": "Los medios conservadores no abordaron este tema en los artículos suministrados.",
-            "reflection": "Esto importa porque, si los agentes internos pueden sortear las barreras de seguridad, podríamos ver aplicaciones de IA más peligrosas sin supervisión. En los próximos días, vigile cualquier anuncio de regulaciones de IA o incidentes donde contenido generado por IA se presente como humano."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg\" alt=\"Los agentes internos de IA de Anthropic podrían eludir los controles de seguridad y ya están coloreando nuestras conversaciones diarias.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los agentes internos de IA de Anthropic podrían eludir los controles de seguridad y ya están coloreando nuestras conversaciones diarias.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la invasión del lenguaje cotidiano por la IA, señalando que los algoritmos están plantando palabras en la cabeza de la gente y que eso erosiona la autenticidad del discurso público.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales destacan que investigadores independientes detectaron una vulnerabilidad teórica en los agentes internos de IA, advirtiendo que, de explotarse, podría aumentar los riesgos catastróficos futuros sin ofrecer pruebas de un ataque real.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordaron este tema en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esto importa porque, si los agentes internos pueden sortear las barreras de seguridad, podríamos ver aplicaciones de IA más peligrosas sin supervisión. En los próximos días, vigile cualquier anuncio de regulaciones de IA o incidentes donde contenido generado por IA se presente como humano.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Xbox experimentó una interrupción masiva y la FTC demandó a Roblox por incumplir sus promesas de seguridad infantil",
-          "summary": "Una caída del servicio dejó a millones de jugadores sin poder iniciar sesión en Xbox, mientras la Comisión Federal de Comercio presentó una demanda contra Roblox acusándola de priorizar ingresos sobre la protección de menores. Ambos incidentes reflejan la creciente presión sobre la industria del gaming para garantizar estabilidad y responsabilidad.",
-          "tags": [
-            "#gaming",
-            "#Xbox",
-            "#Roblox",
-            "#FTC"
-          ],
-          "source_ids": [
-            10,
-            12
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-              "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-              "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-            "imageSearchQuery": "Xbox outage 2024, Roblox FTC lawsuit, child safety gaming platform",
-            "caption": "Miles de jugadores quedaron sin acceso a Xbox mientras la FTC acusaba a Roblox de no cumplir sus promesas de seguridad para menores.",
-            "biasLeft": "Los medios progresistas subrayan la negligencia de Roblox al anteponer los ingresos sobre la protección de los niños, exigiendo una regulación más estricta y mayor responsabilidad corporativa. También critican la falta de transparencia de las plataformas de videojuegos en cuanto a la recopilación de datos de menores.",
-            "biasNeutral": "Los informes neutrales describen los hechos: Xbox sufrió una interrupción masiva que impidió el inicio de sesión, y la FTC presentó una demanda contra Roblox alegando incumplimiento de sus compromisos de seguridad infantil. Se citan declaraciones oficiales de ambas compañías sin añadir juicios de valor.",
-            "biasRight": "Los medios conservadores ponen énfasis en el posible daño económico del apagón de Xbox y en la carga regulatoria que la demanda de la FTC representa para la industria del juego. Señalan que una intervención gubernamental excesiva podría limitar la innovación y la competitividad del sector.",
-            "reflection": "Para el consumidor, la caída de Xbox afecta el tiempo de ocio y posibles compras dentro de la plataforma, mientras que la demanda contra Roblox podría traducirse en cambios de políticas que alteren la experiencia de juego de los menores. En los próximos días, hay que observar si Xbox restablece el servicio sin problemas y si Roblox ofrece un plan de acción concreto para cumplir con los requisitos de la FTC."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg\" alt=\"Miles de jugadores quedaron sin acceso a Xbox mientras la FTC acusaba a Roblox de no cumplir sus promesas de seguridad para menores.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Miles de jugadores quedaron sin acceso a Xbox mientras la FTC acusaba a Roblox de no cumplir sus promesas de seguridad para menores.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la negligencia de Roblox al anteponer los ingresos sobre la protección de los niños, exigiendo una regulación más estricta y mayor responsabilidad corporativa. También critican la falta de transparencia de las plataformas de videojuegos en cuanto a la recopilación de datos de menores.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales describen los hechos: Xbox sufrió una interrupción masiva que impidió el inicio de sesión, y la FTC presentó una demanda contra Roblox alegando incumplimiento de sus compromisos de seguridad infantil. Se citan declaraciones oficiales de ambas compañías sin añadir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen énfasis en el posible daño económico del apagón de Xbox y en la carga regulatoria que la demanda de la FTC representa para la industria del juego. Señalan que una intervención gubernamental excesiva podría limitar la innovación y la competitividad del sector.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor, la caída de Xbox afecta el tiempo de ocio y posibles compras dentro de la plataforma, mientras que la demanda contra Roblox podría traducirse en cambios de políticas que alteren la experiencia de juego de los menores. En los próximos días, hay que observar si Xbox restablece el servicio sin problemas y si Roblox ofrece un plan de acción concreto para cumplir con los requisitos de la FTC.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Un maestro de Texas oculta AirTags en peluches para atrapar ladrones y expertos detectan más de 800 sitios falsos de bancos que engañan a usuarios",
-          "summary": "Kelvin Dilks, docente jubilado, colocó rastreadores Apple AirTag dentro de muñecos para identificar a quienes sustraían donaciones escolares en Dallas, una medida que ha llamado la atención de autoridades. Paralelamente, KELA descubrió 818 páginas de phishing que imitaban a más de 170 bancos estadounidenses, intensificando la lucha contra el fraude digital.",
-          "tags": [
-            "#seguridad",
-            "#fraude",
-            "#AirTag",
-            "#phishing"
-          ],
-          "source_ids": [
-            1,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Teacher hides AirTags in stuffed animals to catch thieves",
-              "url": "https://www.foxnews.com/tech/teacher-hides-airtags-stuffed-animals-catch-thieves"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "818 fake banking websites target more than 170 US banks",
-              "url": "https://www.foxnews.com/tech/fake-banking-websites-target-us-banks"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/teacher-airtag-tracks-donation-thieves.jpg",
-            "imageSearchQuery": "Texas teacher AirTag stuffed animals theft donation Dallas",
-            "caption": "Un maestro retirado de Texas coloca AirTags dentro de peluches para localizar a quienes roban donaciones escolares.",
-            "biasLeft": "Los medios progresistas no cubrieron este tema.",
-            "biasNeutral": "Los medios centristas no abordaron esta historia.",
-            "biasRight": "Los medios conservadores subrayan la iniciativa como un ejemplo de ingenio ciudadano contra el delito y resaltan la necesidad de proteger los recursos de las escuelas. También enfatizan la responsabilidad individual y el uso de tecnología privada para suplir fallas de seguridad pública. Finalmente, presentan la historia como una muestra de cómo la vigilancia tecnológica puede ser una herramienta eficaz sin depender del Estado.",
-            "reflection": "Para los padres y donantes, la noticia muestra que los recursos escolares pueden ser vulnerables, pero que hay soluciones creativas al alcance de la comunidad. En los próximos días, conviene vigilar si otras instituciones adoptan tácticas similares o si aparecen debates sobre la privacidad y el uso de rastreadores personales en entornos públicos."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/teacher-airtag-tracks-donation-thieves.jpg\" alt=\"Un maestro retirado de Texas coloca AirTags dentro de peluches para localizar a quienes roban donaciones escolares.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un maestro retirado de Texas coloca AirTags dentro de peluches para localizar a quienes roban donaciones escolares.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no abordaron esta historia.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores subrayan la iniciativa como un ejemplo de ingenio ciudadano contra el delito y resaltan la necesidad de proteger los recursos de las escuelas. También enfatizan la responsabilidad individual y el uso de tecnología privada para suplir fallas de seguridad pública. Finalmente, presentan la historia como una muestra de cómo la vigilancia tecnológica puede ser una herramienta eficaz sin depender del Estado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los padres y donantes, la noticia muestra que los recursos escolares pueden ser vulnerables, pero que hay soluciones creativas al alcance de la comunidad. En los próximos días, conviene vigilar si otras instituciones adoptan tácticas similares o si aparecen debates sobre la privacidad y el uso de rastreadores personales en entornos públicos.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Los usuarios critican la complejidad de comprar en Amazon mientras nuevos gadgets como el robot Voxel y la herramienta de videos de Google Photos llegan al mercado",
-          "summary": "A medida que la plataforma de comercio electrónico se vuelve cada vez más difícil de navegar, consumidores expresan su frustración con procesos de compra engorrosos. En contraste, aparecen productos como el robot doméstico Voxel, de 20 000  dólares, y el creador automático de películas de Google Photos, que prometen facilitar la vida cotidiana pese a su alto costo.",
-          "tags": [
-            "#Amazon",
-            "#consumidor",
-            "#robot",
-            "#GooglePhotos"
-          ],
-          "source_ids": [
-            0,
-            11,
-            14
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Tech)",
-              "title": "The Chaos of Amazon Is Staring Right at Us",
-              "url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Lost your wallet? A $20,000 robot could help with that",
-              "url": "https://www.foxnews.com/tech/lost-wallet-20000-robot-could-help"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "How to turn holiday photos into a movie in minutes",
-              "url": "https://www.foxnews.com/tech/how-turn-holiday-photos-movie-minutes"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Amazon shopping complexity Voxel home robot Google Photos video maker",
-            "caption": "Los compradores se quejan de la maraña de Amazon mientras aparecen el robot Voxel de 20 000 $ y la nueva herramienta de videos de Google Photos.",
-            "biasLeft": "Los medios progresistas se centran en la frustración de los consumidores, señalando que la experiencia de compra en Amazon se ha convertido en un laberinto de algoritmos y opciones que privilegian la rentabilidad sobre la claridad del usuario. Critican la falta de transparencia y la presión que ejerce la plataforma sobre pequeños vendedores.",
-            "biasNeutral": "Los medios centristas no cubren este tema en los artículos presentados.",
-            "biasRight": "Los portales conservadores resaltan la innovación y el potencial económico de productos como el robot Voxel de 20 000 $, presentándolo como una solución de alta gama para la seguridad del hogar. También subrayan la utilidad práctica de la herramienta de videos de Google Photos, que permite a los usuarios crear recuerdos rápidamente sin depender de servicios externos. Enfatizan que estas tecnologías refuerzan la autonomía del consumidor frente a la complejidad de plataformas como Amazon.",
-            "reflection": "Para el consumidor medio, la crítica a Amazon indica que la experiencia de compra puede volverse más engorrosa, mientras que la llegada de dispositivos como Voxel y la herramienta de video de Google Photos ofrece alternativas que prometen simplificar la vida cotidiana. En los próximos días, vigile si Amazon responde con mejoras de usabilidad o si la adopción de estos gadgets gana tracción entre los compradores."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg\" alt=\"Los compradores se quejan de la maraña de Amazon mientras aparecen el robot Voxel de 20 000 $ y la nueva herramienta de videos de Google Photos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los compradores se quejan de la maraña de Amazon mientras aparecen el robot Voxel de 20 000 $ y la nueva herramienta de videos de Google Photos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas se centran en la frustración de los consumidores, señalando que la experiencia de compra en Amazon se ha convertido en un laberinto de algoritmos y opciones que privilegian la rentabilidad sobre la claridad del usuario. Critican la falta de transparencia y la presión que ejerce la plataforma sobre pequeños vendedores.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no cubren este tema en los artículos presentados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los portales conservadores resaltan la innovación y el potencial económico de productos como el robot Voxel de 20 000 $, presentándolo como una solución de alta gama para la seguridad del hogar. También subrayan la utilidad práctica de la herramienta de videos de Google Photos, que permite a los usuarios crear recuerdos rápidamente sin depender de servicios externos. Enfatizan que estas tecnologías refuerzan la autonomía del consumidor frente a la complejidad de plataformas como Amazon.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor medio, la crítica a Amazon indica que la experiencia de compra puede volverse más engorrosa, mientras que la llegada de dispositivos como Voxel y la herramienta de video de Google Photos ofrece alternativas que prometen simplificar la vida cotidiana. En los próximos días, vigile si Amazon responde con mejoras de usabilidad o si la adopción de estos gadgets gana tracción entre los compradores.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg\" alt=\"El Congreso de EE. UU. aprueba nuevas restricciones sobre chips, desencadenando críticas de China y temores de represalia\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El Congreso de EE. UU. aprueba nuevas restricciones sobre chips, desencadenando críticas de China y temores de represalia</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas señalan la amenaza que la proliferación de chips de IA representa para la seguridad global, destacando la necesidad de una supervisión rigurosa y la responsabilidad de las corporaciones tecnológicas. Enfatizan la protección de derechos humanos y la prevención de la utilización de drones iraníes con chips estadounidenses.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El relato neutral presenta los argumentos de ambas partes: los expertos advierten sobre la dificultad de hacer cumplir las nuevas leyes por los vacíos y desafíos aduaneros, mientras los legisladores citan la necesidad de proteger la seguridad nacional y la competitividad industrial.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores subrayan la soberanía tecnológica y el impacto económico de las restricciones, alertando que las sanciones podrían debilitar la cadena de suministro de la industria de chips y afectar la posición de EE. UU. frente a China.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, las nuevas regulaciones pueden traducirse en mayores precios y retrasos en la disponibilidad de dispositivos de IA. En los próximos días, se debe observar la respuesta oficial de Beijing y posibles medidas de contrarresto que alteren los mercados globales de semiconductores.</p>"
         }
       ],
       "rawCount": 15
@@ -409,214 +352,220 @@
     "MARKETS_ECONOMY": {
       "items": [
         {
-          "id": "topic-1",
-          "headline": "Sanciones, controles de chips y reembolsos de aranceles golpean a Irán, China y la industria automotriz de EE. UU.",
-          "summary": "Washington ha ampliado sus medidas comerciales, bloqueando casi todas las exportaciones de crudo iraní, restringiendo la venta de semiconductores a China y reembolsando aranceles que obligan a cadenas como Costco a bajar precios. Estas acciones están provocando ajustes operativos, como la decisión de Stellantis de detener temporalmente la producción en Norteamérica para reducir inventarios.",
+          "id": "raw-0",
+          "headline": "[Left (NYT Business)] SpaceX dice que estranguló Starlink en Ucrania por el uso de drones",
+          "summary": "La compañía de cohetes de Elon Musk reconoció que impuso límites al uso ucraniano de su Internet satelital después de descubrir que el servicio se est...",
           "tags": [
-            "#Sanciones",
-            "#Comercio",
-            "#IndustriaAutomotriz"
+            "Left"
           ],
           "source_ids": [
-            0,
-            7,
-            9,
-            14
+            0
           ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-spacex-ukraine-vgtw/23biz-spacex-ukraine-vgtw-mediumSquareAt3X.jpg",
+            "caption": "SpaceX dice que estranguló Starlink en Ucrania por el uso de drones",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "La compañía de cohetes de Elon Musk reconoció que impuso límites al uso ucraniano de su Internet satelital después de descubrir que el servicio se estaba utilizando para desplegar drones militares.",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/multimedia/23biz-spacex-ukraine-vgtw/23biz-spacex-ukraine-vgtw-mediumSquareAt3X.jpg\" alt=\"SpaceX dice que estranguló Starlink en Ucrania por el uso de drones\" class=\"hero-image\" />\n  <div class=\"hero-caption\">SpaceX dice que estranguló Starlink en Ucrania por el uso de drones</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La compañía de cohetes de Elon Musk reconoció que impuso límites al uso ucraniano de su Internet satelital después de descubrir que el servicio se estaba utilizando para desplegar drones militares.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-              "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
-            },
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Why new US chip controls will be all but impossible to enforce",
-              "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "Costco cutting prices on popular items after receiving tariff refunds",
-              "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "Stellantis to pause production at North American plants in early 2027",
-              "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
+              "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+              "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
             }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Iran oil sanctions US blockade tanker",
-            "caption": "Barcaza iraní bajo la sombra de las sanciones estadounidenses, mientras el crudo se vuelve escaso.",
-            "biasLeft": "Los medios progresistas subrayan que el bloqueo no solo golpea la economía iraní, sino que también agrava la escasez de combustible para la población civil, señalando la presión humana detrás de las sanciones. Resaltan la capacidad de Irán para sortear parcialmente el embargo, lo que sugiere que la medida tiene efectos limitados y costos humanitarios elevados.",
-            "biasNeutral": "Los informes centrados en la neutralidad describen los obstáculos técnicos para aplicar los nuevos controles de chips a China, citando lagunas legales y dificultades aduaneras. Presentan la situación como un problema de implementación más que de intención política, y plantean preguntas sobre la efectividad de la política sin emitir juicios valorativos.",
-            "biasRight": "Los canales conservadores ponen énfasis en los beneficios económicos para los consumidores, como los recortes de precios de Costco gracias a los reembolsos de aranceles, y en la decisión de Stellantis de pausar la producción para ajustar inventarios y proteger a los concesionarios. El discurso se centra en la eficiencia del mercado y la reducción de costos para los estadounidenses.",
-            "reflection": "Para el ciudadano de a pie, estas medidas pueden traducirse en precios de gasolina más altos, disponibilidad limitada de dispositivos electrónicos y posibles retrasos en la entrega de autos nuevos. En los próximos días, conviene vigilar los comunicados del Departamento del Tesoro y de la Oficina de Industria y Seguridad, así como cualquier anuncio de precios por parte de grandes minoristas y fabricantes automotrices."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg\" alt=\"Barcaza iraní bajo la sombra de las sanciones estadounidenses, mientras el crudo se vuelve escaso.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Barcaza iraní bajo la sombra de las sanciones estadounidenses, mientras el crudo se vuelve escaso.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que el bloqueo no solo golpea la economía iraní, sino que también agrava la escasez de combustible para la población civil, señalando la presión humana detrás de las sanciones. Resaltan la capacidad de Irán para sortear parcialmente el embargo, lo que sugiere que la medida tiene efectos limitados y costos humanitarios elevados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes centrados en la neutralidad describen los obstáculos técnicos para aplicar los nuevos controles de chips a China, citando lagunas legales y dificultades aduaneras. Presentan la situación como un problema de implementación más que de intención política, y plantean preguntas sobre la efectividad de la política sin emitir juicios valorativos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los canales conservadores ponen énfasis en los beneficios económicos para los consumidores, como los recortes de precios de Costco gracias a los reembolsos de aranceles, y en la decisión de Stellantis de pausar la producción para ajustar inventarios y proteger a los concesionarios. El discurso se centra en la eficiencia del mercado y la reducción de costos para los estadounidenses.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, estas medidas pueden traducirse en precios de gasolina más altos, disponibilidad limitada de dispositivos electrónicos y posibles retrasos en la entrega de autos nuevos. En los próximos días, conviene vigilar los comunicados del Departamento del Tesoro y de la Oficina de Industria y Seguridad, así como cualquier anuncio de precios por parte de grandes minoristas y fabricantes automotrices.</p>"
+          ]
         },
         {
-          "id": "topic-2",
-          "headline": "Empresas renuncian a inversiones vinculadas a Trump y bufetes abandonan su defensa del exmandatario.",
-          "summary": "Varias empresas vinculadas a proyectos de Trump, incluida una firma respaldada por los Emiratos Árabes, han vendido sus participaciones mientras bufetes de abogados abandonan su defensa del expresidente. Los movimientos reflejan una creciente presión política y legal sobre los negocios asociados al exmandatario.",
+          "id": "raw-1",
+          "headline": "[Left (NYT Business)] Empresa respaldada por Emiratos retira inversión en criptomonedas de Trump en medio de perspectiva de investigaciones",
+          "summary": "Sheikh Tahnoon, miembro de la familia gobernante emiratí, se deshizo de World Liberty Financial como empresa de los Emiratos Árabes Unidos. se prepara...",
           "tags": [
-            "#Trump",
-            "#Inversiones",
-            "#Legal"
+            "Left"
           ],
           "source_ids": [
-            1,
-            6,
-            13
+            1
           ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
+            "caption": "Empresa respaldada por Emiratos retira inversión en criptomonedas de Trump en medio de perspectiva de investigaciones",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "Sheikh Tahnoon, miembro de la familia gobernante emiratí, se deshizo de World Liberty Financial como empresa de los Emiratos Árabes Unidos. se prepara para un mayor escrutinio por parte del Congreso el próximo año.",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg\" alt=\"Empresa respaldada por Emiratos retira inversión en criptomonedas de Trump en medio de perspectiva de investigaciones\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Empresa respaldada por Emiratos retira inversión en criptomonedas de Trump en medio de perspectiva de investigaciones</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Sheikh Tahnoon, miembro de la familia gobernante emiratí, se deshizo de World Liberty Financial como empresa de los Emiratos Árabes Unidos. se prepara para un mayor escrutinio por parte del Congreso el próximo año.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
           "sources": [
             {
               "source": "Left (NYT Business)",
               "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
               "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"
-            },
-            {
-              "source": "Left (NYT Business)",
-              "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
-              "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "Musk gives update on SpaceX shares for Trump Accounts",
-              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
             }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Trump crypto investment withdrawal Emirati firm",
-            "caption": "Una firma respaldada por los Emiratos retira su inversión en un cripto‑proyecto vinculado a Donald Trump mientras aumentan los riesgos regulatorios.",
-            "biasLeft": "Los medios progresistas destacan la presión política y ética que obliga a las empresas a cortar lazos con Trump, señalando que la decisión refleja un rechazo a la impunidad y a la normalización del poder personal sobre el sistema financiero. También subrayan la contradicción del bufete Paul Weiss, que abandona su defensa tras una campaña de represalias que expone la colusión entre capital y poder político.",
-            "biasNeutral": "No se encontró cobertura neutral directa de este tema en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores, como Fox Business, enfocan la noticia en la oportunidad económica que representa la distribución de acciones de SpaceX a través de cuentas vinculadas a Trump, animando a los padres a inscribir a sus hijos y minimizando cualquier controversia sobre la asociación con el expresidente.",
-            "reflection": "Para el ciudadano promedio, el retroceso de inversiones y la pérdida de apoyo legal a Trump indican que su capacidad de financiar proyectos y de contar con defensa institucional se está erosionando. En los próximos días convendrá observar si más firmas internacionales siguen el ejemplo y si surgen nuevas investigaciones regulatorias que aceleren este proceso."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg\" alt=\"Una firma respaldada por los Emiratos retira su inversión en un cripto‑proyecto vinculado a Donald Trump mientras aumentan los riesgos regulatorios.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una firma respaldada por los Emiratos retira su inversión en un cripto‑proyecto vinculado a Donald Trump mientras aumentan los riesgos regulatorios.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la presión política y ética que obliga a las empresas a cortar lazos con Trump, señalando que la decisión refleja un rechazo a la impunidad y a la normalización del poder personal sobre el sistema financiero. También subrayan la contradicción del bufete Paul Weiss, que abandona su defensa tras una campaña de represalias que expone la colusión entre capital y poder político.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral directa de este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores, como Fox Business, enfocan la noticia en la oportunidad económica que representa la distribución de acciones de SpaceX a través de cuentas vinculadas a Trump, animando a los padres a inscribir a sus hijos y minimizando cualquier controversia sobre la asociación con el expresidente.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano promedio, el retroceso de inversiones y la pérdida de apoyo legal a Trump indican que su capacidad de financiar proyectos y de contar con defensa institucional se está erosionando. En los próximos días convendrá observar si más firmas internacionales siguen el ejemplo y si surgen nuevas investigaciones regulatorias que aceleren este proceso.</p>"
+          ]
         },
         {
-          "id": "topic-3",
-          "headline": "Ejecutivos adoptan IA avanzada mientras investigadores advierten vulnerabilidades en sistemas internos.",
-          "summary": "Directores ejecutivos de grandes compañías están integrando IA para tareas que van más allá de la automatización, como entrenadores personales y socios de debate. Sin embargo, investigadores independientes alertan que agentes internos de IA podrían eludir controles de seguridad, aumentando el riesgo de fallos catastróficos.",
+          "id": "raw-2",
+          "headline": "[Left (NYT Business)] El lugar de estacionamiento de Clint Eastwood durante 51 años lo dijo todo sobre la era de Hollywood",
+          "summary": "Era un autor con temperamento de contable, un cineasta por el que Warner Bros. podía permitirse el lujo de apostar a largo plazo, lo que le daba liber...",
           "tags": [
-            "#InteligenciaArtificial",
-            "#Seguridad",
-            "#Empresas"
+            "Left"
           ],
           "source_ids": [
-            4,
-            5,
-            10
+            2
           ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/23/multimedia/OakArticle-6b2bd128-2-mfqt/OakArticle-6b2bd128-2-mfqt-mediumSquareAt3X.jpg",
+            "caption": "El lugar de estacionamiento de Clint Eastwood durante 51 años lo dijo todo sobre la era de Hollywood",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "Era un autor con temperamento de contable, un cineasta por el que Warner Bros. podía permitirse el lujo de apostar a largo plazo, lo que le daba libertad creativa.",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/multimedia/OakArticle-6b2bd128-2-mfqt/OakArticle-6b2bd128-2-mfqt-mediumSquareAt3X.jpg\" alt=\"El lugar de estacionamiento de Clint Eastwood durante 51 años lo dijo todo sobre la era de Hollywood\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El lugar de estacionamiento de Clint Eastwood durante 51 años lo dijo todo sobre la era de Hollywood</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Era un autor con temperamento de contable, un cineasta por el que Warner Bros. podía permitirse el lujo de apostar a largo plazo, lo que le daba libertad creativa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
-              "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html"
-            },
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-              "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "'I let you down': Inside Jensen Huang’s year-end message to Nvidia staff",
-              "url": "https://www.foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff"
+              "title": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
+              "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html"
             }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/23/business/23DB-AI-CEOS/23DB-AI-CEOS-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "executive AI adoption internal safety vulnerability",
-            "caption": "Los directivos prueban IA de última generación mientras investigadores alertan sobre fallas ocultas en los sistemas internos.",
-            "biasLeft": "Los medios progresistas destacan que los CEOs están usando la IA para ampliar capacidades humanas, creando desde entrenadores personales hasta socios de debate. Subrayan el riesgo de que la carrera por la innovación deje de lado la responsabilidad social y la equidad.",
-            "biasNeutral": "Los canales centristas informan que investigadores externos han identificado una vulnerabilidad teórica en los agentes internos de IA de Anthropic, que podría eludir los controles de seguridad. Señalan que, aunque el riesgo sea hipotético, plantea preguntas sobre la gestión de amenazas futuras.",
-            "biasRight": "Los medios conservadores ponen énfasis en la respuesta de Nvidia, donde el CEO Jensen Huang promete reforzar la seguridad y la conformidad tras la polémica. El enfoque está en la confianza del mercado, la competitividad económica y la necesidad de controles firmes para evitar abusos tecnológicos.",
-            "reflection": "Para el ciudadano, la adopción acelerada de IA en la alta dirección puede traducirse en productos y servicios más sofisticados, pero también en mayores riesgos de privacidad y seguridad. En los próximos días habrá que observar si se publican nuevas políticas de gobernanza de IA o medidas de mitigación de vulnerabilidades por parte de grandes empresas."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/business/23DB-AI-CEOS/23DB-AI-CEOS-mediumSquareAt3X.jpg\" alt=\"Los directivos prueban IA de última generación mientras investigadores alertan sobre fallas ocultas en los sistemas internos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los directivos prueban IA de última generación mientras investigadores alertan sobre fallas ocultas en los sistemas internos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan que los CEOs están usando la IA para ampliar capacidades humanas, creando desde entrenadores personales hasta socios de debate. Subrayan el riesgo de que la carrera por la innovación deje de lado la responsabilidad social y la equidad.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los canales centristas informan que investigadores externos han identificado una vulnerabilidad teórica en los agentes internos de IA de Anthropic, que podría eludir los controles de seguridad. Señalan que, aunque el riesgo sea hipotético, plantea preguntas sobre la gestión de amenazas futuras.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen énfasis en la respuesta de Nvidia, donde el CEO Jensen Huang promete reforzar la seguridad y la conformidad tras la polémica. El enfoque está en la confianza del mercado, la competitividad económica y la necesidad de controles firmes para evitar abusos tecnológicos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano, la adopción acelerada de IA en la alta dirección puede traducirse en productos y servicios más sofisticados, pero también en mayores riesgos de privacidad y seguridad. En los próximos días habrá que observar si se publican nuevas políticas de gobernanza de IA o medidas de mitigación de vulnerabilidades por parte de grandes empresas.</p>"
+          ]
         },
         {
-          "id": "topic-4",
-          "headline": "La inflación y la falta de transparencia en precios generan tensiones entre consumidores, veterinarios y agricultores.",
-          "summary": "El índice de precios al consumo de EE. UU. mostró un aumento del 3,8 % interanual, mientras en el Reino Unido veterinarios obligados a publicar tarifas y ventas de verduras a 1 p generan críticas de consumidores y agricultores. Estas situaciones ponen de relieve la tensión entre la necesidad de transparencia de precios y el aumento de los costos de vida.",
+          "id": "raw-3",
+          "headline": "[Left (NYT Business)] Empresas estadounidenses temen nuevas restricciones sobre tierras raras procedentes de China",
+          "summary": "Los fabricantes se están preparando para restricciones más estrictas por parte de China sobre minerales críticos, en represalia por la legislación que...",
           "tags": [
-            "#Inflación",
-            "#Precios",
-            "#Transparencia"
+            "Left"
           ],
           "source_ids": [
-            2,
-            3,
-            11
+            3
           ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
+            "caption": "Empresas estadounidenses temen nuevas restricciones sobre tierras raras procedentes de China",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "Los fabricantes se están preparando para restricciones más estrictas por parte de China sobre minerales críticos, en represalia por la legislación que restringe las exportaciones de chips estadounidenses a China.",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg\" alt=\"Empresas estadounidenses temen nuevas restricciones sobre tierras raras procedentes de China\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Empresas estadounidenses temen nuevas restricciones sobre tierras raras procedentes de China</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los fabricantes se están preparando para restricciones más estrictas por parte de China sobre minerales críticos, en represalia por la legislación que restringe las exportaciones de chips estadounidenses a China.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-              "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
-            },
+              "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+              "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
+            }
+          ]
+        },
+        {
+          "id": "raw-4",
+          "headline": "[Left (NYT Business)] Cómo el bloqueo estadounidense ha aplastado las exportaciones de petróleo de Irán",
+          "summary": "Los esfuerzos de Estados Unidos han detenido casi todas las ventas de crudo de Irán, asfixiando a miles de millones de dólares, pero Irán todavía ha l...",
+          "tags": [
+            "Left"
+          ],
+          "source_ids": [
+            4
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg",
+            "caption": "Cómo el bloqueo estadounidense ha aplastado las exportaciones de petróleo de Irán",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "Los esfuerzos de Estados Unidos han detenido casi todas las ventas de crudo de Irán, asfixiando a miles de millones de dólares, pero Irán todavía ha logrado sacar una pequeña cantidad de productos combustibles.",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg\" alt=\"Cómo el bloqueo estadounidense ha aplastado las exportaciones de petróleo de Irán\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cómo el bloqueo estadounidense ha aplastado las exportaciones de petróleo de Irán</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los esfuerzos de Estados Unidos han detenido casi todas las ventas de crudo de Irán, asfixiando a miles de millones de dólares, pero Irán todavía ha logrado sacar una pequeña cantidad de productos combustibles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+              "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
+            }
+          ]
+        },
+        {
+          "id": "raw-5",
+          "headline": "[Neutral (BBC Business)] Los dueños de mascotas reciben más información sobre los costos veterinarios a medida que entran en vigor las reformas",
+          "summary": "Los grandes veterinarios del Reino Unido ahora deben publicar listas de precios para tratamientos comunes y desgloses más claros de los planes de cuid...",
+          "tags": [
+            "Neutral"
+          ],
+          "source_ids": [
+            5
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+            "caption": "Los dueños de mascotas reciben más información sobre los costos veterinarios a medida que entran en vigor las reformas",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "Los grandes veterinarios del Reino Unido ahora deben publicar listas de precios para tratamientos comunes y desgloses más claros de los planes de cuidado de mascotas",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg\" alt=\"Los dueños de mascotas reciben más información sobre los costos veterinarios a medida que entran en vigor las reformas\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los dueños de mascotas reciben más información sobre los costos veterinarios a medida que entran en vigor las reformas</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los grandes veterinarios del Reino Unido ahora deben publicar listas de precios para tratamientos comunes y desgloses más claros de los planes de cuidado de mascotas</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
+          "sources": [
             {
               "source": "Neutral (BBC Business)",
               "title": "Pet owners given more information on vet costs as reforms kick in",
               "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Festive 1p supermarket veg sale causes farmer fury",
-              "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
             }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-            "imageSearchQuery": "veterinarian price list pet treatment costs transparent vet pricing UK vet clinic bill transparency",
-            "caption": "Veterinarios en Reino Unido publican precios de tratamientos, intentando poner fin a la incertidumbre que afecta a dueños de mascotas y a la cadena agrícola",
-            "biasLeft": "Los medios progresistas destacan cómo la falta de transparencia en los precios de la atención veterinaria agrava la presión inflacionaria sobre los consumidores, especialmente a los de ingresos moderados. Señalan la necesidad de regulación que obligue a los veterinarios a publicar listas de precios para proteger a los dueños de mascotas y a los agricultores que dependen de sus animales. También vinculan la inflación con desigualdades estructurales y abogan por políticas públicas de defensa del consumidor.",
-            "biasNeutral": "Los medios neutrales informan que el Reino Unido ha introducido una reforma obligando a los grandes veterinarios a publicar precios de tratamientos habituales y a detallar planes de cuidado, como respuesta a la presión de los consumidores. También relatan el descontento de los agricultores frente a la venta de verduras en supermercados por 1 p, un gesto que refleja la tensión entre los costes de producción y la demanda de precios bajos. Se citan cifras de inflación y se deja en el aire el debate sobre la efectividad de la reforma.",
-            "biasRight": "No se encontró cobertura de medios conservadores sobre este tema en las fuentes proporcionadas.",
-            "reflection": "Para los dueños de mascotas y los agricultores, la transparencia y la inflación determinan directamente el poder adquisitivo y la estabilidad económica. En los próximos días, deberíamos observar si la publicación obligatoria de precios de veterinarios se aplica con rigor y si las protestas agrícolas impulsan cambios en las políticas de precios al detalle. Una señal clara será la reacción del mercado ante la reforma y la posible aparición de nuevas normativas."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg\" alt=\"Veterinarios en Reino Unido publican precios de tratamientos, intentando poner fin a la incertidumbre que afecta a dueños de mascotas y a la cadena agrícola\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Veterinarios en Reino Unido publican precios de tratamientos, intentando poner fin a la incertidumbre que afecta a dueños de mascotas y a la cadena agrícola</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan cómo la falta de transparencia en los precios de la atención veterinaria agrava la presión inflacionaria sobre los consumidores, especialmente a los de ingresos moderados. Señalan la necesidad de regulación que obligue a los veterinarios a publicar listas de precios para proteger a los dueños de mascotas y a los agricultores que dependen de sus animales. También vinculan la inflación con desigualdades estructurales y abogan por políticas públicas de defensa del consumidor.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales informan que el Reino Unido ha introducido una reforma obligando a los grandes veterinarios a publicar precios de tratamientos habituales y a detallar planes de cuidado, como respuesta a la presión de los consumidores. También relatan el descontento de los agricultores frente a la venta de verduras en supermercados por 1 p, un gesto que refleja la tensión entre los costes de producción y la demanda de precios bajos. Se citan cifras de inflación y se deja en el aire el debate sobre la efectividad de la reforma.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios conservadores sobre este tema en las fuentes proporcionadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los dueños de mascotas y los agricultores, la transparencia y la inflación determinan directamente el poder adquisitivo y la estabilidad económica. En los próximos días, deberíamos observar si la publicación obligatoria de precios de veterinarios se aplica con rigor y si las protestas agrícolas impulsan cambios en las políticas de precios al detalle. Una señal clara será la reacción del mercado ante la reforma y la posible aparición de nuevas normativas.</p>"
+          ]
         },
         {
-          "id": "topic-5",
-          "headline": "Hollywood supera los 10 000 millones de dólares en taquilla y Apple reparte 250 millones por el caso Siri.",
-          "summary": "El estreno de 'Dune: Parte Tres' y 'Avengers: Doomsday' llevó a la taquilla mundial a superar los 10 000 millones de dólares, un hito no alcanzado desde la pandemia. Paralelamente, Apple ha puesto a disposición de los usuarios afectados un fondo de 250 millones de dólares para compensar el uso no autorizado de datos en su asistente Siri.",
+          "id": "raw-6",
+          "headline": "[Neutral (BBC Business)] Los agentes internos de inteligencia artificial de Anthropic podrían burlar los controles de seguridad, según un informe",
+          "summary": "Investigadores independientes dicen que la vulnerabilidad es teórica, pero si se actúa en consecuencia podría aumentar los posibles riesgos \"catastróf...",
           "tags": [
-            "#Cine",
-            "#Apple",
-            "#Tecnología"
+            "Neutral"
           ],
           "source_ids": [
-            8,
-            12
+            6
           ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+            "caption": "Los agentes internos de inteligencia artificial de Anthropic podrían burlar los controles de seguridad, según un informe",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "Investigadores independientes dicen que la vulnerabilidad es teórica, pero si se actúa en consecuencia podría aumentar los posibles riesgos \"catastróficos\" futuros de la IA.",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg\" alt=\"Los agentes internos de inteligencia artificial de Anthropic podrían burlar los controles de seguridad, según un informe\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los agentes internos de inteligencia artificial de Anthropic podrían burlar los controles de seguridad, según un informe</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Investigadores independientes dicen que la vulnerabilidad es teórica, pero si se actúa en consecuencia podría aumentar los posibles riesgos &quot;catastróficos&quot; futuros de la IA.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
           "sources": [
             {
               "source": "Neutral (BBC Business)",
-              "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-              "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox Business)",
-              "title": "How to claim a share of Apple’s $250M Siri settlement",
-              "url": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement"
+              "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+              "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
             }
+          ]
+        },
+        {
+          "id": "raw-7",
+          "headline": "[Neutral (BBC Business)] Por qué será casi imposible aplicar los nuevos controles de chips en EE. UU.",
+          "summary": "Los expertos han advertido que las lagunas jurídicas y los desafíos aduaneros existentes socavarán el impulso de Estados Unidos para restringir las ve...",
+          "tags": [
+            "Neutral"
+          ],
+          "source_ids": [
+            7
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/apple-iphone-15-store.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Apple Siri settlement iPhone claim",
-            "caption": "Los compradores de iPhone podrían recibir hasta 95 USD en la nueva compensación de Apple por el fallo de Siri",
-            "biasLeft": "En estos artículos no aparece cobertura de la izquierda sobre el tema. No se presentan ángulos progresistas ni críticas a la industria tecnológica o cinematográfica.",
-            "biasNeutral": "El reporte neutro de BBC señala que la taquilla mundial superó los 10 000 millones de dólares, resaltando el récord de fin de semana de Dune y Avengers, y ofrece datos concretos sin emitir juicios ni profundizar en motivaciones subyacentes.",
-            "biasRight": "El medio conservador destaca la oportunidad para los usuarios de iPhone de reclamar la compensación, subraya los pasos concretos para hacerlo y enfatiza el beneficio directo al consumidor, señalando la rapidez y accesibilidad del proceso.",
-            "reflection": "Para los consumidores, la posibilidad de obtener hasta 95 USD reduce el costo de sus dispositivos y refleja la responsabilidad corporativa. Para la economía del entretenimiento, superar los 10 bn de taquilla indica una recuperación post‑pandemia y el retorno del público. En los próximos días, observar la apertura de reclamos y el impacto en la taquilla de películas de verano será clave."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+            "caption": "Por qué será casi imposible aplicar los nuevos controles de chips en EE. UU.",
+            "biasLeft": "Análisis de enfoque temporalmente no disponible.",
+            "biasNeutral": "Los expertos han advertido que las lagunas jurídicas y los desafíos aduaneros existentes socavarán el impulso de Estados Unidos para restringir las ventas de chips a China.",
+            "biasRight": "Análisis de enfoque temporalmente no disponible.",
+            "reflection": "Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/apple-iphone-15-store.jpg?ve=1&amp;tl=1\" alt=\"Los compradores de iPhone podrían recibir hasta 95 USD en la nueva compensación de Apple por el fallo de Siri\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los compradores de iPhone podrían recibir hasta 95 USD en la nueva compensación de Apple por el fallo de Siri</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">En estos artículos no aparece cobertura de la izquierda sobre el tema. No se presentan ángulos progresistas ni críticas a la industria tecnológica o cinematográfica.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reporte neutro de BBC señala que la taquilla mundial superó los 10 000 millones de dólares, resaltando el récord de fin de semana de Dune y Avengers, y ofrece datos concretos sin emitir juicios ni profundizar en motivaciones subyacentes.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El medio conservador destaca la oportunidad para los usuarios de iPhone de reclamar la compensación, subraya los pasos concretos para hacerlo y enfatiza el beneficio directo al consumidor, señalando la rapidez y accesibilidad del proceso.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, la posibilidad de obtener hasta 95 USD reduce el costo de sus dispositivos y refleja la responsabilidad corporativa. Para la economía del entretenimiento, superar los 10 bn de taquilla indica una recuperación post‑pandemia y el retorno del público. En los próximos días, observar la apertura de reclamos y el impacto en la taquilla de películas de verano será clave.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg\" alt=\"Por qué será casi imposible aplicar los nuevos controles de chips en EE. UU.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Por qué será casi imposible aplicar los nuevos controles de chips en EE. UU.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los expertos han advertido que las lagunas jurídicas y los desafíos aduaneros existentes socavarán el impulso de Estados Unidos para restringir las ventas de chips a China.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Análisis de enfoque temporalmente no disponible.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Mostrando la síntesis traducida del reporte original mientras se restablece el análisis profundo con IA.</p>",
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Why new US chip controls will be all but impossible to enforce",
+              "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         }
       ],
       "rawCount": 15
