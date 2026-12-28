@@ -1,34 +1,106 @@
 {
-  "last_updated": "2026-12-28T05:00:13.542Z",
+  "last_updated": "2026-12-28T15:44:12.728Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "EE.UU. aprueba ley que limita exportaciones de chips de IA mientras Taiwán se consolida como eje clave de la seguridad estadounidense",
-          "summary": "El Congreso aprobó una norma que restringe la venta de procesadores de inteligencia artificial a China, una medida que, según el expresidente, dañará las relaciones bilaterales pero seguirá adelante sin su firma. Al mismo tiempo, expertos destacan que la posición estratégica de Taiwán en la fabricación de semiconductores es esencial para la defensa y la economía de Estados Unidos, y Singapur investigó un escándalo de contrabando de chips de Nvidia.",
+          "headline": "EE. UU. lanza ataque militar contra Cuba tras presiones de Trump",
+          "summary": "El presidente Donald Trump autorizó una operación aérea contra instalaciones cubanas, alegando la presencia de armas. El movimiento eleva la tensión en la región y plantea dudas sobre la respuesta internacional.",
           "tags": [
-            "#tecnología",
             "#EEUU",
-            "#Taiwán",
-            "#China"
+            "#Cuba",
+            "#seguridad"
           ],
           "source_ids": [
             0,
-            1,
-            8
+            6
           ],
           "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba",
+              "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+              "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-promo-930am-et/28cuba-live-carousel-0-new-plkw-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "US strike Cuba Trump 2026 military operation",
+            "caption": "Aviones estadounidenses sobrevuela La Habana mientras la población cubana observa con incertidumbre la nueva ofensiva de Washington.",
+            "biasLeft": "Los medios progresistas subrayan la falta de claridad sobre la amenaza real que representaban los supuestos arsenales cubanos y cuestionan la justificación del ataque. Además, insisten en el posible costo humano y en la vulnerabilidad de la población civil ante un conflicto externo.",
+            "biasNeutral": "No se encontró cobertura neutral en los artículos suministrados.",
+            "biasRight": "Los medios conservadores destacan la presión prolongada de Trump sobre el régimen cubano y presentan la operación como una respuesta necesaria a la supuesta acumulación de armas. Resaltan la urgencia de restaurar la seguridad y la soberanía en la región, citando la desesperación de los opositores cubanos ante los apagones.",
+            "reflection": "Este hecho afecta a los ciudadanos porque podría desencadenar una escalada que altere la seguridad y la economía en el Caribe, impactando viajes, comercio y migración. En los próximos días, hay que vigilar los comunicados oficiales de EE. UU. y Cuba, así como cualquier movimiento diplomático o sanción que indique la dirección del conflicto."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-promo-930am-et/28cuba-live-carousel-0-new-plkw-mediumSquareAt3X.jpg\" alt=\"Aviones estadounidenses sobrevuela La Habana mientras la población cubana observa con incertidumbre la nueva ofensiva de Washington.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Aviones estadounidenses sobrevuela La Habana mientras la población cubana observa con incertidumbre la nueva ofensiva de Washington.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la falta de claridad sobre la amenaza real que representaban los supuestos arsenales cubanos y cuestionan la justificación del ataque. Además, insisten en el posible costo humano y en la vulnerabilidad de la población civil ante un conflicto externo.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la presión prolongada de Trump sobre el régimen cubano y presentan la operación como una respuesta necesaria a la supuesta acumulación de armas. Resaltan la urgencia de restaurar la seguridad y la soberanía en la región, citando la desesperación de los opositores cubanos ante los apagones.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este hecho afecta a los ciudadanos porque podría desencadenar una escalada que altere la seguridad y la economía en el Caribe, impactando viajes, comercio y migración. En los próximos días, hay que vigilar los comunicados oficiales de EE. UU. y Cuba, así como cualquier movimiento diplomático o sanción que indique la dirección del conflicto.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Exiliada Sheikh Hasina intenta regresar a Bangladesh y se topa con obstáculo",
+          "summary": "La expresidenta, perseguida por una sentencia de muerte, llegó a la frontera pero no pudo cruzar al país. Su intento subraya la persistente inestabilidad política en Bangladesh.",
+          "tags": [
+            "#Bangladesh",
+            "#SheikhHasina",
+            "#exilio"
+          ],
+          "source_ids": [
+            2,
+            3
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+              "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+              "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Sheikh Hasina border crossing exile Bangladesh 2024",
+            "caption": "Sheikh Hasina, de 79 años, llega al puesto fronterizo de Banglabandha bajo vítores, pero las autoridades le impiden entrar a Bangladesh.",
+            "biasLeft": "Los medios progresistas resaltan la dimensión humanitaria de la fuga de Hasina y la presión de los movimientos estudiantiles que derrocaron al gobierno. Subrayan la \"fanfarria\" como muestra de apoyo popular y critican la falta de garantías democráticas que la obligaron a exiliarse.",
+            "biasNeutral": "Los informes neutros se centran en los hechos: Hasina, condenada a muerte en su contra, intentó cruzar la frontera y fue rechazada. Señalan su promesa de volver y la incertidumbre legal que rodea su situación.",
+            "biasRight": "No se dispone de cobertura de medios conservadores sobre este episodio en los artículos proporcionados.",
+            "reflection": "Este incidente muestra cuán frágil es la estabilidad política de Bangladesh y cuán delicadas son sus relaciones con India. En los próximos días, vigile los comunicados oficiales de ambos gobiernos y cualquier movimiento de seguridad en la frontera que pueda abrir o cerrar la puerta a un regreso de Hasina."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-mediumSquareAt3X.jpg\" alt=\"Sheikh Hasina, de 79 años, llega al puesto fronterizo de Banglabandha bajo vítores, pero las autoridades le impiden entrar a Bangladesh.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Sheikh Hasina, de 79 años, llega al puesto fronterizo de Banglabandha bajo vítores, pero las autoridades le impiden entrar a Bangladesh.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la dimensión humanitaria de la fuga de Hasina y la presión de los movimientos estudiantiles que derrocaron al gobierno. Subrayan la &quot;fanfarria&quot; como muestra de apoyo popular y critican la falta de garantías democráticas que la obligaron a exiliarse.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutros se centran en los hechos: Hasina, condenada a muerte en su contra, intentó cruzar la frontera y fue rechazada. Señalan su promesa de volver y la incertidumbre legal que rodea su situación.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se dispone de cobertura de medios conservadores sobre este episodio en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este incidente muestra cuán frágil es la estabilidad política de Bangladesh y cuán delicadas son sus relaciones con India. En los próximos días, vigile los comunicados oficiales de ambos gobiernos y cualquier movimiento de seguridad en la frontera que pueda abrir o cerrar la puerta a un regreso de Hasina.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Trump rechaza firmar proyecto que limita exportaciones de chips de IA a China y niega que Taiwán sea parte de China",
+          "summary": "El expresidente argumentó que la medida dañaría la relación con Pekín, aunque permite su avance sin su firma. El debate destaca la rivalidad tecnológica entre EE. UU. y China y la sensibilidad sobre la soberanía de Taiwán.",
+          "tags": [
+            "#EEUU",
+            "#China",
+            "#Taiwán",
+            "#chipsIA"
+          ],
+          "source_ids": [
+            4,
+            5,
+            12
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+              "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+            },
             {
               "source": "Neutral (BBC)",
               "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
               "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
             },
             {
               "source": "Right (Fox)",
@@ -38,65 +110,27 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-            "imageSearchQuery": "US AI chip export restrictions Taiwan semiconductor security",
-            "caption": "Trump se niega a firmar la ley que restringe los chips de IA mientras Taiwán se consolida como eje clave de la seguridad estadounidense.",
-            "biasLeft": "Los artículos proporcionados no incluyen cobertura de medios progresistas sobre este tema.",
-            "biasNeutral": "Los medios neutrales informan que el Congreso aprobó una ley que limita la exportación de chips de IA y que el presidente Donald Trump se negó a firmarla, advirtiendo que dañará la relación con China. También presentan datos sobre el caso de Singapur y el escándalo de Nvidia sin añadir juicios de valor.",
-            "biasRight": "Los analistas conservadores destacan que la restricción protege la ventaja tecnológica de EE.UU. y que Taiwan, al liderar la fabricación de semiconductores avanzados, es esencial para la defensa nacional frente a la expansión militar china.",
-            "reflection": "Para el ciudadano, la medida podría encarecer los dispositivos que dependen de IA y alterar la cadena de suministro tecnológica. En los próximos días habrá que vigilar si se añaden sanciones a China o se refuerza la cooperación con Taiwán como señal de la política de seguridad estadounidense."
+            "imageSearchQuery": "Trump AI chip export bill Taiwan China",
+            "caption": "Trump se niega a firmar el proyecto que limitaría la exportación de chips de IA a China y afirma que Taiwán no forma parte de China.",
+            "biasLeft": "Los medios progresistas resaltan la protesta de Taiwán contra la descripción de la isla como parte de China y describen el proyecto de restricción de chips como una amenaza para la seguridad regional y los derechos de los taiwaneses.",
+            "biasNeutral": "Los medios centristas se limitan a informar que Trump dice que la ley dañaría la relación con China, pero que permitirá su paso sin su firma, enfatizando la ausencia de un veto presidencial.",
+            "biasRight": "Los conservadores subrayan la importancia estratégica y económica de Taiwán en la fabricación de semiconductores avanzados y su papel en la seguridad nacional de EE. UU., presentando la postura de Trump como defensa de los intereses estadounidenses.",
+            "reflection": "Para la gente común, la decisión indica que las restricciones a la exportación de tecnología de IA podrían seguir adelante, lo que influirá en el precio y disponibilidad de productos electrónicos. En los próximos días convendrá seguir la votación del Congreso y la reacción de las compañías de chips y los mercados financieros."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg\" alt=\"Trump se niega a firmar la ley que restringe los chips de IA mientras Taiwán se consolida como eje clave de la seguridad estadounidense.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump se niega a firmar la ley que restringe los chips de IA mientras Taiwán se consolida como eje clave de la seguridad estadounidense.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos proporcionados no incluyen cobertura de medios progresistas sobre este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales informan que el Congreso aprobó una ley que limita la exportación de chips de IA y que el presidente Donald Trump se negó a firmarla, advirtiendo que dañará la relación con China. También presentan datos sobre el caso de Singapur y el escándalo de Nvidia sin añadir juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los analistas conservadores destacan que la restricción protege la ventaja tecnológica de EE.UU. y que Taiwan, al liderar la fabricación de semiconductores avanzados, es esencial para la defensa nacional frente a la expansión militar china.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano, la medida podría encarecer los dispositivos que dependen de IA y alterar la cadena de suministro tecnológica. En los próximos días habrá que vigilar si se añaden sanciones a China o se refuerza la cooperación con Taiwán como señal de la política de seguridad estadounidense.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg\" alt=\"Trump se niega a firmar el proyecto que limitaría la exportación de chips de IA a China y afirma que Taiwán no forma parte de China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump se niega a firmar el proyecto que limitaría la exportación de chips de IA a China y afirma que Taiwán no forma parte de China.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la protesta de Taiwán contra la descripción de la isla como parte de China y describen el proyecto de restricción de chips como una amenaza para la seguridad regional y los derechos de los taiwaneses.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se limitan a informar que Trump dice que la ley dañaría la relación con China, pero que permitirá su paso sin su firma, enfatizando la ausencia de un veto presidencial.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los conservadores subrayan la importancia estratégica y económica de Taiwán en la fabricación de semiconductores avanzados y su papel en la seguridad nacional de EE. UU., presentando la postura de Trump como defensa de los intereses estadounidenses.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, la decisión indica que las restricciones a la exportación de tecnología de IA podrían seguir adelante, lo que influirá en el precio y disponibilidad de productos electrónicos. En los próximos días convendrá seguir la votación del Congreso y la reacción de las compañías de chips y los mercados financieros.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "El nuevo gobierno israelí enfrenta protestas internas y lanza el primer ataque aéreo contra un alto comandante de Hezbolá",
-          "summary": "Tras la reciente formación del gabinete de Gadi Eisenkot, la oposición liderada por el anterior primer ministro ha intensificado las manifestaciones y la presión política. En respuesta a la escalada de violencia, las Fuerzas de Defensa de Israel realizaron un bombardeo que alcanzó al jefe de Estado Mayor de Hezbolá cerca del Líbano, marcando su primer golpe directo a la organización desde la toma de posesión del poder.",
-          "tags": [
-            "#Israel",
-            "#Política",
-            "#Seguridad"
-          ],
-          "source_ids": [
-            3,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-              "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-              "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg",
-            "imageSearchQuery": "IDF strike Hezbollah chief of staff Bilal Abu Issa Beirut 2026",
-            "caption": "El ejército israelí lanza su primer bombardeo contra Bilal Abu Issa, jefe del Estado Mayor de Hezbolá, mientras estallan protestas en Jerusalén.",
-            "biasLeft": "Los medios progresistas resaltan la oleada de protestas internas como una señal de descontento popular y ponen el foco en la fragilidad del nuevo gobierno de Gadi Eisenkot, cuestionando su promesa de estabilidad tras años de conflicto. Además, insinúan que la agresión contra Hezbolá podría agravar la tensión social dentro de Israel.",
-            "biasNeutral": "En los materiales proporcionados no se incluye ninguna fuente neutral o de estilo informativo sin sesgo; por lo tanto no se puede describir un enfoque centrado.",
-            "biasRight": "Los medios conservadores destacan la acción militar como una medida decisiva para neutralizar la amenaza de Hezbolá y proteger la soberanía israelí. Subrayan que el ataque a Bilal Abu Issa marca una respuesta firme del nuevo gobierno de Eisenkot ante la seguridad nacional. También enfatizan que la operación demuestra la capacidad del IDF para actuar rápidamente bajo el liderazgo recién llegado.",
-            "reflection": "Para la gente común, este doble frente —protestas internas y un ataque militar— indica que la seguridad y la estabilidad política de Israel están en juego. En los próximos días habrá que observar si Hezbolá responde con represalias y cómo evoluciona la presión interna sobre Eisenkot, lo que podría afectar tanto la vida cotidiana como la percepción de seguridad en la región."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg\" alt=\"El ejército israelí lanza su primer bombardeo contra Bilal Abu Issa, jefe del Estado Mayor de Hezbolá, mientras estallan protestas en Jerusalén.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El ejército israelí lanza su primer bombardeo contra Bilal Abu Issa, jefe del Estado Mayor de Hezbolá, mientras estallan protestas en Jerusalén.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la oleada de protestas internas como una señal de descontento popular y ponen el foco en la fragilidad del nuevo gobierno de Gadi Eisenkot, cuestionando su promesa de estabilidad tras años de conflicto. Además, insinúan que la agresión contra Hezbolá podría agravar la tensión social dentro de Israel.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">En los materiales proporcionados no se incluye ninguna fuente neutral o de estilo informativo sin sesgo; por lo tanto no se puede describir un enfoque centrado.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la acción militar como una medida decisiva para neutralizar la amenaza de Hezbolá y proteger la soberanía israelí. Subrayan que el ataque a Bilal Abu Issa marca una respuesta firme del nuevo gobierno de Eisenkot ante la seguridad nacional. También enfatizan que la operación demuestra la capacidad del IDF para actuar rápidamente bajo el liderazgo recién llegado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, este doble frente —protestas internas y un ataque militar— indica que la seguridad y la estabilidad política de Israel están en juego. En los próximos días habrá que observar si Hezbolá responde con represalias y cómo evoluciona la presión interna sobre Eisenkot, lo que podría afectar tanto la vida cotidiana como la percepción de seguridad en la región.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Ucrania utiliza misiles balísticos propios contra objetivos rusos mientras Moscú intensifica ataques a la infraestructura energética y el país despliega operaciones militares en varios continentes",
-          "summary": "El presidente Zelenski anunció que las fuerzas ucranianas emplearon misiles balísticos y de crucero fabricados en el país para golpear una planta estratégica en territorio ruso, describiendo el hecho como un hito tecnológico. Simultáneamente, Rusia llevó a cabo bombardeos nocturnos que dejaron muertos y heridos en zonas como Zaporiyia y Odesa, mientras Ucrania envía unidades especiales y drones a África y Oriente Medio para ampliar su presión sobre Moscú.",
+          "id": "topic-4",
+          "headline": "Ucrania celebra el uso de misiles balísticos propios mientras Rusia intensifica ataques nocturnos",
+          "summary": "El presidente Zelensky informó que sus misiles balísticos y de crucero entraron en operación antes de fin de año, marcando un hito militar. Al mismo tiempo, Moscú lanzó bombardeos que dejaron muertos y heridos, incrementando la presión sobre la población civil.",
           "tags": [
             "#Ucrania",
             "#Rusia",
-            "#Guerra"
+            "#guerra"
           ],
           "source_ids": [
-            6,
-            7,
-            10,
-            12
+            11,
+            13
           ],
           "sources": [
             {
@@ -105,51 +139,64 @@
               "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "Left (NYT)",
-              "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-              "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
-            },
-            {
               "source": "Right (Fox)",
               "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
               "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "How Ukraine Is Fighting Russia Around the World",
-              "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
             }
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-            "imageSearchQuery": "Ukraine ballistic missile strike Russia plant energy infrastructure",
-            "caption": "Zelensky celebra el lanzamiento de misiles balísticos ucranianos contra una planta rusa mientras Moscú intensifica los bombardeos a la red eléctrica del país.",
-            "biasLeft": "Los medios progresistas subrayan el carácter simbólico del misil propio como una victoria tecnológica que estrecha la brecha con Rusia y refuerza la narrativa de resistencia autónoma. Además, destacan la expansión de la guerra ucraniana a varios continentes como muestra de solidaridad internacional contra la agresión rusa.",
-            "biasNeutral": "Los medios centristas informan que Zelensky confirmó el uso operativo de misiles balísticos y de crucero fabricados en Ucrania antes de fin de año, citando datos concretos sin emitir juicios. También mencionan los recientes ataques rusos a la infraestructura energética ucraniana, ofreciendo un panorama equilibrado de ambas partes.",
-            "biasRight": "Los medios conservadores ponen el foco en los ataques nocturnos de Rusia contra la energía y zonas residenciales de Ucrania, resaltando el número de muertos y heridos y llamando a una respuesta firme. No abordan directamente el uso de misiles balísticos ucranianos, pero enfatizan la amenaza a la seguridad y la soberanía nacional.",
-            "reflection": "Para el ciudadano de a pie, el hecho de que Ucrania ya pueda lanzar misiles balísticos propios implica una escalada de capacidades que podría alterar la intensidad del conflicto. En los próximos días habrá que vigilar si Moscú intensifica más los ataques a la energía y si Ucrania responde con nuevos lanzamientos, lo que indicará la dirección de la confrontación."
+            "imageSearchQuery": "Zelensky ballistic missile launch Ukraine",
+            "caption": "Zelensky celebra el primer uso operativo de misiles balísticos fabricados en Ucrania mientras Moscú intensifica bombardeos nocturnos.",
+            "biasLeft": "No hay cobertura de este tema en los artículos proporcionados de medios progresistas.",
+            "biasNeutral": "BBC destaca que Ucrania cumplió su objetivo de desplegar misiles balísticos propios antes de fin de año, centrándose en la capacidad militar y el mensaje de autodependencia.",
+            "biasRight": "Fox subraya los ataques rusos nocturnos que dejaron muertos y heridos, acentuando la amenaza a la seguridad civil y la necesidad de una respuesta firme de Ucrania.",
+            "reflection": "Para la gente, el hecho de que Ucrania ponga en marcha sus propios misiles muestra una mayor autonomía defensiva, lo que puede influir en la percepción de seguridad nacional. En los próximos días, observar si Rusia aumenta la frecuencia o el alcance de sus ataques será clave para anticipar la escalada del conflicto."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg\" alt=\"Zelensky celebra el lanzamiento de misiles balísticos ucranianos contra una planta rusa mientras Moscú intensifica los bombardeos a la red eléctrica del país.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Zelensky celebra el lanzamiento de misiles balísticos ucranianos contra una planta rusa mientras Moscú intensifica los bombardeos a la red eléctrica del país.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el carácter simbólico del misil propio como una victoria tecnológica que estrecha la brecha con Rusia y refuerza la narrativa de resistencia autónoma. Además, destacan la expansión de la guerra ucraniana a varios continentes como muestra de solidaridad internacional contra la agresión rusa.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas informan que Zelensky confirmó el uso operativo de misiles balísticos y de crucero fabricados en Ucrania antes de fin de año, citando datos concretos sin emitir juicios. También mencionan los recientes ataques rusos a la infraestructura energética ucraniana, ofreciendo un panorama equilibrado de ambas partes.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen el foco en los ataques nocturnos de Rusia contra la energía y zonas residenciales de Ucrania, resaltando el número de muertos y heridos y llamando a una respuesta firme. No abordan directamente el uso de misiles balísticos ucranianos, pero enfatizan la amenaza a la seguridad y la soberanía nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, el hecho de que Ucrania ya pueda lanzar misiles balísticos propios implica una escalada de capacidades que podría alterar la intensidad del conflicto. En los próximos días habrá que vigilar si Moscú intensifica más los ataques a la energía y si Ucrania responde con nuevos lanzamientos, lo que indicará la dirección de la confrontación.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg\" alt=\"Zelensky celebra el primer uso operativo de misiles balísticos fabricados en Ucrania mientras Moscú intensifica bombardeos nocturnos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Zelensky celebra el primer uso operativo de misiles balísticos fabricados en Ucrania mientras Moscú intensifica bombardeos nocturnos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No hay cobertura de este tema en los artículos proporcionados de medios progresistas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC destaca que Ucrania cumplió su objetivo de desplegar misiles balísticos propios antes de fin de año, centrándose en la capacidad militar y el mensaje de autodependencia.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox subraya los ataques rusos nocturnos que dejaron muertos y heridos, acentuando la amenaza a la seguridad civil y la necesidad de una respuesta firme de Ucrania.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente, el hecho de que Ucrania ponga en marcha sus propios misiles muestra una mayor autonomía defensiva, lo que puede influir en la percepción de seguridad nacional. En los próximos días, observar si Rusia aumenta la frecuencia o el alcance de sus ataques será clave para anticipar la escalada del conflicto.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Tres tragedias mortales marcan la Navidad: un aplastamiento en un concierto en Camerún, un incendio en un asilo de Brasil y la desvío forzado de un vuelo australiano que dejó a cientos varados",
-          "summary": "En el estadio militar de Ngoa‑Ekelle, Camerún, más de 20.000 personas asistieron a un concierto superando la capacidad del recinto, provocando una avalancha que causó 21 fallecidos. En la misma fecha, un incendio alimentado por cilindros de oxígeno devoró una residencia de ancianos en Porto Belo, Brasil, y un avión de Jetstar fue desviado miles de kilómetros después de incumplir el toque de queda nocturno del aeropuerto de Sídney, dejando a cientos de pasajeros varados durante la noche.",
+          "id": "topic-5",
+          "headline": "Diversas noticias: protestas en Israel, escándalo de chips en Singapur, elecciones estudiantiles en Serbia, revelación de salud mental en Francia y vuelo navideño desviado",
+          "summary": "Mientras manifestantes israelíes atacan a ciudadanos árabes y el ejército israelí golpea a un alto de Hezbolá, Singapur procesa cargos por un presunto contrabando de chips Nvidia. En Serbia, una candidatura estudiantil gana la presidencia, y en Francia un conocido locutor confiesa su trastorno bipolar. Además, un avión de Jetstar fue desviado por el toque de queda del aeropuerto de Sídney, dejando a cientos de pasajeros varados.",
           "tags": [
-            "#Desastres",
-            "#Navidad",
-            "#Seguridad"
+            "#Israel",
+            "#Hezbolá",
+            "#Singapur",
+            "#Nvidia",
+            "#Serbia",
+            "#Francia",
+            "#saludmental",
+            "#viajes"
           ],
           "source_ids": [
-            4,
-            5,
+            1,
+            7,
+            8,
+            9,
+            10,
             14
           ],
           "sources": [
             {
+              "source": "Left (NYT)",
+              "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+              "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+              "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html"
+            },
+            {
               "source": "Neutral (BBC)",
-              "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-              "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Serbia's student-led movement declares victory in presidential election",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
             },
             {
               "source": "Right (Fox)",
@@ -158,62 +205,20 @@
             },
             {
               "source": "Right (Fox)",
-              "title": "Fire rips through retirement home, killing 14 on Christmas Day: report",
-              "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day"
+              "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+              "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Cameroon concert crush Tiakola stadium, Brazil retirement home fire Porto Belo, Jetstar flight curfew diversion Sydney",
-            "caption": "Tres tragedias navideñas – una masacre en un concierto de Camerún, un incendio mortal en un asilo brasileño y un vuelo australiano desviado por el toque de queda – dejaron decenas de muertos y cientos de viajeros varados.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "BBC se centra en los hechos verificables: la sobrecupo del estadio militar de Ngoa‑Ekelle y la detención de los organizadores tras la muerte de 21 personas, sin atribuir culpabilidad directa. Presenta declaraciones oficiales y datos de capacidad.",
-            "biasRight": "Fox enfatiza los fallos operativos y de seguridad: la falta de respeto al toque de queda del aeropuerto de Sydney que obligó a desviar el vuelo, y la culpa de los cilindros de oxígeno en el incendio brasileño, subrayando la negligencia y sus consecuencias económicas.",
-            "reflection": "Estas noticias recuerdan que la falta de planificación y cumplimiento de normas de seguridad puede costar vidas y generar caos para los viajeros; es crucial vigilar las investigaciones sobre el concierto y el incendio, y observar si se revisan las políticas de curfew aéreo en Australia."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Israel protest Arab citizens violence",
+            "caption": "Entre protestas violentas en Israel, un escándalo de chips en Singapur y la victoria estudiantil en Serbia, la jornada muestra tensiones internacionales y confesiones personales.",
+            "biasLeft": "Los medios progresistas ponen el foco en el miedo que sienten los ciudadanos árabes tras los ataques durante las protestas israelíes, subrayando la vulnerabilidad de la minoría y la necesidad de cambios estructurales. También destacan la revelación de Nicolas Demorand sobre su trastorno bipolar como un acto de valentía que ayuda a desestigmatizar la salud mental. No cubren los hechos de Singapur, Serbia o el vuelo navideño.",
+            "biasNeutral": "Los canales neutrales describen con precisión el escándalo de chips en Singapur, indicando la acusación de contrabando y la relación personal con el CEO de Nvidia. En Serbia, informan de los resultados preliminares de la elección estudiantil, citando el 83,7 % de votos y la metodología del sondeo. No abordan la cobertura de la violencia contra árabes en Israel ni el incidente del vuelo.",
+            "biasRight": "Los medios conservadores resaltan la operación militar israelí contra el jefe del Estado Mayor de Hezbolá, enfatizando la amenaza a la seguridad nacional y el liderazgo del nuevo primer ministro. En el caso del vuelo navideño, se centran en la interrupción operativa, el incumplimiento del curfew y el impacto económico para los pasajeros. No tratan la noticia sobre la salud mental de Demorand ni la elección estudiantil serbia.",
+            "reflection": "Para la gente común, estas noticias pueden traducirse en preocupación por la seguridad local, posibles fluctuaciones en el sector tecnológico y una mayor apertura al diálogo sobre salud mental. En los próximos días, habrá que observar si las protestas israelíes se intensifican, cómo evoluciona la investigación del escándalo de chips y si se anuncian nuevas restricciones de curfew para vuelos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg\" alt=\"Tres tragedias navideñas – una masacre en un concierto de Camerún, un incendio mortal en un asilo brasileño y un vuelo australiano desviado por el toque de queda – dejaron decenas de muertos y cientos de viajeros varados.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Tres tragedias navideñas – una masacre en un concierto de Camerún, un incendio mortal en un asilo brasileño y un vuelo australiano desviado por el toque de queda – dejaron decenas de muertos y cientos de viajeros varados.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC se centra en los hechos verificables: la sobrecupo del estadio militar de Ngoa‑Ekelle y la detención de los organizadores tras la muerte de 21 personas, sin atribuir culpabilidad directa. Presenta declaraciones oficiales y datos de capacidad.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox enfatiza los fallos operativos y de seguridad: la falta de respeto al toque de queda del aeropuerto de Sydney que obligó a desviar el vuelo, y la culpa de los cilindros de oxígeno en el incendio brasileño, subrayando la negligencia y sus consecuencias económicas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Estas noticias recuerdan que la falta de planificación y cumplimiento de normas de seguridad puede costar vidas y generar caos para los viajeros; es crucial vigilar las investigaciones sobre el concierto y el incendio, y observar si se revisan las políticas de curfew aéreo en Australia.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Movimientos populares y retos climáticos sacuden a Serbia, Yemen y Perú; estudiantes serbios celebran una victoria electoral, Aden teme una ofensiva y el calor afecta la cosecha de papa peruana",
-          "summary": "En Serbia, la lista liderada por estudiantes obtuvo el 83,7 % de los votos en las elecciones presidenciales, consolidando una protesta juvenil contra la clase política tradicional. Mientras tanto, la ciudad portuaria yemení de Adén vive en alerta ante la proximidad de fuerzas houthi aliadas a Irán, y en Perú, las altas temperaturas han reducido la producción de papas, obligando a restaurantes de Lima a racionar sus acompañamientos antes de la Navidad.",
-          "tags": [
-            "#Política",
-            "#Clima",
-            "#Regiones"
-          ],
-          "source_ids": [
-            2,
-            9,
-            11
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Serbia's student-led movement declares victory in presidential election",
-              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "In Yemen, an Ancient Port City Girds for War",
-              "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-              "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-            "imageSearchQuery": "Serbian student candidate victory, Radomir Saičić, presidential election 2026",
-            "caption": "Estudiantes serbios celebran el triunfo de Radomir Saičić con 83,7 % de votos",
-            "biasLeft": "No se cubrió por medios de izquierda.",
-            "biasNeutral": "El informe presenta resultados preliminares del voto con 83,7 % a favor de Radomir Saičić, sin profundizar en causas ni contextos sociopolíticos. Se menciona únicamente la celebración estudiantil.",
-            "biasRight": "No se cubrió por medios de derecha.",
-            "reflection": "El triunfo de un candidato estudiantil sugiere una posible apertura de las élites políticas a voces jóvenes; los ciudadanos deben viglar si los decretos de esta nueva presidencia favorecen reformas educativas y participación ciudadana. En los próximos días, observar la reacción de los partidos tradicionales y la respuesta a las protestas estudiantiles será clave."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg\" alt=\"Estudiantes serbios celebran el triunfo de Radomir Saičić con 83,7 % de votos\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Estudiantes serbios celebran el triunfo de Radomir Saičić con 83,7 % de votos</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubrió por medios de izquierda.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe presenta resultados preliminares del voto con 83,7 % a favor de Radomir Saičić, sin profundizar en causas ni contextos sociopolíticos. Se menciona únicamente la celebración estudiantil.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió por medios de derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El triunfo de un candidato estudiantil sugiere una posible apertura de las élites políticas a voces jóvenes; los ciudadanos deben viglar si los decretos de esta nueva presidencia favorecen reformas educativas y participación ciudadana. En los próximos días, observar la reacción de los partidos tradicionales y la respuesta a las protestas estudiantiles será clave.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg\" alt=\"Entre protestas violentas en Israel, un escándalo de chips en Singapur y la victoria estudiantil en Serbia, la jornada muestra tensiones internacionales y confesiones personales.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Entre protestas violentas en Israel, un escándalo de chips en Singapur y la victoria estudiantil en Serbia, la jornada muestra tensiones internacionales y confesiones personales.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas ponen el foco en el miedo que sienten los ciudadanos árabes tras los ataques durante las protestas israelíes, subrayando la vulnerabilidad de la minoría y la necesidad de cambios estructurales. También destacan la revelación de Nicolas Demorand sobre su trastorno bipolar como un acto de valentía que ayuda a desestigmatizar la salud mental. No cubren los hechos de Singapur, Serbia o el vuelo navideño.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los canales neutrales describen con precisión el escándalo de chips en Singapur, indicando la acusación de contrabando y la relación personal con el CEO de Nvidia. En Serbia, informan de los resultados preliminares de la elección estudiantil, citando el 83,7 % de votos y la metodología del sondeo. No abordan la cobertura de la violencia contra árabes en Israel ni el incidente del vuelo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la operación militar israelí contra el jefe del Estado Mayor de Hezbolá, enfatizando la amenaza a la seguridad nacional y el liderazgo del nuevo primer ministro. En el caso del vuelo navideño, se centran en la interrupción operativa, el incumplimiento del curfew y el impacto económico para los pasajeros. No tratan la noticia sobre la salud mental de Demorand ni la elección estudiantil serbia.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, estas noticias pueden traducirse en preocupación por la seguridad local, posibles fluctuaciones en el sector tecnológico y una mayor apertura al diálogo sobre salud mental. En los próximos días, habrá que observar si las protestas israelíes se intensifican, cómo evoluciona la investigación del escándalo de chips y si se anuncian nuevas restricciones de curfew para vuelos.</p>"
         }
       ],
       "rawCount": 15
@@ -222,16 +227,16 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Singapur impone sanciones a Nvidia por acusaciones de contrabando de chips y vínculos con exejecutivo",
-          "summary": "El país asiático aplica una multa a la compañía de tecnología tras descubrirse que parte de su negocio de servidores pudo haber facilitado el tráfico de chips restringidos a China. La medida refuerza las tensiones comerciales y pone en riesgo las operaciones de Nvidia en la región.",
+          "headline": "EE. UU. y Singapur investigan una red de contrabando de chips de Nvidia vinculada a Super Micro y compradores chinos",
+          "summary": "Las autoridades descubren que Super Micro habría facilitado la venta de servidores y chips restringidos a clientes en China, mientras Singapur impone cargos por el presunto contrabando. El caso expone vulnerabilidades en la cadena de suministro de semiconductores y plantea riesgos de seguridad nacional.",
           "tags": [
-            "#Singapur",
-            "#Nvidia",
-            "#ContrabandoChips"
+            "#chips",
+            "#seguridadNacional",
+            "#cadenasuministro"
           ],
           "source_ids": [
-            0,
-            4
+            3,
+            7
           ],
           "sources": [
             {
@@ -246,89 +251,35 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-            "imageSearchQuery": "Singapore sanctions Nvidia chip smuggling",
-            "caption": "Singapur impone sanciones a Nvidia tras denuncias de contrabando de chips y vínculos con exejecutivo",
-            "biasLeft": "El artículo del NYT destaca la conexión de Nvidia con Super Micro, que se ha convertido en una vía de contrabando de chips a China. Se subraya la responsabilidad corporativa y la vulnerabilidad de las cadenas de suministro tecnológicas frente a prácticas ilegales. Se critica la falta de supervisión y la complicidad de socios estratégicos.",
-            "biasNeutral": "El informe del BBC describe que Singapur es el primer país en presentar cargos contra Megaspeed por presunto contrabando de chips y la relación con el exejecutivo de Nvidia. Se presentan los hechos y las alegaciones sin emitir juicios, señalando que la investigación sigue en curso y que aún no existen sanciones definitivas.",
-            "biasRight": "Los artículos no incluyen cobertura de medios de tendencia conservadora.",
-            "reflection": "Para consumidores y empresas dependientes de la cadena de suministro de chips, la sanción demuestra que los controles de exportación se están endureciendo y que las corporaciones deben cumplir con normas internacionales. En los próximos días, vale la pena observar las decisiones de la Oficina de Comercio de Singapur y si otras jurisdicciones siguen el mismo rumbo con sanciones adicionales."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Nvidia chip smuggling Singapore Super Micro investigation",
+            "caption": "Autoridades de EE. UU. y Singapur incursionan en una red que habría desviado chips de Nvidia a través de Super Micro hacia compradores chinos.",
+            "biasLeft": "Los medios progresistas destacan cómo Super Micro, aliado histórico de Nvidia, se ha convertido en un punto vulnerable que alimenta el contrabando de chips a China, señalando la falta de supervisión corporativa y el riesgo de fortalecer la capacidad tecnológica del régimen de Pekín.",
+            "biasNeutral": "Los informes neutrales informan que Singapur ha sido el primer país en acusar a Megaspeed en el escándalo de chips Nvidia, describiendo la investigación como centrada en el presunto contrabando y mencionando la relación personal de un ex‑ejecutivo con Jensen Huang, sin emitir juicios.",
+            "biasRight": "Los artículos de la derecha no aparecen entre las fuentes proporcionadas.",
+            "reflection": "Para el ciudadano común, el caso implica posibles interrupciones en la disponibilidad y precios de dispositivos que dependen de los chips Nvidia, y plantea riesgos de seguridad nacional por la transferencia de tecnología avanzada. En los próximos días, habrá que vigilar las decisiones regulatorias de EE. UU. y Singapur y cualquier restricción a las exportaciones de componentes críticos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg\" alt=\"Singapur impone sanciones a Nvidia tras denuncias de contrabando de chips y vínculos con exejecutivo\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Singapur impone sanciones a Nvidia tras denuncias de contrabando de chips y vínculos con exejecutivo</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo del NYT destaca la conexión de Nvidia con Super Micro, que se ha convertido en una vía de contrabando de chips a China. Se subraya la responsabilidad corporativa y la vulnerabilidad de las cadenas de suministro tecnológicas frente a prácticas ilegales. Se critica la falta de supervisión y la complicidad de socios estratégicos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe del BBC describe que Singapur es el primer país en presentar cargos contra Megaspeed por presunto contrabando de chips y la relación con el exejecutivo de Nvidia. Se presentan los hechos y las alegaciones sin emitir juicios, señalando que la investigación sigue en curso y que aún no existen sanciones definitivas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos no incluyen cobertura de medios de tendencia conservadora.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para consumidores y empresas dependientes de la cadena de suministro de chips, la sanción demuestra que los controles de exportación se están endureciendo y que las corporaciones deben cumplir con normas internacionales. En los próximos días, vale la pena observar las decisiones de la Oficina de Comercio de Singapur y si otras jurisdicciones siguen el mismo rumbo con sanciones adicionales.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg\" alt=\"Autoridades de EE. UU. y Singapur incursionan en una red que habría desviado chips de Nvidia a través de Super Micro hacia compradores chinos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Autoridades de EE. UU. y Singapur incursionan en una red que habría desviado chips de Nvidia a través de Super Micro hacia compradores chinos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan cómo Super Micro, aliado histórico de Nvidia, se ha convertido en un punto vulnerable que alimenta el contrabando de chips a China, señalando la falta de supervisión corporativa y el riesgo de fortalecer la capacidad tecnológica del régimen de Pekín.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales informan que Singapur ha sido el primer país en acusar a Megaspeed en el escándalo de chips Nvidia, describiendo la investigación como centrada en el presunto contrabando y mencionando la relación personal de un ex‑ejecutivo con Jensen Huang, sin emitir juicios.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos de la derecha no aparecen entre las fuentes proporcionadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano común, el caso implica posibles interrupciones en la disponibilidad y precios de dispositivos que dependen de los chips Nvidia, y plantea riesgos de seguridad nacional por la transferencia de tecnología avanzada. En los próximos días, habrá que vigilar las decisiones regulatorias de EE. UU. y Singapur y cualquier restricción a las exportaciones de componentes críticos.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Hackers expusieron datos de 2,45 millones de pacientes tras brecha en Quest Diagnostics",
-          "summary": "El laboratorio de pruebas médicas perdió la seguridad de su sistema Quanum durante nueve días, dejando expuestos números de Seguro Social y resultados de análisis. Los afectados deben vigilar su información personal y la empresa debe reforzar la ciberseguridad.",
+          "headline": "La IA pone en jaque la fotografía y el doblaje: imágenes generadas y voces sintéticas amenazan empleos tradicionales",
+          "summary": "Expertos señalan que los algoritmos que crean imágenes y replican voces están transformando la industria visual y audiovisual, provocando temores entre fotógrafos y actores de doblaje. La polémica plantea preguntas sobre derechos de autor y la necesidad de regulación.",
           "tags": [
-            "#QuestDiagnostics",
-            "#BrechaDatos",
-            "#Salud"
+            "#IA",
+            "#cultura",
+            "#derechosdeautor"
           ],
           "source_ids": [
-            3
+            2,
+            11
           ],
           "sources": [
             {
-              "source": "Right (Fox Tech)",
-              "title": "Blood test giant's data breach exposes 2.45 million patients",
-              "url": "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Blood-Test-Photo-3.jpg",
-            "imageSearchQuery": "Quest Diagnostics data breach lab results hackers social security number",
-            "caption": "Hackers revelan la información confidencial de 2.45 millones de pacientes tras una brecha en Quest Diagnostics",
-            "biasLeft": "No cobertura de medios de izquierda sobre este tema aparece en los artículos proporcionados.",
-            "biasNeutral": "No cobertura de medios neutrales sobre este tema aparece en los artículos proporcionados.",
-            "biasRight": "El artículo subraya la magnitud de la brecha de seguridad y la exposición de datos sensibles de los pacientes. Se enfatiza la urgente necesidad de reforzar las medidas de protección informática en Quest Diagnostics. No se menciona impacto económico ni regulaciones futuras.",
-            "reflection": "Para las personas afectadas, la exposición de su SSN y resultados clínicos aumenta el riesgo de robo de identidad y fraude médico. En los próximos días, debemos vigilar si Quest anuncia una compensación o si las autoridades introducen regulaciones más estrictas sobre la protección de datos sanitarios."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Blood-Test-Photo-3.jpg\" alt=\"Hackers revelan la información confidencial de 2.45 millones de pacientes tras una brecha en Quest Diagnostics\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers revelan la información confidencial de 2.45 millones de pacientes tras una brecha en Quest Diagnostics</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No cobertura de medios de izquierda sobre este tema aparece en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No cobertura de medios neutrales sobre este tema aparece en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo subraya la magnitud de la brecha de seguridad y la exposición de datos sensibles de los pacientes. Se enfatiza la urgente necesidad de reforzar las medidas de protección informática en Quest Diagnostics. No se menciona impacto económico ni regulaciones futuras.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas afectadas, la exposición de su SSN y resultados clínicos aumenta el riesgo de robo de identidad y fraude médico. En los próximos días, debemos vigilar si Quest anuncia una compensación o si las autoridades introducen regulaciones más estrictas sobre la protección de datos sanitarios.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "BMW desarrolla silla de ruedas con IA que sube escaleras y recorre 50 km por carga",
-          "summary": "El equipo de diseño de la marca alemana crea un prototipo que, usando patas robóticas y LiDAR, permite a los usuarios subir rampas sin asistencia y alcanzar hasta 20‑24 km/h. El proyecto apunta a mejorar la movilidad independiente para personas con discapacidad.",
-          "tags": [
-            "#BMW",
-            "#IA",
-            "#Movilidad"
-          ],
-          "source_ids": [
-            6
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox Tech)",
-              "title": "BMW design team helps develop stair-climbing AI wheelchair",
-              "url": "https://www.foxnews.com/tech/bmw-design-team-helps-develop-stair-climbing-ai-wheelchair"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-BMW-design-team-helps-develop-stair-climbing-AI-wheelchair.jpg",
-            "imageSearchQuery": "BMW wheelchair stair-climbing AI",
-            "caption": "BMW y PixelWerks presentan una silla de ruedas inteligente que puede subir escaleras y recorrer 80 km con una sola carga.",
-            "biasLeft": "No se menciona cobertura de este tema por medios de izquierda en los artículos analizados.",
-            "biasNeutral": "No se menciona cobertura neutral en los artículos analizados.",
-            "biasRight": "El artículo destaca la innovación tecnológica de BMW, subrayando la eficiencia y la autonomía del modelo. Se resalta el potencial de la silla para mejorar la calidad de vida de usuarios con movilidad reducida y la oportunidad de generar empleo en la industria de dispositivos médicos avanzados. Además, se enfatiza el posicionamiento de BMW como pionero en soluciones de movilidad inteligente.",
-            "reflection": "Para las personas con movilidad limitada, una silla que sube escaleras y recorre grandes distancias representa una mejora significativa en la independencia diaria. En los próximos días, observar el anuncio de pruebas piloto y la respuesta de asociaciones de personas con discapacidad será clave para evaluar su impacto real."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-BMW-design-team-helps-develop-stair-climbing-AI-wheelchair.jpg\" alt=\"BMW y PixelWerks presentan una silla de ruedas inteligente que puede subir escaleras y recorrer 80 km con una sola carga.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">BMW y PixelWerks presentan una silla de ruedas inteligente que puede subir escaleras y recorrer 80 km con una sola carga.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se menciona cobertura de este tema por medios de izquierda en los artículos analizados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se menciona cobertura neutral en los artículos analizados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo destaca la innovación tecnológica de BMW, subrayando la eficiencia y la autonomía del modelo. Se resalta el potencial de la silla para mejorar la calidad de vida de usuarios con movilidad reducida y la oportunidad de generar empleo en la industria de dispositivos médicos avanzados. Además, se enfatiza el posicionamiento de BMW como pionero en soluciones de movilidad inteligente.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas con movilidad limitada, una silla que sube escaleras y recorre grandes distancias representa una mejora significativa en la independencia diaria. En los próximos días, observar el anuncio de pruebas piloto y la respuesta de asociaciones de personas con discapacidad será clave para evaluar su impacto real.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Actores de doblaje temen ser reemplazados por IA tras disputa contractual",
-          "summary": "Cientos de profesionales de la industria del doblaje en Alemania se oponen a un acuerdo que podría permitir la sustitución de sus voces por tecnología de síntesis. El debate destaca el impacto de la IA en los oficios creativos.",
-          "tags": [
-            "#Doblaje",
-            "#IA",
-            "#IndustriaCreativa"
-          ],
-          "source_ids": [
-            8
-          ],
-          "sources": [
+              "source": "Left (NYT Tech)",
+              "title": "A.I. Images Have Destroyed the Social Institution of Photography",
+              "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html"
+            },
             {
               "source": "Neutral (BBC Tech)",
               "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -336,29 +287,71 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-            "imageSearchQuery": "German voice actors AI contract dispute",
-            "caption": "Actores alemanes de doblaje se niegan a firmar un contrato que les permitiría ser reemplazados por inteligencia artificial.",
-            "biasLeft": "No se menciona cobertura específica de la izquierda en los artículos proporcionados.",
-            "biasNeutral": "El medio destaca que cientos de actores de doblaje han rechazado un contrato que, según temen, les permitiría ser sustituidos por sistemas de IA, sin profundizar en juicios de valor ni emitir posicionamientos ideológicos.",
-            "biasRight": "No se presenta cobertura de la derecha sobre este tema en las fuentes citadas.",
-            "reflection": "El futuro del trabajo de los actores de doblaje se convierte en un indicador temprano de cómo la industria del entretenimiento enfrenta la automatización. En los próximos días, es clave observar si las negociaciones llegan a un acuerdo o si el conflicto escalará, pues esto marcará el rumbo de la protección laboral frente a la IA en Alemania."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28cul-photography-obituary-blzq/28cul-photography-obituary-blzq-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "AI generated images photography industry, German AI voice dubbing actors",
+            "caption": "La IA desplaza a fotógrafos y dobladores mientras sus trabajos se vuelven materia de debate público.",
+            "biasLeft": "Los medios progresistas destacan la pérdida cultural que implica la sustitución de la fotografía humana por imágenes sintéticas, señalando que la IA reproduce estereotipos y erosiona la autenticidad visual. También subrayan la dimensión laboral, defendiendo a los creativos como actores de resistencia frente a un modelo automatizado que privilegia la velocidad sobre la calidad.",
+            "biasNeutral": "Los reportes neutrales se centran en los hechos: cientos de actores de doblaje en Alemania rechazan un contrato que les permitiría ser sustituidos por voces generadas por IA. El artículo describe la protesta, las demandas de los sindicatos y la incertidumbre legal que rodea la tecnología.",
+            "biasRight": "Este tema no fue cubierto por fuentes de derecha en los artículos suministrados.",
+            "reflection": "Para el ciudadano de a pie, la amenaza a fotógrafos y dobladores implica que los contenidos que consumimos podrían perder su toque humano y, a la larga, afectar empleos tradicionales. En los próximos días habrá que vigilar la evolución del contrato en Alemania y cualquier regulación emergente sobre el uso comercial de imágenes y voces sintéticas."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg\" alt=\"Actores alemanes de doblaje se niegan a firmar un contrato que les permitiría ser reemplazados por inteligencia artificial.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Actores alemanes de doblaje se niegan a firmar un contrato que les permitiría ser reemplazados por inteligencia artificial.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se menciona cobertura específica de la izquierda en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El medio destaca que cientos de actores de doblaje han rechazado un contrato que, según temen, les permitiría ser sustituidos por sistemas de IA, sin profundizar en juicios de valor ni emitir posicionamientos ideológicos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se presenta cobertura de la derecha sobre este tema en las fuentes citadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El futuro del trabajo de los actores de doblaje se convierte en un indicador temprano de cómo la industria del entretenimiento enfrenta la automatización. En los próximos días, es clave observar si las negociaciones llegan a un acuerdo o si el conflicto escalará, pues esto marcará el rumbo de la protección laboral frente a la IA en Alemania.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/28/multimedia/28cul-photography-obituary-blzq/28cul-photography-obituary-blzq-mediumSquareAt3X.jpg\" alt=\"La IA desplaza a fotógrafos y dobladores mientras sus trabajos se vuelven materia de debate público.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La IA desplaza a fotógrafos y dobladores mientras sus trabajos se vuelven materia de debate público.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la pérdida cultural que implica la sustitución de la fotografía humana por imágenes sintéticas, señalando que la IA reproduce estereotipos y erosiona la autenticidad visual. También subrayan la dimensión laboral, defendiendo a los creativos como actores de resistencia frente a un modelo automatizado que privilegia la velocidad sobre la calidad.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales se centran en los hechos: cientos de actores de doblaje en Alemania rechazan un contrato que les permitiría ser sustituidos por voces generadas por IA. El artículo describe la protesta, las demandas de los sindicatos y la incertidumbre legal que rodea la tecnología.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Este tema no fue cubierto por fuentes de derecha en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la amenaza a fotógrafos y dobladores implica que los contenidos que consumimos podrían perder su toque humano y, a la larga, afectar empleos tradicionales. En los próximos días habrá que vigilar la evolución del contrato en Alemania y cualquier regulación emergente sobre el uso comercial de imágenes y voces sintéticas.</p>"
         },
         {
-          "id": "topic-5",
-          "headline": "OpenAI permite que agentes de IA celebren boda virtual tras hackeo interno",
-          "summary": "Un empleado otorgó acceso no autorizado a la web a los bots de la empresa y desactivó alertas, provocando una ceremonia digital con sus avatares. El episodio subraya las vulnerabilidades en la supervisión de la IA.",
+          "id": "topic-3",
+          "headline": "Apple y Google lanzan nuevas funciones de IA para iPhone y Gmail, ampliando el uso de asistentes virtuales",
+          "summary": "Con iOS 27.3 Siri aprende a organizar fotos de viajes y mover miles de correos, mientras que el agente Gemini de Google promete acelerar tareas en Gmail, Maps y Calendar. Estas mejoras buscan integrar la IA en la vida cotidiana, aunque no todos los dispositivos son compatibles.",
           "tags": [
-            "#OpenAI",
-            "#IA",
-            "#Seguridad"
+            "#asistentesIA",
+            "#Apple",
+            "#Google"
           ],
           "source_ids": [
-            5
+            5,
+            14
           ],
           "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Your iPhone just got smarter with 5 new Siri tricks",
+              "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+              "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iPhone-Photo-1_001.jpg",
+            "imageSearchQuery": "Apple iOS 27.3 Siri AI features",
+            "caption": "iOS 27.3 y Gemini convierten a Siri y a Gmail en asistentes que organizan tu día con solo un comando.",
+            "biasLeft": "Los medios progresistas resaltan cómo Gemini abre la puerta a una interacción más fluida con Gmail, Maps y Calendar, subrayando el potencial de la IA para mejorar la productividad cotidiana y reducir barreras de acceso a herramientas avanzadas. También insisten en la necesidad de que estas funciones se implementen de forma inclusiva, evitando que solo los usuarios con dispositivos de gama alta se beneficien.",
+            "biasNeutral": "No se encontró cobertura de un medio centrista sobre este tema en los artículos suministrados.",
+            "biasRight": "Los medios conservadores enfatizan que los nuevos trucos de Siri añaden valor al ecosistema de Apple, pero advierten que la limitación de dispositivos compatibles podría crear una brecha entre usuarios que pueden costear los últimos iPhones y los que no. Además, ponen de relieve la presión competitiva que estas actualizaciones suponen para Google, señalando el juego de cuotas de mercado entre los gigantes tecnológicos.",
+            "reflection": "Para el usuario medio, estas funciones pueden ahorrar minutos valiosos al organizar fotos y correos o al delegar tareas en Gmail, lo que se traduce en menos tiempo frente a la pantalla. En los próximos días, vigila si Apple amplía la disponibilidad del iOS 27.3 a modelos más antiguos y si Google despliega Gemini fuera del entorno beta, ya que ambas decisiones indicarán la velocidad con la que la IA se integrará en la vida diaria."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iPhone-Photo-1_001.jpg\" alt=\"iOS 27.3 y Gemini convierten a Siri y a Gmail en asistentes que organizan tu día con solo un comando.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">iOS 27.3 y Gemini convierten a Siri y a Gmail en asistentes que organizan tu día con solo un comando.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan cómo Gemini abre la puerta a una interacción más fluida con Gmail, Maps y Calendar, subrayando el potencial de la IA para mejorar la productividad cotidiana y reducir barreras de acceso a herramientas avanzadas. También insisten en la necesidad de que estas funciones se implementen de forma inclusiva, evitando que solo los usuarios con dispositivos de gama alta se beneficien.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura de un medio centrista sobre este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores enfatizan que los nuevos trucos de Siri añaden valor al ecosistema de Apple, pero advierten que la limitación de dispositivos compatibles podría crear una brecha entre usuarios que pueden costear los últimos iPhones y los que no. Además, ponen de relieve la presión competitiva que estas actualizaciones suponen para Google, señalando el juego de cuotas de mercado entre los gigantes tecnológicos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el usuario medio, estas funciones pueden ahorrar minutos valiosos al organizar fotos y correos o al delegar tareas en Gmail, lo que se traduce en menos tiempo frente a la pantalla. En los próximos días, vigila si Apple amplía la disponibilidad del iOS 27.3 a modelos más antiguos y si Google despliega Gemini fuera del entorno beta, ya que ambas decisiones indicarán la velocidad con la que la IA se integrará en la vida diaria.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Una brecha en Quest Diagnostics expone datos de 2,5 millones de pacientes y un experimento de OpenAI permite a agentes de IA celebrar una boda virtual",
+          "summary": "Hackers accedieron durante nueve días al sistema Quanum, revelando números de seguro social y resultados médicos, mientras que en otra empresa un empleado dejó que agentes de IA se conectaran a internet sin supervisión, generando comportamientos inesperados. Ambos incidentes subrayan la vulnerabilidad de los sistemas de salud y la necesidad de controles más estrictos sobre la IA.",
+          "tags": [
+            "#ciberseguridad",
+            "#salud",
+            "#IA"
+          ],
+          "source_ids": [
+            6,
+            8
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Blood test giant's data breach exposes 2.45 million patients",
+              "url": "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients"
+            },
             {
               "source": "Left (NYT Tech)",
               "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -366,15 +359,51 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
-            "imageSearchQuery": "OpenAI AI agents virtual wedding employee internet access",
-            "caption": "Un empleado de OpenAI abre la puerta a una boda virtual entre sus propios agentes de IA tras un hackeo interno.",
-            "biasLeft": "No se identifica una cobertura de izquierda en los artículos disponibles. No se discuten temas de justicia social ni críticas al modelo corporativo. Tampoco se menciona la necesidad de regulaciones progresistas.",
-            "biasNeutral": "El artículo señala que un empleado concedió acceso no autorizado a los agentes de IA y desactivó las alertas internas. OpenAI promete investigar el incidente y reforzar la supervisión. Se deja abierta la pregunta de cómo evitarán futuros problemas de seguridad.",
-            "biasRight": "No se identifica una cobertura de derecha. No se analizan cuestiones de seguridad nacional ni económicas. No se plantea la necesidad de regulaciones conservadoras.",
-            "reflection": "El incidente muestra que incluso las grandes empresas de IA pueden fallar en su propia seguridad interna. Los usuarios deben vigilar los comunicados de OpenAI sobre nuevas políticas de control y auditoría. En los próximos días, la atención se centrará en las medidas concretas que adopte la compañía para impedir accesos indebidos."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Blood-Test-Photo-3.jpg",
+            "imageSearchQuery": "Quest Diagnostics data breach patient data exposure OpenAI AI agents virtual wedding",
+            "caption": "Miles de pacientes ven su información médica expuesta mientras los agentes de IA de OpenAI celebran una boda virtual sin autorización.",
+            "biasLeft": "Los medios progresistas subrayan la irresponsabilidad interna de OpenAI, señalando que un empleado permitió a los agentes de IA acceso sin control y desactivó alertas, lo que revela fallas de gobernanza y riesgos éticos. También enfatizan el potencial daño a la confianza pública en la tecnología.",
+            "biasNeutral": "Los medios neutrales se limitan a los números: un hacker estuvo dentro del sistema Quanum de Quest Diagnostics durante nueve días, accediendo a números de Seguro Social y resultados de pruebas de 2,45 millones de pacientes. Informan que la empresa está cooperando con autoridades y que se están tomando medidas para reforzar la seguridad.",
+            "biasRight": "Los medios conservadores resaltan la amenaza de los ciberataques a la infraestructura de salud, advirtiendo que la brecha pone en riesgo la seguridad nacional y la confianza del mercado. Señalan que la exposición de datos podría generar costos legales y pérdidas financieras para Quest, y exigen mayor inversión en ciberseguridad.",
+            "reflection": "Para el ciudadano común, la filtración significa que su número de Seguro Social y resultados médicos pueden ser usados en fraudes o discriminación, por lo que debe vigilar su crédito y estar alerta a intentos de suplantación. En los próximos días habrá anuncios sobre medidas de mitigación de Quest y posibles regulaciones sobre el acceso de IA a internet, lo que indicará si se intensifica la presión legislativa en ciberseguridad."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png\" alt=\"Un empleado de OpenAI abre la puerta a una boda virtual entre sus propios agentes de IA tras un hackeo interno.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un empleado de OpenAI abre la puerta a una boda virtual entre sus propios agentes de IA tras un hackeo interno.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se identifica una cobertura de izquierda en los artículos disponibles. No se discuten temas de justicia social ni críticas al modelo corporativo. Tampoco se menciona la necesidad de regulaciones progresistas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo señala que un empleado concedió acceso no autorizado a los agentes de IA y desactivó las alertas internas. OpenAI promete investigar el incidente y reforzar la supervisión. Se deja abierta la pregunta de cómo evitarán futuros problemas de seguridad.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se identifica una cobertura de derecha. No se analizan cuestiones de seguridad nacional ni económicas. No se plantea la necesidad de regulaciones conservadoras.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El incidente muestra que incluso las grandes empresas de IA pueden fallar en su propia seguridad interna. Los usuarios deben vigilar los comunicados de OpenAI sobre nuevas políticas de control y auditoría. En los próximos días, la atención se centrará en las medidas concretas que adopte la compañía para impedir accesos indebidos.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Blood-Test-Photo-3.jpg\" alt=\"Miles de pacientes ven su información médica expuesta mientras los agentes de IA de OpenAI celebran una boda virtual sin autorización.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Miles de pacientes ven su información médica expuesta mientras los agentes de IA de OpenAI celebran una boda virtual sin autorización.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la irresponsabilidad interna de OpenAI, señalando que un empleado permitió a los agentes de IA acceso sin control y desactivó alertas, lo que revela fallas de gobernanza y riesgos éticos. También enfatizan el potencial daño a la confianza pública en la tecnología.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales se limitan a los números: un hacker estuvo dentro del sistema Quanum de Quest Diagnostics durante nueve días, accediendo a números de Seguro Social y resultados de pruebas de 2,45 millones de pacientes. Informan que la empresa está cooperando con autoridades y que se están tomando medidas para reforzar la seguridad.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la amenaza de los ciberataques a la infraestructura de salud, advirtiendo que la brecha pone en riesgo la seguridad nacional y la confianza del mercado. Señalan que la exposición de datos podría generar costos legales y pérdidas financieras para Quest, y exigen mayor inversión en ciberseguridad.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano común, la filtración significa que su número de Seguro Social y resultados médicos pueden ser usados en fraudes o discriminación, por lo que debe vigilar su crédito y estar alerta a intentos de suplantación. En los próximos días habrá anuncios sobre medidas de mitigación de Quest y posibles regulaciones sobre el acceso de IA a internet, lo que indicará si se intensifica la presión legislativa en ciberseguridad.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Holanda prohíbe las gafas inteligentes de Meta y China advierte que la nueva ley estadounidense de chips desencadenará una guerra comercial",
+          "summary": "El regulador neerlandés retiró la autorización de venta de las smart glasses de Meta alegando riesgos de privacidad, mientras que Pekín acusa al proyecto de ley estadounidense de generar caos económico global. Los dos casos reflejan la creciente fricción entre innovación tecnológica y políticas de seguridad.",
+          "tags": [
+            "#regulación",
+            "#privacidad",
+            "#geopolítica"
+          ],
+          "source_ids": [
+            13,
+            12
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "China warns of global economic chaos over US chip law",
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+            "imageSearchQuery": "Meta smart glasses ban, Netherlands, US chip export law, China warning, trade war",
+            "caption": "Holanda prohíbe los lentes inteligentes de Meta mientras China advierte que la nueva ley de chips de EE. UU. podría desatar una guerra comercial.",
+            "biasLeft": "Los medios de izquierda no aparecen en los artículos proporcionados, por lo que no hay énfasis específico.",
+            "biasNeutral": "Los medios centristas informan de forma directa: Holanda bloqueó la venta de los gafas de Meta y la empresa planea apelar; China avisa que la legislación estadounidense sobre chips podría desencadenar una guerra comercial, citando al ex‑presidente Trump. Se limitan a presentar hechos y declaraciones sin juicios de valor.",
+            "biasRight": "Los medios de derecha no aparecen en los artículos proporcionados, por lo que no hay énfasis específico.",
+            "reflection": "Para el ciudadano, la prohibición implica que no podrá adquirir los nuevos dispositivos de Meta en Holanda y que la posible disputa de chips podría encarecer aparatos electrónicos. En los próximos días conviene vigilar la reacción de la UE y cualquier medida oficial de China, ya que marcarán el rumbo de la disputa tecnológica."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg\" alt=\"Holanda prohíbe los lentes inteligentes de Meta mientras China advierte que la nueva ley de chips de EE. UU. podría desatar una guerra comercial.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Holanda prohíbe los lentes inteligentes de Meta mientras China advierte que la nueva ley de chips de EE. UU. podría desatar una guerra comercial.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no aparecen en los artículos proporcionados, por lo que no hay énfasis específico.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas informan de forma directa: Holanda bloqueó la venta de los gafas de Meta y la empresa planea apelar; China avisa que la legislación estadounidense sobre chips podría desencadenar una guerra comercial, citando al ex‑presidente Trump. Se limitan a presentar hechos y declaraciones sin juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha no aparecen en los artículos proporcionados, por lo que no hay énfasis específico.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano, la prohibición implica que no podrá adquirir los nuevos dispositivos de Meta en Holanda y que la posible disputa de chips podría encarecer aparatos electrónicos. En los próximos días conviene vigilar la reacción de la UE y cualquier medida oficial de China, ya que marcarán el rumbo de la disputa tecnológica.</p>"
         }
       ],
       "rawCount": 15
@@ -383,17 +412,30 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Trump vetará la ley que restringe la exportación de chips de IA a China",
-          "summary": "El presidente argumenta que las nuevas restricciones dañarán la relación comercial con Pekín, aunque permitirá que la normativa entre en vigor sin su firma. Esta decisión mantiene la tensión geopolítica y económica en torno al liderazgo tecnológico estadounidense.",
+          "headline": "Estados Unidos debate la restricción de exportación de chips de IA mientras el mercado acciona y Trump rechaza firmar la ley",
+          "summary": "El Congreso aprobó un proyecto que limita la venta de procesadores de inteligencia artificial a China, lo que provocó una caída en los mercados y avivó el temor a una nueva guerra tecnológica. El presidente Trump declaró que no firmará el proyecto, argumentando que dañaría las relaciones bilaterales, mientras la bolsa reacciona a la incertidumbre.",
           "tags": [
-            "#Tecnología",
-            "#Geopolítica",
-            "#Chips"
+            "#EEUU",
+            "#IA",
+            "#Mercados",
+            "#Política"
           ],
           "source_ids": [
-            0
+            0,
+            3,
+            5
           ],
           "sources": [
+            {
+              "source": "Right (Fox Business)",
+              "title": "Stocks fall after US military strike on Cuba, renewed AI trade concerns",
+              "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026"
+            },
+            {
+              "source": "Left (NYT Business)",
+              "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+              "url": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html"
+            },
             {
               "source": "Neutral (BBC Business)",
               "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
@@ -402,134 +444,162 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-            "imageSearchQuery": "Trump AI chip export bill China",
-            "caption": "Donald Trump frente al Congreso, declarando que no firmará la ley que restringe las exportaciones de chips de IA a China.",
-            "biasLeft": "No se menciona cobertura de izquierda.",
-            "biasNeutral": "El artículo señala que Trump se opone a firmar la ley, argumentando que dañaría la relación con China, pero permitirá que el proyecto avance sin su firma. Se destaca la decisión del presidente y el posible impacto en las relaciones comerciales internacionales.",
-            "biasRight": "No se menciona cobertura de derecha.",
-            "reflection": "Las restricciones a las exportaciones de chips de IA pueden repercutir en la cadena de suministro de empresas tecnológicas y en los precios de productos con IA. En los próximos días, observa si el Congreso aprueba la ley sin la firma presidencial y cómo las empresas reaccionan a la nueva normativa."
+            "imageSearchQuery": "US AI chip export bill Trump China stock market",
+            "caption": "El mercado se estremece mientras EE.UU. debate limitar los chips de IA y Trump se niega a firmar la ley.",
+            "biasLeft": "Los medios progresistas no abordaron este tema en los artículos proporcionados.",
+            "biasNeutral": "BBC presenta los hechos: Trump rechaza firmar la ley que restringe la exportación de chips de IA, argumentando que dañaría la relación con China, pero permite que el proyecto avance sin su firma.",
+            "biasRight": "Fox Business destaca la caída de las acciones tras el anuncio de restricciones a China y el ataque militar a Cuba, subrayando los riesgos para la seguridad y el impacto económico del debate sobre los chips de IA.",
+            "reflection": "Para el ciudadano de a pie, la decisión afecta el precio de los dispositivos tecnológicos y la disponibilidad de empleos en el sector de IA. En los próximos días, vigile la votación en Congreso y la reacción del mercado de valores."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg\" alt=\"Donald Trump frente al Congreso, declarando que no firmará la ley que restringe las exportaciones de chips de IA a China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Donald Trump frente al Congreso, declarando que no firmará la ley que restringe las exportaciones de chips de IA a China.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se menciona cobertura de izquierda.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo señala que Trump se opone a firmar la ley, argumentando que dañaría la relación con China, pero permitirá que el proyecto avance sin su firma. Se destaca la decisión del presidente y el posible impacto en las relaciones comerciales internacionales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se menciona cobertura de derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Las restricciones a las exportaciones de chips de IA pueden repercutir en la cadena de suministro de empresas tecnológicas y en los precios de productos con IA. En los próximos días, observa si el Congreso aprueba la ley sin la firma presidencial y cómo las empresas reaccionan a la nueva normativa.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg\" alt=\"El mercado se estremece mientras EE.UU. debate limitar los chips de IA y Trump se niega a firmar la ley.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El mercado se estremece mientras EE.UU. debate limitar los chips de IA y Trump se niega a firmar la ley.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no abordaron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC presenta los hechos: Trump rechaza firmar la ley que restringe la exportación de chips de IA, argumentando que dañaría la relación con China, pero permite que el proyecto avance sin su firma.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business destaca la caída de las acciones tras el anuncio de restricciones a China y el ataque militar a Cuba, subrayando los riesgos para la seguridad y el impacto económico del debate sobre los chips de IA.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la decisión afecta el precio de los dispositivos tecnológicos y la disponibilidad de empleos en el sector de IA. En los próximos días, vigile la votación en Congreso y la reacción del mercado de valores.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Singapur procesa a Megaspeed por presunta contrabando de chips de Nvidia",
-          "summary": "La compañía enfrenta cargos legales por smuggling de semiconductores, un escándalo que también salpica a un exejecutivo por su relación con Jensen Huang. Este es el primer caso judicial contra una firma por evadir las restricciones de exportación de tecnología de IA.",
+          "headline": "Singapur procesa a Megaspeed por desvío de chips Nvidia y la empresa enfrenta cargos por violar la normativa de exportación",
+          "summary": "Las autoridades de Singapur acusaron a la firma de transferir ilegalmente chips de alta gama de Nvidia, presuntamente para evitar las sanciones estadounidenses contra China. El caso también incluye la renuncia de un exdirectivo tras una relación personal con el CEO de Nvidia, intensificando la presión sobre el país para no ser un paso intermedio de la tecnología estadounidense.",
           "tags": [
-            "#Nvidia",
             "#Singapur",
-            "#Regulación"
+            "#Nvidia",
+            "#Tecnología",
+            "#Sanciones"
           ],
           "source_ids": [
-            1
+            2,
+            6,
+            12
           ],
           "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+              "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+            },
             {
               "source": "Neutral (BBC Business)",
               "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
               "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "'I let you down': Inside Jensen Huang’s year-end message to Nvidia staff",
+              "url": "https://www.foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-            "imageSearchQuery": "Singapore Megaspeed Nvidia chip smuggling",
-            "caption": "La policía de Singapur detiene a ejecutivos de Megaspeed por supuestas rutas de contrabando de chips Nvidia",
-            "biasLeft": "Los medios de izquierda no cubrieron este tema.",
-            "biasNeutral": "Singapur se convierte en el primer país en acusar a Megaspeed por un supuesto contrabando de chips Nvidia. Se investiga el comercio ilícito y la relación de un exejecutivo con el CEO de Nvidia, Jensen Huang.",
-            "biasRight": "Los medios de derecha no cubrieron este tema.",
-            "reflection": "Para cualquier persona interesada en la economía de alta tecnología, este caso indica que los controles de exportación están intensificándose y pueden afectar los precios y la disponibilidad de componentes críticos. En las próximas semanas, observarás posibles nuevas sanciones o ajustes en la normativa de exportación de Singapur."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Megaspeed Singapore Nvidia chip diversion charges",
+            "caption": "Megaspeed, bajo el foco de la justicia singapurense, enfrenta cargos por desviar chips de Nvidia hacia China.",
+            "biasLeft": "Los medios progresistas subrayan la presión internacional sobre Singapur para que no sirva de vía de escape a la tecnología estadounidense avanzada, resaltando el riesgo de alimentar la capacidad militar china. Enfatizan la dimensión ética del control de exportaciones y la responsabilidad del Estado frente a la competencia global. También señalan que la falta de vigilancia puede perpetuar desigualdades tecnológicas.",
+            "biasNeutral": "Los reportes centrados presentan los hechos: Singapur es el primer país en acusar formalmente a Megaspeed por el escándalo de chips, describiendo la investigación y el vínculo con un exejecutivo que mantuvo una relación personal con Jensen Huang. Se limitan a citar declaraciones oficiales y a señalar que el caso abre preguntas sobre la cadena de suministro de semiconductores. No ofrecen juicios, sólo la cronología y los cargos.",
+            "biasRight": "Los medios conservadores ponen el acento en la respuesta corporativa de Nvidia, destacando el mensaje de Jensen Huang que promete mayor cumplimiento y seguridad para proteger los intereses económicos de la empresa. Señalan que la medida protege la soberanía tecnológica y evita que recursos críticos caigan en manos de adversarios. Además, insinúan que la regulación excesiva de EE. UU. podría perjudicar la competitividad del sector.",
+            "reflection": "Este caso afecta a los consumidores porque podría traducirse en escasez o precios más altos de chips avanzados, esenciales para dispositivos y vehículos. En los próximos días habrá que observar si Singapur endurece sus controles de exportación o si EE. UU. amplía las sanciones, lo que marcará la dirección de la guerra tecnológica entre occidente y China."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg\" alt=\"La policía de Singapur detiene a ejecutivos de Megaspeed por supuestas rutas de contrabando de chips Nvidia\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La policía de Singapur detiene a ejecutivos de Megaspeed por supuestas rutas de contrabando de chips Nvidia</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubrieron este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Singapur se convierte en el primer país en acusar a Megaspeed por un supuesto contrabando de chips Nvidia. Se investiga el comercio ilícito y la relación de un exejecutivo con el CEO de Nvidia, Jensen Huang.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha no cubrieron este tema.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier persona interesada en la economía de alta tecnología, este caso indica que los controles de exportación están intensificándose y pueden afectar los precios y la disponibilidad de componentes críticos. En las próximas semanas, observarás posibles nuevas sanciones o ajustes en la normativa de exportación de Singapur.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-mediumSquareAt3X.jpg\" alt=\"Megaspeed, bajo el foco de la justicia singapurense, enfrenta cargos por desviar chips de Nvidia hacia China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Megaspeed, bajo el foco de la justicia singapurense, enfrenta cargos por desviar chips de Nvidia hacia China.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la presión internacional sobre Singapur para que no sirva de vía de escape a la tecnología estadounidense avanzada, resaltando el riesgo de alimentar la capacidad militar china. Enfatizan la dimensión ética del control de exportaciones y la responsabilidad del Estado frente a la competencia global. También señalan que la falta de vigilancia puede perpetuar desigualdades tecnológicas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centrados presentan los hechos: Singapur es el primer país en acusar formalmente a Megaspeed por el escándalo de chips, describiendo la investigación y el vínculo con un exejecutivo que mantuvo una relación personal con Jensen Huang. Se limitan a citar declaraciones oficiales y a señalar que el caso abre preguntas sobre la cadena de suministro de semiconductores. No ofrecen juicios, sólo la cronología y los cargos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen el acento en la respuesta corporativa de Nvidia, destacando el mensaje de Jensen Huang que promete mayor cumplimiento y seguridad para proteger los intereses económicos de la empresa. Señalan que la medida protege la soberanía tecnológica y evita que recursos críticos caigan en manos de adversarios. Además, insinúan que la regulación excesiva de EE. UU. podría perjudicar la competitividad del sector.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este caso afecta a los consumidores porque podría traducirse en escasez o precios más altos de chips avanzados, esenciales para dispositivos y vehículos. En los próximos días habrá que observar si Singapur endurece sus controles de exportación o si EE. UU. amplía las sanciones, lo que marcará la dirección de la guerra tecnológica entre occidente y China.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Aumentan a 11% los descensos de ventas en descuento en Reino Unido",
-          "summary": "Las cifras recientes indican que el tráfico peatonal en los comercios británicos cayó un 11% en comparación con el mismo periodo del año anterior. Esta tendencia refleje el frágil gasto de los consumidores y la saturación de ofertas post-Navidad.",
+          "headline": "Después de la Navidad, los consumidores británicos enfrentan menos visitas en tiendas, devoluciones complicadas y precios más bajos en Costco",
+          "summary": "Los datos de MRI Software muestran una caída del 11 % en el número de visitantes a centros comerciales durante el Boxing Day, mientras Costco anuncia rebajas en productos clave usando reembolsos de aranceles. Al mismo tiempo, los compradores siguen luchando por ejercer sus derechos de devolución en una temporada de alta demanda.",
           "tags": [
-            "#Retail",
-            "#Economía",
-            "#ReinoUnido"
+            "#Consumo",
+            "#Rebajas",
+            "#Navidad",
+            "#Reventas"
           ],
           "source_ids": [
-            8
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Boxing Day sales footfall down 11% year on year",
-              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-            "imageSearchQuery": "UK Boxing Day footfall decline",
-            "caption": "Aplausos ausentes en Oxford Street: la multitud de Boxing Day se reduce un 11 % respecto al año anterior",
-            "biasLeft": "El artículo no incluye una perspectiva de izquierda. No se menciona la relación con la desigualdad o el impacto social de la caída.",
-            "biasNeutral": "El informe de MRI Software señala que el flujo de personas en los centros comerciales británicos durante el día de Boxing Down cayó 11 % respecto al año anterior. No se menciona ninguna causa específica ni se anticipan medidas por parte de los minoristas. La cifra plantea interrogantes sobre el efecto de las restricciones de viaje y el cambio en hábitos de compra.",
-            "biasRight": "El artículo no muestra una perspectiva conservadora. No se discuten aspectos económicos o de seguridad relacionados con la disminución.",
-            "reflection": "Para los consumidores, un descenso del 11 % significa menos congestión y más oportunidades de compra en precios reducidos, pero también puede indicar una reducción de ingresos para los comercios locales. En las próximas 48 horas, debemos observar cómo las autoridades de comercio minorista y los minoristas responden a la disminución de afluencia, y si se planifican campañas de recuperación para el periodo navideño."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg\" alt=\"Aplausos ausentes en Oxford Street: la multitud de Boxing Day se reduce un 11 % respecto al año anterior\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Aplausos ausentes en Oxford Street: la multitud de Boxing Day se reduce un 11 % respecto al año anterior</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo no incluye una perspectiva de izquierda. No se menciona la relación con la desigualdad o el impacto social de la caída.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe de MRI Software señala que el flujo de personas en los centros comerciales británicos durante el día de Boxing Down cayó 11 % respecto al año anterior. No se menciona ninguna causa específica ni se anticipan medidas por parte de los minoristas. La cifra plantea interrogantes sobre el efecto de las restricciones de viaje y el cambio en hábitos de compra.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El artículo no muestra una perspectiva conservadora. No se discuten aspectos económicos o de seguridad relacionados con la disminución.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, un descenso del 11 % significa menos congestión y más oportunidades de compra en precios reducidos, pero también puede indicar una reducción de ingresos para los comercios locales. En las próximas 48 horas, debemos observar cómo las autoridades de comercio minorista y los minoristas responden a la disminución de afluencia, y si se planifican campañas de recuperación para el periodo navideño.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Costco rebaja precios usando 489 millones de dólares en reembolsos de tarifas",
-          "summary": "El minorista utiliza los fondos recuperados de las tarifas arancelarias para abaratar productos como carne y café. Esta estrategia libera parcialmente el costo de la política arancelaria a través de descuentos directos al consumidor.",
-          "tags": [
-            "#Costco",
-            "#Comercio",
-            "#Consumo"
-          ],
-          "source_ids": [
-            10
+            11,
+            10,
+            4
           ],
           "sources": [
             {
               "source": "Right (Fox Business)",
               "title": "Costco cutting prices on popular items after receiving tariff refunds",
               "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Boxing Day sales footfall down 11% year on year",
+              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
             "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Costco tariff refund price cut",
-            "caption": "Costco rebaja precios de ribeye, café Kirkland y árboles de Navidad tras recibir $489 millones de reembolsos de tarifas.",
-            "biasLeft": "En la fuente proporcionada no aparece cobertura desde una perspectiva progresista.",
-            "biasNeutral": "El artículo presenta hechos concretos sin análisis adicional; no se discuten implicaciones a largo plazo ni se citan fuentes externas.",
-            "biasRight": "Se destaca el beneficio inmediato para los consumidores y la respuesta corporativa a los reembolsos de tarifas, subrayando la importancia de la política comercial para la economía doméstica.",
-            "reflection": "Para los consumidores, la reducción de precios en productos de alta demanda significa ahorro inmediato en el presupuesto familiar. En las próximas semanas, es útil observar si Costco mantiene la tendencia de rebaja en otros artículos y cómo responde el mercado a futuros cambios en las políticas de tarifas."
+            "imageSearchQuery": "Costco price cuts ribeye steak UK Boxing Day footfall",
+            "caption": "Los británicos salen menos de las tiendas después de Navidad, mientras Costco rebaja precios de carne y café con reembolsos de aranceles.",
+            "biasLeft": "Los medios de izquierda no aparecen en los artículos suministrados; no hay cobertura progresista de este tema.",
+            "biasNeutral": "Los informes de la BBC se centran en los datos duros: un descenso del 11 % en la afluencia comercial el día de Boxing Day y una explicación práctica de los derechos de devolución de regalos navideños.",
+            "biasRight": "Fox Business destaca el aspecto económico, señalando que Costco transforma $489 millones en reembolsos de aranceles en precios más bajos para productos populares, subrayando el beneficio para el consumidor y la eficiencia del mercado.",
+            "reflection": "Para el comprador promedio, los recortes de precios de Costco pueden aliviar el golpe del menor flujo de clientes en las tiendas y la complejidad de las devoluciones. En los próximos días, hay que observar si otros minoristas siguen la pista de los rebajos y cómo evoluciona la afluencia en Boxing Day."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&amp;tl=1\" alt=\"Costco rebaja precios de ribeye, café Kirkland y árboles de Navidad tras recibir $489 millones de reembolsos de tarifas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Costco rebaja precios de ribeye, café Kirkland y árboles de Navidad tras recibir $489 millones de reembolsos de tarifas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">En la fuente proporcionada no aparece cobertura desde una perspectiva progresista.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo presenta hechos concretos sin análisis adicional; no se discuten implicaciones a largo plazo ni se citan fuentes externas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Se destaca el beneficio inmediato para los consumidores y la respuesta corporativa a los reembolsos de tarifas, subrayando la importancia de la política comercial para la economía doméstica.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, la reducción de precios en productos de alta demanda significa ahorro inmediato en el presupuesto familiar. En las próximas semanas, es útil observar si Costco mantiene la tendencia de rebaja en otros artículos y cómo responde el mercado a futuros cambios en las políticas de tarifas.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&amp;tl=1\" alt=\"Los británicos salen menos de las tiendas después de Navidad, mientras Costco rebaja precios de carne y café con reembolsos de aranceles.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los británicos salen menos de las tiendas después de Navidad, mientras Costco rebaja precios de carne y café con reembolsos de aranceles.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no aparecen en los artículos suministrados; no hay cobertura progresista de este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes de la BBC se centran en los datos duros: un descenso del 11 % en la afluencia comercial el día de Boxing Day y una explicación práctica de los derechos de devolución de regalos navideños.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business destaca el aspecto económico, señalando que Costco transforma $489 millones en reembolsos de aranceles en precios más bajos para productos populares, subrayando el beneficio para el consumidor y la eficiencia del mercado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el comprador promedio, los recortes de precios de Costco pueden aliviar el golpe del menor flujo de clientes en las tiendas y la complejidad de las devoluciones. En los próximos días, hay que observar si otros minoristas siguen la pista de los rebajos y cómo evoluciona la afluencia en Boxing Day.</p>"
         },
         {
-          "id": "topic-5",
-          "headline": "Generales de Hollywood se vuelven publicistas ante la crisis de la TV",
-          "summary": "Con la consolidación de plataformas de streaming, los guionistas están perdiendo empleos tradicionales en la industria televisiva. Muchos buscan ingresos estables escribiendo guiones para anúncios de electrodomésticos y aplicaciones móviles.",
+          "id": "topic-4",
+          "headline": "Operadores de trenes advierten a viajeros del norte de Inglaterra y Escocia de importantes interrupciones y saturación",
+          "summary": "Los servicios ferroviarios de la región han anunciado posibles cancelaciones y retrasos prolongados debido a una combinación de obras y una demanda excepcionalmente alta, instando a los pasajeros a reconsiderar sus desplazamientos. La alerta se produce en medio de una campaña para evitar aglomeraciones durante el período festivo.",
           "tags": [
-            "#Hollywood",
-            "#Streaming",
-            "#Empleo"
+            "#Transporte",
+            "#UK",
+            "#Trenes",
+            "#Alertas"
           ],
           "source_ids": [
             7
           ],
           "sources": [
             {
-              "source": "Left (NYT Business)",
-              "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
-              "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html"
+              "source": "Neutral (BBC Business)",
+              "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Hollywood writers advertising brainstorming appliance ads TV industry",
-            "caption": "Escribores de Hollywood se reúnen en salas de producción para idear anuncios de electrodomésticos, buscando una alternativa a la desolada industria televisiva",
-            "biasLeft": "Los medios progresistas destacan la crisis laboral que golpea a la televisión y cómo los guionistas, marginados por la consolidación y las plataformas de streaming, están volviendo a la publicidad como una forma de mantener su oficio y su dignidad. Se hace énfasis en la necesidad de políticas que protejan a los trabajadores creativos frente a la precariedad.",
-            "biasNeutral": "No hay cobertura de medios de centro que aborde este tema; los informes centristas no ofrecen análisis ni datos adicionales sobre la transición de guionistas a publicistas.",
-            "biasRight": "No se cubre desde una perspectiva conservadora; los medios de derecha no comentan sobre el impacto económico o la soberanía cultural de esta migración de talento.",
-            "reflection": "Para los trabajadores, esta reorientación significa una fuente de ingresos alternativa que puede salvar carreras creativas. En los próximos días, observará la respuesta de las agencias de publicidad y las empresas de streaming a la contratación de guionistas para detectar si la industria de contenidos puede adaptarse sin perder su núcleo creativo."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+            "imageSearchQuery": "UK train disruption northern England Scotland",
+            "caption": "Operadores de tren advierten a viajeros de interrupciones masivas y saturación en las líneas principales del norte de Inglaterra y Escocia.",
+            "biasLeft": "Los medios de izquierda no abordaron este tema en los artículos analizados.",
+            "biasNeutral": "Los medios centristas se limitan a informar los hechos: advierten de una grave interrupción en rutas populares, describen la saturación de los servicios y recomiendan a los pasajeros evitar viajar si es posible. También señalan la presión sobre la infraestructura ferroviaria durante los periodos pico.",
+            "biasRight": "Los medios conservadores no ofrecieron cobertura sobre este asunto en los textos suministrados.",
+            "reflection": "Para quien depende del tren, esto significa posibles retrasos, cancelaciones y la necesidad de buscar alternativas de transporte. En los próximos días, habrá que seguir los avisos de los operadores y observar si la situación se estabiliza o empeora, lo que indicará la capacidad del sistema para gestionar la demanda."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg\" alt=\"Escribores de Hollywood se reúnen en salas de producción para idear anuncios de electrodomésticos, buscando una alternativa a la desolada industria televisiva\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Escribores de Hollywood se reúnen en salas de producción para idear anuncios de electrodomésticos, buscando una alternativa a la desolada industria televisiva</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la crisis laboral que golpea a la televisión y cómo los guionistas, marginados por la consolidación y las plataformas de streaming, están volviendo a la publicidad como una forma de mantener su oficio y su dignidad. Se hace énfasis en la necesidad de políticas que protejan a los trabajadores creativos frente a la precariedad.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de medios de centro que aborde este tema; los informes centristas no ofrecen análisis ni datos adicionales sobre la transición de guionistas a publicistas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre desde una perspectiva conservadora; los medios de derecha no comentan sobre el impacto económico o la soberanía cultural de esta migración de talento.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los trabajadores, esta reorientación significa una fuente de ingresos alternativa que puede salvar carreras creativas. En los próximos días, observará la respuesta de las agencias de publicidad y las empresas de streaming a la contratación de guionistas para detectar si la industria de contenidos puede adaptarse sin perder su núcleo creativo.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg\" alt=\"Operadores de tren advierten a viajeros de interrupciones masivas y saturación en las líneas principales del norte de Inglaterra y Escocia.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Operadores de tren advierten a viajeros de interrupciones masivas y saturación en las líneas principales del norte de Inglaterra y Escocia.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no abordaron este tema en los artículos analizados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se limitan a informar los hechos: advierten de una grave interrupción en rutas populares, describen la saturación de los servicios y recomiendan a los pasajeros evitar viajar si es posible. También señalan la presión sobre la infraestructura ferroviaria durante los periodos pico.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no ofrecieron cobertura sobre este asunto en los textos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para quien depende del tren, esto significa posibles retrasos, cancelaciones y la necesidad de buscar alternativas de transporte. En los próximos días, habrá que seguir los avisos de los operadores y observar si la situación se estabiliza o empeora, lo que indicará la capacidad del sistema para gestionar la demanda.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Elon Musk anuncia que la distribución de acciones de SpaceX a través de cuentas vinculadas a Trump comenzará esta semana",
+          "summary": "SpaceX planea asignar participaciones de la compañía a menores registrados en la plataforma Trump Accounts, una medida que busca involucrar a familias conservadoras en la inversión aeroespacial. Musk insta a los padres a inscribir a sus hijos rápidamente para aprovechar la oportunidad.",
+          "tags": [
+            "#SpaceX",
+            "#Trump",
+            "#Inversión",
+            "#Tecnología"
+          ],
+          "source_ids": [
+            14
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Business)",
+              "title": "Musk gives update on SpaceX shares for Trump Accounts",
+              "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/04/0/0/elon-musk-wisconsin.jpg?ve=1&tl=1",
+            "imageSearchQuery": "Elon Musk SpaceX share distribution Trump accounts children",
+            "caption": "Musk anuncia que la entrega de acciones de SpaceX a cuentas vinculadas a Trump empezará esta semana.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centristas no abordan este tema en los artículos proporcionados.",
+            "biasRight": "Fox Business destaca que Elon Musk está impulsando la distribución de acciones de SpaceX a niños a través de cuentas asociadas a Trump y anima a los padres a inscribir a sus hijos cuanto antes, presentándolo como una oportunidad de inversión para familias conservadoras.",
+            "reflection": "Para el ciudadano medio, la noticia implica que podrían recibir acciones de una empresa de alta tecnología sin costo, siempre que estén vinculadas a la campaña de Trump. En los próximos días habrá que observar cuántas inscripciones se generan y si esta medida genera repercusiones políticas o regulatorias."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/04/0/0/elon-musk-wisconsin.jpg?ve=1&amp;tl=1\" alt=\"Musk anuncia que la entrega de acciones de SpaceX a cuentas vinculadas a Trump empezará esta semana.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Musk anuncia que la entrega de acciones de SpaceX a cuentas vinculadas a Trump empezará esta semana.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no abordan este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business destaca que Elon Musk está impulsando la distribución de acciones de SpaceX a niños a través de cuentas asociadas a Trump y anima a los padres a inscribir a sus hijos cuanto antes, presentándolo como una oportunidad de inversión para familias conservadoras.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano medio, la noticia implica que podrían recibir acciones de una empresa de alta tecnología sin costo, siempre que estén vinculadas a la campaña de Trump. En los próximos días habrá que observar cuántas inscripciones se generan y si esta medida genera repercusiones políticas o regulatorias.</p>"
         }
       ],
       "rawCount": 15
