@@ -1,40 +1,78 @@
 {
-  "last_updated": "2026-12-29T23:11:44.009Z",
+  "last_updated": "2026-12-30T05:10:54.822Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
-          "id": "topic-1",
-          "headline": "EE.UU. ataca un astillero en La Habana y genera controversia internacional",
-          "summary": "El 12 de octubre, aviones estadounidenses bombardearon un astillero cubano, provocando muertes y daños materiales. El hecho ha sido condenado en la ONU, criticado por China y Rusia, y ha desatado debates en EE.UU. sobre la legalidad y el impacto en la población cubana.",
+          "id": "tema-1",
+          "headline": "Muere la activista Philomena Lee y el Vaticano muestra a un cachorro Chow Chow en sus jardines",
+          "summary": "Philomena Lee, cuya lucha por los derechos de adopción inspiró la película nominada al Oscar, falleció a los 84 años. Al mismo tiempo, el Vaticano sorprendió al público con la aparición de un cachorro en los jardines, aunque la Santa Sede aclara que no pertenece al Papa.",
           "tags": [
-            "#Cuba",
-            "#EEUU",
-            "#DerechoInternacional",
-            "#ONU"
+            "#DerechosHumanos",
+            "#Cultura",
+            "#Vaticano"
           ],
           "source_ids": [
             0,
-            1,
+            1
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Adoption rights campaigner Philomena Lee dies",
+              "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+              "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/vatican-chow-chow-max-gardens-pope-leo-xiv.jpg",
+            "imageSearchQuery": "Pope Leo XIV Vatican Chow Chow puppy Max",
+            "caption": "Muere la activista Philomena Lee mientras el Vaticano exhibe a su cachorro Chow Chow Max en los jardines.",
+            "biasLeft": "Los medios progresistas no aparecen en los artículos proporcionados, por lo que no hay énfasis evidente.",
+            "biasNeutral": "BBC informa de forma factual el fallecimiento de Philomena Lee, subrayando su papel en la campaña por los derechos de adopción y la influencia de su historia en el cine. No se menciona el tema del cachorro, manteniéndose centrado en la biografía y el legado de Lee.",
+            "biasRight": "Fox News se concentra en la aparición del cachorro Chow Chow Max en los jardines del Vaticano, resaltando la novedad y aclarando que no es la mascota personal del Papa. El artículo omite cualquier referencia a la muerte de Philomena Lee, enfocándose en una nota ligera sobre la institución.",
+            "reflection": "La muerte de Philomena Lee vuelve a poner en la agenda pública la discusión sobre adopciones forzadas y los derechos de las madres biológicas, un tema que sigue afectando a familias. Al mismo tiempo, la presentación del cachorro podría ser una estrategia de relaciones públicas del Vaticano; observaremos si se genera más cobertura mediática o declaraciones oficiales en los próximos días."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/vatican-chow-chow-max-gardens-pope-leo-xiv.jpg\" alt=\"Muere la activista Philomena Lee mientras el Vaticano exhibe a su cachorro Chow Chow Max en los jardines.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Muere la activista Philomena Lee mientras el Vaticano exhibe a su cachorro Chow Chow Max en los jardines.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no aparecen en los artículos proporcionados, por lo que no hay énfasis evidente.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC informa de forma factual el fallecimiento de Philomena Lee, subrayando su papel en la campaña por los derechos de adopción y la influencia de su historia en el cine. No se menciona el tema del cachorro, manteniéndose centrado en la biografía y el legado de Lee.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News se concentra en la aparición del cachorro Chow Chow Max en los jardines del Vaticano, resaltando la novedad y aclarando que no es la mascota personal del Papa. El artículo omite cualquier referencia a la muerte de Philomena Lee, enfocándose en una nota ligera sobre la institución.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La muerte de Philomena Lee vuelve a poner en la agenda pública la discusión sobre adopciones forzadas y los derechos de las madres biológicas, un tema que sigue afectando a familias. Al mismo tiempo, la presentación del cachorro podría ser una estrategia de relaciones públicas del Vaticano; observaremos si se genera más cobertura mediática o declaraciones oficiales en los próximos días.</p>"
+        },
+        {
+          "id": "tema-2",
+          "headline": "EE. UU. lanza ataque aéreo contra astillero cubano, intensificando tensiones y provocando críticas en la ONU",
+          "summary": "Un bombardeo estadounidense contra un astillero en La Habana generó una fuerte reacción de Cuba, que amenaza con una respuesta militar respaldada por Irán. La comunidad internacional, incluida la ONU, ha calificado la acción como una violación del derecho internacional, aumentando la brecha entre EE. UU. y sus aliados europeos.",
+          "tags": [
+            "#Cuba",
+            "#EEUU",
+            "#Seguridad"
+          ],
+          "source_ids": [
             2,
-            3,
             4,
+            5,
+            7,
             9,
-            11,
-            13,
-            14
+            10,
+            13
           ],
           "sources": [
             {
               "source": "Left (NYT)",
-              "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+              "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
               "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
             },
             {
               "source": "Neutral (BBC)",
-              "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+              "title": "Cuba backlash puts distance between US and European allies",
+              "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+              "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says"
             },
             {
               "source": "Neutral (BBC)",
@@ -42,92 +80,52 @@
               "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
             },
             {
+              "source": "Neutral (BBC)",
+              "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
               "source": "Right (Fox)",
               "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
               "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana"
             },
             {
-              "source": "Right (Fox)",
-              "title": "Can Trump’s counter-cartel coalition become the new front in isolating Cuba?",
-              "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba"
-            },
-            {
               "source": "Left (NYT)",
               "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
               "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Inside the financial empire behind Cuba’s communist regime",
-              "url": "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-              "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
-              "url": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
-            "imageSearchQuery": "Havana shipyard US strike 2026",
-            "caption": "Explosiones iluminan el astillero de La Habana mientras los cubanos observan con temor la intervención militar estadounidense.",
-            "biasLeft": "Los medios progresistas subrayan la violación del derecho internacional y el daño a la población civil, señalando que la acción de EE. UU. es una agresión contra un país pacífico. En sus reportes destacan las historias de cubanos que, más que temer un nuevo conflicto, luchan por la supervivencia cotidiana bajo el peso de la sanción y la violencia.",
-            "biasNeutral": "Los informes de la BBC se centran en los hechos: la explosión del astillero, la reacción de la comunidad cubana y la condena del Secretario General de la ONU por una posible infracción del derecho internacional. Presentan también la incertidumbre sobre las repercusiones y citan a distintas partes sin adoptar un tono moralizador.",
-            "biasRight": "Fox resalta la respuesta militar de Cuba y la posible alianza con Irán, encuadrando el ataque como una provocación que justifica una contramedida. Además, vinculan la acción a la estrategia de Trump de aislar a Cuba y proteger la seguridad nacional estadounidense.",
-            "reflection": "Para la gente en La Habana, la escalada afecta su seguridad y acceso a recursos básicos, por lo que cualquier ampliación del conflicto podría empeorar la escasez. En los próximos días, habrá que seguir la evolución de las declaraciones en la ONU y cualquier movimiento militar de Cuba, ya que indicarán si la tensión se convierte en una confrontación más amplia."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cuba-smoke-strike.jpg",
+            "imageSearchQuery": "US airstrike Havana shipyard, Cuba naval base explosion, Florida Strait drone blockade",
+            "caption": "El humo que se eleva sobre el astillero de La Habana tras el ataque aéreo estadounidense.",
+            "biasLeft": "Los medios progresistas subrayan la condena internacional al bombardeo, señalando que el presidente Trump justificó una acción que vulnera el derecho internacional y pone en riesgo a una nación que se define como pacífica. Además, resaltan la paradoja de que Trump reciba a dirigentes latinoamericanos mientras su gobierno recurre a la fuerza militar.",
+            "biasNeutral": "Los informes de la BBC se centran en los hechos: la reunión de urgencia en la ONU, las críticas de China y Rusia, y la creciente ansiedad entre la población cubana. Presentan declaraciones de distintos gobiernos sin inclinarse a favor de ninguno, y describen la incertidumbre sobre posibles represalias.",
+            "biasRight": "Los canales conservadores destacan la necesidad de neutralizar una supuesta amenaza de bloqueo con drones de estilo iraní en el Estrecho de Florida, presentando el bombardeo como una medida de defensa de la seguridad nacional. También señalan que Cuba podría planear un contraataque respaldado por Irán, enfatizando la respuesta firme de EE. UU.",
+            "reflection": "Para la gente, el conflicto podría traducirse en restricciones de viaje, interrupciones comerciales y una mayor tensión en la región. En los próximos días habrá que observar cualquier resolución de la ONU y los comunicados oficiales de Cuba e Irán que indiquen si la amenaza de un contraataque se vuelve concreta."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg\" alt=\"Explosiones iluminan el astillero de La Habana mientras los cubanos observan con temor la intervención militar estadounidense.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Explosiones iluminan el astillero de La Habana mientras los cubanos observan con temor la intervención militar estadounidense.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la violación del derecho internacional y el daño a la población civil, señalando que la acción de EE. UU. es una agresión contra un país pacífico. En sus reportes destacan las historias de cubanos que, más que temer un nuevo conflicto, luchan por la supervivencia cotidiana bajo el peso de la sanción y la violencia.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes de la BBC se centran en los hechos: la explosión del astillero, la reacción de la comunidad cubana y la condena del Secretario General de la ONU por una posible infracción del derecho internacional. Presentan también la incertidumbre sobre las repercusiones y citan a distintas partes sin adoptar un tono moralizador.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox resalta la respuesta militar de Cuba y la posible alianza con Irán, encuadrando el ataque como una provocación que justifica una contramedida. Además, vinculan la acción a la estrategia de Trump de aislar a Cuba y proteger la seguridad nacional estadounidense.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente en La Habana, la escalada afecta su seguridad y acceso a recursos básicos, por lo que cualquier ampliación del conflicto podría empeorar la escasez. En los próximos días, habrá que seguir la evolución de las declaraciones en la ONU y cualquier movimiento militar de Cuba, ya que indicarán si la tensión se convierte en una confrontación más amplia.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cuba-smoke-strike.jpg\" alt=\"El humo que se eleva sobre el astillero de La Habana tras el ataque aéreo estadounidense.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El humo que se eleva sobre el astillero de La Habana tras el ataque aéreo estadounidense.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la condena internacional al bombardeo, señalando que el presidente Trump justificó una acción que vulnera el derecho internacional y pone en riesgo a una nación que se define como pacífica. Además, resaltan la paradoja de que Trump reciba a dirigentes latinoamericanos mientras su gobierno recurre a la fuerza militar.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes de la BBC se centran en los hechos: la reunión de urgencia en la ONU, las críticas de China y Rusia, y la creciente ansiedad entre la población cubana. Presentan declaraciones de distintos gobiernos sin inclinarse a favor de ninguno, y describen la incertidumbre sobre posibles represalias.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los canales conservadores destacan la necesidad de neutralizar una supuesta amenaza de bloqueo con drones de estilo iraní en el Estrecho de Florida, presentando el bombardeo como una medida de defensa de la seguridad nacional. También señalan que Cuba podría planear un contraataque respaldado por Irán, enfatizando la respuesta firme de EE. UU.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente, el conflicto podría traducirse en restricciones de viaje, interrupciones comerciales y una mayor tensión en la región. En los próximos días habrá que observar cualquier resolución de la ONU y los comunicados oficiales de Cuba e Irán que indiquen si la amenaza de un contraataque se vuelve concreta.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "Saudí intensifica bombardeos en Mokha y deja cientos de muertos según los hutíes",
-          "summary": "Los ataques aéreos saudíes sobre la ciudad portuaria de Mokha, en el suroeste de Yemen, causaron decenas de víctimas civiles, según los rebeldes hutíes, que acusan a Arabia Saudí de violar el derecho internacional. La operación se inserta en la ofensiva yemení para retomar el control del enclave, con apoyo saudí.",
+          "id": "tema-3",
+          "headline": "Arabia Saudí bombardea puerto yemení y Hezbollah se rearmó usando armas del régimen sirio",
+          "summary": "Los ataques saudíes contra la ciudad portuaria de Mokha, en el Mar Rojo, aumentan la presión sobre los rebeldes hutíes y el conflicto yemení. Paralelamente, investigaciones revelan que Hezbollah ha recuperado armamento del antiguo régimen de Assad para reforzar sus filas en Siria.",
           "tags": [
             "#Yemen",
-            "#Saudí",
-            "#Mokha",
-            "#Conflicto"
+            "#ArabiaSaudí",
+            "#Hezbollah",
+            "#Siria"
           ],
           "source_ids": [
-            6
+            11,
+            12
           ],
           "sources": [
             {
               "source": "Left (NYT)",
               "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
               "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Mokha Yemen Saudi airstrike 2026",
-            "caption": "Explosiones iluminan la noche en Mokha mientras aviones saudíes bombardean la ciudad portuaria, dejando decenas de muertos según los hutíes.",
-            "biasLeft": "Los medios progresistas resaltan la magnitud de la tragedia civil, subrayando la responsabilidad de Arabia Saudí en un conflicto que agrava la crisis humanitaria y alimenta la narrativa de una agresión respaldada por intereses geopolíticos occidentales.",
-            "biasNeutral": "No se dispone de cobertura neutral o centrada en hechos en los artículos proporcionados; por lo tanto, no se puede describir un enfoque de medios wire o de centro.",
-            "biasRight": "No se encontró cobertura de medios conservadores o derechas en los artículos suministrados; en consecuencia, no hay información sobre cómo enfatizan temas como la seguridad regional o la lucha contra el terrorismo.",
-            "reflection": "Para la gente que vive en la zona, el aumento de bombardeos significa más desplazados, pérdida de hogares y mayor escasez de alimentos y medicinas. En los próximos días, hay que vigilar si se anuncia una nueva ofensiva terrestre o una intervención diplomática que pueda modificar la intensidad de los ataques."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg\" alt=\"Explosiones iluminan la noche en Mokha mientras aviones saudíes bombardean la ciudad portuaria, dejando decenas de muertos según los hutíes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Explosiones iluminan la noche en Mokha mientras aviones saudíes bombardean la ciudad portuaria, dejando decenas de muertos según los hutíes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la magnitud de la tragedia civil, subrayando la responsabilidad de Arabia Saudí en un conflicto que agrava la crisis humanitaria y alimenta la narrativa de una agresión respaldada por intereses geopolíticos occidentales.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se dispone de cobertura neutral o centrada en hechos en los artículos proporcionados; por lo tanto, no se puede describir un enfoque de medios wire o de centro.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios conservadores o derechas en los artículos suministrados; en consecuencia, no hay información sobre cómo enfatizan temas como la seguridad regional o la lucha contra el terrorismo.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente que vive en la zona, el aumento de bombardeos significa más desplazados, pérdida de hogares y mayor escasez de alimentos y medicinas. En los próximos días, hay que vigilar si se anuncia una nueva ofensiva terrestre o una intervención diplomática que pueda modificar la intensidad de los ataques.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Hezbolá se reapoya en armas sobrantes del régimen de Assad para reforzar su capacidad militar",
-          "summary": "Una investigación revela que el grupo libanés ha reutilizado armamento abandonado tras la caída de Bashar al‑Assad en Siria, ampliando su arsenal con cañones y misiles. Este flujo de material refuerza la influencia iraní en la región y complica los esfuerzos de desarme.",
-          "tags": [
-            "#Hezbolá",
-            "#Siria",
-            "#Assad",
-            "#Irán"
-          ],
-          "source_ids": [
-            7
-          ],
-          "sources": [
+            },
             {
               "source": "Left (NYT)",
               "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
@@ -135,77 +133,88 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X-v2.jpg",
-            "imageSearchQuery": "Hezbollah weapons caches Syria Assad regime",
-            "caption": "Los restos de los arsenales del régimen de Assad alimentan el rearmamento de Hezbollah en la frontera libanesa.",
-            "biasLeft": "Los medios progresistas subrayan que el rescate de armamento sirio muestra la dependencia de Hezbollah de Irán y la perpetuación de la violencia regional, enfatizando el costo humano para civiles libaneses y sirios. También denuncian la falta de responsabilidad del gobierno sirio y la complicidad internacional.",
-            "biasNeutral": "No se encontró cobertura neutral o centrada en este tema entre los artículos suministrados.",
-            "biasRight": "No se encontró cobertura conservadora o de derecha sobre este tema en los artículos suministrados.",
-            "reflection": "Para la gente común, la renovación del poderío de Hezbollah implica mayor riesgo de escaramuzas transfronterizas que pueden afectar la seguridad cotidiana y la economía local. En los próximos días habrá que observar cualquier movimiento militar iraní‑sirio que refuerce a Hezbollah o declaraciones oficiales sobre nuevas armas en la zona."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Mokha Yemen port Saudi airstrike",
+            "caption": "Explosiones iluminan el puerto de Mokha mientras la noche cubre la devastación de los bombardeos saudíes.",
+            "biasLeft": "Los medios progresistas subrayan la magnitud de la tragedia civil y la responsabilidad de Arabia Saudí en el ataque, resaltando la vulnerabilidad de la población yacutá. También enfatizan la continuidad de la guerra de proxy entre Irán y sus rivales, presentando al gobierno saudí como parte de una agenda imperialista que alimenta la crisis humanitaria.",
+            "biasNeutral": "En los textos analizados no aparecen ejemplos de cobertura neutral; ambos provienen de un medio de tendencia izquierdista y se centran en la narrativa de los afectados y la intervención saudí.",
+            "biasRight": "Los artículos no incluyen la perspectiva de medios conservadores; no hay evidencia de cobertura derecha sobre este tema en los documentos proporcionados.",
+            "reflection": "Este conflicto afecta directamente al tráfico marítimo del Mar Rojo, lo que repercute en los precios del petróleo y en la seguridad de los suministros energéticos mundiales. En los próximos días habrá que vigilar cualquier declaración oficial de Arabia Saudí o de la ONU que indique una escalada o un intento de mediación, ya que podría marcar una nueva fase de tensión regional."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X-v2.jpg\" alt=\"Los restos de los arsenales del régimen de Assad alimentan el rearmamento de Hezbollah en la frontera libanesa.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los restos de los arsenales del régimen de Assad alimentan el rearmamento de Hezbollah en la frontera libanesa.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan que el rescate de armamento sirio muestra la dependencia de Hezbollah de Irán y la perpetuación de la violencia regional, enfatizando el costo humano para civiles libaneses y sirios. También denuncian la falta de responsabilidad del gobierno sirio y la complicidad internacional.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral o centrada en este tema entre los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura conservadora o de derecha sobre este tema en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, la renovación del poderío de Hezbollah implica mayor riesgo de escaramuzas transfronterizas que pueden afectar la seguridad cotidiana y la economía local. En los próximos días habrá que observar cualquier movimiento militar iraní‑sirio que refuerce a Hezbollah o declaraciones oficiales sobre nuevas armas en la zona.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg\" alt=\"Explosiones iluminan el puerto de Mokha mientras la noche cubre la devastación de los bombardeos saudíes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Explosiones iluminan el puerto de Mokha mientras la noche cubre la devastación de los bombardeos saudíes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la magnitud de la tragedia civil y la responsabilidad de Arabia Saudí en el ataque, resaltando la vulnerabilidad de la población yacutá. También enfatizan la continuidad de la guerra de proxy entre Irán y sus rivales, presentando al gobierno saudí como parte de una agenda imperialista que alimenta la crisis humanitaria.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">En los textos analizados no aparecen ejemplos de cobertura neutral; ambos provienen de un medio de tendencia izquierdista y se centran en la narrativa de los afectados y la intervención saudí.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos no incluyen la perspectiva de medios conservadores; no hay evidencia de cobertura derecha sobre este tema en los documentos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este conflicto afecta directamente al tráfico marítimo del Mar Rojo, lo que repercute en los precios del petróleo y en la seguridad de los suministros energéticos mundiales. En los próximos días habrá que vigilar cualquier declaración oficial de Arabia Saudí o de la ONU que indique una escalada o un intento de mediación, ya que podría marcar una nueva fase de tensión regional.</p>"
         },
         {
-          "id": "topic-4",
-          "headline": "Disparan en un templo sij de California, dejando un muerto y cinco heridos",
-          "summary": "La policía califica el tiroteo del domingo como un incidente aislado, sin evidencia de que la comunidad sij haya sido objetivo. Las autoridades investigan los motivos del tirador mientras la congregación lamenta la pérdida.",
+          "id": "tema-4",
+          "headline": "Google denuncia robo de código de IA; Finlandia derriba misil ruso con capacidad nuclear; extremistas decapitan cristianos en Mozambique",
+          "summary": "Una brecha informática durante la Navidad permitió el hurto de código avanzado de inteligencia artificial de Google, alimentando la ola de ciberataques vinculados a nuevas tecnologías. En otro plano, Finlandia interceptó un misil Kh‑101 de fabricación rusa, mientras un grupo yihadista en Mozambique ejecutó una macabra decapitación de feligreses durante una celebración prenavideña.",
           "tags": [
-            "#EEUU",
-            "#Sij",
-            "#Tiroteo",
-            "#California"
+            "#Ciberseguridad",
+            "#Defensa",
+            "#Mozambique",
+            "#InteligenciaArtificial"
           ],
           "source_ids": [
+            3,
+            6,
             8
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
-              "title": "One dead and five injured after California Sikh temple shooting",
-              "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+              "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+              "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
-            "imageSearchQuery": "California Sikh temple shooting",
-            "caption": "Una balacera en el templo sij de California deja un muerto y cinco heridos mientras la comunidad observa con temor.",
-            "biasLeft": "Los medios progresistas no cubren este suceso en los textos proporcionados.",
-            "biasNeutral": "La BBC informa que la policía considera el hecho como aislado y no hay indicios de que la comunidad sij haya sido el objetivo intencional. Se destacan los datos básicos: una víctima mortal y cinco heridos. La cobertura se limita a los hechos confirmados sin profundizar en motivaciones.",
-            "biasRight": "Los medios conservadores no abordan este incidente en los textos suministrados.",
-            "reflection": "Este hecho subraya la vulnerabilidad de lugares de culto ante la violencia, lo que preocupa a cualquier ciudadano que busca seguridad en su comunidad. En los próximos días habrá que seguir las declaraciones de la policía y la respuesta de la comunidad sij para detectar si surge una investigación de crímenes de odio o medidas de seguridad adicionales."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+            "imageSearchQuery": "Google AI code theft Christmas hack",
+            "caption": "Un hacker se cuela en los servidores de Google durante la noche navideña y roba código de IA, mientras Finlandia intercepta un misil ruso y extremistas decapitan cristianos en Mozambique.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "La BBC se limita a describir el robo de código como parte de una ola de ciberataques vinculados a la expansión de la IA, sin atribuir culpabilidad y señalando la falta de detalles técnicos. Presenta los hechos de forma escueta y sin juicios de valor.",
+            "biasRight": "Fox News subraya la amenaza a la seguridad nacional: en Finlandia destaca la capacidad nuclear del misil y culpa a Moscú, mientras en Mozambique enfatiza la brutalidad de los extremistas y la necesidad de una respuesta firme. El lenguaje es alarmista y apunta a la vulnerabilidad de Occidente ante agresiones externas.",
+            "reflection": "Para el ciudadano de a pie, estos sucesos muestran que la tecnología, la defensa y la violencia religiosa pueden impactar su vida cotidiana, ya sea a través de la privacidad de sus datos o la estabilidad regional. En los próximos días habrá que vigilar los comunicados oficiales de Google sobre la brecha y las reacciones diplomáticas de Finlandia y la comunidad internacional ante el ataque en Mozambique."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg\" alt=\"Una balacera en el templo sij de California deja un muerto y cinco heridos mientras la comunidad observa con temor.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una balacera en el templo sij de California deja un muerto y cinco heridos mientras la comunidad observa con temor.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este suceso en los textos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La BBC informa que la policía considera el hecho como aislado y no hay indicios de que la comunidad sij haya sido el objetivo intencional. Se destacan los datos básicos: una víctima mortal y cinco heridos. La cobertura se limita a los hechos confirmados sin profundizar en motivaciones.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordan este incidente en los textos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este hecho subraya la vulnerabilidad de lugares de culto ante la violencia, lo que preocupa a cualquier ciudadano que busca seguridad en su comunidad. En los próximos días habrá que seguir las declaraciones de la policía y la respuesta de la comunidad sij para detectar si surge una investigación de crímenes de odio o medidas de seguridad adicionales.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg\" alt=\"Un hacker se cuela en los servidores de Google durante la noche navideña y roba código de IA, mientras Finlandia intercepta un misil ruso y extremistas decapitan cristianos en Mozambique.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un hacker se cuela en los servidores de Google durante la noche navideña y roba código de IA, mientras Finlandia intercepta un misil ruso y extremistas decapitan cristianos en Mozambique.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La BBC se limita a describir el robo de código como parte de una ola de ciberataques vinculados a la expansión de la IA, sin atribuir culpabilidad y señalando la falta de detalles técnicos. Presenta los hechos de forma escueta y sin juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News subraya la amenaza a la seguridad nacional: en Finlandia destaca la capacidad nuclear del misil y culpa a Moscú, mientras en Mozambique enfatiza la brutalidad de los extremistas y la necesidad de una respuesta firme. El lenguaje es alarmista y apunta a la vulnerabilidad de Occidente ante agresiones externas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, estos sucesos muestran que la tecnología, la defensa y la violencia religiosa pueden impactar su vida cotidiana, ya sea a través de la privacidad de sus datos o la estabilidad regional. En los próximos días habrá que vigilar los comunicados oficiales de Google sobre la brecha y las reacciones diplomáticas de Finlandia y la comunidad internacional ante el ataque en Mozambique.</p>"
         },
         {
-          "id": "topic-5",
-          "headline": "Rusia y Ucrania acuerdan intercambiar 700 prisioneros antes del alto el fuego de Año Nuevo",
-          "summary": "Ambas partes anunciaron la liberación simultánea de cientos de combatientes capturados, un gesto que busca aliviar tensiones antes del cese de hostilidades programado para del 31 de diciembre al 2 de enero. El intercambio llega en medio de escepticismo sobre la durabilidad del próximo alto el fuego.",
+          "id": "tema-5",
+          "headline": "El auge del oro en 2026 desata caos global y consecuencias mortales",
+          "summary": "El precio récord del oro provocó una fiebre de extracción descontrolada que dejó a comunidades vulnerables sin recursos y generó incidentes fatales en varios continentes. Autoridades de todo el mundo luchan por contener el impacto ambiental y social de esta fiebre dorada.",
           "tags": [
-            "#Rusia",
-            "#Ucrania",
-            "#IntercambioDePrisioneros",
-            "#AltoElFuego"
+            "#Oro",
+            "#Economía",
+            "#DesastreAmbiental"
           ],
           "source_ids": [
-            10
+            14
           ],
           "sources": [
             {
-              "source": "Right (Fox)",
-              "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
-              "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+              "source": "Left (NYT)",
+              "title": "2026 Was a Year of Gold-Fueled Chaos",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ukraine-prisoners-december.jpg",
-            "imageSearchQuery": "Russia Ukraine prisoner swap 700 December 2026",
-            "caption": "Cientos de prisioneros rusos y ucranianos son liberados en un intercambio de 700 cada parte, justo antes del alto al fuego de Año Nuevo.",
-            "biasLeft": "Los medios progresistas no cubrieron este intercambio en los artículos suministrados.",
-            "biasNeutral": "Los medios centristas no aparecen en los documentos proporcionados.",
-            "biasRight": "Los medios conservadores destacan la operación como una muestra de la voluntad de Rusia de proteger su soberanía mientras presionan a Ucrania antes del cese de hostilidades. También subrayan la importancia de este gesto para reforzar la seguridad regional y la credibilidad del gobierno ruso en la negociación de futuros acuerdos.",
-            "reflection": "El intercambio afecta directamente a las familias de los detenidos, ofreciendo un alivio humano inmediato. Además, el hecho de que se realice antes del alto al fuego indica una posible apertura a negociaciones más amplias; en los próximos días habrá que observar si se cumplen los compromisos de cesar fuego y si se anuncian nuevos intercambios."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "2026 gold rush chaos",
+            "caption": "Multitudes de mineros improvisados chocan con la fuerza policial en una mina de oro africana mientras el alza del metal desata disturbios mortales.",
+            "biasLeft": "Los medios progresistas subrayan la tragedia humana detrás del boom del oro, señalando cómo la especulación alimentó migraciones masivas y explotó a comunidades vulnerables. Enfatizan la falta de regulaciones y la responsabilidad de las élites financieras que impulsan precios insostenibles. Además, destacan el daño ambiental y social que acompaña a la extracción descontrolada.",
+            "biasNeutral": "No se encontró cobertura de medios centristas o de agencia de prensa tradicional en los artículos proporcionados.",
+            "biasRight": "No se encontró cobertura de medios conservadores o de derecha en los artículos proporcionados.",
+            "reflection": "Este fenómeno importa porque la escalada de precios del oro repercute en el costo de los productos cotidianos y en la estabilidad de economías dependientes de la minería. En los próximos días, vigile los movimientos de los gobiernos para imponer restricciones o subsidios y los índices de violencia en zonas mineras; son indicadores de cómo podría evolucionar la crisis."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ukraine-prisoners-december.jpg\" alt=\"Cientos de prisioneros rusos y ucranianos son liberados en un intercambio de 700 cada parte, justo antes del alto al fuego de Año Nuevo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cientos de prisioneros rusos y ucranianos son liberados en un intercambio de 700 cada parte, justo antes del alto al fuego de Año Nuevo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este intercambio en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los documentos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la operación como una muestra de la voluntad de Rusia de proteger su soberanía mientras presionan a Ucrania antes del cese de hostilidades. También subrayan la importancia de este gesto para reforzar la seguridad regional y la credibilidad del gobierno ruso en la negociación de futuros acuerdos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El intercambio afecta directamente a las familias de los detenidos, ofreciendo un alivio humano inmediato. Además, el hecho de que se realice antes del alto al fuego indica una posible apertura a negociaciones más amplias; en los próximos días habrá que observar si se cumplen los compromisos de cesar fuego y si se anuncian nuevos intercambios.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg\" alt=\"Multitudes de mineros improvisados chocan con la fuerza policial en una mina de oro africana mientras el alza del metal desata disturbios mortales.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Multitudes de mineros improvisados chocan con la fuerza policial en una mina de oro africana mientras el alza del metal desata disturbios mortales.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la tragedia humana detrás del boom del oro, señalando cómo la especulación alimentó migraciones masivas y explotó a comunidades vulnerables. Enfatizan la falta de regulaciones y la responsabilidad de las élites financieras que impulsan precios insostenibles. Además, destacan el daño ambiental y social que acompaña a la extracción descontrolada.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios centristas o de agencia de prensa tradicional en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios conservadores o de derecha en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este fenómeno importa porque la escalada de precios del oro repercute en el costo de los productos cotidianos y en la estabilidad de economías dependientes de la minería. En los próximos días, vigile los movimientos de los gobiernos para imponer restricciones o subsidios y los índices de violencia en zonas mineras; son indicadores de cómo podría evolucionar la crisis.</p>"
         }
       ],
       "rawCount": 15
@@ -214,15 +223,117 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "El Congreso de EE. UU. interroga a los líderes de Meta, OpenAI y Tesla sobre la seguridad de la IA",
-          "summary": "En la primera gran audiencia del nuevo Congreso demócrata, los ejecutivos tecnológicos fueron citados para responder a crecientes temores sobre los riesgos de la inteligencia artificial y la falta de regulación. Los legisladores buscan obligar a la industria a presentar medidas de control antes de que la IA se despliegue en masa.",
+          "headline": "Google confirma que un hacker robó el código de sus modelos Gemini durante un ataque navideño",
+          "summary": "El ciberataque, que se llevó a cabo en diciembre, expuso vulnerabilidades en los sistemas de protección de Google, poniendo en riesgo la propiedad intelectual de la compañía y generando preocupación sobre la seguridad de los desarrollos de inteligencia artificial. El incidente destaca la necesidad de reforzar las defensas de datos sensibles en la industria tecnológica.",
           "tags": [
-            "#InteligenciaArtificial",
-            "#CongresoEEUU",
-            "#SeguridadTecnológica"
+            "#Google",
+            "#IA",
+            "#Ciberseguridad"
           ],
           "source_ids": [
-            1
+            0,
+            5
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+              "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+            "imageSearchQuery": "Google AI Gemini hack code theft Christmas",
+            "caption": "Un hacker roba el código de los modelos Gemini de Google durante un ataque navideño, revelado por la propia compañía",
+            "biasLeft": "Los medios progresistas destacan que este es el primer caso documentado en el que un desarrollador de IA confirma la pérdida de su código fuente, subrayando la urgencia de proteger la propiedad intelectual y los datos sensibles. Señalan que el incidente expone vulnerabilidades sistémicas en la seguridad de la IA y la necesidad de regulaciones que salvaguarden la innovación y la confianza del público.",
+            "biasNeutral": "El artículo neutro señala que la brecha se suma a una ola de ciberataques vinculados al auge de nuevos sistemas de IA. Se centra en los hechos concretos, indicando que Google confirmó la pérdida de código de Gemini durante un ataque navideño, y deja abiertas las preguntas sobre la magnitud y las medidas de mitigación.",
+            "biasRight": "No se observa cobertura de este tema desde medios de tendencia conservadora en los artículos proporcionados.",
+            "reflection": "Para los usuarios y las empresas, la filtración de código de Gemini significa riesgos potenciales de explotación de vulnerabilidades y la exposición de secretos comerciales, lo que puede afectar la estabilidad de productos basados en IA. En los próximos días, es clave vigilar las respuestas de Google en cuanto a protocolos de seguridad reforzados y cualquier normativa que se proponga para proteger el desarrollo de IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg\" alt=\"Un hacker roba el código de los modelos Gemini de Google durante un ataque navideño, revelado por la propia compañía\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un hacker roba el código de los modelos Gemini de Google durante un ataque navideño, revelado por la propia compañía</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan que este es el primer caso documentado en el que un desarrollador de IA confirma la pérdida de su código fuente, subrayando la urgencia de proteger la propiedad intelectual y los datos sensibles. Señalan que el incidente expone vulnerabilidades sistémicas en la seguridad de la IA y la necesidad de regulaciones que salvaguarden la innovación y la confianza del público.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo neutro señala que la brecha se suma a una ola de ciberataques vinculados al auge de nuevos sistemas de IA. Se centra en los hechos concretos, indicando que Google confirmó la pérdida de código de Gemini durante un ataque navideño, y deja abiertas las preguntas sobre la magnitud y las medidas de mitigación.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se observa cobertura de este tema desde medios de tendencia conservadora en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los usuarios y las empresas, la filtración de código de Gemini significa riesgos potenciales de explotación de vulnerabilidades y la exposición de secretos comerciales, lo que puede afectar la estabilidad de productos basados en IA. En los próximos días, es clave vigilar las respuestas de Google en cuanto a protocolos de seguridad reforzados y cualquier normativa que se proponga para proteger el desarrollo de IA.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Megaspeed y el escándalo de chips Nvidia: la compañía es acusada de facilitar la exportación ilegal a China",
+          "summary": "La empresa con sede en Singapur ha sido señalada por autoridades como medio para trasladar chips de inteligencia artificial de origen estadounidense a China, infringiendo sanciones comerciales y planteando riesgos geopolíticos y de propiedad intelectual. El caso refuerza la presión sobre las empresas tecnológicas para cumplir estrictamente con las regulaciones internacionales.",
+          "tags": [
+            "#Nvidia",
+            "#Chips",
+            "#ExportacionesIlícitas"
+          ],
+          "source_ids": [
+            3,
+            11
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+              "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Megaspeed Nvidia chips smuggling Singapore executive Alice Huang",
+            "caption": "Una empresa de Singapur, Megaspeed, se ha convertido en la vía de escape de chips de IA de Nvidia a China, según documentos internos revelados hoy.",
+            "biasLeft": "El informe destaca la corrupción corporativa y la falta de controles sobre la exportación de tecnología avanzada, subrayando que los ejecutivos de Megaspeed aprovecharon la posición de la empresa para impulsar un comercio ilícito. Se critica el poder que las corporaciones tecnológicas ejercen sin supervisión gubernamental.",
+            "biasNeutral": "El reporte presenta los hechos documentados: documentos internos, cargos de la empresa y la relación del exejecutivo con Jensen Huang, pero deja en duda la magnitud del flujo de chips y la respuesta legal de las autoridades de Singapur. No se concluye definitivamente si hubo violación de leyes estadounidenses.",
+            "biasRight": "El enfoque resalta la amenaza a la seguridad nacional y la posible erosión de la ventaja tecnológica estadounidense. Se señala que la exportación ilícita podría fortalecer la industria china de IA y poner en riesgo el dominio estratégico de EE. UU. se alerta sobre la necesidad de reforzar las medidas de exportación y proteger la soberanía tecnológica.",
+            "reflection": "Para los consumidores, el caso significa que la disponibilidad de tecnología de IA puede verse afectada por controles internacionales, lo que podría limitar el acceso a dispositivos o servicios que dependen de hardware de punta. En los próximos días, es clave observar si las autoridades de EE. UU. imparten sanciones a Megaspeed o si se aprueban nuevas normas de exportación que restrinjan la venta de chips a países sensibles."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg\" alt=\"Una empresa de Singapur, Megaspeed, se ha convertido en la vía de escape de chips de IA de Nvidia a China, según documentos internos revelados hoy.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una empresa de Singapur, Megaspeed, se ha convertido en la vía de escape de chips de IA de Nvidia a China, según documentos internos revelados hoy.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El informe destaca la corrupción corporativa y la falta de controles sobre la exportación de tecnología avanzada, subrayando que los ejecutivos de Megaspeed aprovecharon la posición de la empresa para impulsar un comercio ilícito. Se critica el poder que las corporaciones tecnológicas ejercen sin supervisión gubernamental.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reporte presenta los hechos documentados: documentos internos, cargos de la empresa y la relación del exejecutivo con Jensen Huang, pero deja en duda la magnitud del flujo de chips y la respuesta legal de las autoridades de Singapur. No se concluye definitivamente si hubo violación de leyes estadounidenses.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El enfoque resalta la amenaza a la seguridad nacional y la posible erosión de la ventaja tecnológica estadounidense. Se señala que la exportación ilícita podría fortalecer la industria china de IA y poner en riesgo el dominio estratégico de EE. UU. se alerta sobre la necesidad de reforzar las medidas de exportación y proteger la soberanía tecnológica.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, el caso significa que la disponibilidad de tecnología de IA puede verse afectada por controles internacionales, lo que podría limitar el acceso a dispositivos o servicios que dependen de hardware de punta. En los próximos días, es clave observar si las autoridades de EE. UU. imparten sanciones a Megaspeed o si se aprueban nuevas normas de exportación que restrinjan la venta de chips a países sensibles.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Hackers insertan texto oculto en sitios web para dirigir respuestas de asistentes de IA a casinos en línea",
+          "summary": "El método permite que buscadores y asistentes virtuales promuevan apuestas de riesgo, exponiendo a los usuarios a la publicidad fraudulenta y complicando la detección de contenido malicioso. Esta técnica representa una nueva forma de manipulación digital que exige una respuesta regulatoria y tecnológica más robusta.",
+          "tags": [
+            "#IA",
+            "#Ciberataque",
+            "#PublicidadFraudulenta"
+          ],
+          "source_ids": [
+            7
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Hackers hide website text to trick AI assistants",
+              "url": "https://www.foxnews.com/tech/hackers-hide-website-text-trick-ai-assistants"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Hacker-Photo-3.jpg",
+            "imageSearchQuery": "hacker hidden text website code AI assistant casino",
+            "caption": "Hackers ocultan texto en el código de los sitios para que los asistentes de IA dirijan a 35 casinos en línea en 13 idiomas.",
+            "biasLeft": "Los medios de izquierda no cubrieron este tema en los artículos citados.",
+            "biasNeutral": "Los medios neutrales no cubrieron esta historia. No hay cobertura de fuentes de centro en los artículos listados.",
+            "biasRight": "Fox News destaca la amenaza que representan los atacantes al manipular el código de los sitios web para engañar a los asistentes de IA y dirigir usuarios a casinos en línea, poniendo en riesgo la confianza de los consumidores y la economía del juego. El medio subraya la necesidad de fortalecer la seguridad digital y las políticas de protección del consumidor.",
+            "reflection": "Para los usuarios, esta táctica significa que las respuestas de los asistentes de IA pueden ser manipuladas, lo que aumenta el riesgo de caer en apuestas ilegales o fraudes. En los próximos días, debemos observar la respuesta de las autoridades de ciberseguridad y si aparecen nuevas alertas de phishing que utilicen este método."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Hacker-Photo-3.jpg\" alt=\"Hackers ocultan texto en el código de los sitios para que los asistentes de IA dirijan a 35 casinos en línea en 13 idiomas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Hackers ocultan texto en el código de los sitios para que los asistentes de IA dirijan a 35 casinos en línea en 13 idiomas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubrieron este tema en los artículos citados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales no cubrieron esta historia. No hay cobertura de fuentes de centro en los artículos listados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News destaca la amenaza que representan los atacantes al manipular el código de los sitios web para engañar a los asistentes de IA y dirigir usuarios a casinos en línea, poniendo en riesgo la confianza de los consumidores y la economía del juego. El medio subraya la necesidad de fortalecer la seguridad digital y las políticas de protección del consumidor.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los usuarios, esta táctica significa que las respuestas de los asistentes de IA pueden ser manipuladas, lo que aumenta el riesgo de caer en apuestas ilegales o fraudes. En los próximos días, debemos observar la respuesta de las autoridades de ciberseguridad y si aparecen nuevas alertas de phishing que utilicen este método.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "El Congreso califica a la IA: Musk, Altman y Zuckerberg deben declarar ante los legisladores sobre seguridad",
+          "summary": "En la primera audiencia de la Cámara de Democráticos, los altos ejecutivos de tecnología se enfrentarán a preguntas sobre los riesgos de la inteligencia artificial, mientras el debate nacional sobre regulación y supervisión se intensifica. El evento marca un punto de inflexión en la relación entre el poder regulador y el sector tecnológico.",
+          "tags": [
+            "#IA",
+            "#Regulación",
+            "#Congreso"
+          ],
+          "source_ids": [
+            2
           ],
           "sources": [
             {
@@ -232,153 +343,45 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://tse2.mm.bing.net/th?q=US%20Congress%20AI%20hearing%20Elon%20Musk%20Sam%20Altman%20Mark%20Zuckerberg%20news%20photo&w=1280&h=720&rs=1&pid=ImgDetMain",
-            "imageSearchQuery": "US Congress AI hearing Elon Musk Sam Altman Mark Zuckerberg",
-            "caption": "Los titanes de la IA se enfrentan al Congreso mientras los legisladores exigen garantías de seguridad.",
-            "biasLeft": "Los medios progresistas resaltan la urgencia de una regulación estricta, señalando los riesgos de sesgos, vigilancia masiva y daño social que pueden derivarse de una IA sin control. Subrayan la necesidad de que las grandes tecnológicas rindan cuentas y que el bienestar colectivo quede por encima de los intereses corporativos.",
-            "biasNeutral": "No se encontró cobertura neutral en los artículos proporcionados.",
-            "biasRight": "No se encontró cobertura conservadora en los artículos proporcionados.",
-            "reflection": "Para la gente cotidiana, la seguridad de la IA afecta la privacidad, el empleo y la exposición a desinformación. En los próximos días, habrá que observar cualquier compromiso concreto de los ejecutivos o propuestas legislativas que marquen el inicio de un marco regulatorio más fuerte."
+            "imageUrl": "https://tse2.mm.bing.net/th?q=tech%20CEOs%20testify%20congress%20AI%20safety%20hearing%20news%20photo&w=1280&h=720&rs=1&pid=ImgDetMain",
+            "imageSearchQuery": "tech CEOs testify congress AI safety hearing",
+            "caption": "Musk, Altman y Zuckerberg frente al Congreso mientras los legisladores exigen rendición de cuentas sobre la seguridad de la IA",
+            "biasLeft": "El artículo destaca el temor creciente de los legisladores ante la falta de regulaciones claras sobre la IA y la necesidad de supervisión gubernamental. Se hace hincapié en la responsabilidad social de las grandes empresas tecnológicas y en la protección de los ciudadanos frente a riesgos potenciales, como la manipulación de la información y la pérdida de empleos.",
+            "biasNeutral": "No se presenta cobertura de medios neutrales sobre este tema en los artículos disponibles, por lo que no se pueden describir sus prioridades ni enfoques factuales.",
+            "biasRight": "No se incluyó cobertura de medios conservadores o de derecha en los artículos proporcionados, por lo que no se puede comentar su posible enfoque.",
+            "reflection": "Para cualquier ciudadano, la seguridad de la IA afecta decisiones cotidianas como la privacidad de datos y la estabilidad laboral. En las próximas semanas, deberíamos observar si el Congreso aprueba nuevas regulaciones o si los CEOs ofrecen garantías concretas sobre prácticas éticas y de transparencia."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://tse2.mm.bing.net/th?q=US%20Congress%20AI%20hearing%20Elon%20Musk%20Sam%20Altman%20Mark%20Zuckerberg%20news%20photo&amp;w=1280&amp;h=720&amp;rs=1&amp;pid=ImgDetMain\" alt=\"Los titanes de la IA se enfrentan al Congreso mientras los legisladores exigen garantías de seguridad.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los titanes de la IA se enfrentan al Congreso mientras los legisladores exigen garantías de seguridad.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la urgencia de una regulación estricta, señalando los riesgos de sesgos, vigilancia masiva y daño social que pueden derivarse de una IA sin control. Subrayan la necesidad de que las grandes tecnológicas rindan cuentas y que el bienestar colectivo quede por encima de los intereses corporativos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura conservadora en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente cotidiana, la seguridad de la IA afecta la privacidad, el empleo y la exposición a desinformación. En los próximos días, habrá que observar cualquier compromiso concreto de los ejecutivos o propuestas legislativas que marquen el inicio de un marco regulatorio más fuerte.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Singapur acusa a Megaspeed de desviar chips Nvidia a China",
-          "summary": "Documentos internos revelan que la empresa singapurense, dirigida por Alice Huang, utilizó una red de socios para enviar procesadores de IA estadounidenses a clientes chinos, violando normas de exportación. La acusación marca el primer caso penal contra una firma de la cadena de suministro de semiconductores en Asia.",
-          "tags": [
-            "#Nvidia",
-            "#Megaspeed",
-            "#ExportaciónTecnológica"
-          ],
-          "source_ids": [
-            2,
-            10
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Tech)",
-              "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-              "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Megaspeed Nvidia chip smuggling Singapore China",
-            "caption": "Alice Huang, ejecutiva de Megaspeed, aparece en medio de documentos que la vinculan con el desvío de chips de IA de Nvidia hacia China.",
-            "biasLeft": "Los medios progresistas resaltan el papel de la ejecutiva como ejemplo de cómo empresas pequeñas pueden ser utilizadas para eludir controles y facilitar la transferencia de tecnología sensible. Subrayan la falta de supervisión y la necesidad de reglas más estrictas para proteger la seguridad nacional y los derechos de los trabajadores. Además, señalan la relación personal con Jensen Huang como una posible puerta trasera de intereses corporativos.",
-            "biasNeutral": "Los informes centrados en la neutralidad se limitan a los hechos: Singapur ha presentado cargos contra Megaspeed por presunto contrabando de chips Nvidia y menciona la investigación sobre la supuesta relación entre la ex‑ejecutiva y Jensen Huang. Se enfocan en el proceso legal y la novedad de que es el primer país en acusar a la empresa.",
-            "biasRight": "No se encontró cobertura de este tema en fuentes claramente conservadoras o de derecha entre los artículos proporcionados.",
-            "reflection": "Este caso afecta directamente a los consumidores y a las empresas que dependen de chips de IA, ya que podría encarecer los precios y generar retrasos en la disponibilidad. En los próximos días, habrá que vigilar las reacciones de EE. UU. y China, así como cualquier medida adicional que Singapur tome contra Megaspeed."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg\" alt=\"Alice Huang, ejecutiva de Megaspeed, aparece en medio de documentos que la vinculan con el desvío de chips de IA de Nvidia hacia China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Alice Huang, ejecutiva de Megaspeed, aparece en medio de documentos que la vinculan con el desvío de chips de IA de Nvidia hacia China.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el papel de la ejecutiva como ejemplo de cómo empresas pequeñas pueden ser utilizadas para eludir controles y facilitar la transferencia de tecnología sensible. Subrayan la falta de supervisión y la necesidad de reglas más estrictas para proteger la seguridad nacional y los derechos de los trabajadores. Además, señalan la relación personal con Jensen Huang como una posible puerta trasera de intereses corporativos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes centrados en la neutralidad se limitan a los hechos: Singapur ha presentado cargos contra Megaspeed por presunto contrabando de chips Nvidia y menciona la investigación sobre la supuesta relación entre la ex‑ejecutiva y Jensen Huang. Se enfocan en el proceso legal y la novedad de que es el primer país en acusar a la empresa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de este tema en fuentes claramente conservadoras o de derecha entre los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este caso afecta directamente a los consumidores y a las empresas que dependen de chips de IA, ya que podría encarecer los precios y generar retrasos en la disponibilidad. En los próximos días, habrá que vigilar las reacciones de EE. UU. y China, así como cualquier medida adicional que Singapur tome contra Megaspeed.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Google confirma el robo de código fuente de sus modelos Gemini",
-          "summary": "Un atacante externo logró sustraer parte del software propietario que alimenta los dos últimos modelos de IA generativa de la compañía, poniendo en riesgo la ventaja competitiva de Google. La empresa informó del incidente mientras evalúa el alcance del daño y refuerza sus defensas.",
-          "tags": [
-            "#Google",
-            "#Ciberseguridad",
-            "#IA"
-          ],
-          "source_ids": [
-            4
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
-              "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-google-hack-tlhp/29biz-google-hack-tlhp-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Google Gemini code theft AI hack",
-            "caption": "Un atacante roba el código fuente de los modelos Gemini de Google, dejando al gigante tecnológico frente a una vulnerabilidad inédita.",
-            "biasLeft": "Los medios progresistas subrayan la falta de transparencia de Google y la necesidad de una regulación más estricta sobre la seguridad de la inteligencia artificial. Señalan que la brecha expone riesgos sistémicos para los usuarios y plantea preguntas sobre la responsabilidad corporativa. Además, destacan cómo este tipo de incidentes pueden afectar a los trabajadores de la industria tecnológica y a la confianza pública.",
-            "biasNeutral": "No se encontró cobertura de medios centristas o de agencia de noticias en los artículos proporcionados.",
-            "biasRight": "No se encontró cobertura de medios conservadores en los artículos proporcionados.",
-            "reflection": "Para el ciudadano de a pie, el robo de código implica que los servicios de Google podrían volverse menos seguros o incluso presentar fallos inesperados. En los próximos días habrá que seguir los comunicados oficiales de la compañía y cualquier medida de mitigación que anuncie, ya que podrían indicar la magnitud del problema y su impacto en productos cotidianos."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/multimedia/29biz-google-hack-tlhp/29biz-google-hack-tlhp-mediumSquareAt3X.jpg\" alt=\"Un atacante roba el código fuente de los modelos Gemini de Google, dejando al gigante tecnológico frente a una vulnerabilidad inédita.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un atacante roba el código fuente de los modelos Gemini de Google, dejando al gigante tecnológico frente a una vulnerabilidad inédita.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la falta de transparencia de Google y la necesidad de una regulación más estricta sobre la seguridad de la inteligencia artificial. Señalan que la brecha expone riesgos sistémicos para los usuarios y plantea preguntas sobre la responsabilidad corporativa. Además, destacan cómo este tipo de incidentes pueden afectar a los trabajadores de la industria tecnológica y a la confianza pública.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios centristas o de agencia de noticias en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios conservadores en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, el robo de código implica que los servicios de Google podrían volverse menos seguros o incluso presentar fallos inesperados. En los próximos días habrá que seguir los comunicados oficiales de la compañía y cualquier medida de mitigación que anuncie, ya que podrían indicar la magnitud del problema y su impacto en productos cotidianos.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "GM propone que los autos robados se dirijan solos a la policía; Tesla lanza prototipo sin volante",
-          "summary": "El fabricante estadounidense presentó una patente que, usando sensores y IA, haría que un vehículo sustraído conduzca automáticamente a la estación policial más cercana. Paralelamente, la nueva versión del Tensor Robocar, fabricada en Vietnam, incorpora un volante retráctil que desaparece al activarse la conducción autónoma, con entregas previstas para 2028.",
-          "tags": [
-            "#Automoción",
-            "#IA",
-            "#SeguridadVial"
-          ],
-          "source_ids": [
-            5,
-            8
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox Tech)",
-              "title": "GM wants cars to drive carjackers straight to the police",
-              "url": "https://www.foxnews.com/tech/gm-wants-cars-drive-carjackers-straight-police"
-            },
-            {
-              "source": "Right (Fox Tech)",
-              "title": "Self-driving car with disappearing steering wheel enters production",
-              "url": "https://www.foxnews.com/tech/self-driving-car-disappearing-steering-wheel-enters-production"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/tensor-robocar-self-driving.jpg",
-            "imageSearchQuery": "self-driving car disappearing steering wheel prototype Vietnam",
-            "caption": "Un prototipo de coche sin volante se repliega en el tablero, mientras otro vehículo de GM se prepara para conducir solo hasta la estación de policía en caso de robo.",
-            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas no aparecen en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores destacan la innovación tecnológica como una ventaja competitiva para la industria automotriz estadounidense y subrayan la mejora en la seguridad pública que supone llevar los autos robados directamente a la policía. También resaltan el potencial de mercado y la reducción de costos de seguros que estas funciones podrían generar.",
-            "reflection": "Para el ciudadano de a pie, la capacidad de un coche para autogestionar su propio robo o prescindir del volante implica mayor seguridad y una posible reducción en primas de seguros. En los próximos días, vigile los comunicados oficiales de GM y Tesla sobre pruebas piloto y regulaciones que permitan la implementación real de estas tecnologías."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/tensor-robocar-self-driving.jpg\" alt=\"Un prototipo de coche sin volante se repliega en el tablero, mientras otro vehículo de GM se prepara para conducir solo hasta la estación de policía en caso de robo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Un prototipo de coche sin volante se repliega en el tablero, mientras otro vehículo de GM se prepara para conducir solo hasta la estación de policía en caso de robo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la innovación tecnológica como una ventaja competitiva para la industria automotriz estadounidense y subrayan la mejora en la seguridad pública que supone llevar los autos robados directamente a la policía. También resaltan el potencial de mercado y la reducción de costos de seguros que estas funciones podrían generar.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la capacidad de un coche para autogestionar su propio robo o prescindir del volante implica mayor seguridad y una posible reducción en primas de seguros. En los próximos días, vigile los comunicados oficiales de GM y Tesla sobre pruebas piloto y regulaciones que permitan la implementación real de estas tecnologías.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://tse2.mm.bing.net/th?q=tech%20CEOs%20testify%20congress%20AI%20safety%20hearing%20news%20photo&amp;w=1280&amp;h=720&amp;rs=1&amp;pid=ImgDetMain\" alt=\"Musk, Altman y Zuckerberg frente al Congreso mientras los legisladores exigen rendición de cuentas sobre la seguridad de la IA\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Musk, Altman y Zuckerberg frente al Congreso mientras los legisladores exigen rendición de cuentas sobre la seguridad de la IA</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo destaca el temor creciente de los legisladores ante la falta de regulaciones claras sobre la IA y la necesidad de supervisión gubernamental. Se hace hincapié en la responsabilidad social de las grandes empresas tecnológicas y en la protección de los ciudadanos frente a riesgos potenciales, como la manipulación de la información y la pérdida de empleos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se presenta cobertura de medios neutrales sobre este tema en los artículos disponibles, por lo que no se pueden describir sus prioridades ni enfoques factuales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se incluyó cobertura de medios conservadores o de derecha en los artículos proporcionados, por lo que no se puede comentar su posible enfoque.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para cualquier ciudadano, la seguridad de la IA afecta decisiones cotidianas como la privacidad de datos y la estabilidad laboral. En las próximas semanas, deberíamos observar si el Congreso aprueba nuevas regulaciones o si los CEOs ofrecen garantías concretas sobre prácticas éticas y de transparencia.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "India y Alemania exploran la IA para aliviar la sobrecarga judicial y proteger a actores de doblaje",
-          "summary": "Iniciativas de IA como Adalat y Nyaay buscan automatizar partes del proceso judicial indio, que cuenta con más de 50 millones de casos pendientes, mientras que sindicatos alemanes temen que la síntesis de voz pueda sustituir a cientos de profesionales del doblaje. Ambos casos ilustran la tensión entre eficiencia tecnológica y preservación de puestos de trabajo.",
+          "headline": "El jefe de IA de Meta se refirió a los humanos como ‘retardos’ en una reunión privada",
+          "summary": "El discurso de 29 años, pronunciado frente a fundadores de startups, generó indignación y subraya la creciente tensión entre la industria tecnológica y sus trabajadores. Además, refleja una cultura de elitismo en Silicon Valley que podría obstaculizar la colaboración y la innovación responsable.",
           "tags": [
-            "#InteligenciaArtificial",
-            "#Justicia",
-            "#Doblaje"
+            "#Meta",
+            "#CulturaTech",
+            "#IA"
           ],
           "source_ids": [
-            11,
-            13
+            1
           ],
           "sources": [
             {
-              "source": "Neutral (BBC Tech)",
-              "title": "Indian courts have more than 50 million pending cases - can AI help?",
-              "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "German voice actors who fear being dubbed out of existence by AI",
-              "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+              "source": "Left (NYT Tech)",
+              "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+              "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-            "imageSearchQuery": "India courts AI backlog",
-            "caption": "Cámaras judiciales abarrotadas en la India: una propuesta de IA intenta aliviar la carga de 50 millones de casos pendientes.",
-            "biasLeft": "Los medios progresistas suelen resaltar la posibilidad de que la IA sea una herramienta de justicia accesible, subrayando que la tecnología puede cerrar brechas sociales y mejorar la equidad. También hacen hincapié en los riesgos de sesgo algorítmico y la necesidad de regulaciones que protejan a los más vulnerables.",
-            "biasNeutral": "Los reportajes neutrales presentan los hechos: el número de casos pendientes, las propuestas de Adalat AI y Nyaay AI, y la protesta de los actores de doblaje en Alemania que temen reemplazo. También citan los argumentos a favor y en contra, sin inclinación ideológica.",
-            "biasRight": "Las voces conservadoras enfatizan el potencial de ahorro de costes y la eficiencia que la IA puede aportar a los sistemas judiciales, considerando la modernización como un motor de competitividad económica. También advierten sobre la pérdida de empleos tradicionales, pero a menudo presentan la automatización como inevitable y necesaria para la soberanía tecnológica.",
-            "reflection": "Para una persona que dependa de un sistema judicial rápido, la implementación de la IA podría significar menos tiempos de espera y mayor acceso a la justicia. En los próximos días, observará la aprobación o rechazo de los planes piloto de Adalat AI y cualquier decisión legal que establezca límites a la sustitución de actores humanos por IA en la industria del doblaje."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Meta AI chief private retreat insult humans retards",
+            "caption": "El jefe de IA de Meta, de 29 años, llamó a los humanos \"retards\" durante un retiro privado para fundadores de startups.",
+            "biasLeft": "Los medios de izquierda subrayan el desprecio con el que el ejecutivo se dirigió a los humanos y el peligro que supone que la IA reemplace a los trabajadores. Destacan la falta de respeto y la necesidad urgente de regulaciones que protejan a los trabajadores y la dignidad humana frente a la automatización desmedida.",
+            "biasNeutral": "No se cubre en las fuentes disponibles.",
+            "biasRight": "No se cubre en las fuentes disponibles.",
+            "reflection": "Este episodio revela el creciente desconcierto y la tensión entre la innovación tecnológica y el empleo humano. En los próximos días, deberemos vigilar las declaraciones de políticas públicas sobre regulaciones de IA y las respuestas de los sindicatos frente a la automatización acelerada."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg\" alt=\"Cámaras judiciales abarrotadas en la India: una propuesta de IA intenta aliviar la carga de 50 millones de casos pendientes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cámaras judiciales abarrotadas en la India: una propuesta de IA intenta aliviar la carga de 50 millones de casos pendientes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas suelen resaltar la posibilidad de que la IA sea una herramienta de justicia accesible, subrayando que la tecnología puede cerrar brechas sociales y mejorar la equidad. También hacen hincapié en los riesgos de sesgo algorítmico y la necesidad de regulaciones que protejan a los más vulnerables.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportajes neutrales presentan los hechos: el número de casos pendientes, las propuestas de Adalat AI y Nyaay AI, y la protesta de los actores de doblaje en Alemania que temen reemplazo. También citan los argumentos a favor y en contra, sin inclinación ideológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Las voces conservadoras enfatizan el potencial de ahorro de costes y la eficiencia que la IA puede aportar a los sistemas judiciales, considerando la modernización como un motor de competitividad económica. También advierten sobre la pérdida de empleos tradicionales, pero a menudo presentan la automatización como inevitable y necesaria para la soberanía tecnológica.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para una persona que dependa de un sistema judicial rápido, la implementación de la IA podría significar menos tiempos de espera y mayor acceso a la justicia. En los próximos días, observará la aprobación o rechazo de los planes piloto de Adalat AI y cualquier decisión legal que establezca límites a la sustitución de actores humanos por IA en la industria del doblaje.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg\" alt=\"El jefe de IA de Meta, de 29 años, llamó a los humanos &quot;retards&quot; durante un retiro privado para fundadores de startups.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El jefe de IA de Meta, de 29 años, llamó a los humanos &quot;retards&quot; durante un retiro privado para fundadores de startups.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda subrayan el desprecio con el que el ejecutivo se dirigió a los humanos y el peligro que supone que la IA reemplace a los trabajadores. Destacan la falta de respeto y la necesidad urgente de regulaciones que protejan a los trabajadores y la dignidad humana frente a la automatización desmedida.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubre en las fuentes disponibles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre en las fuentes disponibles.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este episodio revela el creciente desconcierto y la tensión entre la innovación tecnológica y el empleo humano. En los próximos días, deberemos vigilar las declaraciones de políticas públicas sobre regulaciones de IA y las respuestas de los sindicatos frente a la automatización acelerada.</p>"
         }
       ],
       "rawCount": 15
@@ -387,56 +390,30 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Megaspeed facilita el contrabando de chips Nvidia a China",
-          "summary": "El documento interno revela que la ejecutiva Alice Huang usó su empresa de Singapur como canal para enviar chips de IA estadounidenses a China, lo que podría violar las normas de exportación y comprometer la seguridad nacional.",
+          "headline": "El gobierno de EE. UU. limita las exportaciones de chips de IA, provocando incertidumbre en el mercado y tensiones con China",
+          "summary": "El presidente Trump rechazó firmar una ley que restringiría la venta de chips de inteligencia artificial a China, mientras que la FCC y empresas tecnológicas advirtieron que la medida podría frenar la innovación y generar volatilidad en los mercados bursátiles.",
           "tags": [
-            "#Megaspeed",
-            "#Nvidia",
-            "#Contrabando",
-            "#China"
+            "#IA",
+            "#ChipExportaciones",
+            "#EEUUChina"
           ],
           "source_ids": [
             0,
-            9
+            4,
+            8,
+            10
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Left (NYT Business)",
               "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
               "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
             },
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Megaspeed Nvidia chips China contraband",
-            "caption": "Alice Huang, ejecutiva de Megaspeed, convierte su compañía suiza en un corredor clandestino de chips de Nvidia a China",
-            "biasLeft": "El NYT destaca la exposición de documentos internos que revelan cómo Alice Huang y sus socios aprovecharon la falta de regulación en Singapur para transferir chips de IA de EE. UU. a China, subrayando la urgencia de una supervisión más estricta de las cadenas de suministro tecnológicas y la responsabilidad corporativa.",
-            "biasNeutral": "El BBC se centra en la primera vez que Singapur impone cargos a Megaspeed, señalando que la empresa está bajo escrutinio por la supuesta contrabando de chips y un romance con Jensen Huang. El reporte resalta el proceso legal y las dudas sobre la veracidad de las acusaciones sin emitir juicios.",
-            "biasRight": "No hay cobertura de medios de derecha sobre este tema en los artículos proporcionados.",
-            "reflection": "Para los trabajadores de la industria tecnológica y los consumidores, una filtración de chips de IA puede significar mayores costes y vulnerabilidades de seguridad. En los próximos días, vigilar las decisiones regulatorias de Singapur y los comunicados oficiales de Nvidia indicará cómo se reforzarán las restricciones de exportación."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg\" alt=\"Alice Huang, ejecutiva de Megaspeed, convierte su compañía suiza en un corredor clandestino de chips de Nvidia a China\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Alice Huang, ejecutiva de Megaspeed, convierte su compañía suiza en un corredor clandestino de chips de Nvidia a China</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El NYT destaca la exposición de documentos internos que revelan cómo Alice Huang y sus socios aprovecharon la falta de regulación en Singapur para transferir chips de IA de EE. UU. a China, subrayando la urgencia de una supervisión más estricta de las cadenas de suministro tecnológicas y la responsabilidad corporativa.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El BBC se centra en la primera vez que Singapur impone cargos a Megaspeed, señalando que la empresa está bajo escrutinio por la supuesta contrabando de chips y un romance con Jensen Huang. El reporte resalta el proceso legal y las dudas sobre la veracidad de las acusaciones sin emitir juicios.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios de derecha sobre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los trabajadores de la industria tecnológica y los consumidores, una filtración de chips de IA puede significar mayores costes y vulnerabilidades de seguridad. En los próximos días, vigilar las decisiones regulatorias de Singapur y los comunicados oficiales de Nvidia indicará cómo se reforzarán las restricciones de exportación.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Trump se opone a la ley que limita la exportación de chips de IA a China",
-          "summary": "Aunque la administración del presidente propone restricciones de exportación de chips de IA, Trump afirma que no firmará el proyecto, lo que mantiene la incertidumbre en el mercado de tecnología y relaciones bilaterales.",
-          "tags": [
-            "#IA",
-            "#Exportaciones",
-            "#Trump",
-            "#China"
-          ],
-          "source_ids": [
-            6,
-            8
-          ],
-          "sources": [
             {
               "source": "Right (Fox Business)",
               "title": "Stocks edge lower on renewed AI trade concerns, rising geopolitical tensions",
@@ -450,58 +427,87 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-            "imageSearchQuery": "Trump AI chip export bill China",
-            "caption": "Trump en Washington: se opone al proyecto de ley que limitaría las exportaciones de chips de IA a China",
-            "biasLeft": "No se incluye cobertura de fuentes de izquierda sobre este tema en los artículos proporcionados.",
-            "biasNeutral": "El BBC Business señala que el presidente Trump no firmará la ley, pero permite que el proyecto avance sin su firma. Se destaca que el veto podría dañar la relación con China, pero el proceso legislativo continúa.",
-            "biasRight": "Fox Business enfoca la noticia en el impacto financiero, señalando que las restricciones sobre chips chinos han hecho caer las acciones. También destaca la postura de Trump sobre la seguridad nacional y su comentario sobre un ataque militar en Cuba.",
-            "reflection": "Para las personas que trabajan en la industria tecnológica o compran dispositivos de IA, los cambios en las exportaciones pueden retrasar la disponibilidad de componentes de alta gama. En los próximos días, la señal más clara será el comportamiento de las bolsas y cualquier comunicado oficial del gobierno sobre la ley."
+            "imageSearchQuery": "US AI chip export limit Trump bill",
+            "caption": "El presidente Trump se enfrenta a la controversia de un nuevo decreto que restringe la exportación de chips de IA a China, mientras el mercado fluctúa.",
+            "biasLeft": "Los medios progresistas señalan que la fuga de chips de IA a China, facilitada por ejecutivas de empresas como Megaspeed, demuestra fallas en la regulación. Argumentan que la falta de controles adecuados pone en riesgo la competitividad y la seguridad nacional, y que se necesita una política más estricta y transparente.",
+            "biasNeutral": "El informe británico señala que el presidente Trump decidió no firmar el proyecto de ley que restringiría las exportaciones de chips de IA, pero que dejaría que el proyecto pasara sin su firma. Se menciona la preocupación por cómo la medida afectará las relaciones con China y el mercado global de semiconductores. El artículo no profundiza en la respuesta del Senado.",
+            "biasRight": "El análisis de Fox Business destaca que la restricción de chips provocó una caída en las acciones tecnológicas, reflejando la incertidumbre del mercado. Se subraya la importancia de proteger la supremacía tecnológica de EE. UU. y de asegurar la seguridad nacional contra la transferencia de tecnología a competidores. Además, se menciona el comentario de Trump sobre la eliminación de arsenales en Cuba, reforzando la postura de defensa.",
+            "reflection": "Para los consumidores, la limitación de chips de IA puede traducirse en precios más altos y menor disponibilidad de dispositivos inteligentes. Los inversores en tecnología deben vigular la evolución del mercado de acciones y los debates legislativos sobre el proyecto de ley. En los próximos días, la aprobación o rechazo del Senado y los movimientos de precios en el Nasdaq serán señales clave."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg\" alt=\"Trump en Washington: se opone al proyecto de ley que limitaría las exportaciones de chips de IA a China\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump en Washington: se opone al proyecto de ley que limitaría las exportaciones de chips de IA a China</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se incluye cobertura de fuentes de izquierda sobre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El BBC Business señala que el presidente Trump no firmará la ley, pero permite que el proyecto avance sin su firma. Se destaca que el veto podría dañar la relación con China, pero el proceso legislativo continúa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox Business enfoca la noticia en el impacto financiero, señalando que las restricciones sobre chips chinos han hecho caer las acciones. También destaca la postura de Trump sobre la seguridad nacional y su comentario sobre un ataque militar en Cuba.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas que trabajan en la industria tecnológica o compran dispositivos de IA, los cambios en las exportaciones pueden retrasar la disponibilidad de componentes de alta gama. En los próximos días, la señal más clara será el comportamiento de las bolsas y cualquier comunicado oficial del gobierno sobre la ley.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg\" alt=\"El presidente Trump se enfrenta a la controversia de un nuevo decreto que restringe la exportación de chips de IA a China, mientras el mercado fluctúa.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente Trump se enfrenta a la controversia de un nuevo decreto que restringe la exportación de chips de IA a China, mientras el mercado fluctúa.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas señalan que la fuga de chips de IA a China, facilitada por ejecutivas de empresas como Megaspeed, demuestra fallas en la regulación. Argumentan que la falta de controles adecuados pone en riesgo la competitividad y la seguridad nacional, y que se necesita una política más estricta y transparente.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe británico señala que el presidente Trump decidió no firmar el proyecto de ley que restringiría las exportaciones de chips de IA, pero que dejaría que el proyecto pasara sin su firma. Se menciona la preocupación por cómo la medida afectará las relaciones con China y el mercado global de semiconductores. El artículo no profundiza en la respuesta del Senado.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El análisis de Fox Business destaca que la restricción de chips provocó una caída en las acciones tecnológicas, reflejando la incertidumbre del mercado. Se subraya la importancia de proteger la supremacía tecnológica de EE. UU. y de asegurar la seguridad nacional contra la transferencia de tecnología a competidores. Además, se menciona el comentario de Trump sobre la eliminación de arsenales en Cuba, reforzando la postura de defensa.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, la limitación de chips de IA puede traducirse en precios más altos y menor disponibilidad de dispositivos inteligentes. Los inversores en tecnología deben vigular la evolución del mercado de acciones y los debates legislativos sobre el proyecto de ley. En los próximos días, la aprobación o rechazo del Senado y los movimientos de precios en el Nasdaq serán señales clave.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "La serie 'Harry Potter' de HBO atrae 46,8 millones de espectadores, pero el boicot a J.K. Rowling no afecta la audiencia",
+          "summary": "El estreno del nuevo drama televisivo logró cifras récord en tres días, demostrando el perdurable atractivo del franquicia, a pesar de la polémica sobre las opiniones de la autora respecto a los derechos transgénero.",
+          "tags": [
+            "#HarryPotter",
+            "#HBO",
+            "#Boicot"
+          ],
+          "source_ids": [
+            3
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+              "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://tse2.mm.bing.net/th?q=HBO%20Harry%20Potter%20premiere%20viewership%2C%20J.K.%20Rowling%20boycott%2C%20transgender%20rights%20controversy%2C%20streaming%20ratings%2C%20Harry%20Pot%20news%20photo&w=1280&h=720&rs=1&pid=ImgDetMain",
+            "imageSearchQuery": "HBO Harry Potter premiere viewership, J.K. Rowling boycott, transgender rights controversy, streaming ratings, Harry Potter series launch",
+            "caption": "En solo tres días, el estreno de la serie de HBO 'Harry Potter' atrajo 46,8 millones de espectadores, mostrando el poder perdurable del fenómeno mágico.",
+            "biasLeft": "Los medios progresistas resaltan que, pese a las críticas sobre las posturas de J.K. Rowling, el éxito de la serie demuestra que la audiencia sigue fiel a la narrativa. Se subraya la importancia de la discusión sobre derechos trans, mostrando cómo el contenido puede ser un punto de encuentro y debate social.",
+            "biasNeutral": "Las fuentes neutrales relatan cifras concretas: 46,8 millones de espectadores en tres días, la reacción de la comunidad y el contexto de la polémica. También señalan que el boicot no ha tenido efecto visible en la audiencia, sin profundizar en juicios de valor.",
+            "biasRight": "Este tema no fue cubierto por fuentes conservadoras según la información disponible; no hay comentarios adicionales de ese lado.",
+            "reflection": "El hecho de que la serie siga siendo vista pese a la controversia muestra que las decisiones de contenido pueden superar las protestas públicas. En los próximos días, observar el comportamiento de suscriptores y el rendimiento de nuevas temporadas revelará si el debate continúa afectando a los negocios de streaming."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://tse2.mm.bing.net/th?q=HBO%20Harry%20Potter%20premiere%20viewership%2C%20J.K.%20Rowling%20boycott%2C%20transgender%20rights%20controversy%2C%20streaming%20ratings%2C%20Harry%20Pot%20news%20photo&amp;w=1280&amp;h=720&amp;rs=1&amp;pid=ImgDetMain\" alt=\"En solo tres días, el estreno de la serie de HBO &#39;Harry Potter&#39; atrajo 46,8 millones de espectadores, mostrando el poder perdurable del fenómeno mágico.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">En solo tres días, el estreno de la serie de HBO &#39;Harry Potter&#39; atrajo 46,8 millones de espectadores, mostrando el poder perdurable del fenómeno mágico.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan que, pese a las críticas sobre las posturas de J.K. Rowling, el éxito de la serie demuestra que la audiencia sigue fiel a la narrativa. Se subraya la importancia de la discusión sobre derechos trans, mostrando cómo el contenido puede ser un punto de encuentro y debate social.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Las fuentes neutrales relatan cifras concretas: 46,8 millones de espectadores en tres días, la reacción de la comunidad y el contexto de la polémica. También señalan que el boicot no ha tenido efecto visible en la audiencia, sin profundizar en juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Este tema no fue cubierto por fuentes conservadoras según la información disponible; no hay comentarios adicionales de ese lado.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El hecho de que la serie siga siendo vista pese a la controversia muestra que las decisiones de contenido pueden superar las protestas públicas. En los próximos días, observar el comportamiento de suscriptores y el rendimiento de nuevas temporadas revelará si el debate continúa afectando a los negocios de streaming.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "Tensiones en el Canal de la Bahía de la Habana podrían encarecer el transporte de energía",
-          "summary": "Los analistas advierten que la posibilidad de hostilidades en las aguas cubanas aumentará los costos de seguros y fletes para el transporte de petróleo y gas desde EE. UU., afectando a la economía energética nacional.",
+          "headline": "El conflicto corporativo entre Tata y TVS se vuelve público, poniendo en riesgo la estabilidad de dos conglomerados indios",
+          "summary": "Las disputas entre los grupos Tata y TVS, dos de las mayores empresas de India, han sido divulgadas públicamente, generando incertidumbre entre accionistas y posibles impactos en la economía regional.",
           "tags": [
-            "#Cuba",
-            "#Transporte",
-            "#Energía",
-            "#SeguridadMarítima"
+            "#India",
+            "#Tata",
+            "#TVS",
+            "#ConflitosCorporativos"
           ],
           "source_ids": [
             2
           ],
           "sources": [
             {
-              "source": "Left (NYT Business)",
-              "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-              "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+              "source": "Neutral (BBC Business)",
+              "title": "India's biggest corporate feuds that went public in 2026",
+              "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Cuba shipping route insurance costs",
-            "caption": "Navegantes en el estrecho de La Habana se enfrentan a riesgos que podrían subir los costos de transporte de energía",
-            "biasLeft": "Los medios de izquierda destacan la amenaza de tensiones en las vías navegables cubanas que podrían elevar el costo del transporte de energía a los consumidores estadounidenses. Señalan que la incertidumbre política y la posibilidad de un aumento de los seguros aumentan la presión sobre los precios del petróleo y el gas. También subrayan la necesidad de diversificar rutas y fortalecer la infraestructura marítima para proteger la seguridad energética.",
-            "biasNeutral": "No coverage from neutral outlets noted.",
-            "biasRight": "No coverage from right‑leaning outlets noted.",
-            "reflection": "Esta escalada afecta directamente a las facturas de energía de los hogares y a la competitividad de las empresas que dependen del petróleo y el gas. Deberíamos observar los comentarios de los aseguradores y los portafolios de flotas de transporte en las próximas semanas, pues un aumento de primas o tarifas de ruta implicaría un incremento inmediato de costos."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+            "imageSearchQuery": "Tata TVS boardroom dispute India conglomerates",
+            "caption": "En la sala de juntas, las tensiones entre Tata y TVS se vuelven públicas, poniendo en riesgo la estabilidad de los dos colosos indios",
+            "biasLeft": "No hay cobertura de la izquierda en los artículos disponibles. No se identifican opiniones progresistas o críticas a los conglomerados. Tampoco se destacan problemas sociales vinculados a la disputa.",
+            "biasNeutral": "El artículo destaca que la disputa ha salido a la luz, señalando que Tata y TVS son conglomerados respetados. Se menciona que la disputa puede afectar la estabilidad de ambas empresas, pero no se proporciona un análisis profundo. Se dejan abiertas preguntas sobre los posibles impactos financieros y la respuesta de los reguladores.",
+            "biasRight": "No se evidencia cobertura de la derecha en los artículos proporcionados. No se abordan temas económicos o de soberanía. Tampoco se discuten efectos sobre la competencia y la protección de intereses nacionales.",
+            "reflection": "Los consumidores dependen de las cadenas de suministro de Tata y TVS; una ruptura podría elevar precios. En los próximos días, observar las declaraciones de los reguladores y las acciones de los mercados bursátiles de las empresas será clave para medir la gravedad."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg\" alt=\"Navegantes en el estrecho de La Habana se enfrentan a riesgos que podrían subir los costos de transporte de energía\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Navegantes en el estrecho de La Habana se enfrentan a riesgos que podrían subir los costos de transporte de energía</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan la amenaza de tensiones en las vías navegables cubanas que podrían elevar el costo del transporte de energía a los consumidores estadounidenses. Señalan que la incertidumbre política y la posibilidad de un aumento de los seguros aumentan la presión sobre los precios del petróleo y el gas. También subrayan la necesidad de diversificar rutas y fortalecer la infraestructura marítima para proteger la seguridad energética.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No coverage from neutral outlets noted.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No coverage from right‑leaning outlets noted.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta escalada afecta directamente a las facturas de energía de los hogares y a la competitividad de las empresas que dependen del petróleo y el gas. Deberíamos observar los comentarios de los aseguradores y los portafolios de flotas de transporte en las próximas semanas, pues un aumento de primas o tarifas de ruta implicaría un incremento inmediato de costos.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg\" alt=\"En la sala de juntas, las tensiones entre Tata y TVS se vuelven públicas, poniendo en riesgo la estabilidad de los dos colosos indios\" class=\"hero-image\" />\n  <div class=\"hero-caption\">En la sala de juntas, las tensiones entre Tata y TVS se vuelven públicas, poniendo en riesgo la estabilidad de los dos colosos indios</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No hay cobertura de la izquierda en los artículos disponibles. No se identifican opiniones progresistas o críticas a los conglomerados. Tampoco se destacan problemas sociales vinculados a la disputa.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo destaca que la disputa ha salido a la luz, señalando que Tata y TVS son conglomerados respetados. Se menciona que la disputa puede afectar la estabilidad de ambas empresas, pero no se proporciona un análisis profundo. Se dejan abiertas preguntas sobre los posibles impactos financieros y la respuesta de los reguladores.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se evidencia cobertura de la derecha en los artículos proporcionados. No se abordan temas económicos o de soberanía. Tampoco se discuten efectos sobre la competencia y la protección de intereses nacionales.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Los consumidores dependen de las cadenas de suministro de Tata y TVS; una ruptura podría elevar precios. En los próximos días, observar las declaraciones de los reguladores y las acciones de los mercados bursátiles de las empresas será clave para medir la gravedad.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Poundstretcher está a punto de entrar en administración",
-          "summary": "El minorista británico, con solo diez días de margen con sus acreedores, continúa buscando un nuevo propietario para evitar el colapso y proteger a los empleados y clientes.",
+          "headline": "Poundstretcher, el minorista británico, se acerca al estado de administración tras quedar sin liquidez",
+          "summary": "El descuento de precios del vendedor británico se enfrenta a una crisis financiera, con solo diez días de margen antes de la posible liquidación, mientras se busca un nuevo propietario para salvar la cadena.",
           "tags": [
             "#Poundstretcher",
             "#Administración",
-            "#Retail",
-            "#Reestructuración"
+            "#RetailBritánico"
           ],
           "source_ids": [
-            3
+            7
           ],
           "sources": [
             {
@@ -512,24 +518,23 @@
           ],
           "deepDive": {
             "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-            "imageSearchQuery": "Poundstretcher store closure administration UK",
-            "caption": "Las estanterías de Poundstretcher saben a final de ciclo: con solo 10 días de aire frente a sus acreedores, el gigante del descuento lucha por sobrevivir mientras se busca desesperadamente a un comprador último momento.",
-            "biasLeft": "Los artículos proporcionados se limitan estrictamente a los hechos financieros y no incluyen cobertura con sesgo progresista ni análisis sobre el impacto social o laboral para este caso específico.",
-            "biasNeutral": "La cobertura neutral, representada por la BBC, se centra en la mecánica financiera concreta: el estatus legal de 'administration' y el plazo crítico de 10 días hábiles otorgado por los acreedores. El foco está en el proceso objetivo de encontrar un nuevo propietario sin especular sobre causas profundas no verificadas.",
-            "biasRight": "No existe en las fuentes actuales un enfoque conservador o económico específico que destaque la soberanía o la eficiencia de mercado; la información es puramente factual y procedimental.",
-            "reflection": "Para el consumidor habitual, esto significa la posible desaparición repentina de una opción de compra barata y la congelación inmediata de sus tarjetas de regalo o programas de fidelidad. Debe observar en los próximos días si sale a la luz el nombre del comprador potencial, ya que eso determinará si los empleados mantendrán sus puestos o si la cadena cerrará sus puertas para siempre."
+            "imageSearchQuery": "Poundstretcher administration UK discount retailer",
+            "caption": "Poundstretcher, la cadena británica de descuentos, se acerca a la administración tras quedarse sin liquidez.",
+            "biasLeft": "No se cubrió este tema desde perspectivas de izquierda en los artículos dados.",
+            "biasNeutral": "El artículo de BBC Business informa que Poundstretcher dispone de diez días hábiles de margen para sus acreedores mientras se buscan nuevas opciones de propiedad. Se limita a los hechos y deja abiertas las preguntas sobre el futuro del negocio sin entrar en análisis más profundos.",
+            "biasRight": "No se cubrió este tema desde perspectivas de derecha en los artículos dados.",
+            "reflection": "La posible caída de Poundstretcher repercutirá directamente a los consumidores de precios bajos y a los empleados que dependen de la cadena. En los próximos días, la publicación de un comprador potencial o la decisión de los acreedores de iniciar la liquidación serán señales críticas a vigilar."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg\" alt=\"Las estanterías de Poundstretcher saben a final de ciclo: con solo 10 días de aire frente a sus acreedores, el gigante del descuento lucha por sobrevivir mientras se busca desesperadamente a un comprador último momento.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Las estanterías de Poundstretcher saben a final de ciclo: con solo 10 días de aire frente a sus acreedores, el gigante del descuento lucha por sobrevivir mientras se busca desesperadamente a un comprador último momento.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos proporcionados se limitan estrictamente a los hechos financieros y no incluyen cobertura con sesgo progresista ni análisis sobre el impacto social o laboral para este caso específico.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La cobertura neutral, representada por la BBC, se centra en la mecánica financiera concreta: el estatus legal de &#39;administration&#39; y el plazo crítico de 10 días hábiles otorgado por los acreedores. El foco está en el proceso objetivo de encontrar un nuevo propietario sin especular sobre causas profundas no verificadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No existe en las fuentes actuales un enfoque conservador o económico específico que destaque la soberanía o la eficiencia de mercado; la información es puramente factual y procedimental.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor habitual, esto significa la posible desaparición repentina de una opción de compra barata y la congelación inmediata de sus tarjetas de regalo o programas de fidelidad. Debe observar en los próximos días si sale a la luz el nombre del comprador potencial, ya que eso determinará si los empleados mantendrán sus puestos o si la cadena cerrará sus puertas para siempre.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg\" alt=\"Poundstretcher, la cadena británica de descuentos, se acerca a la administración tras quedarse sin liquidez.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Poundstretcher, la cadena británica de descuentos, se acerca a la administración tras quedarse sin liquidez.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se cubrió este tema desde perspectivas de izquierda en los artículos dados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo de BBC Business informa que Poundstretcher dispone de diez días hábiles de margen para sus acreedores mientras se buscan nuevas opciones de propiedad. Se limita a los hechos y deja abiertas las preguntas sobre el futuro del negocio sin entrar en análisis más profundos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió este tema desde perspectivas de derecha en los artículos dados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>La posible caída de Poundstretcher repercutirá directamente a los consumidores de precios bajos y a los empleados que dependen de la cadena. En los próximos días, la publicación de un comprador potencial o la decisión de los acreedores de iniciar la liquidación serán señales críticas a vigilar.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Costco rebaja precios tras recibir reembolsos de tarifas de EE. UU.",
-          "summary": "Con $489 millones de reembolsos por la ley IEEPA, Costco reduce el precio de productos populares, lo que beneficia a los consumidores y mejora su posición frente a la competencia.",
+          "headline": "Costco reduce precios tras recibir reembolsos de aranceles, beneficiando a los consumidores en la temporada navideña",
+          "summary": "La cadena de almacenes ha convertido 489 millones de dólares en reembolsos de aranceles de EE. UU. en descuentos sobre productos populares, como carne de res y árboles de Navidad, lo que representa un alivio de precios para los compradores.",
           "tags": [
             "#Costco",
-            "#Reembolsos",
-            "#Precios",
-            "#EEUU"
+            "#Aranceles",
+            "#Descuentos"
           ],
           "source_ids": [
             11
@@ -543,14 +548,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&tl=1",
-            "imageSearchQuery": "Costco price cuts ribeye steak tariff refund",
-            "caption": "Costco rebaja precios de cortes de carne y otros artículos tras recibir reembolsos de tarifas",
-            "biasLeft": "No se observa cobertura de medios de izquierda sobre este tema en las fuentes analizadas. En su lugar, los medios progresistas suelen enfocarse en la protección del consumidor y la crítica a las prácticas corporativas. Este artículo no menciona esos ángulos.",
-            "biasNeutral": "No aparecen representaciones de prensa neutral que detallen este evento. Los medios de corte medio tienden a enfatizar los hechos concretos y las dudas sobre la sostenibilidad de las rebajas, pero aquí no se menciona.",
-            "biasRight": "El informe destaca la reducción de precios como un beneficio directo para los consumidores, señalando que la devolución de tarifas mejora el poder de compra y fortalece la posición de Costco frente a la política de aranceles. También se subraya la ventaja competitiva de la cadena ante los minoristas que no han recuperado sus costes. Se hace énfasis en la eficiencia operativa y en la contribución a la economía del consumidor.",
-            "reflection": "Para el comprador diario, una caída en los precios de productos como el ribeye o el café Kirkland significa un ahorro inmediato y más opciones de consumo. En los próximos días, vale la pena vigilar la magnitud de las rebajas en otras líneas de productos y si otros minoristas siguen el mismo patrón, lo que indicaría un ajuste de precios generalizado tras la recuperación de tarifas."
+            "imageSearchQuery": "Costco tariff refunds price cuts",
+            "caption": "Costco anuncia rebajas tras recibir reembolsos de aranceles de 489 millones de dólares",
+            "biasLeft": "Los medios de izquierda no cubren este tema en los artículos suministrados. En la cobertura disponible, no aparece una perspectiva progresista. No se resaltan aspectos sociales o de equidad.",
+            "biasNeutral": "Los medios neutrales no presentan esta historia en los textos citados. No se incluyen datos comparativos ni análisis de impacto a largo plazo. Falta de enfoque centrado en hechos concretos.",
+            "biasRight": "El informe destaca que las devoluciones de aranceles permiten a Costco reducir precios, beneficiando a consumidores. Resalta el efecto positivo en la economía doméstica y la fortaleza de las cadenas de suministro. Señala la importancia de la política comercial que favorece a las empresas minoristas.",
+            "reflection": "Para un comprador, las rebajas en carnes y regalos pueden suponer ahorros significativos durante la temporada navideña. La señal a vigilar es si otros minoristas siguen el mismo patrón de reducción de precios tras obtener devoluciones similares. Observa los anuncios de precios de Costco y sus competidores en los próximos días."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&amp;tl=1\" alt=\"Costco rebaja precios de cortes de carne y otros artículos tras recibir reembolsos de tarifas\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Costco rebaja precios de cortes de carne y otros artículos tras recibir reembolsos de tarifas</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se observa cobertura de medios de izquierda sobre este tema en las fuentes analizadas. En su lugar, los medios progresistas suelen enfocarse en la protección del consumidor y la crítica a las prácticas corporativas. Este artículo no menciona esos ángulos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No aparecen representaciones de prensa neutral que detallen este evento. Los medios de corte medio tienden a enfatizar los hechos concretos y las dudas sobre la sostenibilidad de las rebajas, pero aquí no se menciona.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El informe destaca la reducción de precios como un beneficio directo para los consumidores, señalando que la devolución de tarifas mejora el poder de compra y fortalece la posición de Costco frente a la política de aranceles. También se subraya la ventaja competitiva de la cadena ante los minoristas que no han recuperado sus costes. Se hace énfasis en la eficiencia operativa y en la contribución a la economía del consumidor.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el comprador diario, una caída en los precios de productos como el ribeye o el café Kirkland significa un ahorro inmediato y más opciones de consumo. En los próximos días, vale la pena vigilar la magnitud de las rebajas en otras líneas de productos y si otros minoristas siguen el mismo patrón, lo que indicaría un ajuste de precios generalizado tras la recuperación de tarifas.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&amp;tl=1\" alt=\"Costco anuncia rebajas tras recibir reembolsos de aranceles de 489 millones de dólares\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Costco anuncia rebajas tras recibir reembolsos de aranceles de 489 millones de dólares</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren este tema en los artículos suministrados. En la cobertura disponible, no aparece una perspectiva progresista. No se resaltan aspectos sociales o de equidad.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales no presentan esta historia en los textos citados. No se incluyen datos comparativos ni análisis de impacto a largo plazo. Falta de enfoque centrado en hechos concretos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El informe destaca que las devoluciones de aranceles permiten a Costco reducir precios, beneficiando a consumidores. Resalta el efecto positivo en la economía doméstica y la fortaleza de las cadenas de suministro. Señala la importancia de la política comercial que favorece a las empresas minoristas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para un comprador, las rebajas en carnes y regalos pueden suponer ahorros significativos durante la temporada navideña. La señal a vigilar es si otros minoristas siguen el mismo patrón de reducción de precios tras obtener devoluciones similares. Observa los anuncios de precios de Costco y sus competidores en los próximos días.</p>"
         }
       ],
       "rawCount": 15
