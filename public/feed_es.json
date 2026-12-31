@@ -1,212 +1,194 @@
 {
-  "last_updated": "2026-12-31T02:13:58.603Z",
+  "last_updated": "2026-12-31T12:00:13.094Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
           "id": "topic-1",
-          "headline": "EE.UU. lanza nuevos ataques contra instalaciones cubanas y el gobierno de La Habana responde con retórica de defensa",
-          "summary": "Bombas impactaron un astillero en La Habana y funcionarios estadounidenses mantuvieron canales secretos con la familia Castro, mientras el presidente cubano denunció una supuesta agresión estadounidense y el Papa fue criticado por no mencionar otras violaciones de derechos humanos. Analistas políticos señalan que el episodio complica la carrera presidencial republicana de 2028.",
+          "headline": "Rusia y Ucrania intercambian cientos de prisioneros mientras la tregua de Año Nuevo se mantiene",
+          "summary": "El intercambio de prisioneros sigue la tregua establecida para el 1 de enero, mientras las fuerzas ucranianas avanzan en la ofensiva de Operación Whale, cambiando la dinámica del conflicto.",
           "tags": [
-            "#Cuba",
-            "#EEUU",
-            "#Seguridad"
+            "#RusiaUcrania",
+            "#Tregua",
+            "#OfensivaUcrania"
           ],
           "source_ids": [
             0,
-            4,
-            5,
-            9,
-            12,
+            7
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "The Year When Ukraine Went Back on the Offensive",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+            "imageSearchQuery": "Russia Ukraine prisoner exchange New Year ceasefire",
+            "caption": "Cientos de prisioneros cambian de manos mientras la tregua de Año Nuevo sigue en vigor.",
+            "biasLeft": "Los artículos de la izquierda no abordan este intercambio de prisioneros; se centran en la contraofensiva ucraniana.",
+            "biasNeutral": "Los medios neutros describen los números de detenidos intercambiados, la duración de la tregua y los últimos ataques mortíferos de ambas partes, sin atribuir culpabilidad. Señalan que la pausa se mantiene hasta la noche del 1 de enero y que el intercambio es parte de los esfuerzos humanitarios en medio del conflicto.",
+            "biasRight": "No se proporcionó información de medios conservadores sobre este tema en los artículos consultados.",
+            "reflection": "Para la gente común, el intercambio indica que, pese al conflicto, existen canales de comunicación que pueden salvar vidas. En los próximos días, observar si la tregua se extiende o si se reanudan los bombardeos será clave para anticipar la estabilidad de la zona fronteriza."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg\" alt=\"Cientos de prisioneros cambian de manos mientras la tregua de Año Nuevo sigue en vigor.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cientos de prisioneros cambian de manos mientras la tregua de Año Nuevo sigue en vigor.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos de la izquierda no abordan este intercambio de prisioneros; se centran en la contraofensiva ucraniana.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutros describen los números de detenidos intercambiados, la duración de la tregua y los últimos ataques mortíferos de ambas partes, sin atribuir culpabilidad. Señalan que la pausa se mantiene hasta la noche del 1 de enero y que el intercambio es parte de los esfuerzos humanitarios en medio del conflicto.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se proporcionó información de medios conservadores sobre este tema en los artículos consultados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el intercambio indica que, pese al conflicto, existen canales de comunicación que pueden salvar vidas. En los próximos días, observar si la tregua se extiende o si se reanudan los bombardeos será clave para anticipar la estabilidad de la zona fronteriza.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Irán declara estar preparado para la guerra, mientras EE. UU. contempla posibles ataques",
+          "summary": "El ministro de Asuntos Exteriores afirma que Irán está listo para enfrentarse, y el gobierno estadounidense evalúa la posibilidad de lanzar ofensivas militares, aumentando la tensión en la región.",
+          "tags": [
+            "#IránEEUU",
+            "#TensionesRegionales",
+            "#PotencialGuerra"
+          ],
+          "source_ids": [
+            2,
+            3,
+            10
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT)",
+              "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+            },
+            {
+              "source": "Right (Fox)",
+              "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+              "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Iran foreign minister war readiness US strike considerations",
+            "caption": "El ministro de Relaciones Exteriores de Irán declara que el país está preparado para la guerra mientras EE. UU. evalúa posibles ataques aéreos.",
+            "biasLeft": "Los medios progresistas subrayan el peligro de una escalada militar y la responsabilidad de EE. UU. al considerar ataques, señalando el posible costo humanitario para la población iraní. Además, enmarcan la declaración de Irán como una reacción a la presión estadounidense, enfatizando la necesidad de soluciones diplomáticas.",
+            "biasNeutral": "No se encontró cobertura neutral específica sobre este tema entre las fuentes proporcionadas.",
+            "biasRight": "Los medios conservadores no abordaron directamente la declaración de Irán sobre estar preparado para la guerra ni la posible respuesta estadounidense.",
+            "reflection": "Para el ciudadano de a pie, la tensión podría traducirse en interrupciones de vuelos, aumentos en los precios del petróleo y riesgos de seguridad regional. En los próximos días, hay que vigilar si EE. UU. lanza algún ataque limitado o si se intensifican los intercambios diplomáticos, ya que ambos escenarios alterarán la estabilidad económica y geopolítica."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg\" alt=\"El ministro de Relaciones Exteriores de Irán declara que el país está preparado para la guerra mientras EE. UU. evalúa posibles ataques aéreos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El ministro de Relaciones Exteriores de Irán declara que el país está preparado para la guerra mientras EE. UU. evalúa posibles ataques aéreos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el peligro de una escalada militar y la responsabilidad de EE. UU. al considerar ataques, señalando el posible costo humanitario para la población iraní. Además, enmarcan la declaración de Irán como una reacción a la presión estadounidense, enfatizando la necesidad de soluciones diplomáticas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral específica sobre este tema entre las fuentes proporcionadas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordaron directamente la declaración de Irán sobre estar preparado para la guerra ni la posible respuesta estadounidense.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, la tensión podría traducirse en interrupciones de vuelos, aumentos en los precios del petróleo y riesgos de seguridad regional. En los próximos días, hay que vigilar si EE. UU. lanza algún ataque limitado o si se intensifican los intercambios diplomáticos, ya que ambos escenarios alterarán la estabilidad económica y geopolítica.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Cuba se prepara para la guerra tras las airstrikes de EE. UU., mientras los ciudadanos cuestionan su eficacia",
+          "summary": "Tras los bombardeos estadounidenses sobre La Habana, los cubanos expresan dudas sobre el beneficio de las acciones, y las autoridades cubanas afirman que seguirán resistiendo la presión internacional.",
+          "tags": [
+            "#CubaEEUU",
+            "#Airstrikes",
+            "#ResistenciaCubana"
+          ],
+          "source_ids": [
+            6,
+            8,
+            11,
             13
           ],
           "sources": [
             {
               "source": "Right (Fox)",
+              "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+              "url": "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Left (NYT)",
+              "title": "Cuban Officials Say They Are Digging In for a Fight",
+              "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
+            },
+            {
+              "source": "Right (Fox)",
               "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
               "url": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
-              "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians",
-              "url": "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-              "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-              "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-            "imageSearchQuery": "Cuba US attack Havana shipyard Díaz-Canel defiant",
-            "caption": "El presidente cubano, Miguel Díaz‑Canel, alza la voz contra los bombardeos estadounidenses en el astillero de La Habana.",
-            "biasLeft": "Los medios progresistas no publicaron artículos específicos sobre este ataque ni sobre la respuesta cubana.",
-            "biasNeutral": "BBC informa de los hechos: EE. UU. atacó un astillero en La Habana y Díaz‑Canel respondió con un discurso de soberanía, mientras analiza cómo la polémica afecta a candidatos presidenciales estadounidenses.",
-            "biasRight": "Fox News subraya la amenaza de Marco Rubio de nuevos golpes si Cuba no coopera, muestra a Díaz‑Canel burlándose de Trump y presenta la acción como parte de una postura dura contra el ‘imperialismo’ cubano.",
-            "reflection": "Para el ciudadano común, el conflicto eleva la tensión en la región y podría impactar precios del petróleo y turismo. En los próximos días habrá que vigilar cualquier anuncio de escalada militar o de negociaciones diplomáticas que atenúen la crisis."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg",
+            "imageSearchQuery": "Cuba Havana residents after US airstrikes",
+            "caption": "Ciudadanos cubanos se reúnen frente a sus hogares, preguntándose si las bombardeos de EE. UU. mejorarán su vida.",
+            "biasLeft": "El New York Times destaca que los líderes cubanos se preparan para una lucha, señalando la voluntad del gobierno de mantenerse en el poder frente a la agresión estadounidense. Se enfoca en la crítica al imperialismo y en el riesgo de represalias contra la población civil, subrayando la importancia de los derechos humanos y la resistencia contra la opresión.",
+            "biasNeutral": "El BBC recoge testimonios de habitantes que, pese a la esperanza de una mejora, cuestionan si las airstrikes de EE. UU. servirán para aliviar sus problemas cotidianos. Se presentan datos concretos sobre las heridas de la población y se deja abierto el debate sobre la efectividad de las acciones militares.",
+            "biasRight": "Fox News relata que los residentes cubanos ven una luz de esperanza tras las airstrikes y que el gobierno de los EE. UU. sigue manteniendo una postura firme ante la amenaza. El artículo destaca la necesidad de proteger la soberanía estadounidense y sugiere que la intervención sea una respuesta necesaria a una amenaza de drones ofensivos, subrayando la importancia de mantener la seguridad nacional frente a la amenaza cubana.",
+            "reflection": "Para los ciudadanos de América Latina, la escalada militar en Cuba significa una amenaza directa a la estabilidad regional y a los flujos comerciales. En las próximas semanas, es crucial monitorear la respuesta diplomática de Estados Unidos y cualquier declaración de la ONU sobre la situación, ya que podrían marcar el inicio de una crisis más amplia."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg\" alt=\"El presidente cubano, Miguel Díaz‑Canel, alza la voz contra los bombardeos estadounidenses en el astillero de La Habana.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente cubano, Miguel Díaz‑Canel, alza la voz contra los bombardeos estadounidenses en el astillero de La Habana.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no publicaron artículos específicos sobre este ataque ni sobre la respuesta cubana.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC informa de los hechos: EE. UU. atacó un astillero en La Habana y Díaz‑Canel respondió con un discurso de soberanía, mientras analiza cómo la polémica afecta a candidatos presidenciales estadounidenses.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News subraya la amenaza de Marco Rubio de nuevos golpes si Cuba no coopera, muestra a Díaz‑Canel burlándose de Trump y presenta la acción como parte de una postura dura contra el ‘imperialismo’ cubano.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano común, el conflicto eleva la tensión en la región y podría impactar precios del petróleo y turismo. En los próximos días habrá que vigilar cualquier anuncio de escalada militar o de negociaciones diplomáticas que atenúen la crisis.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Se renueva el alto el fuego de 48 horas entre Ucrania y Rusia mientras continúan los bombardeos",
-          "summary": "El segundo cese de hostilidades acordado para la madrugada del 1 de enero busca frenar la violencia, pero ciudades ucranianas siguen sufriendo cortes de energía y ataques con misiles rusos. La población enfrenta escasez de calefacción y electricidad en medio de la temporada invernal.",
-          "tags": [
-            "#Ucrania",
-            "#Rusia",
-            "#Guerra"
-          ],
-          "source_ids": [
-            6,
-            7
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT)",
-              "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-              "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Ukraine ceasefire missiles power cuts Kyiv",
-            "caption": "Los misiles rusos dejan la ciudad a oscuras mientras el alto el fuego de 48 horas comienza a regir.",
-            "biasLeft": "Los medios progresistas subrayan el intento de Rusia de romper la resistencia civil mediante cortes de energía y calefacción, presentando a la población como víctimas de una agresión deliberada. Se enfatiza la urgencia humanitaria y la necesidad de una presión internacional para proteger a los civiles.",
-            "biasNeutral": "Los canales centristas describen el acuerdo de tregua de 48 horas, indicando su vigencia hasta la tarde del 1 de enero y señalando que se produce tras ataques mortíferos de ambas partes. Se limitan a los hechos sin atribuir culpabilidad directa.",
-            "biasRight": "Los medios conservadores no abordaron este tema específico en los artículos proporcionados.",
-            "reflection": "Para la gente común, la interrupción del suministro eléctrico afecta la vida cotidiana y la seguridad en invierno, lo que hace que la tregua sea una cuestión de supervivencia inmediata. En los próximos días, hay que observar si los bombardeos continúan pese al alto el fuego y si los cortes de energía se mantienen, indicios de la estabilidad del cese de hostilidades."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg\" alt=\"Los misiles rusos dejan la ciudad a oscuras mientras el alto el fuego de 48 horas comienza a regir.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los misiles rusos dejan la ciudad a oscuras mientras el alto el fuego de 48 horas comienza a regir.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el intento de Rusia de romper la resistencia civil mediante cortes de energía y calefacción, presentando a la población como víctimas de una agresión deliberada. Se enfatiza la urgencia humanitaria y la necesidad de una presión internacional para proteger a los civiles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los canales centristas describen el acuerdo de tregua de 48 horas, indicando su vigencia hasta la tarde del 1 de enero y señalando que se produce tras ataques mortíferos de ambas partes. Se limitan a los hechos sin atribuir culpabilidad directa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordaron este tema específico en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, la interrupción del suministro eléctrico afecta la vida cotidiana y la seguridad en invierno, lo que hace que la tregua sea una cuestión de supervivencia inmediata. En los próximos días, hay que observar si los bombardeos continúan pese al alto el fuego y si los cortes de energía se mantienen, indicios de la estabilidad del cese de hostilidades.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Ecuador sufre un accidente aéreo mortal y un ciberataque que paraliza sus servicios de identificación",
-          "summary": "Un avión Beechcraft King Air 350i se estrelló cerca de Cuenca, provocando varias víctimas, y pocos días después un ataque informático detuvo la emisión de cédulas y pasaportes, alimentando temores sobre la capacidad de los hackers impulsados por IA. Las autoridades niegan el robo de datos, pero la confianza ciudadana está erosionada.",
-          "tags": [
-            "#Ecuador",
-            "#Seguridad",
-            "#Ciberataque"
-          ],
-          "source_ids": [
-            1,
-            3
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox)",
-              "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-              "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-              "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ecuador-military-plane-crash-firefighters-cuenca.jpg",
-            "imageSearchQuery": "Ecuador military plane crash Cuenca 2026",
-            "caption": "Una Beechcraft King Air 350i se estrelló contra edificios adyacentes al aeropuerto de Cuenca mientras un ciberataque deja sin funcionamiento los servicios de identificación del país.",
-            "biasLeft": "Los medios progresistas se centran en la vulnerabilidad de los sistemas estatales ante los ataques impulsados por inteligencia artificial, subrayando la necesidad de fortalecer la protección de datos personales. Señalan la falta de transparencia gubernamental y exigen una regulación más estricta de la ciberseguridad. Además, ponen el foco en el impacto que la interrupción de pasaportes y cédulas tiene sobre la población más vulnerable.",
-            "biasNeutral": "Los canales neutrales presentarían los hechos: el accidente aéreo confirmado por el Ministerio de Defensa y el ciberataque que paralizó los servicios de identificación, citando declaraciones oficiales y datos disponibles. Señalarían la ausencia de información sobre víctimas y la duración estimada de la interrupción. También indicarían que las investigaciones están en curso tanto para el siniestro como para la brecha digital.",
-            "biasRight": "Los medios conservadores resaltan la dimensión de seguridad nacional, enfatizando que el choque de la aeronave militar es el segundo accidente en tres meses y que esto plantea dudas sobre la operatividad de la fuerza aérea. Subrayan el costo económico y la necesidad de una respuesta rápida del gobierno para restaurar los servicios de identificación, evitando el caos administrativo. Además, vinculan el ciberataque a posibles amenazas externas que ponen en riesgo la soberanía del país.",
-            "reflection": "Para la gente común, la falta de cédulas y pasaportes complica trámites cotidianos como viajar o acceder a servicios bancarios. En los próximos días será clave observar cuánto tarda el Estado en restablecer esos sistemas y si se anuncian medidas de ciberseguridad más robustas."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ecuador-military-plane-crash-firefighters-cuenca.jpg\" alt=\"Una Beechcraft King Air 350i se estrelló contra edificios adyacentes al aeropuerto de Cuenca mientras un ciberataque deja sin funcionamiento los servicios de identificación del país.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una Beechcraft King Air 350i se estrelló contra edificios adyacentes al aeropuerto de Cuenca mientras un ciberataque deja sin funcionamiento los servicios de identificación del país.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas se centran en la vulnerabilidad de los sistemas estatales ante los ataques impulsados por inteligencia artificial, subrayando la necesidad de fortalecer la protección de datos personales. Señalan la falta de transparencia gubernamental y exigen una regulación más estricta de la ciberseguridad. Además, ponen el foco en el impacto que la interrupción de pasaportes y cédulas tiene sobre la población más vulnerable.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los canales neutrales presentarían los hechos: el accidente aéreo confirmado por el Ministerio de Defensa y el ciberataque que paralizó los servicios de identificación, citando declaraciones oficiales y datos disponibles. Señalarían la ausencia de información sobre víctimas y la duración estimada de la interrupción. También indicarían que las investigaciones están en curso tanto para el siniestro como para la brecha digital.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la dimensión de seguridad nacional, enfatizando que el choque de la aeronave militar es el segundo accidente en tres meses y que esto plantea dudas sobre la operatividad de la fuerza aérea. Subrayan el costo económico y la necesidad de una respuesta rápida del gobierno para restaurar los servicios de identificación, evitando el caos administrativo. Además, vinculan el ciberataque a posibles amenazas externas que ponen en riesgo la soberanía del país.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, la falta de cédulas y pasaportes complica trámites cotidianos como viajar o acceder a servicios bancarios. En los próximos días será clave observar cuánto tarda el Estado en restablecer esos sistemas y si se anuncian medidas de ciberseguridad más robustas.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg\" alt=\"Ciudadanos cubanos se reúnen frente a sus hogares, preguntándose si las bombardeos de EE. UU. mejorarán su vida.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ciudadanos cubanos se reúnen frente a sus hogares, preguntándose si las bombardeos de EE. UU. mejorarán su vida.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El New York Times destaca que los líderes cubanos se preparan para una lucha, señalando la voluntad del gobierno de mantenerse en el poder frente a la agresión estadounidense. Se enfoca en la crítica al imperialismo y en el riesgo de represalias contra la población civil, subrayando la importancia de los derechos humanos y la resistencia contra la opresión.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El BBC recoge testimonios de habitantes que, pese a la esperanza de una mejora, cuestionan si las airstrikes de EE. UU. servirán para aliviar sus problemas cotidianos. Se presentan datos concretos sobre las heridas de la población y se deja abierto el debate sobre la efectividad de las acciones militares.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News relata que los residentes cubanos ven una luz de esperanza tras las airstrikes y que el gobierno de los EE. UU. sigue manteniendo una postura firme ante la amenaza. El artículo destaca la necesidad de proteger la soberanía estadounidense y sugiere que la intervención sea una respuesta necesaria a una amenaza de drones ofensivos, subrayando la importancia de mantener la seguridad nacional frente a la amenaza cubana.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los ciudadanos de América Latina, la escalada militar en Cuba significa una amenaza directa a la estabilidad regional y a los flujos comerciales. En las próximas semanas, es crucial monitorear la respuesta diplomática de Estados Unidos y cualquier declaración de la ONU sobre la situación, ya que podrían marcar el inicio de una crisis más amplia.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Donald Trump convoca a su gabinete en Mar‑a‑Lago para planear una posible acción contra Irán",
-          "summary": "El presidente se reunió en su residencia de Florida con miembros del gabinete y asesores de seguridad nacional para evaluar una respuesta a la creciente tensión con Teherán. La decisión podría influir en la política exterior estadounidense y en las relaciones con aliados en Oriente Medio.",
+          "headline": "Al menos 28 muertos y más de 60 desaparecidos tras avalancha en valle de Cachemira",
+          "summary": "Un enorme avalancha ha dejado a 28 personas fallecidas y más de 60 sin contacto en un valle remoto de Cachemira, provocando una emergencia humanitaria en la región.",
           "tags": [
-            "#Trump",
-            "#Irán",
-            "#EEUU"
+            "#Cachemira",
+            "#Avalancha",
+            "#EmergenciaHumanitaria"
           ],
           "source_ids": [
-            2
+            1
           ],
           "sources": [
             {
-              "source": "Right (Fox)",
-              "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
-              "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+              "source": "Neutral (BBC)",
+              "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/df4be4f0-rubio-trump-august-2026.jpg",
-            "imageSearchQuery": "Trump Mar-a-Lago cabinet meeting Iran",
-            "caption": "El presidente Trump reúne a su gabinete en Mar-a-Lago para decidir si actúa contra Irán",
-            "biasLeft": "No hay cobertura de medios de izquierda sobre este tema en los artículos proporcionados.",
-            "biasNeutral": "No hay cobertura de medios neutrales sobre este tema en los artículos proporcionados.",
-            "biasRight": "Los medios conservadores destacan la reunión como un gesto de firmeza ante la amenaza iraní, subrayando la necesidad de proteger la seguridad nacional y la soberanía estadounidense. Se enfatiza la posibilidad de una respuesta militar o diplomática y se alienta a la audiencia a apoyar las medidas decisivas del presidente.",
-            "reflection": "Esta reunión puede desencadenar sanciones, negociaciones o incluso una acción militar que altere la estabilidad del Medio Oriente y los precios de la energía. En los próximos días, la gente debería observar declaraciones oficiales, posibles sanciones y la respuesta de Irán para anticipar el impacto en la economía y la política internacional."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+            "imageSearchQuery": "Kashmir avalanche village 28 dead 60 missing",
+            "caption": "Una aldea de Cachemira queda sepultada bajo la nieve tras una avalancha mortal que dejó al menos 28 fallecidos y más de 60 desaparecidos.",
+            "biasLeft": "Los medios progresistas enfatizarían la vulnerabilidad de las comunidades montañosas y la necesidad de mayor inversión estatal en infraestructura y alerta temprana; sin embargo, estos ángulos no aparecen en los artículos proporcionados.",
+            "biasNeutral": "Los medios neutrales se centran en los datos duros: número de muertos, desaparecidos y la ubicación remota del valle, sin entrar en interpretaciones políticas o causas subyacentes.",
+            "biasRight": "Los medios conservadores podrían subrayar la respuesta del gobierno y la importancia de la seguridad en regiones fronterizas, pero dichos enfoques no se encuentran en los textos citados.",
+            "reflection": "Este desastre afecta a familias que dependen de la tierra para sobrevivir, y la falta de recursos de rescate puede agravar la tragedia. En los próximos días, vigilese cualquier anuncio oficial sobre operativos de búsqueda y posibles medidas de apoyo estatal."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/08/df4be4f0-rubio-trump-august-2026.jpg\" alt=\"El presidente Trump reúne a su gabinete en Mar-a-Lago para decidir si actúa contra Irán\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente Trump reúne a su gabinete en Mar-a-Lago para decidir si actúa contra Irán</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No hay cobertura de medios de izquierda sobre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de medios neutrales sobre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores destacan la reunión como un gesto de firmeza ante la amenaza iraní, subrayando la necesidad de proteger la seguridad nacional y la soberanía estadounidense. Se enfatiza la posibilidad de una respuesta militar o diplomática y se alienta a la audiencia a apoyar las medidas decisivas del presidente.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta reunión puede desencadenar sanciones, negociaciones o incluso una acción militar que altere la estabilidad del Medio Oriente y los precios de la energía. En los próximos días, la gente debería observar declaraciones oficiales, posibles sanciones y la respuesta de Irán para anticipar el impacto en la economía y la política internacional.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg\" alt=\"Una aldea de Cachemira queda sepultada bajo la nieve tras una avalancha mortal que dejó al menos 28 fallecidos y más de 60 desaparecidos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una aldea de Cachemira queda sepultada bajo la nieve tras una avalancha mortal que dejó al menos 28 fallecidos y más de 60 desaparecidos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas enfatizarían la vulnerabilidad de las comunidades montañosas y la necesidad de mayor inversión estatal en infraestructura y alerta temprana; sin embargo, estos ángulos no aparecen en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales se centran en los datos duros: número de muertos, desaparecidos y la ubicación remota del valle, sin entrar en interpretaciones políticas o causas subyacentes.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores podrían subrayar la respuesta del gobierno y la importancia de la seguridad en regiones fronterizas, pero dichos enfoques no se encuentran en los textos citados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este desastre afecta a familias que dependen de la tierra para sobrevivir, y la falta de recursos de rescate puede agravar la tragedia. En los próximos días, vigilese cualquier anuncio oficial sobre operativos de búsqueda y posibles medidas de apoyo estatal.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Snapchat paga una multa millonaria por seguridad infantil mientras Gucci y Portugal enfrentan críticas por sus prácticas",
-          "summary": "La empresa de redes sociales acordó un acuerdo de hasta 500 millones de dólares en EE. UU. para reforzar controles de seguridad para menores, mientras el director de Kering se disculpó por comentarios ofensivos sobre clientes de lujo y Portugal revisa su modelo de descriminalización de drogas ante el auge de nuevas sustancias sintéticas.",
+          "headline": "EE. UU. prohíbe la importación de coches chinos tras preocupaciones de seguridad nacional",
+          "summary": "El presidente Trump firmó legislación que impide que vehículos chinos entren al mercado estadounidense, una medida de defensa ante preocupaciones sobre la seguridad nacional y el empleo.",
           "tags": [
-            "#Snapchat",
-            "#Gucci",
-            "#Portugal"
+            "#ChinaEEUU",
+            "#BanCoches",
+            "#SeguridadNacional"
           ],
           "source_ids": [
-            10,
-            11,
-            14
+            9
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
-              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-              "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-              "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-              "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html"
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-            "imageSearchQuery": "Snapchat child safety settlement 500m",
-            "caption": "Snapchat pacta con la Fiscalía de EE. UU. pagar 500 millones de dólares y lanzar límites diarios de pantalla para menores",
-            "biasLeft": "Los medios progresistas subrayan la urgencia de reforzar la protección infantil frente a la tecnología, criticando la falta de supervisión previa y la explotación de datos de jóvenes. Señalan la respuesta de Kering como un reflejo de la presión contra las grandes marcas para no “desterrar” a consumidores fieles. En cuanto a Portugal, destacan la política de despenalización como un avance humanitario frente a la crisis de opioides.",
-            "biasNeutral": "El informe confirma que Snapchat acordará pagar hasta 500 millones de dólares y que introducirá límites diarios de pantalla en ciertos estados. Además, la firma de Kering ofrece disculpas públicas por declaraciones polémicas y Portugal sigue aplicando su modelo de despenalización sin cambios oficiales. Se deja abierta la pregunta de cómo se medirá el impacto real de estas medidas.",
-            "biasRight": "Los artículos no presentan una línea editorial claramente alineada con la derecha, por lo que no se identifican argumentos enfocados en la seguridad nacional, la economía de mercado o la soberanía tecnológica. Se observa únicamente la presentación de datos objetivos.",
-            "reflection": "Para las familias, la multa significa que las plataformas deben tomar medidas concretas para salvaguardar a los menores, lo que afectará la forma en que se usan las apps de comunicación. En el sector del lujo, la disculpa de Gucci puede influir en la percepción de sus clientes y en la reputación de la industria. En el ámbito de la política pública, la eficacia de la despenalización de Portugal seguirá siendo un indicador clave de la gestión de crisis de drogas en la era de las nuevas sustancias."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+            "imageSearchQuery": "Trump signing ban Chinese cars US",
+            "caption": "El presidente Donald Trump firma la legislación que prohíbe la importación de coches chinos a Estados Unidos.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "Los reportes neutrales subrayan que la medida es una de las mayores intervenciones en la industria automotriz de las últimas décadas, citando preocupaciones de seguridad nacional y la protección de empleos. También indican que la prohibición se enmarca dentro de una creciente tensión comercial entre EE. UU. y China.",
+            "biasRight": "Los medios conservadores no aparecen en los artículos suministrados.",
+            "reflection": "Esta prohibición afecta a consumidores que podrían ver menos opciones y precios más altos, y a trabajadores de la cadena de suministro automotriz en EE. UU. En los próximos días, habrá que vigilar cómo se implementan los controles aduaneros y si China responde con medidas comerciales similares."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg\" alt=\"Snapchat pacta con la Fiscalía de EE. UU. pagar 500 millones de dólares y lanzar límites diarios de pantalla para menores\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Snapchat pacta con la Fiscalía de EE. UU. pagar 500 millones de dólares y lanzar límites diarios de pantalla para menores</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la urgencia de reforzar la protección infantil frente a la tecnología, criticando la falta de supervisión previa y la explotación de datos de jóvenes. Señalan la respuesta de Kering como un reflejo de la presión contra las grandes marcas para no “desterrar” a consumidores fieles. En cuanto a Portugal, destacan la política de despenalización como un avance humanitario frente a la crisis de opioides.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe confirma que Snapchat acordará pagar hasta 500 millones de dólares y que introducirá límites diarios de pantalla en ciertos estados. Además, la firma de Kering ofrece disculpas públicas por declaraciones polémicas y Portugal sigue aplicando su modelo de despenalización sin cambios oficiales. Se deja abierta la pregunta de cómo se medirá el impacto real de estas medidas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos no presentan una línea editorial claramente alineada con la derecha, por lo que no se identifican argumentos enfocados en la seguridad nacional, la economía de mercado o la soberanía tecnológica. Se observa únicamente la presentación de datos objetivos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las familias, la multa significa que las plataformas deben tomar medidas concretas para salvaguardar a los menores, lo que afectará la forma en que se usan las apps de comunicación. En el sector del lujo, la disculpa de Gucci puede influir en la percepción de sus clientes y en la reputación de la industria. En el ámbito de la política pública, la eficacia de la despenalización de Portugal seguirá siendo un indicador clave de la gestión de crisis de drogas en la era de las nuevas sustancias.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg\" alt=\"El presidente Donald Trump firma la legislación que prohíbe la importación de coches chinos a Estados Unidos.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente Donald Trump firma la legislación que prohíbe la importación de coches chinos a Estados Unidos.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes neutrales subrayan que la medida es una de las mayores intervenciones en la industria automotriz de las últimas décadas, citando preocupaciones de seguridad nacional y la protección de empleos. También indican que la prohibición se enmarca dentro de una creciente tensión comercial entre EE. UU. y China.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no aparecen en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta prohibición afecta a consumidores que podrían ver menos opciones y precios más altos, y a trabajadores de la cadena de suministro automotriz en EE. UU. En los próximos días, habrá que vigilar cómo se implementan los controles aduaneros y si China responde con medidas comerciales similares.</p>"
         }
       ],
       "rawCount": 15
@@ -215,13 +197,12 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Woolworths incurre en pérdida de 647 millones de dólares por ciberataque que cerró su sitio web",
-          "summary": "El gigante minorista australiano vio interrumpida su plataforma de ventas en línea cuando atacantes comprometieron sus sistemas. La brecha expuso a miles de clientes y generó pérdidas financieras y de confianza que el sector debe gestionar.",
+          "headline": "Trump firma ley que prohíbe la venta de automóviles chinos en Estados Unidos",
+          "summary": "El presidente impuso una prohibición que restringe la importación de vehículos fabricados en China, citando preocupaciones de seguridad nacional y la protección de empleos estadounidenses. Este paso altera el mercado automotriz y puede afectar a los fabricantes chinos que dependen de la demanda norteamericana.",
           "tags": [
-            "#ciberataque",
-            "#retail",
-            "#Woolworths",
-            "#pérdidas"
+            "#trump",
+            "#automoción",
+            "#comercio"
           ],
           "source_ids": [
             0
@@ -229,71 +210,33 @@
           "sources": [
             {
               "source": "Neutral (BBC Tech)",
-              "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-            "imageSearchQuery": "Woolworths cyber attack Australia website shutdown",
-            "caption": "Ciberataque paraliza la página web de Woolworths, provocando una pérdida de 647 millones de dólares.",
-            "biasLeft": "Los medios de izquierda no cubren este tema en los artículos disponibles.",
-            "biasNeutral": "El medio BBC informa que el ciberataque cerró la web de Woolworths y generó una pérdida de 647 millones de dólares. Se menciona que los atacantes accedieron a los sistemas, pero no se revelan motivos ni responsables. El reporte centra la atención en el impacto financiero y la interrupción de servicios.",
-            "biasRight": "Los medios de derecha no cubren este tema en los artículos disponibles.",
-            "reflection": "Para consumidores y empleados de Woolworths, la caída del sitio afecta compras y seguridad de datos. En los próximos días es crucial observar la respuesta del gobierno y las medidas de seguridad adoptadas por la cadena. Un aumento de incidentes en el sector minorista señalará la necesidad de reforzar la protección cibernética."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+            "imageSearchQuery": "Trump signs Chinese car ban US legislation",
+            "caption": "Trump firma la ley que prohíbe la entrada de automóviles chinos al mercado estadounidense.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "La noticia se limita a informar que la legislación, una de las más drásticas en el sector automotriz en décadas, ha sido aprobada por el Congreso y firmada por Trump. Señala que la medida responde a preocupaciones sobre seguridad nacional y la protección de empleos en EE. UU. No ofrece opiniones ni juicios de valor, solo describe el alcance de la prohibición.",
+            "biasRight": "Los medios conservadores no aparecen en los artículos suministrados.",
+            "reflection": "Para el ciudadano promedio, la prohibición puede traducirse en menos opciones y precios más altos al comprar un coche, mientras que algunos trabajadores del sector automotriz ven una posible salvación de empleos locales. En los próximos días habrá que observar cómo se implementa la norma y si China responde con medidas comerciales similares."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg\" alt=\"Ciberataque paraliza la página web de Woolworths, provocando una pérdida de 647 millones de dólares.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Ciberataque paraliza la página web de Woolworths, provocando una pérdida de 647 millones de dólares.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren este tema en los artículos disponibles.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El medio BBC informa que el ciberataque cerró la web de Woolworths y generó una pérdida de 647 millones de dólares. Se menciona que los atacantes accedieron a los sistemas, pero no se revelan motivos ni responsables. El reporte centra la atención en el impacto financiero y la interrupción de servicios.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de derecha no cubren este tema en los artículos disponibles.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para consumidores y empleados de Woolworths, la caída del sitio afecta compras y seguridad de datos. En los próximos días es crucial observar la respuesta del gobierno y las medidas de seguridad adoptadas por la cadena. Un aumento de incidentes en el sector minorista señalará la necesidad de reforzar la protección cibernética.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg\" alt=\"Trump firma la ley que prohíbe la entrada de automóviles chinos al mercado estadounidense.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump firma la ley que prohíbe la entrada de automóviles chinos al mercado estadounidense.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La noticia se limita a informar que la legislación, una de las más drásticas en el sector automotriz en décadas, ha sido aprobada por el Congreso y firmada por Trump. Señala que la medida responde a preocupaciones sobre seguridad nacional y la protección de empleos en EE. UU. No ofrece opiniones ni juicios de valor, solo describe el alcance de la prohibición.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no aparecen en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano promedio, la prohibición puede traducirse en menos opciones y precios más altos al comprar un coche, mientras que algunos trabajadores del sector automotriz ven una posible salvación de empleos locales. En los próximos días habrá que observar cómo se implementa la norma y si China responde con medidas comerciales similares.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "Snapchat acuerda pagar hasta 500 millones de dólares y limitar el tiempo de pantalla de adolescentes",
-          "summary": "La aplicación, citada por su influencia en la salud mental de menores, se compromete a implementar límites diarios de uso y nuevas funciones de seguridad en Estados Unidos. El acuerdo pretende mitigar riesgos de adicción y proteger a usuarios jóvenes.",
+          "headline": "Escándalo de Megaspeed: la empresa sirena del sector de IA facilita chips de Nvidia a China",
+          "summary": "Investigaciones revelaron que la compañía de Singapur Megaspeed, liderada por Alice Huang, utilizó rutas comerciales para transportar chips de inteligencia artificial de Nvidia a China. Este acto viola regulaciones estadounidenses y amenaza la seguridad tecnológica, generando controversia política y legal.",
           "tags": [
-            "#Snapchat",
-            "#seguridadinfantil",
-            "#adolescentes",
-            "#legislación"
+            "#ai",
+            "#nvidia",
+            "#sanctions"
           ],
           "source_ids": [
-            2,
-            4
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Tech)",
-              "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-              "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
-            },
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-              "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-            "imageSearchQuery": "Snapchat child safety settlement screen time limit",
-            "caption": "Snapchat firma acuerdo de hasta $500 millones para limitar el tiempo de pantalla de menores en EE. UU.",
-            "biasLeft": "El artículo del NYT destaca cómo la presión de demandas por abuso infantil obliga a la compañía a introducir límites de tiempo de pantalla. Resalta la preocupación por la adicción de los jóvenes a las redes sociales y la necesidad de regulaciones más estrictas. También critica la falta de responsabilidad de las empresas tecnológicas ante sus usuarios más vulnerables.",
-            "biasNeutral": "El informe de la BBC se centra en los hechos concretos: un acuerdo que puede alcanzar $500 millones y la implementación de límites diarios de pantalla en algunos estados. Menciona las nuevas funciones sin profundizar en el debate político o social. Se limita a describir las medidas y el alcance geográfico del acuerdo.",
-            "biasRight": "No se cubre este tema en los artículos proporcionados.",
-            "reflection": "Para los padres y educadores, el acuerdo muestra que las plataformas tecnológicas están respondiendo a las preocupaciones sobre el bienestar de los menores. En los próximos días, debe observarse la forma y velocidad de la implementación de los límites en todas las jurisdicciones, y si el tribunal supervisará el cumplimiento. El cumplimiento efectivo del acuerdo será un indicio clave de cómo las empresas tecnológicas gestionan la responsabilidad social."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg\" alt=\"Snapchat firma acuerdo de hasta $500 millones para limitar el tiempo de pantalla de menores en EE. UU.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Snapchat firma acuerdo de hasta $500 millones para limitar el tiempo de pantalla de menores en EE. UU.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El artículo del NYT destaca cómo la presión de demandas por abuso infantil obliga a la compañía a introducir límites de tiempo de pantalla. Resalta la preocupación por la adicción de los jóvenes a las redes sociales y la necesidad de regulaciones más estrictas. También critica la falta de responsabilidad de las empresas tecnológicas ante sus usuarios más vulnerables.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El informe de la BBC se centra en los hechos concretos: un acuerdo que puede alcanzar $500 millones y la implementación de límites diarios de pantalla en algunos estados. Menciona las nuevas funciones sin profundizar en el debate político o social. Se limita a describir las medidas y el alcance geográfico del acuerdo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los padres y educadores, el acuerdo muestra que las plataformas tecnológicas están respondiendo a las preocupaciones sobre el bienestar de los menores. En los próximos días, debe observarse la forma y velocidad de la implementación de los límites en todas las jurisdicciones, y si el tribunal supervisará el cumplimiento. El cumplimiento efectivo del acuerdo será un indicio clave de cómo las empresas tecnológicas gestionan la responsabilidad social.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Escándalo de Nvidia: ejecutiva de Megaspeed canalizó chips de IA a China sin permiso",
-          "summary": "Investigaciones revelaron que la empresa de comercio electrónico Megaspeed, liderada por Alice Huang, utilizó su compañía de Singapur para exportar componentes de inteligencia artificial a China, violando regulaciones estadounidenses. El caso plantea dudas sobre la supervisión de exportaciones tecnológicas y las relaciones corporativas internacionales.",
-          "tags": [
-            "#Nvidia",
-            "#exportaciones",
-            "#IA",
-            "#China"
-          ],
-          "source_ids": [
-            9,
-            10
+            1,
+            11
           ],
           "sources": [
             {
@@ -309,77 +252,110 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Megaspeed executive AI chips China Singapore conduit",
-            "caption": "Alice Huang, ejecutiva de Megaspeed, canaliza chips de IA de Nvidia a China desde su oficina en Singapur sin autorización",
-            "biasLeft": "Los medios progresistas destacan la complicidad del ejecutivo en un esquema de evasión de controles de exportación y la relación sentimental con el CEO de Nvidia, subrayando el riesgo para la seguridad nacional y la necesidad de una supervisión más estricta de la industria tecnológica.",
-            "biasNeutral": "En ausencia de cobertura de medios neutrales, no hay relato que presente únicamente los hechos documentales sin añadir interpretaciones políticas.",
-            "biasRight": "Los medios conservadores no cubren esta historia, por lo que no hay énfasis sobre los impactos económicos o de soberanía en la narrativa presentada.",
-            "reflection": "El caso demuestra cómo los circuitos de suministro de chips de IA pueden ser vulnerados, lo que amenaza la seguridad de la infraestructura crítica. Los ciudadanos deberían observar de cerca las nuevas medidas de control de exportaciones y la posible imposición de sanciones en los próximos días."
+            "imageSearchQuery": "Megaspeed Nvidia chips China scandal",
+            "caption": "Alice Huang, ejecutiva de Megaspeed, se convirtió en la vía secreta que llevó chips de IA de Nvidia a China.",
+            "biasLeft": "Los medios progresistas subrayan el conflicto de intereses y la dimensión moral del escándalo, resaltando la relación personal entre Alice Huang y el CEO de Nvidia como indicio de una cultura corporativa permisiva. También enfatizan el riesgo de que la tecnología de IA refuerce la vigilancia y el control del régimen chino, afectando derechos humanos. Finalmente, llaman a una mayor regulación de los flujos de alta tecnología para proteger la seguridad global.",
+            "biasNeutral": "Los medios centristas no abordaron este tema en los artículos proporcionados.",
+            "biasRight": "Los medios conservadores no abordaron este tema en los artículos proporcionados.",
+            "reflection": "Este caso muestra cómo la falta de controles rígidos permite la transferencia de tecnología estratégica a un rival, lo que podría traducirse en ventajas militares o económicas para China. En los próximos días, hay que vigilar si el Departamento de Comercio de EE. UU. lanza nuevas sanciones o restricciones de exportación contra Megaspeed o sus ejecutivos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg\" alt=\"Alice Huang, ejecutiva de Megaspeed, canaliza chips de IA de Nvidia a China desde su oficina en Singapur sin autorización\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Alice Huang, ejecutiva de Megaspeed, canaliza chips de IA de Nvidia a China desde su oficina en Singapur sin autorización</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la complicidad del ejecutivo en un esquema de evasión de controles de exportación y la relación sentimental con el CEO de Nvidia, subrayando el riesgo para la seguridad nacional y la necesidad de una supervisión más estricta de la industria tecnológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">En ausencia de cobertura de medios neutrales, no hay relato que presente únicamente los hechos documentales sin añadir interpretaciones políticas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren esta historia, por lo que no hay énfasis sobre los impactos económicos o de soberanía en la narrativa presentada.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El caso demuestra cómo los circuitos de suministro de chips de IA pueden ser vulnerados, lo que amenaza la seguridad de la infraestructura crítica. Los ciudadanos deberían observar de cerca las nuevas medidas de control de exportaciones y la posible imposición de sanciones en los próximos días.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg\" alt=\"Alice Huang, ejecutiva de Megaspeed, se convirtió en la vía secreta que llevó chips de IA de Nvidia a China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Alice Huang, ejecutiva de Megaspeed, se convirtió en la vía secreta que llevó chips de IA de Nvidia a China.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el conflicto de intereses y la dimensión moral del escándalo, resaltando la relación personal entre Alice Huang y el CEO de Nvidia como indicio de una cultura corporativa permisiva. También enfatizan el riesgo de que la tecnología de IA refuerce la vigilancia y el control del régimen chino, afectando derechos humanos. Finalmente, llaman a una mayor regulación de los flujos de alta tecnología para proteger la seguridad global.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no abordaron este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordaron este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este caso muestra cómo la falta de controles rígidos permite la transferencia de tecnología estratégica a un rival, lo que podría traducirse en ventajas militares o económicas para China. En los próximos días, hay que vigilar si el Departamento de Comercio de EE. UU. lanza nuevas sanciones o restricciones de exportación contra Megaspeed o sus ejecutivos.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Snapchat acuerda pagar hasta 500 millares y limitar el tiempo de pantalla de menores",
+          "summary": "El operador de la aplicación de fotos y videos se compromete a introducir límites de tiempo y otras medidas de protección para adolescentes después de un acuerdo de 500 millones de dólares. La decisión busca reducir la exposición de los jóvenes a riesgos en línea y evitar futuros litigios.",
+          "tags": [
+            "#snapchat",
+            "#seguridadinfantil",
+            "#tecnología"
+          ],
+          "source_ids": [
+            4,
+            6
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+              "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+              "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Snapchat settlement teen screen time limit US 2026",
+            "caption": "Snapchat se compromete a limitar el uso de la app por parte de menores tras acordar un pago millonario.",
+            "biasLeft": "Los medios progresistas resaltan la acusación de adicción a las redes sociales y la necesidad de proteger a los jóvenes, presentando el acuerdo como una victoria de la presión ciudadana contra grandes corporaciones. Subrayan que la medida busca reparar daños sociales y evitar futuros litigios. También ponen énfasis en la responsabilidad ética de Snap.",
+            "biasNeutral": "Los medios centristas se centran en los hechos: el monto del acuerdo (hasta 500 millones de dólares) y la introducción de límites de tiempo de pantalla en algunos estados. Informan que la compañía implementará funciones de control parental sin entrar en juicios de valor. Señalan que el pacto forma parte de una serie de litigios relacionados con la seguridad infantil.",
+            "biasRight": "No se encontró cobertura de este tema en fuentes conservadoras dentro de los artículos proporcionados.",
+            "reflection": "Para los usuarios, el acuerdo significa que los padres podrán contar con herramientas oficiales para controlar el tiempo que sus hijos pasan en Snapchat, lo que puede influir en la rutina familiar. En los próximos días, habrá que observar cómo Snap despliega esas funciones y si otros estados adoptan regulaciones similares."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg\" alt=\"Snapchat se compromete a limitar el uso de la app por parte de menores tras acordar un pago millonario.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Snapchat se compromete a limitar el uso de la app por parte de menores tras acordar un pago millonario.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la acusación de adicción a las redes sociales y la necesidad de proteger a los jóvenes, presentando el acuerdo como una victoria de la presión ciudadana contra grandes corporaciones. Subrayan que la medida busca reparar daños sociales y evitar futuros litigios. También ponen énfasis en la responsabilidad ética de Snap.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se centran en los hechos: el monto del acuerdo (hasta 500 millones de dólares) y la introducción de límites de tiempo de pantalla en algunos estados. Informan que la compañía implementará funciones de control parental sin entrar en juicios de valor. Señalan que el pacto forma parte de una serie de litigios relacionados con la seguridad infantil.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de este tema en fuentes conservadoras dentro de los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los usuarios, el acuerdo significa que los padres podrán contar con herramientas oficiales para controlar el tiempo que sus hijos pasan en Snapchat, lo que puede influir en la rutina familiar. En los próximos días, habrá que observar cómo Snap despliega esas funciones y si otros estados adoptan regulaciones similares.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Juez federal deja vigencia de ley californiana que obliga a Google, Meta y TikTok a modificar sus prácticas de datos",
-          "summary": "Tras fallar que las empresas carecían de argumentos sólidos, el tribunal permite que la legislación estatal entre en vigor, imponiendo controles de datos y transparencia para los usuarios. La decisión refuerza la presión regulatoria sobre las plataformas digitales.",
+          "headline": "Cyberataque cuesta a Woolworths australiana 647 millones de dólares",
+          "summary": "El gigante minorista australiano se vio obligado a cerrar su sitio web cuando los hackers obtuvieron acceso a sus sistemas. La brecha expone la vulnerabilidad de las grandes cadenas de suministro ante ciberamenazas que pueden afectar a los consumidores y a la economía.",
           "tags": [
-            "#California",
-            "#regulacióntech",
-            "#Google",
-            "#Meta",
-            "#TikTok"
+            "#cyberseguridad",
+            "#minorista",
+            "#Australia"
           ],
           "source_ids": [
-            1
+            2
           ],
           "sources": [
             {
-              "source": "Left (NYT Tech)",
-              "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
-              "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+              "source": "Neutral (BBC Tech)",
+              "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/30/multimedia/30biz-social-california-wvlf/30biz-social-california-wvlf-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "California data privacy law tech companies",
-            "caption": "Juez federal permite que la ley de California obligue a Google, Meta y TikTok a reformar el uso de datos",
-            "biasLeft": "El fallo se presenta como un triunfo para la protección de los usuarios, reforzando la transparencia y limitando el poder de los gigantes tecnológicos. Se subraya que la legislación es un paso decisivo contra el monopolio digital y la explotación de datos sin consentimiento. La cobertura resalta la importancia de empoderar al público con control sobre su información.",
-            "biasNeutral": "No hay cobertura neutral en los artículos proporcionados. La ausencia de fuentes imparciales dificulta la evaluación de hechos sin sesgo. No se pueden identificar criterios objetivos ni interrogantes abiertos en la información disponible.",
-            "biasRight": "No hay cobertura de medios conservadores en las fuentes suministradas. Sin esa perspectiva, no se puede discernir el impacto económico ni las implicaciones de soberanía señaladas por los conservadores.",
-            "reflection": "Para el usuario promedio, la decisión implica mayor control sobre la información personal compartida con gigantes tecnológicos. En los próximos días se debe observar la implementación de las nuevas obligaciones y la reacción de las empresas ante posibles sanciones. La evolución del caso indicará si la regulación estatal logra frenar prácticas de datos cuestionables."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+            "imageSearchQuery": "Woolworths cyber attack Australia 2024",
+            "caption": "El gigante australiano de supermercados Woolworths cierra su sitio web tras un ciberataque que le cuesta 647 millones de dólares.",
+            "biasLeft": "Los artículos de medios progresistas no aparecen entre las fuentes analizadas, por lo que no se puede determinar un enfoque de izquierda.",
+            "biasNeutral": "Los medios centristas informan que el ataque provocó el apagón del sitio web y una pérdida estimada de 647 millones de dólares, sin asignar culpa y destacando la vulnerabilidad de infraestructuras críticas.",
+            "biasRight": "Los medios conservadores no están representados en las fuentes proporcionadas, así que no hay evidencia de un enfoque de derecha.",
+            "reflection": "Para el consumidor, el ciberataque implica posibles interrupciones en sus compras y riesgo de exposición de datos personales. En los próximos días habrá que vigilar si Woolworths refuerza sus sistemas de seguridad y si anuncia medidas de compensación o cambios en su política de privacidad."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/30biz-social-california-wvlf/30biz-social-california-wvlf-mediumSquareAt3X.jpg\" alt=\"Juez federal permite que la ley de California obligue a Google, Meta y TikTok a reformar el uso de datos\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Juez federal permite que la ley de California obligue a Google, Meta y TikTok a reformar el uso de datos</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El fallo se presenta como un triunfo para la protección de los usuarios, reforzando la transparencia y limitando el poder de los gigantes tecnológicos. Se subraya que la legislación es un paso decisivo contra el monopolio digital y la explotación de datos sin consentimiento. La cobertura resalta la importancia de empoderar al público con control sobre su información.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura neutral en los artículos proporcionados. La ausencia de fuentes imparciales dificulta la evaluación de hechos sin sesgo. No se pueden identificar criterios objetivos ni interrogantes abiertos en la información disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios conservadores en las fuentes suministradas. Sin esa perspectiva, no se puede discernir el impacto económico ni las implicaciones de soberanía señaladas por los conservadores.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el usuario promedio, la decisión implica mayor control sobre la información personal compartida con gigantes tecnológicos. En los próximos días se debe observar la implementación de las nuevas obligaciones y la reacción de las empresas ante posibles sanciones. La evolución del caso indicará si la regulación estatal logra frenar prácticas de datos cuestionables.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg\" alt=\"El gigante australiano de supermercados Woolworths cierra su sitio web tras un ciberataque que le cuesta 647 millones de dólares.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El gigante australiano de supermercados Woolworths cierra su sitio web tras un ciberataque que le cuesta 647 millones de dólares.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos de medios progresistas no aparecen entre las fuentes analizadas, por lo que no se puede determinar un enfoque de izquierda.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas informan que el ataque provocó el apagón del sitio web y una pérdida estimada de 647 millones de dólares, sin asignar culpa y destacando la vulnerabilidad de infraestructuras críticas.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no están representados en las fuentes proporcionadas, así que no hay evidencia de un enfoque de derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor, el ciberataque implica posibles interrupciones en sus compras y riesgo de exposición de datos personales. En los próximos días habrá que vigilar si Woolworths refuerza sus sistemas de seguridad y si anuncia medidas de compensación o cambios en su política de privacidad.</p>"
         },
         {
           "id": "topic-5",
-          "headline": "Elon Musk acusado de usar modelo de Anthropic sin autorización en ChatGPT de SpaceX",
-          "summary": "Ingenieros de SpaceX emplearon secretamente los modelos de IA de la compañía Anthropic para entrenar su chatbot Grok, antes de que la empresa detectara la infracción y revocara el acceso. El incidente expone los riesgos de plagio y competencia desleal en el sector de inteligencia artificial.",
+          "headline": "Meta alerta a usuarios de iPhone sobre malware DarkSword que puede infectar dispositivos con una sola página",
+          "summary": "La empresa obliga a los propietarios de iPhone a actualizar sus dispositivos, pues el malware DarkSword puede comprometer la seguridad a través de un enlace. La medida busca proteger la privacidad de los usuarios y prevenir el acceso no autorizado a sus datos.",
           "tags": [
-            "#ElonMusk",
-            "#IA",
-            "#Anthropic",
-            "#SpaceX"
+            "#metaplataforma",
+            "#malware",
+            "#seguridad"
           ],
           "source_ids": [
-            3
+            9
           ],
           "sources": [
             {
-              "source": "Left (NYT Tech)",
-              "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-              "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+              "source": "Right (Fox Tech)",
+              "title": "Meta urges iPhone owners to update over dangerous malware",
+              "url": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Elon Musk SpaceX Grok chatbot Anthropic unauthorized use",
-            "caption": "Elon Musk y su equipo de SpaceX descubren que la inteligencia artificial de Anthropic ha sido usada sin permiso para entrenar al chatbot Grok.",
-            "biasLeft": "Los medios progresistas describen la acción como un acto de falta de ética empresarial, resaltando la necesidad de regulaciones estrictas sobre el uso de IA y la protección de la propiedad intelectual de startups emergentes.",
-            "biasNeutral": "No hay cobertura neutral en la fuente proporcionada.",
-            "biasRight": "No se reporta en la fuente proporcionada.",
-            "reflection": "Para las personas que dependen de la innovación responsable, este episodio muestra que las grandes corporaciones pueden violar derechos de propiedad intelectual sin consecuencias visibles. En los próximos días, observar la respuesta regulatoria de las agencias de IA y la postura de Anthropic sobre licencias será clave."
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iPhone-Meta-Photo-3.jpg",
+            "imageSearchQuery": "iPhone DarkSword malware Meta update",
+            "caption": "Meta obliga a los usuarios de iPhone a actualizar sus dispositivos tras detectar el malware DarkSword, capaz de infectar con solo abrir una página web.",
+            "biasLeft": "Los medios progresistas no cubren este tema en los artículos proporcionados.",
+            "biasNeutral": "Los medios centristas no aparecen en los textos suministrados, por lo que no hay cobertura neutral disponible.",
+            "biasRight": "Los medios conservadores resaltan la amenaza de seguridad que representa DarkSword y la necesidad urgente de que Meta cierre sesión a los usuarios hasta que actualicen, subrayando la responsabilidad de Apple de proteger su ecosistema.",
+            "reflection": "Para el usuario promedio, la urgencia es simple: actualizar el iPhone evita el bloqueo de cuentas y la exposición a malware. En los próximos días, vigile nuevos avisos de Meta o Apple y cualquier instrucción de actualización que se difunda."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg\" alt=\"Elon Musk y su equipo de SpaceX descubren que la inteligencia artificial de Anthropic ha sido usada sin permiso para entrenar al chatbot Grok.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Elon Musk y su equipo de SpaceX descubren que la inteligencia artificial de Anthropic ha sido usada sin permiso para entrenar al chatbot Grok.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas describen la acción como un acto de falta de ética empresarial, resaltando la necesidad de regulaciones estrictas sobre el uso de IA y la protección de la propiedad intelectual de startups emergentes.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura neutral en la fuente proporcionada.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se reporta en la fuente proporcionada.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas que dependen de la innovación responsable, este episodio muestra que las grandes corporaciones pueden violar derechos de propiedad intelectual sin consecuencias visibles. En los próximos días, observar la respuesta regulatoria de las agencias de IA y la postura de Anthropic sobre licencias será clave.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iPhone-Meta-Photo-3.jpg\" alt=\"Meta obliga a los usuarios de iPhone a actualizar sus dispositivos tras detectar el malware DarkSword, capaz de infectar con solo abrir una página web.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Meta obliga a los usuarios de iPhone a actualizar sus dispositivos tras detectar el malware DarkSword, capaz de infectar con solo abrir una página web.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los textos suministrados, por lo que no hay cobertura neutral disponible.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la amenaza de seguridad que representa DarkSword y la necesidad urgente de que Meta cierre sesión a los usuarios hasta que actualicen, subrayando la responsabilidad de Apple de proteger su ecosistema.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el usuario promedio, la urgencia es simple: actualizar el iPhone evita el bloqueo de cuentas y la exposición a malware. En los próximos días, vigile nuevos avisos de Meta o Apple y cualquier instrucción de actualización que se difunda.</p>"
         }
       ],
       "rawCount": 15
@@ -388,73 +364,88 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Ciberataque a Woolworths cuesta 647 millones de dólares",
-          "summary": "El gigante minorista australiano tuvo que cerrar su sitio web tras un ataque que comprometió sus sistemas. El ciberespionaje no solo interrumpió el comercio, sino que también expuso datos sensibles, lo que genera preocupaciones sobre la seguridad de las grandes cadenas de suministro.",
+          "headline": "EE. UU. aprueba prohibición de automóviles chinos por 15 años",
+          "summary": "El Congreso aprobó una ley que impide la importación de vehículos fabricados en China hasta 2042, argumentando motivos de seguridad nacional y protección de empleos. La medida representa la primera restricción amplia al sector automotriz chino y afectará a fabricantes y consumidores estadounidenses.",
           "tags": [
-            "#Ciberseguridad",
-            "#Retail"
+            "#Comercio",
+            "#IndustriaAutomotriz",
+            "#EEUUChina"
           ],
           "source_ids": [
-            0
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Business)",
-              "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-            "imageSearchQuery": "Woolworths cyberattack 647 million Australian retailer website shutdown",
-            "caption": "Woolworths cierra su página tras un ciberataque que costó 647 millones de dólares",
-            "biasLeft": "Los medios progresistas no cubrieron este tema en el artículo de la BBC, por lo que no hay una perspectiva de izquierda disponible",
-            "biasNeutral": "El reporte presenta datos concretos: la pérdida financiera de 647 millon dólares, el cierre del sitio y la entrada de hackers al sistema, sin profundizar en análisis ideológicos",
-            "biasRight": "Los medios de tendencia conservadora tampoco incluyeron este tema en el artículo, por lo que no hay enfoque de derecha presente",
-            "reflection": "El ciberataque afecta la economía y la confianza del consumidor, y muestra la vulnerabilidad de grandes cadenas a amenazas digitales. En los próximos días, observar la respuesta regulatoria y las medidas de seguridad que adopte Woolworths y otras empresas del sector es esencial para prever cómo proteger los datos de los clientes."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg\" alt=\"Woolworths cierra su página tras un ciberataque que costó 647 millones de dólares\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Woolworths cierra su página tras un ciberataque que costó 647 millones de dólares</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en el artículo de la BBC, por lo que no hay una perspectiva de izquierda disponible</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El reporte presenta datos concretos: la pérdida financiera de 647 millon dólares, el cierre del sitio y la entrada de hackers al sistema, sin profundizar en análisis ideológicos</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios de tendencia conservadora tampoco incluyeron este tema en el artículo, por lo que no hay enfoque de derecha presente</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El ciberataque afecta la economía y la confianza del consumidor, y muestra la vulnerabilidad de grandes cadenas a amenazas digitales. En los próximos días, observar la respuesta regulatoria y las medidas de seguridad que adopte Woolworths y otras empresas del sector es esencial para prever cómo proteger los datos de los clientes.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Hyundai y Kia acuerdan pagar 80 millones por defectos en motores que provocaron incendios",
-          "summary": "Las empresas automotrices se han comprometido a indemnizar a propietarios de más de 2,5 millones de vehículos defectuosos que presentaron riesgo de incendio. La decisión subraya la importancia de la responsabilidad corporativa ante fallas de seguridad.",
-          "tags": [
-            "#Automoción",
-            "#SeguridadVial"
-          ],
-          "source_ids": [
-            1
+            0,
+            5
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-              "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html"
+              "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+            },
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-hyundai-settlement-fgwj/30xp-hyundai-settlement-fgwj-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Hyundai Kia engine fire settlement 2026",
-            "caption": "Millones de autos se incendian: Hyundai y Kia acuerdan pagar $80 millones por fallas en motores",
-            "biasLeft": "Los medios progresistas denuncian que la compañía ignoró advertencias sobre fallas que causaron incendios, poniendo en riesgo la vida de los conductores y exigiendo mayor supervisión regulatoria. Se destaca la responsabilidad corporativa y la necesidad de políticas de seguridad vehicular más estrictas.",
-            "biasNeutral": "No se incluyen medios neutrales en estos artículos. No se presentan hechos de forma desinteresada sin ángulo ideológico.",
-            "biasRight": "No se cubre desde una perspectiva conservadora en estos artículos. No se menciona el impacto económico o la seguridad nacional.",
-            "reflection": "El pago de 80 millones protege a miles de conductores y obliga a la industria a reforzar la seguridad de sus motores. En los próximos días, observe la respuesta del gobierno y posibles nuevas normas de inspección para prevenir futuros incendios."
+            "imageUrl": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Trump signing Chinese car ban 2026",
+            "caption": "El presidente Trump firma la ley que prohibirá la venta de automóviles chinos en EE. UU. durante los próximos 15 años.",
+            "biasLeft": "Los medios progresistas resaltan el carácter proteccionista de la norma, al excluir al mayor exportador mundial de autos y arriesgar tensiones comerciales. También advierten que la medida favorece a la industria local en detrimento de una cooperación global.",
+            "biasNeutral": "Los medios centristes describen la acción como una de las mayores intervenciones en la industria automotriz en décadas, motivada por inquietudes de seguridad nacional y empleo. Se limitan a presentar los hechos sin juicios de valor.",
+            "biasRight": "Los medios conservadores enfatizan la necesidad de salvaguardar la seguridad nacional y proteger los puestos de trabajo estadounidenses, presentando la prohibición como una defensa esencial contra posibles vulnerabilidades y una forma de reforzar la competitividad nacional.",
+            "reflection": "Para el consumidor, la prohibición reducirá la oferta de vehículos y podría elevar los precios de los autos importados. En los próximos días conviene observar los comunicados del Departamento de Comercio y la respuesta de los fabricantes chinos, ya que indicarán cuán estricta será la aplicación de la medida."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/30xp-hyundai-settlement-fgwj/30xp-hyundai-settlement-fgwj-mediumSquareAt3X.jpg\" alt=\"Millones de autos se incendian: Hyundai y Kia acuerdan pagar $80 millones por fallas en motores\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Millones de autos se incendian: Hyundai y Kia acuerdan pagar $80 millones por fallas en motores</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas denuncian que la compañía ignoró advertencias sobre fallas que causaron incendios, poniendo en riesgo la vida de los conductores y exigiendo mayor supervisión regulatoria. Se destaca la responsabilidad corporativa y la necesidad de políticas de seguridad vehicular más estrictas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se incluyen medios neutrales en estos artículos. No se presentan hechos de forma desinteresada sin ángulo ideológico.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre desde una perspectiva conservadora en estos artículos. No se menciona el impacto económico o la seguridad nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El pago de 80 millones protege a miles de conductores y obliga a la industria a reforzar la seguridad de sus motores. En los próximos días, observe la respuesta del gobierno y posibles nuevas normas de inspección para prevenir futuros incendios.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg\" alt=\"El presidente Trump firma la ley que prohibirá la venta de automóviles chinos en EE. UU. durante los próximos 15 años.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente Trump firma la ley que prohibirá la venta de automóviles chinos en EE. UU. durante los próximos 15 años.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el carácter proteccionista de la norma, al excluir al mayor exportador mundial de autos y arriesgar tensiones comerciales. También advierten que la medida favorece a la industria local en detrimento de una cooperación global.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristes describen la acción como una de las mayores intervenciones en la industria automotriz en décadas, motivada por inquietudes de seguridad nacional y empleo. Se limitan a presentar los hechos sin juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores enfatizan la necesidad de salvaguardar la seguridad nacional y proteger los puestos de trabajo estadounidenses, presentando la prohibición como una defensa esencial contra posibles vulnerabilidades y una forma de reforzar la competitividad nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor, la prohibición reducirá la oferta de vehículos y podría elevar los precios de los autos importados. En los próximos días conviene observar los comunicados del Departamento de Comercio y la respuesta de los fabricantes chinos, ya que indicarán cuán estricta será la aplicación de la medida.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "Los mercados de EE. UU. caen por temores al comercio de IA y tensiones geopolíticas",
+          "summary": "El S&P 500 retrocedió tras que restricciones de chips a China avivaran la incertidumbre sobre el sector de inteligencia artificial, mientras que declaraciones del presidente sobre un ataque militar a Cuba aumentaron la cautela de los inversores. Los analistas advierten que la volatilidad podría prolongarse mientras se resuelvan estas disputas.",
+          "tags": [
+            "#Mercados",
+            "#InteligenciaArtificial",
+            "#Geopolítica"
+          ],
+          "source_ids": [
+            1,
+            10
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Business)",
+              "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+              "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html"
+            },
+            {
+              "source": "Right (Fox Business)",
+              "title": "Stocks edge lower on renewed AI trade concerns, rising geopolitical tensions",
+              "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/03/0/0/traders-nyse-7-reuters.jpg?ve=1&tl=1",
+            "imageSearchQuery": "US stock market AI trade concerns geopolitical tensions",
+            "caption": "Los índices de EE. UU. retroceden mientras la incertidumbre por el comercio de IA y la tensión geopolítica golpean a los inversores.",
+            "biasLeft": "Los medios progresistas resaltan que los temores sobre el comercio de IA han desmantelado las suposiciones optimistas de principios de año, subrayando los riesgos sistémicos y la vulnerabilidad del mercado ante políticas tecnológicas restrictivas.",
+            "biasNeutral": "No se encontró cobertura neutral específica en los artículos proporcionados; ninguno de los textos citados proviene de un medio centrista o de información de agencia.",
+            "biasRight": "Los medios conservadores ponen énfasis en la presión de las restricciones de chips a China y en la declaración de Trump sobre el ataque militar a Cuba, encuadrando la caída del mercado como una cuestión de seguridad nacional y soberanía económica.",
+            "reflection": "Este movimiento afecta directamente a los ahorradores y a quienes tienen inversiones en acciones, ya que una caída prolongada puede erosionar su patrimonio. En los próximos días, vigile las decisiones regulatorias sobre exportaciones de tecnología IA y cualquier escalada en la retórica o acciones militares que puedan agravar la incertidumbre del mercado."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/03/0/0/traders-nyse-7-reuters.jpg?ve=1&amp;tl=1\" alt=\"Los índices de EE. UU. retroceden mientras la incertidumbre por el comercio de IA y la tensión geopolítica golpean a los inversores.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los índices de EE. UU. retroceden mientras la incertidumbre por el comercio de IA y la tensión geopolítica golpean a los inversores.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan que los temores sobre el comercio de IA han desmantelado las suposiciones optimistas de principios de año, subrayando los riesgos sistémicos y la vulnerabilidad del mercado ante políticas tecnológicas restrictivas.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontró cobertura neutral específica en los artículos proporcionados; ninguno de los textos citados proviene de un medio centrista o de información de agencia.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen énfasis en la presión de las restricciones de chips a China y en la declaración de Trump sobre el ataque militar a Cuba, encuadrando la caída del mercado como una cuestión de seguridad nacional y soberanía económica.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este movimiento afecta directamente a los ahorradores y a quienes tienen inversiones en acciones, ya que una caída prolongada puede erosionar su patrimonio. En los próximos días, vigile las decisiones regulatorias sobre exportaciones de tecnología IA y cualquier escalada en la retórica o acciones militares que puedan agravar la incertidumbre del mercado.</p>"
         },
         {
           "id": "topic-3",
-          "headline": "CEO de Kering, Luca de Meo, se disculpa por comentarios ofensivos sobre clientes",
-          "summary": "El presidente de la empresa matriz de Gucci admitió que sus palabras sobre clientes fueron inapropiadas, y la compañía afirmó que el mensaje no reflejó la política de la marca. Este episodio resalta la presión sobre las altas figuras corporativas para comunicar con sensibilidad.",
+          "headline": "Kering y Gucci se disculpan tras comentarios polémicos sobre clientes",
+          "summary": "El director de Kering, Luca de Méo, y la casa matriz de Gucci retractaron una frase que comparó a los compradores de lujo con vacas ordeñadas, diciendo que fue un desliz y no refleja la postura de la empresa. El incidente ha generado debate sobre el trato a los consumidores de alto poder adquisitivo.",
           "tags": [
             "#Moda",
-            "#ImagenCorporativa"
+            "#Kering",
+            "#Comunicación"
           ],
           "source_ids": [
-            2,
-            7
+            7,
+            9
           ],
           "sources": [
             {
@@ -470,27 +461,34 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/30/multimedia/ST-GUCCI-APOLOGY-mkqt/ST-GUCCI-APOLOGY-mkqt-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Luca de Meo Kering apology Gucci",
-            "caption": "El CEO de Kering, Luca de Meo, se disculpa públicamente tras comentarios que compararon a clientes con vacas.",
-            "biasLeft": "Los medios progresistas destacan la ofensiva naturaleza del comentario y la necesidad de responsabilidad corporativa. Señalan cómo el lenguaje deshumanizante refleja desigualdades económicas y critican la falta de medidas concretas tras la disculpa.",
-            "biasNeutral": "Los medios neutrales se centran en los hechos: la disculpa del CEO, la declaración de la empresa de que los comentarios no reflejan el espíritu de la discusión y la ausencia de cambios inmediatos. No se añade juicio editorial.",
-            "biasRight": "Ninguna cobertura de medios de derecha aparece en los artículos proporcionados.",
-            "reflection": "Para los consumidores, el episodio puede minar la confianza en marcas de lujo y provocar reacciones negativas en redes sociales. En los próximos días, vigilar el comportamiento de las acciones de Kering y la intensidad del debate online dará pistas sobre el impacto financiero y la reputación de la compañía."
+            "imageSearchQuery": "Kering CEO apology milk cows Gucci clients",
+            "caption": "Luca de Méo se disculpa tras comparar a los clientes de Gucci con vacas lecheras.",
+            "biasLeft": "Los medios progresistas resaltan la crudeza de la metáfora y la insensibilidad de la élite corporativa al comparar a los consumidores con animales explotados. Subrayan que la disculpa llega tarde y que la declaración revela una visión deshumanizante del poder adquisitivo. También ponen énfasis en la necesidad de un discurso más respetuoso y responsable en la alta dirección.",
+            "biasNeutral": "Los medios centristas se limitan a informar que Kering calificó los comentarios como fuera de contexto y que no reflejan el contenido ni el espíritu de la discusión interna. Destacan la reacción pública y la disculpa oficial del CEO, sin entrar en juicios de valor. Además, mencionan que la compañía busca reparar la imagen de la marca.",
+            "biasRight": "No se encontró cobertura de medios conservadores o de derecha en los artículos suministrados.",
+            "reflection": "Este episodio afecta la percepción de los consumidores y puede traducirse en variaciones en las ventas de Gucci y en la cotización de Kering. En los próximos días conviene observar si la empresa lanza una campaña de reconciliación o si hay movimientos en el mercado bursátil relacionados con la polémica."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/ST-GUCCI-APOLOGY-mkqt/ST-GUCCI-APOLOGY-mkqt-mediumSquareAt3X.jpg\" alt=\"El CEO de Kering, Luca de Meo, se disculpa públicamente tras comentarios que compararon a clientes con vacas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El CEO de Kering, Luca de Meo, se disculpa públicamente tras comentarios que compararon a clientes con vacas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la ofensiva naturaleza del comentario y la necesidad de responsabilidad corporativa. Señalan cómo el lenguaje deshumanizante refleja desigualdades económicas y critican la falta de medidas concretas tras la disculpa.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales se centran en los hechos: la disculpa del CEO, la declaración de la empresa de que los comentarios no reflejan el espíritu de la discusión y la ausencia de cambios inmediatos. No se añade juicio editorial.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Ninguna cobertura de medios de derecha aparece en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, el episodio puede minar la confianza en marcas de lujo y provocar reacciones negativas en redes sociales. En los próximos días, vigilar el comportamiento de las acciones de Kering y la intensidad del debate online dará pistas sobre el impacto financiero y la reputación de la compañía.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/ST-GUCCI-APOLOGY-mkqt/ST-GUCCI-APOLOGY-mkqt-mediumSquareAt3X.jpg\" alt=\"Luca de Méo se disculpa tras comparar a los clientes de Gucci con vacas lecheras.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Luca de Méo se disculpa tras comparar a los clientes de Gucci con vacas lecheras.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la crudeza de la metáfora y la insensibilidad de la élite corporativa al comparar a los consumidores con animales explotados. Subrayan que la disculpa llega tarde y que la declaración revela una visión deshumanizante del poder adquisitivo. También ponen énfasis en la necesidad de un discurso más respetuoso y responsable en la alta dirección.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se limitan a informar que Kering calificó los comentarios como fuera de contexto y que no reflejan el contenido ni el espíritu de la discusión interna. Destacan la reacción pública y la disculpa oficial del CEO, sin entrar en juicios de valor. Además, mencionan que la compañía busca reparar la imagen de la marca.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de medios conservadores o de derecha en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este episodio afecta la percepción de los consumidores y puede traducirse en variaciones en las ventas de Gucci y en la cotización de Kering. En los próximos días conviene observar si la empresa lanza una campaña de reconciliación o si hay movimientos en el mercado bursátil relacionados con la polémica.</p>"
         },
         {
           "id": "topic-4",
-          "headline": "Reino Unido enfrenta creciente riesgo de apagones y aumento de costos energéticos",
-          "summary": "Los expertos señalan que el sistema energético del país está bajo presión, con costos en alza y la posibilidad de interrupciones. El debate refleja la necesidad de inversiones en infraestructura y la búsqueda de fuentes sostenibles.",
+          "headline": "Se prevé una leve caída del 1 % en las facturas de energía doméstica para la primavera",
+          "summary": "A pesar de la previsión de reducción, los precios seguirán altos tras el fuerte aumento registrado en enero, según Cornwall Insight. Los consumidores británicos continúan enfrentando incertidumbre sobre la seguridad y el costo del suministro eléctrico.",
           "tags": [
             "#Energía",
-            "#EconomíaBritánica"
+            "#ReinoUnido",
+            "#Consumo"
           ],
           "source_ids": [
-            3
+            3,
+            8
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Household energy bills forecast to fall in spring - but by just 1%",
+              "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Neutral (BBC Business)",
               "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
@@ -498,44 +496,15 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
-            "imageSearchQuery": "UK blackout risk energy crisis Britain power grid",
-            "caption": "La luz británica tambalea: la red eléctrica se enfrenta a una creciente amenaza de apagones y costes al alza",
-            "biasLeft": "Los medios progresistas no cubren este tema en la fuente proporcionada.",
-            "biasNeutral": "El artículo del BBC Business señala la preocupación por la seguridad energética y el aumento de costos, presentando datos sobre la presión sobre el sistema eléctrico sin adoptar una postura partidista.",
-            "biasRight": "Los medios conservadores no abordan este tema en la fuente proporcionada.",
-            "reflection": "Para los consumidores, un incremento en los precios de la energía y la posibilidad de apagones significan mayores facturas y menos estabilidad en sus hogares. En los próximos días, vigilen los comunicados del gobierno sobre inversiones en la red y posibles ajustes tarifarios."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+            "imageSearchQuery": "UK household energy bills spring 2024 drop",
+            "caption": "Los británicos miran sus facturas mientras el pronóstico indica una caída mínima del 1 % para la primavera.",
+            "biasLeft": "En los artículos proporcionados no se encuentra cobertura de medios progresistas sobre este tema.",
+            "biasNeutral": "Los medios neutrales destacan la previsión de Cornwall Insight de una reducción del 1 % en las facturas domésticas, subrayando que los costos siguen siendo elevados tras el fuerte repunte de enero y señalando la incertidumbre sobre la evolución del mercado energético.",
+            "biasRight": "En los artículos proporcionados no se encuentra cobertura de medios conservadores sobre este tema.",
+            "reflection": "Para el consumidor, la noticia implica que, pese a una ligera mejora, la factura seguirá siendo alta y afectará al presupuesto familiar. En los próximos días hay que observar la publicación oficial del precio máximo regulado y cualquier movimiento en los precios mayoristas que pueda modificar la tendencia anunciada."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg\" alt=\"La luz británica tambalea: la red eléctrica se enfrenta a una creciente amenaza de apagones y costes al alza\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La luz británica tambalea: la red eléctrica se enfrenta a una creciente amenaza de apagones y costes al alza</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubren este tema en la fuente proporcionada.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo del BBC Business señala la preocupación por la seguridad energética y el aumento de costos, presentando datos sobre la presión sobre el sistema eléctrico sin adoptar una postura partidista.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordan este tema en la fuente proporcionada.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los consumidores, un incremento en los precios de la energía y la posibilidad de apagones significan mayores facturas y menos estabilidad en sus hogares. En los próximos días, vigilen los comunicados del gobierno sobre inversiones en la red y posibles ajustes tarifarios.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "La Reserva Federal admite que el avance para controlar la inflación se ha detenido",
-          "summary": "Algunos funcionarios del banco central sugirieron aumentar las tasas de interés en un punto medio para acercar la inflación al objetivo del 2 %. La reunión destaca las tensiones entre crecimiento económico y control de precios.",
-          "tags": [
-            "#Inflación",
-            "#PolíticaMonetaria"
-          ],
-          "source_ids": [
-            4
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
-              "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Federal Reserve inflation meeting rate hike policy decision officials",
-            "caption": "Funcionarios de la Reserva Federal analizan la detención del progreso en la lucha contra la inflación",
-            "biasLeft": "Los medios progresistas destacan la urgencia de controlar la inflación y la necesidad de una subida de la tasa de interés de medio punto para acercar los precios al objetivo del 2%. Se señala que la economía está bajo presión y se hace hincapié en la protección de los consumidores frente a los precios al alza.",
-            "biasNeutral": "No se cubre en fuentes neutrales.",
-            "biasRight": "No se cubre en fuentes de tendencia derecha.",
-            "reflection": "Para la gente común, una subida de tasas significa mayores costos de préstamos y cambios en los precios de bienes. En los próximos días, lo más relevante es la decisión del Fed y las declaraciones de sus funcionarios sobre la trayectoria de las tasas de interés."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg\" alt=\"Funcionarios de la Reserva Federal analizan la detención del progreso en la lucha contra la inflación\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Funcionarios de la Reserva Federal analizan la detención del progreso en la lucha contra la inflación</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la urgencia de controlar la inflación y la necesidad de una subida de la tasa de interés de medio punto para acercar los precios al objetivo del 2%. Se señala que la economía está bajo presión y se hace hincapié en la protección de los consumidores frente a los precios al alza.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubre en fuentes neutrales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre en fuentes de tendencia derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, una subida de tasas significa mayores costos de préstamos y cambios en los precios de bienes. En los próximos días, lo más relevante es la decisión del Fed y las declaraciones de sus funcionarios sobre la trayectoria de las tasas de interés.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg\" alt=\"Los británicos miran sus facturas mientras el pronóstico indica una caída mínima del 1 % para la primavera.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los británicos miran sus facturas mientras el pronóstico indica una caída mínima del 1 % para la primavera.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">En los artículos proporcionados no se encuentra cobertura de medios progresistas sobre este tema.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales destacan la previsión de Cornwall Insight de una reducción del 1 % en las facturas domésticas, subrayando que los costos siguen siendo elevados tras el fuerte repunte de enero y señalando la incertidumbre sobre la evolución del mercado energético.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">En los artículos proporcionados no se encuentra cobertura de medios conservadores sobre este tema.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor, la noticia implica que, pese a una ligera mejora, la factura seguirá siendo alta y afectará al presupuesto familiar. En los próximos días hay que observar la publicación oficial del precio máximo regulado y cualquier movimiento en los precios mayoristas que pueda modificar la tendencia anunciada.</p>"
         }
       ],
       "rawCount": 15
