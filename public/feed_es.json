@@ -1,27 +1,67 @@
 {
-  "last_updated": "2027-01-01T01:15:26.273Z",
+  "last_updated": "2027-01-01T09:23:49.465Z",
   "language": "es",
   "categories": {
     "GLOBAL_MACRO": {
       "items": [
         {
-          "id": "topic-1",
-          "headline": "Irán declara estar listo para la guerra tras rumores de nuevos ataques estadounidenses",
-          "summary": "Tras informaciones de que el presidente Donald Trump evalúa lanzar nuevas ofensivas, altos funcionarios iraníes, incluido el canciller Abbas Araghchi, afirmaron que el país está preparado para responder militarmente. La amenaza se intensifica tras la supuesta muerte del ayatolá Khamenei, lo que incrementa la tensión en Oriente Medio y preocupa a los mercados energéticos.",
+          "id": "story-1",
+          "headline": "Avalancha en Cachemira deja más de 30 muertos y tornado golpea Los Ángeles destruyendo viviendas",
+          "summary": "Dos desastres extremos marcaron el inicio del año: en el remoto valle de Gurez una avalancha sepultó una aldea, mientras en California un tornado inesperado arrasó barrios, obligando a los servicios de emergencia a operar en condiciones críticas.",
           "tags": [
-            "#Irán",
-            "#EEUU",
-            "#Guerra",
-            "#Geopolítica"
+            "#desastre",
+            "#clima",
+            "#Cachemira",
+            "#LosÁngeles"
           ],
           "source_ids": [
             0,
-            5,
-            9,
-            12,
-            14
+            6
           ],
           "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Neutral (BBC)",
+              "title": "Tornado hits LA as powerful storm upends California New Year celebrations ",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+            "imageSearchQuery": "Kashmir avalanche Gurez valley Los Angeles tornado",
+            "caption": "Una avalancha sepulta el pueblo de Gurez en Cachemira, mientras un tornado arrasa viviendas en Los Ángeles.",
+            "biasLeft": "Los artículos proporcionados no incluyen cobertura de medios progresistas sobre estos hechos.",
+            "biasNeutral": "Los medios neutrales se centran en los datos crudos: más de 30 fallecidos y decenas desaparecidos en la avalancha de Cachemira, y la advertencia de lluvias intensas y vientos en Los Ángeles. Informan sobre el estado de los operativos de rescate y la amenaza de inundaciones. No se añaden juicios de valor, solo el contexto inmediato.",
+            "biasRight": "No hay cobertura de medios conservadores en los artículos suministrados.",
+            "reflection": "Para los residentes de la zona de Gurez, la avalancha implica una urgencia de ayuda humanitaria y mejoras en la gestión de riesgos de montaña. En Los Ángeles, la tormenta obliga a reforzar los planes de evacuación y a vigilar posibles inundaciones. En los próximos días, la atención debe centrarse en los informes de rescate y en los avisos meteorológicos de California."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg\" alt=\"Una avalancha sepulta el pueblo de Gurez en Cachemira, mientras un tornado arrasa viviendas en Los Ángeles.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una avalancha sepulta el pueblo de Gurez en Cachemira, mientras un tornado arrasa viviendas en Los Ángeles.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos proporcionados no incluyen cobertura de medios progresistas sobre estos hechos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales se centran en los datos crudos: más de 30 fallecidos y decenas desaparecidos en la avalancha de Cachemira, y la advertencia de lluvias intensas y vientos en Los Ángeles. Informan sobre el estado de los operativos de rescate y la amenaza de inundaciones. No se añaden juicios de valor, solo el contexto inmediato.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios conservadores en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los residentes de la zona de Gurez, la avalancha implica una urgencia de ayuda humanitaria y mejoras en la gestión de riesgos de montaña. En Los Ángeles, la tormenta obliga a reforzar los planes de evacuación y a vigilar posibles inundaciones. En los próximos días, la atención debe centrarse en los informes de rescate y en los avisos meteorológicos de California.</p>"
+        },
+        {
+          "id": "story-2",
+          "headline": "EE. UU. e Irán se acusan mutuamente de prepararse para un conflicto armado",
+          "summary": "El presidente Trump aseguró que no hay una ofensiva inminente, mientras altos mandos iraníes prometen venganza tras la muerte del ayatolá Khamenei, lo que eleva la posibilidad de una escalada militar en Oriente Medio.",
+          "tags": [
+            "#EEUU",
+            "#Irán",
+            "#tensiones",
+            "#seguridad"
+          ],
+          "source_ids": [
+            1,
+            8,
+            11
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC)",
+              "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+              "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+            },
             {
               "source": "Right (Fox)",
               "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
@@ -31,55 +71,71 @@
               "source": "Left (NYT)",
               "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
               "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
-              "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
-            },
-            {
-              "source": "Neutral (BBC)",
-              "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-              "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/iran-tehran-rally.jpg",
-            "imageSearchQuery": "Iran foreign minister ready for war Trump strike",
-            "caption": "El ministro iraní Abbas Araghchi declara que Irán está preparado para la guerra mientras se rumorea una nueva ofensiva estadounidense.",
-            "biasLeft": "Los artículos del NYT se centran en la muerte del ayatolá Khamenei y describen la respuesta del régimen como parte de un plan militar secreto, resaltando la dimensión humana y las consecuencias de un error estratégico. Subrayan la vulnerabilidad del liderazgo iraní y la posible escalada sistémica del conflicto.",
-            "biasNeutral": "BBC informa de forma descriptiva, señalando que los precios del petróleo subieron más del 6% tras los rumores de nuevos bombardeos estadounidenses. Presenta los hechos sin juicios, pero menciona la incertidumbre sobre la decisión de Trump.",
-            "biasRight": "Fox enfatiza la determinación de Irán de vengar la supuesta muerte de Khamenei y de responder a cualquier ataque estadounidense, presentando la situación como una amenaza directa a la seguridad nacional de EE. UU. y a la estabilidad económica global.",
-            "reflection": "Para la gente común, el riesgo de una escalada militar podría traducirse en precios más altos de la energía y mayor incertidumbre geopolítica. En los próximos días, vigile los comunicados oficiales de Washington y los movimientos de los mercados petroleros para detectar señales de un posible conflicto activo."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+            "imageSearchQuery": "Trump Iran tension 2026 news photo",
+            "caption": "Trump asegura que no hay una ofensiva inminente mientras Irán se declara listo para responder a cualquier agresión.",
+            "biasLeft": "Los medios progresistas destacan la narrativa interna de Teherán, señalando que el régimen recurre a planes secretos como el “Plan 110” para consolidar su poder tras la muerte de Khamenei. Enfatizan el costo humano y la peligrosidad de una escalada impulsada por decisiones autoritarias.",
+            "biasNeutral": "Los medios centristas se centran en las declaraciones oficiales: Trump niega que EE. UU. tenga previsto un ataque y señala que Irán se está “preparando”. Informan de ambas acusaciones sin atribuir culpabilidad y añaden que la situación sigue bajo vigilancia.",
+            "biasRight": "Los sitios conservadores ponen el acento en la amenaza iraní de venganza y en la necesidad de que EE. UU. mantenga una postura firme para proteger la seguridad nacional. Subrayan el riesgo de un conflicto ilimitado si Irán responde a posibles ataques estadounidenses.",
+            "reflection": "Para la gente común, el riesgo de una escalada militar entre EE. UU. e Irán puede traducirse en aumentos de precios del petróleo y restricciones de viajes. En los próximos días, hay que vigilar cualquier anuncio oficial de la Casa Blanca o del alto mando iraní que indique una movilización de fuerzas o nuevas sanciones."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/09/iran-tehran-rally.jpg\" alt=\"El ministro iraní Abbas Araghchi declara que Irán está preparado para la guerra mientras se rumorea una nueva ofensiva estadounidense.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El ministro iraní Abbas Araghchi declara que Irán está preparado para la guerra mientras se rumorea una nueva ofensiva estadounidense.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los artículos del NYT se centran en la muerte del ayatolá Khamenei y describen la respuesta del régimen como parte de un plan militar secreto, resaltando la dimensión humana y las consecuencias de un error estratégico. Subrayan la vulnerabilidad del liderazgo iraní y la posible escalada sistémica del conflicto.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC informa de forma descriptiva, señalando que los precios del petróleo subieron más del 6% tras los rumores de nuevos bombardeos estadounidenses. Presenta los hechos sin juicios, pero menciona la incertidumbre sobre la decisión de Trump.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox enfatiza la determinación de Irán de vengar la supuesta muerte de Khamenei y de responder a cualquier ataque estadounidense, presentando la situación como una amenaza directa a la seguridad nacional de EE. UU. y a la estabilidad económica global.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el riesgo de una escalada militar podría traducirse en precios más altos de la energía y mayor incertidumbre geopolítica. En los próximos días, vigile los comunicados oficiales de Washington y los movimientos de los mercados petroleros para detectar señales de un posible conflicto activo.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg\" alt=\"Trump asegura que no hay una ofensiva inminente mientras Irán se declara listo para responder a cualquier agresión.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump asegura que no hay una ofensiva inminente mientras Irán se declara listo para responder a cualquier agresión.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la narrativa interna de Teherán, señalando que el régimen recurre a planes secretos como el “Plan 110” para consolidar su poder tras la muerte de Khamenei. Enfatizan el costo humano y la peligrosidad de una escalada impulsada por decisiones autoritarias.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se centran en las declaraciones oficiales: Trump niega que EE. UU. tenga previsto un ataque y señala que Irán se está “preparando”. Informan de ambas acusaciones sin atribuir culpabilidad y añaden que la situación sigue bajo vigilancia.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los sitios conservadores ponen el acento en la amenaza iraní de venganza y en la necesidad de que EE. UU. mantenga una postura firme para proteger la seguridad nacional. Subrayan el riesgo de un conflicto ilimitado si Irán responde a posibles ataques estadounidenses.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el riesgo de una escalada militar entre EE. UU. e Irán puede traducirse en aumentos de precios del petróleo y restricciones de viajes. En los próximos días, hay que vigilar cualquier anuncio oficial de la Casa Blanca o del alto mando iraní que indique una movilización de fuerzas o nuevas sanciones.</p>"
         },
         {
-          "id": "topic-2",
-          "headline": "Cuba activa su defensa nacional tras ataques estadounidenses y EE. UU. intenta evacuar a sus ciudadanos",
-          "summary": "El presidente cubano Miguel Díaz-Canel ordenó la puesta en marcha del sistema de defensa territorial después de que ataques estadounidenses impactaran el puerto de La Habana, mientras el mandatario estadounidense informó que está trabajando para sacar a los estadounidenses atrapados en la isla. La escalada aumenta la presión sobre la ya tensa relación entre ambos gobiernos y afecta a la población cubana.",
+          "id": "story-3",
+          "headline": "Trump impone nuevos aranceles a autos canadienses y la industria automotriz teme una crisis bilateral",
+          "summary": "El aumento de impuestos anunciado por Estados Unidos busca presionar a Canadá, pero expertos advierten que la medida podría paralizar la producción y el comercio de vehículos en el mayor bloque automotriz del mundo después de China.",
           "tags": [
-            "#Cuba",
+            "#aranceles",
+            "#automóviles",
             "#EEUU",
-            "#Defensa",
-            "#DerechosHumanos"
+            "#Canadá"
           ],
           "source_ids": [
-            2,
-            3,
-            4
+            4,
+            7
           ],
           "sources": [
             {
               "source": "Neutral (BBC)",
-              "title": "Trump says US working to get stranded Americans out of Cuba",
-              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
             },
+            {
+              "source": "Left (NYT)",
+              "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+              "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+            "imageSearchQuery": "Trump Canada auto tariffs 2026",
+            "caption": "Trump anuncia nuevos aranceles a los autos fabricados en Canadá, provocando incertidumbre en la cadena de suministro norteamericana.",
+            "biasLeft": "Los medios progresistas subrayan el daño ya visible en la industria canadiense y advierten que la amenaza de nuevos aranceles ya está frenando la inversión y el empleo, poniendo el foco en los trabajadores y la vulnerabilidad del modelo de comercio bilateral.",
+            "biasNeutral": "Los informes neutrales se centran en los datos: los aranceles podrían desestabilizar el segundo sector automotriz más grande del mundo, citando a expertos que señalan riesgos de interrupciones en la producción y el aumento de precios para los consumidores.",
+            "biasRight": "Los medios conservadores no cubren este tema en los artículos proporcionados.",
+            "reflection": "Para el consumidor medio, estos aranceles pueden traducirse en vehículos más caros y menos opciones de compra. En los próximos días, vigile cualquier anuncio de negociaciones entre Washington y Ottawa o reacciones de los fabricantes que puedan anticipar ajustes de precios."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg\" alt=\"Trump anuncia nuevos aranceles a los autos fabricados en Canadá, provocando incertidumbre en la cadena de suministro norteamericana.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump anuncia nuevos aranceles a los autos fabricados en Canadá, provocando incertidumbre en la cadena de suministro norteamericana.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el daño ya visible en la industria canadiense y advierten que la amenaza de nuevos aranceles ya está frenando la inversión y el empleo, poniendo el foco en los trabajadores y la vulnerabilidad del modelo de comercio bilateral.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales se centran en los datos: los aranceles podrían desestabilizar el segundo sector automotriz más grande del mundo, citando a expertos que señalan riesgos de interrupciones en la producción y el aumento de precios para los consumidores.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor medio, estos aranceles pueden traducirse en vehículos más caros y menos opciones de compra. En los próximos días, vigile cualquier anuncio de negociaciones entre Washington y Ottawa o reacciones de los fabricantes que puedan anticipar ajustes de precios.</p>"
+        },
+        {
+          "id": "story-4",
+          "headline": "Cuba activa su defensa nacional tras ataques estadounidenses en el puerto de La Habana",
+          "summary": "El presidente cubano Miguel Díaz-Canel ordenó la movilización de las fuerzas territoriales, mientras los ciudadanos cubanos enfrentan una creciente presión económica y militar derivada de la reciente ofensiva de EE. UU.",
+          "tags": [
+            "#Cuba",
+            "#EEUU",
+            "#defensa",
+            "#conflicto"
+          ],
+          "source_ids": [
+            9,
+            10
+          ],
+          "sources": [
             {
               "source": "Right (Fox)",
               "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
@@ -93,134 +149,51 @@
           ],
           "deepDive": {
             "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cuba-miguel-diaz-canel-havana.jpg",
-            "imageSearchQuery": "Cuba nationwide defense activation Havana port strike",
-            "caption": "Cuba despliega su defensa territorial mientras los puertos de La Habana se ven bajo fuego.",
-            "biasLeft": "Los medios progresistas no cubrieron este suceso en los artículos proporcionados.",
-            "biasNeutral": "BBC informa que el presidente de EE. UU., Donald Trump, fue informado por inteligencia israelí sobre posibles ataques cubanos a su finca en Florida, y que la situación en La Habana sigue tensa tras los ataques. Además, la cadena describe el clima de “el año más duro para los cubanos”, enfocándose en la vida cotidiana de la población.",
-            "biasRight": "Fox News destaca la activación del sistema de defensa territorial cubano después de los ataques estadounidenses al puerto de La Habana, subrayando la determinación del régimen de “morir aquí si es necesario” y presentando la acción como una respuesta a la agresión y una defensa de la soberanía.",
-            "reflection": "Este conflicto afecta a los cubanos que buscan salir del país y a los estadounidenses atrapados en La Habana, por lo que la evacuación y la postura militar cubana son relevantes hoy. En los próximos días habrá que observar si EE. UU. intensifica la presión diplomática o si Cuba mantiene su estado de defensa, lo que indicará una escalada o una posible desescalada."
+            "imageSearchQuery": "Havana port US strike Cuba defense activation",
+            "caption": "El presidente cubano Miguel Díaz‑Canel declara el estado de defensa total tras los ataques estadounidenses al puerto de La Habana.",
+            "biasLeft": "Los medios progresistas no aparecen en los artículos proporcionados; por lo tanto, no hay cobertura de izquierda sobre este episodio.",
+            "biasNeutral": "BBC se limita a describir el ambiente tenso en las calles de La Habana, señalando que los cubanos viven su año más difícil y que la población sigue bajo presión tras los ataques.",
+            "biasRight": "Fox News enfatiza la respuesta militar del régimen, destacando la activación del sistema de defensa territorial y la declaración de Díaz‑Canel de que está dispuesto a «morir aquí si es necesario», subrayando la amenaza a la soberanía cubana.",
+            "reflection": "Este conflicto afecta directamente a los ciudadanos cubanos, que pueden enfrentar restricciones adicionales y riesgos de mayor violencia. En los próximos días, vigile cualquier comunicado oficial de EE. UU. o de La Habana que indique escalada o apertura de canales diplomáticos."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cuba-miguel-diaz-canel-havana.jpg\" alt=\"Cuba despliega su defensa territorial mientras los puertos de La Habana se ven bajo fuego.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Cuba despliega su defensa territorial mientras los puertos de La Habana se ven bajo fuego.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este suceso en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC informa que el presidente de EE. UU., Donald Trump, fue informado por inteligencia israelí sobre posibles ataques cubanos a su finca en Florida, y que la situación en La Habana sigue tensa tras los ataques. Además, la cadena describe el clima de “el año más duro para los cubanos”, enfocándose en la vida cotidiana de la población.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News destaca la activación del sistema de defensa territorial cubano después de los ataques estadounidenses al puerto de La Habana, subrayando la determinación del régimen de “morir aquí si es necesario” y presentando la acción como una respuesta a la agresión y una defensa de la soberanía.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este conflicto afecta a los cubanos que buscan salir del país y a los estadounidenses atrapados en La Habana, por lo que la evacuación y la postura militar cubana son relevantes hoy. En los próximos días habrá que observar si EE. UU. intensifica la presión diplomática o si Cuba mantiene su estado de defensa, lo que indicará una escalada o una posible desescalada.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cuba-miguel-diaz-canel-havana.jpg\" alt=\"El presidente cubano Miguel Díaz‑Canel declara el estado de defensa total tras los ataques estadounidenses al puerto de La Habana.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente cubano Miguel Díaz‑Canel declara el estado de defensa total tras los ataques estadounidenses al puerto de La Habana.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no aparecen en los artículos proporcionados; por lo tanto, no hay cobertura de izquierda sobre este episodio.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">BBC se limita a describir el ambiente tenso en las calles de La Habana, señalando que los cubanos viven su año más difícil y que la población sigue bajo presión tras los ataques.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News enfatiza la respuesta militar del régimen, destacando la activación del sistema de defensa territorial y la declaración de Díaz‑Canel de que está dispuesto a «morir aquí si es necesario», subrayando la amenaza a la soberanía cubana.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este conflicto afecta directamente a los ciudadanos cubanos, que pueden enfrentar restricciones adicionales y riesgos de mayor violencia. En los próximos días, vigile cualquier comunicado oficial de EE. UU. o de La Habana que indique escalada o apertura de canales diplomáticos.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Al menos 31 personas mueren y varias desaparecen tras una avalancha en una aldea de Cachemira",
-          "summary": "Una enorme avalancha sepultó una comunidad remota del valle de Kashmir, dejando un saldo de decenas de víctimas y complicando las labores de rescate en una zona ya afectada por conflictos. La tragedia subraya la vulnerabilidad de los habitantes ante desastres naturales en regiones de difícil acceso.",
+          "id": "story-5",
+          "headline": "Ucrania lanza su mayor contraofensiva del año mientras Putin promete victoria en su discurso de Año Nuevo",
+          "summary": "Las fuerzas ucranianas avanzan en la operación ‘Ballena’, intentando revertir la presión rusa, mientras el presidente ruso celebra la tregua de 48 horas y asegura que la victoria está al alcance.",
           "tags": [
-            "#Cachemira",
-            "#DesastreNatural",
-            "#Avalancha",
-            "#Humanitario"
-          ],
-          "source_ids": [
-            7
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-            "imageSearchQuery": "Kashmir avalanche village 2024",
-            "caption": "Una avalancha sepulta la aldea de Doda en el valle de Cachemira, dejando al menos 31 muertos y decenas de desaparecidos mientras continúan los trabajos de rescate.",
-            "biasLeft": "Los medios de izquierda no cubren este suceso en los artículos proporcionados.",
-            "biasNeutral": "Los medios centristas relatan los hechos: una avalancha golpeó una zona remota de Cachemira, provocando 31 fallecimientos y varios desaparecidos; las autoridades locales y equipos de rescate siguen trabajando bajo condiciones difíciles.",
-            "biasRight": "Los medios conservadores no aparecen en los artículos suministrados.",
-            "reflection": "Este desastre afecta directamente a las familias de la aldea y pone de relieve la vulnerabilidad de comunidades aisladas frente a fenómenos naturales. En los próximos días, hay que seguir de cerca los informes de rescate y la respuesta gubernamental para evaluar la necesidad de asistencia humanitaria y posibles medidas de prevención."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg\" alt=\"Una avalancha sepulta la aldea de Doda en el valle de Cachemira, dejando al menos 31 muertos y decenas de desaparecidos mientras continúan los trabajos de rescate.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Una avalancha sepulta la aldea de Doda en el valle de Cachemira, dejando al menos 31 muertos y decenas de desaparecidos mientras continúan los trabajos de rescate.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no cubren este suceso en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas relatan los hechos: una avalancha golpeó una zona remota de Cachemira, provocando 31 fallecimientos y varios desaparecidos; las autoridades locales y equipos de rescate siguen trabajando bajo condiciones difíciles.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no aparecen en los artículos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este desastre afecta directamente a las familias de la aldea y pone de relieve la vulnerabilidad de comunidades aisladas frente a fenómenos naturales. En los próximos días, hay que seguir de cerca los informes de rescate y la respuesta gubernamental para evaluar la necesidad de asistencia humanitaria y posibles medidas de prevención.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Putin promete victoria en su discurso de Año Nuevo mientras se concreta un alto el fuego de 48 horas",
-          "summary": "En su alocución de víspera de Año Nuevo, el presidente ruso invocó el orgullo nacional y garantizó el triunfo de la patria, al mismo tiempo que se implementó un cese al fuego mediado por EE. UU. que permitió el intercambio de 700 prisioneros. El mensaje busca reforzar el apoyo interno pese a la presión internacional por la guerra en Ucrania.",
-          "tags": [
+            "#Ucrania",
             "#Rusia",
-            "#Putin",
-            "#GuerraUcrania",
-            "#AltoAlFuego"
+            "#guerra",
+            "#contraofensiva"
           ],
           "source_ids": [
-            8
+            12,
+            14
           ],
           "sources": [
             {
               "source": "Right (Fox)",
               "title": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
               "url": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/satan-2-missile-putin.jpg",
-            "imageSearchQuery": "Putin New Year's address ceasefire 48-hour prisoner exchange",
-            "caption": "Putin llama a sus tropas “hijos y hijas de la Patria” y promete la victoria mientras se firma un alto el fuego de 48 horas y se liberan 700 prisioneros.",
-            "biasLeft": "Los medios progresistas no cubrieron este tema en los artículos suministrados.",
-            "biasNeutral": "Los medios centristas no abordaron este tema en los artículos suministrados.",
-            "biasRight": "Fox News resalta la retórica beligerante de Putin, presentándolo como un líder que defiende la soberanía rusa y la moral de sus soldados. El texto subraya la coincidencia del discurso con un alto el fuego negociado por EE. UU. y el intercambio de 700 prisioneros, insinuando una maniobra de presión diplomática. También se enfatiza la continuidad del conflicto a pesar del cese temporal, reforzando una visión de resistencia frente a Occidente.",
-            "reflection": "Para la gente común, el alto el fuego de 48 horas podría traducirse en una breve pausa en los bombardeos y una oportunidad humanitaria para evacuaciones o entregas de ayuda. En los próximos días habrá que observar si se respetan los términos del cese y si se avanza en negociaciones más amplias, lo que influirá en la seguridad regional y en la percepción internacional de la capacidad de Putin para negociar bajo presión."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/satan-2-missile-putin.jpg\" alt=\"Putin llama a sus tropas “hijos y hijas de la Patria” y promete la victoria mientras se firma un alto el fuego de 48 horas y se liberan 700 prisioneros.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Putin llama a sus tropas “hijos y hijas de la Patria” y promete la victoria mientras se firma un alto el fuego de 48 horas y se liberan 700 prisioneros.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no cubrieron este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no abordaron este tema en los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Fox News resalta la retórica beligerante de Putin, presentándolo como un líder que defiende la soberanía rusa y la moral de sus soldados. El texto subraya la coincidencia del discurso con un alto el fuego negociado por EE. UU. y el intercambio de 700 prisioneros, insinuando una maniobra de presión diplomática. También se enfatiza la continuidad del conflicto a pesar del cese temporal, reforzando una visión de resistencia frente a Occidente.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el alto el fuego de 48 horas podría traducirse en una breve pausa en los bombardeos y una oportunidad humanitaria para evacuaciones o entregas de ayuda. En los próximos días habrá que observar si se respetan los términos del cese y si se avanza en negociaciones más amplias, lo que influirá en la seguridad regional y en la percepción internacional de la capacidad de Putin para negociar bajo presión.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Nuevas decisiones políticas en EE. UU. y Europa: aranceles a autos canadienses, fondos de pensiones contra boicots, discurso del canciller alemán y contraofensiva ucraniana",
-          "summary": "El presidente Trump aumentó los aranceles a los automóviles importados de Canadá, mientras Florida considera ampliar su desinversión contra países que apoyan boicots al sector israelí; en Alemania, el canciller Friedrich Merz llamó a la paciencia en su discurso de Año Nuevo, y Ucrania lanzó su mayor contraofensiva del año, conocida como Operación Ballena. Estas medidas reflejan la variedad de desafíos económicos y de seguridad que enfrentan gobiernos occidentales.",
-          "tags": [
-            "#EEUU",
-            "#Canadá",
-            "#Florida",
-            "#Israel",
-            "#Alemania",
-            "#Ucrania",
-            "#Política"
-          ],
-          "source_ids": [
-            1,
-            6,
-            10,
-            11,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC)",
-              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
-            },
-            {
-              "source": "Left (NYT)",
-              "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-              "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html"
             },
             {
               "source": "Left (NYT)",
               "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
               "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
-            },
-            {
-              "source": "Right (Fox)",
-              "title": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
-              "url": "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-            "imageSearchQuery": "Trump Canada auto tariffs 2024",
-            "caption": "Trump aprueba nuevas tarifas que encarecen los autos fabricados en Canadá, generando incertidumbre en la cadena de suministro automotriz norteamericana.",
-            "biasLeft": "Los medios progresistas no abordan directamente este tema de aranceles en los artículos proporcionados; por lo tanto, no hay énfasis izquierdista sobre la medida.",
-            "biasNeutral": "La BBC informa que el presidente ha elevado los aranceles a los vehículos canadienses, citando a expertos que advierten sobre una posible disrupción en el sector automotriz, el segundo más grande del mundo después de China. El artículo se limita a los hechos y a las posibles repercusiones económicas sin tomar postura.",
-            "biasRight": "Los medios conservadores no cubren esta decisión de aranceles en los artículos listados; en consecuencia, no se destaca un enfoque de derecha sobre su impacto económico o de soberanía.",
-            "reflection": "Para el ciudadano de a pie, los aranceles pueden traducirse en precios más altos al comprar un coche y en riesgos de empleo en plantas vinculadas al suministro transfronterizo. En los próximos días, hay que vigilar cómo se aplican los gravámenes y si Canadá responde con medidas compensatorias que puedan afectar a los consumidores estadounidenses."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Ukraine Operation Whale counteroffensive 2024",
+            "caption": "Las fuerzas ucranianas avanzan en la ofensiva \"Ballena\" mientras en Moscú Putin promete la victoria en su discurso de Año Nuevo.",
+            "biasLeft": "Los medios progresistas resaltan el carácter simbólico de la Operación Ballena como una muestra de la determinación del pueblo ucraniano y la capacidad de resistir la invasión. Subrayan la presión humanitaria que la guerra ha impuesto y la necesidad de apoyo internacional continuo. Además, critican la retórica de Putin como una amenaza a la paz mundial.",
+            "biasNeutral": "Los reportes centristas describen los hechos: Ucrania lanza su mayor contraofensiva del año y, simultáneamente, Putin declara victoria en su discurso de fin de año, tras un alto el fuego de 48 horas y el intercambio de 700 prisioneros. Se limitan a presentar cifras y cronología sin entrar en juicios de valor.",
+            "biasRight": "Los medios conservadores enfatizan la respuesta de Putin como una defensa de la soberanía rusa y la necesidad de mantener la seguridad nacional frente a la agresión occidental. Destacan el alto el fuego como una medida diplomática impulsada por EE. UU. y la liberación de prisioneros como un gesto de buena voluntad. También advierten que la contraofensiva ucraniana podría prolongar el conflicto y afectar la estabilidad regional.",
+            "reflection": "Para el ciudadano común, el avance de la contraofensiva implica posibles cambios en la seguridad energética y en los flujos de refugiados. En los próximos días convendrá observar si la ofensiva logra avances significativos o si Moscú intensifica su retórica militar, lo que indicaría una escalada del conflicto."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg\" alt=\"Trump aprueba nuevas tarifas que encarecen los autos fabricados en Canadá, generando incertidumbre en la cadena de suministro automotriz norteamericana.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump aprueba nuevas tarifas que encarecen los autos fabricados en Canadá, generando incertidumbre en la cadena de suministro automotriz norteamericana.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no abordan directamente este tema de aranceles en los artículos proporcionados; por lo tanto, no hay énfasis izquierdista sobre la medida.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La BBC informa que el presidente ha elevado los aranceles a los vehículos canadienses, citando a expertos que advierten sobre una posible disrupción en el sector automotriz, el segundo más grande del mundo después de China. El artículo se limita a los hechos y a las posibles repercusiones económicas sin tomar postura.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no cubren esta decisión de aranceles en los artículos listados; en consecuencia, no se destaca un enfoque de derecha sobre su impacto económico o de soberanía.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano de a pie, los aranceles pueden traducirse en precios más altos al comprar un coche y en riesgos de empleo en plantas vinculadas al suministro transfronterizo. En los próximos días, hay que vigilar cómo se aplican los gravámenes y si Canadá responde con medidas compensatorias que puedan afectar a los consumidores estadounidenses.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg\" alt=\"Las fuerzas ucranianas avanzan en la ofensiva &quot;Ballena&quot; mientras en Moscú Putin promete la victoria en su discurso de Año Nuevo.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Las fuerzas ucranianas avanzan en la ofensiva &quot;Ballena&quot; mientras en Moscú Putin promete la victoria en su discurso de Año Nuevo.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el carácter simbólico de la Operación Ballena como una muestra de la determinación del pueblo ucraniano y la capacidad de resistir la invasión. Subrayan la presión humanitaria que la guerra ha impuesto y la necesidad de apoyo internacional continuo. Además, critican la retórica de Putin como una amenaza a la paz mundial.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centristas describen los hechos: Ucrania lanza su mayor contraofensiva del año y, simultáneamente, Putin declara victoria en su discurso de fin de año, tras un alto el fuego de 48 horas y el intercambio de 700 prisioneros. Se limitan a presentar cifras y cronología sin entrar en juicios de valor.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores enfatizan la respuesta de Putin como una defensa de la soberanía rusa y la necesidad de mantener la seguridad nacional frente a la agresión occidental. Destacan el alto el fuego como una medida diplomática impulsada por EE. UU. y la liberación de prisioneros como un gesto de buena voluntad. También advierten que la contraofensiva ucraniana podría prolongar el conflicto y afectar la estabilidad regional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano común, el avance de la contraofensiva implica posibles cambios en la seguridad energética y en los flujos de refugiados. En los próximos días convendrá observar si la ofensiva logra avances significativos o si Moscú intensifica su retórica militar, lo que indicaría una escalada del conflicto.</p>"
         }
       ],
       "rawCount": 15
@@ -229,138 +202,48 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "Juez federal permite que California imponga restricciones a Google, Meta y TikTok",
-          "summary": "La decisión abre paso a la ley del estado que limita la recopilación y el uso de datos de usuarios por parte de las plataformas digitales, afectando el modelo de negocio de las gigantes tecnológicas y reforzando la protección de la privacidad de los consumidores.",
+          "headline": "El jefe de IA de Meta se disculpa por usar lenguaje ofensivo y menospreciar a los trabajadores humanos",
+          "summary": "En una grabación filtrada, Alexandr Wang llamó a los empleados humanos “estúpidos” y utilizó un insulto racial al hablar del futuro de la IA. Tras la difusión, Wang emitió una disculpa pública y afirmó que sus comentarios fueron sacados de contexto.",
           "tags": [
-            "#California",
-            "#LegislaciónDigital",
-            "#ProtecciónDatos"
+            "#Meta",
+            "#IA",
+            "#Disculpas"
           ],
           "source_ids": [
-            0
+            0,
+            10
           ],
           "sources": [
             {
               "source": "Left (NYT Tech)",
-              "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
-              "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+              "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+              "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+              "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/30/multimedia/30biz-social-california-wvlf/30biz-social-california-wvlf-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "California judge Google Meta TikTok regulation",
-            "caption": "Juez federal de California aprueba la nueva ley que obliga a las grandes redes a limitar la publicidad dirigida y la recopilación de datos",
-            "biasLeft": "Los medios progresistas destacan la defensa de la privacidad individual y la regulación de los monopolios digitales, calificando el fallo como paso crucial para equilibrar el poder de las plataformas. Subrayan la importancia de proteger a usuarios vulnerables frente a prácticas de vigilancia corporativa.",
-            "biasNeutral": "Los medios neutrales reportan los hechos: el juez rechazó la moción de las empresas y habilita la entrada en vigor de la ley de California. Señalan que el caso plantea interrogantes sobre la competencia y la jurisdicción estatal frente a corporaciones globales.",
-            "biasRight": "No se encontró cobertura conservadora en los artículos proporcionados.",
-            "reflection": "Para el ciudadano medio, la regla significa menos exposición a anuncios personalizados y mayor control sobre su información personal. En los próximos días, observará la reacción de los anunciantes y posibles apelaciones que podrían retrasar la implementación."
+            "imageUrl": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Alexandr Wang Meta AI retreat apology slur",
+            "caption": "El jefe de IA de Meta, Alexandr Wang, se disculpa tras haber llamado ‘estúpidos’ a los empleados humanos y usado un insulto en un audio filtrado de un retiro privado.",
+            "biasLeft": "Los medios progresistas resaltan el lenguaje despectivo de Wang y su visión de que la IA eliminará puestos de trabajo, subrayando el riesgo para la clase trabajadora. Además, critican la falta de responsabilidad de la alta dirección y llaman a una mayor regulación del sector tecnológico.",
+            "biasNeutral": "Los medios neutrales informan que Wang pidió disculpas y alegó que sus comentarios fueron sacados de contexto, señalando el uso del insulto y la referencia a los humanos como ‘estúpidos’. El reporte se limita a los hechos y a la respuesta del propio ejecutivo.",
+            "biasRight": "Los artículos de derecha no cubren este tema específico según las fuentes proporcionadas.",
+            "reflection": "Este incidente muestra cómo los directivos de gigantes tecnológicos pueden subestimar a los empleados humanos, lo que podría anticipar recortes o presiones sobre el trabajo. En los próximos días, habrá que observar si surgen reacciones sindicales o propuestas regulatorias en torno a la automatización y el discurso de los líderes de IA."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/30/multimedia/30biz-social-california-wvlf/30biz-social-california-wvlf-mediumSquareAt3X.jpg\" alt=\"Juez federal de California aprueba la nueva ley que obliga a las grandes redes a limitar la publicidad dirigida y la recopilación de datos\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Juez federal de California aprueba la nueva ley que obliga a las grandes redes a limitar la publicidad dirigida y la recopilación de datos</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas destacan la defensa de la privacidad individual y la regulación de los monopolios digitales, calificando el fallo como paso crucial para equilibrar el poder de las plataformas. Subrayan la importancia de proteger a usuarios vulnerables frente a prácticas de vigilancia corporativa.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales reportan los hechos: el juez rechazó la moción de las empresas y habilita la entrada en vigor de la ley de California. Señalan que el caso plantea interrogantes sobre la competencia y la jurisdicción estatal frente a corporaciones globales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura conservadora en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el ciudadano medio, la regla significa menos exposición a anuncios personalizados y mayor control sobre su información personal. En los próximos días, observará la reacción de los anunciantes y posibles apelaciones que podrían retrasar la implementación.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg\" alt=\"El jefe de IA de Meta, Alexandr Wang, se disculpa tras haber llamado ‘estúpidos’ a los empleados humanos y usado un insulto en un audio filtrado de un retiro privado.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El jefe de IA de Meta, Alexandr Wang, se disculpa tras haber llamado ‘estúpidos’ a los empleados humanos y usado un insulto en un audio filtrado de un retiro privado.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el lenguaje despectivo de Wang y su visión de que la IA eliminará puestos de trabajo, subrayando el riesgo para la clase trabajadora. Además, critican la falta de responsabilidad de la alta dirección y llaman a una mayor regulación del sector tecnológico.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales informan que Wang pidió disculpas y alegó que sus comentarios fueron sacados de contexto, señalando el uso del insulto y la referencia a los humanos como ‘estúpidos’. El reporte se limita a los hechos y a la respuesta del propio ejecutivo.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los artículos de derecha no cubren este tema específico según las fuentes proporcionadas.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este incidente muestra cómo los directivos de gigantes tecnológicos pueden subestimar a los empleados humanos, lo que podría anticipar recortes o presiones sobre el trabajo. En los próximos días, habrá que observar si surgen reacciones sindicales o propuestas regulatorias en torno a la automatización y el discurso de los líderes de IA.</p>"
         },
         {
           "id": "topic-2",
-          "headline": "La FTC demanda a Roblox por mentir a los padres sobre las opciones de chat para menores",
-          "summary": "La agencia afirma que Roblox permitió que niños siguieran enviando mensajes privados después de que se desactivara el chat, lo que podría exponerlos a contenido inapropiado y violar la legislación de protección infantil.",
-          "tags": [
-            "#Roblox",
-            "#ProtecciónInfantil",
-            "#FTC"
-          ],
-          "source_ids": [
-            2
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox Tech)",
-              "title": "FTC sues Roblox and its CEO over child safety concerns",
-              "url": "https://www.foxnews.com/tech/ftc-sues-roblox-ceo-child-safety-concerns"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/roblox-office.jpg",
-            "imageSearchQuery": "FTC Roblox lawsuit child chat",
-            "caption": "Roblox bajo la lupa de la FTC por engañar a los padres sobre la función de chat",
-            "biasLeft": "No aparece cobertura de la izquierda en los artículos provistos.",
-            "biasNeutral": "No hay cobertura de medios neutrales sobre esta demanda en los artículos disponibles. Por lo tanto, no hay enfoque específico de medios neutrales a comentar.",
-            "biasRight": "Los medios conservadores subrayan que la acción de la FTC busca proteger a los niños y a las familias frente a prácticas engañosas. Señalan que Roblox, como plataforma de juego masivo, tiene la obligación de garantizar la seguridad de sus usuarios menores. La demanda refleja la responsabilidad corporativa y el papel regulatorio del gobierno para salvaguardar el entorno digital.",
-            "reflection": "Para los padres, la demanda destaca que la función de chat de Roblox podría no estar tan protegida como se anunciaba, lo que afecta la seguridad de sus hijos. En los próximos días, observará si la FTC y Roblox llegan a un acuerdo o si se emiten nuevas directrices de la Comisión de Comercio de EE. UU. que obliguen a la plataforma a mejorar la configuración de privacidad."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/roblox-office.jpg\" alt=\"Roblox bajo la lupa de la FTC por engañar a los padres sobre la función de chat\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Roblox bajo la lupa de la FTC por engañar a los padres sobre la función de chat</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No aparece cobertura de la izquierda en los artículos provistos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No hay cobertura de medios neutrales sobre esta demanda en los artículos disponibles. Por lo tanto, no hay enfoque específico de medios neutrales a comentar.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores subrayan que la acción de la FTC busca proteger a los niños y a las familias frente a prácticas engañosas. Señalan que Roblox, como plataforma de juego masivo, tiene la obligación de garantizar la seguridad de sus usuarios menores. La demanda refleja la responsabilidad corporativa y el papel regulatorio del gobierno para salvaguardar el entorno digital.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los padres, la demanda destaca que la función de chat de Roblox podría no estar tan protegida como se anunciaba, lo que afecta la seguridad de sus hijos. En los próximos días, observará si la FTC y Roblox llegan a un acuerdo o si se emiten nuevas directrices de la Comisión de Comercio de EE. UU. que obliguen a la plataforma a mejorar la configuración de privacidad.</p>"
-        },
-        {
-          "id": "topic-3",
-          "headline": "Trump firma ley que prohíbe la venta de automóviles chinos en EE. UU.",
-          "summary": "El presidente busca proteger la seguridad nacional y los empleos estadounidenses, impidiendo que vehículos fabricados en China accedan al mercado estadounidense, lo que afecta a fabricantes y consumidores.",
-          "tags": [
-            "#AutosChinos",
-            "#SeguridadNacional",
-            "#IndustriaAutomotriz"
-          ],
-          "source_ids": [
-            3
-          ],
-          "sources": [
-            {
-              "source": "Neutral (BBC Tech)",
-              "title": "Trump signs legislation to ban Chinese cars from US market",
-              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-            "imageSearchQuery": "Trump Chinese car ban",
-            "caption": "El presidente Trump firma la ley que prohibirá la venta de autos chinos en EE. UU., marcando un duro golpe al sector automotriz.",
-            "biasLeft": "No se menciona ningún punto de vista progresista en el artículo.",
-            "biasNeutral": "El texto destaca que la medida es una de las acciones motorísticas más grandes de Washington en décadas, citando preocupaciones de seguridad nacional y empleo, sin profundizar en opiniones partidarias.",
-            "biasRight": "No se presenta cobertura conservadora sobre el tema en el artículo.",
-            "reflection": "Para un conductor o consumidor, la prohibición puede significar precios más altos y menos opciones de compra, mientras que para la industria automotriz estadounidense implica proteger empleos locales. En los próximos días, observará la reacción de las empresas chinas y la posible respuesta judicial sobre el alcance de la ley."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg\" alt=\"El presidente Trump firma la ley que prohibirá la venta de autos chinos en EE. UU., marcando un duro golpe al sector automotriz.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente Trump firma la ley que prohibirá la venta de autos chinos en EE. UU., marcando un duro golpe al sector automotriz.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se menciona ningún punto de vista progresista en el artículo.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El texto destaca que la medida es una de las acciones motorísticas más grandes de Washington en décadas, citando preocupaciones de seguridad nacional y empleo, sin profundizar en opiniones partidarias.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se presenta cobertura conservadora sobre el tema en el artículo.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para un conductor o consumidor, la prohibición puede significar precios más altos y menos opciones de compra, mientras que para la industria automotriz estadounidense implica proteger empleos locales. En los próximos días, observará la reacción de las empresas chinas y la posible respuesta judicial sobre el alcance de la ley.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Nvidia y el escándalo de Megaspeed: cómo se canalizaron chips de IA a China",
-          "summary": "Investigaciones revelan que la compañía Megaspeed, dirigida por Alice Huang, sirvió como vía para enviar chips de inteligencia artificial estadounidenses a China, implicando al CEO de Nvidia en una posible violación de las sanciones comerciales.",
-          "tags": [
-            "#Nvidia",
-            "#SancionesComerciales",
-            "#InteligenciaArtificial"
-          ],
-          "source_ids": [
-            4,
-            13
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Tech)",
-              "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-              "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
-            },
-            {
-              "source": "Left (NYT Tech)",
-              "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-              "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Nvidia Megaspeed China chip smuggling",
-            "caption": "Megaspeed, un puente clandestino que canaliza chips de IA de Nvidia a China.",
-            "biasLeft": "Los medios de izquierda destacan la relación personal entre Alice Huang y el CEO Jensen Huang, criticando la falta de supervisión corporativa y la posible exposición a fraudes y contrabando. También ponen en relieve la ausencia de una respuesta gubernamental efectiva y el riesgo que ello conlleva a la seguridad nacional.",
-            "biasNeutral": "Los medios neutrales se centran en los documentos internos que revelan la operación logística de Megaspeed y plantean preguntas sobre la efectividad de las regulaciones de exportación. Se menciona la investigación en curso y la incertidumbre sobre la responsabilidad de los funcionarios implicados.",
-            "biasRight": "Los medios conservadores denuncian que la fuga de chips de IA a China debilita la ventaja competitiva de EE. UU. y representa una amenaza a la soberanía tecnológica. Subrayan la necesidad urgente de reforzar los controles de exportación y proteger la cadena de suministro nacional.",
-            "reflection": "El contrabando de chips de IA a China puede acelerar el desarrollo tecnológico chino y alterar la competitividad global, lo que afecta precios y disponibilidad de tecnología para consumidores y empresas. En los próximos días, se deben seguir de cerca las nuevas sanciones de exportación y las respuestas de las autoridades estadounidenses."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg\" alt=\"Megaspeed, un puente clandestino que canaliza chips de IA de Nvidia a China.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Megaspeed, un puente clandestino que canaliza chips de IA de Nvidia a China.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan la relación personal entre Alice Huang y el CEO Jensen Huang, criticando la falta de supervisión corporativa y la posible exposición a fraudes y contrabando. También ponen en relieve la ausencia de una respuesta gubernamental efectiva y el riesgo que ello conlleva a la seguridad nacional.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales se centran en los documentos internos que revelan la operación logística de Megaspeed y plantean preguntas sobre la efectividad de las regulaciones de exportación. Se menciona la investigación en curso y la incertidumbre sobre la responsabilidad de los funcionarios implicados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores denuncian que la fuga de chips de IA a China debilita la ventaja competitiva de EE. UU. y representa una amenaza a la soberanía tecnológica. Subrayan la necesidad urgente de reforzar los controles de exportación y proteger la cadena de suministro nacional.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El contrabando de chips de IA a China puede acelerar el desarrollo tecnológico chino y alterar la competitividad global, lo que afecta precios y disponibilidad de tecnología para consumidores y empresas. En los próximos días, se deben seguir de cerca las nuevas sanciones de exportación y las respuestas de las autoridades estadounidenses.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Snapchat acepta pagar hasta $500 millones y limita el tiempo de pantalla de los adolescentes en EE. UU.",
-          "summary": "La plataforma implementará límites diarios de uso para jóvenes, respondiendo a demandas de abuso y a la presión regulatoria sobre la exposición de menores a contenido potencialmente dañino.",
+          "headline": "Snap acuerda pagar entre 350 y 500 millones de dólares y limitar el tiempo de uso de adolescentes",
+          "summary": "La empresa de redes sociales aceptó un acuerdo con autoridades de EE. UU. para introducir controles de pantalla y compensar a usuarios menores por supuestos daños de adicción. El pacto busca evitar futuros litigios y responder a la creciente presión regulatoria.",
           "tags": [
             "#Snapchat",
-            "#SeguridadInfantil",
-            "#LímitesDePantalla"
+            "#SeguridadDigital",
+            "#Adicción"
           ],
           "source_ids": [
             6,
@@ -379,15 +262,123 @@
             }
           ],
           "deepDive": {
-            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-            "imageSearchQuery": "Snapchat settlement child safety screen-time limits teens US",
-            "caption": "Snapchat anuncia que pagará hasta 500 millones de dólares y limitará el tiempo de pantalla de los adolescentes en EE. UU.",
-            "biasLeft": "Los medios progresistas resaltan la responsabilidad corporativa y la protección de los menores frente al riesgo de adicción. Subrayan la necesidad de regulaciones más estrictas para salvaguardar la salud mental de los jóvenes y critican la falta de acción previa de la compañía.",
-            "biasNeutral": "Las fuentes neutrales informan el monto del acuerdo y la introducción de límites de tiempo de pantalla en ciertos estados, sin emitir juicios de valor. Señalan que la decisión responde a múltiples demandas y que se mantendrán medidas de cumplimiento.",
-            "biasRight": "No se cubrió el tema desde una perspectiva conservadora en los artículos proporcionados.",
-            "reflection": "Para los padres y estudiantes, la medida significa una herramienta concreta para controlar el uso de redes sociales. En los próximos días, observará la implementación de las restricciones por estado y el seguimiento de posibles demandas adicionales."
+            "imageUrl": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Snap settlement teen screen time limit 2026",
+            "caption": "Snap acepta pagar hasta 500 millones y establecer límites de tiempo para usuarios adolescentes.",
+            "biasLeft": "Los medios progresistas subrayan la adicción digital y el daño psicológico que la plataforma ha causado a los jóvenes, insistiendo en la necesidad de una regulación más estricta del diseño de apps. Además, acusan a Snap de priorizar beneficios económicos sobre la salud mental de los usuarios. Finalmente, resaltan el acuerdo como una victoria de la presión pública y de los defensores de los derechos de los menores.",
+            "biasNeutral": "Los reportes centran su cobertura en los hechos: el monto del acuerdo (entre 350 y 500 millones de dólares) y la incorporación de funciones como límites diarios de uso en ciertos estados. Informan que la medida busca mitigar futuras demandas y mejorar la seguridad infantil en la plataforma. No se adentran en juicios de valor, simplemente describen la respuesta de la empresa.",
+            "biasRight": "No se encontró cobertura de este tema en los artículos de medios conservadores provistos.",
+            "reflection": "Para los padres y adolescentes, el acuerdo implica que pronto habrá barreras técnicas para reducir el tiempo frente a la pantalla, lo que puede cambiar hábitos cotidianos. En los próximos días, vigile cómo Snap implementa los límites y si surgen nuevas demandas o regulaciones estatales que amplíen la medida."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg\" alt=\"Snapchat anuncia que pagará hasta 500 millones de dólares y limitará el tiempo de pantalla de los adolescentes en EE. UU.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Snapchat anuncia que pagará hasta 500 millones de dólares y limitará el tiempo de pantalla de los adolescentes en EE. UU.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan la responsabilidad corporativa y la protección de los menores frente al riesgo de adicción. Subrayan la necesidad de regulaciones más estrictas para salvaguardar la salud mental de los jóvenes y critican la falta de acción previa de la compañía.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Las fuentes neutrales informan el monto del acuerdo y la introducción de límites de tiempo de pantalla en ciertos estados, sin emitir juicios de valor. Señalan que la decisión responde a múltiples demandas y que se mantendrán medidas de cumplimiento.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubrió el tema desde una perspectiva conservadora en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los padres y estudiantes, la medida significa una herramienta concreta para controlar el uso de redes sociales. En los próximos días, observará la implementación de las restricciones por estado y el seguimiento de posibles demandas adicionales.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg\" alt=\"Snap acepta pagar hasta 500 millones y establecer límites de tiempo para usuarios adolescentes.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Snap acepta pagar hasta 500 millones y establecer límites de tiempo para usuarios adolescentes.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la adicción digital y el daño psicológico que la plataforma ha causado a los jóvenes, insistiendo en la necesidad de una regulación más estricta del diseño de apps. Además, acusan a Snap de priorizar beneficios económicos sobre la salud mental de los usuarios. Finalmente, resaltan el acuerdo como una victoria de la presión pública y de los defensores de los derechos de los menores.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los reportes centran su cobertura en los hechos: el monto del acuerdo (entre 350 y 500 millones de dólares) y la incorporación de funciones como límites diarios de uso en ciertos estados. Informan que la medida busca mitigar futuras demandas y mejorar la seguridad infantil en la plataforma. No se adentran en juicios de valor, simplemente describen la respuesta de la empresa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontró cobertura de este tema en los artículos de medios conservadores provistos.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los padres y adolescentes, el acuerdo implica que pronto habrá barreras técnicas para reducir el tiempo frente a la pantalla, lo que puede cambiar hábitos cotidianos. En los próximos días, vigile cómo Snap implementa los límites y si surgen nuevas demandas o regulaciones estatales que amplíen la medida.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Escándalo de Megaspeed revela canal ilegal de chips de IA de Nvidia hacia China y vincula al CEO a una relación controvertida",
+          "summary": "Investigaciones mostraron que la empresa singapurense Megaspeed, dirigida por Alice Huang, sirvió de fachada para exportar tecnología de Nvidia a Beijing, mientras el propio Jensen Huang enfrentaba una polémica relación personal que alimentó el escándalo. El caso plantea serias dudas de seguridad nacional y de ética corporativa.",
+          "tags": [
+            "#Nvidia",
+            "#China",
+            "#SeguridadTecnológica"
+          ],
+          "source_ids": [
+            4,
+            13
+          ],
+          "sources": [
+            {
+              "source": "Left (NYT Tech)",
+              "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+              "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+            },
+            {
+              "source": "Left (NYT Tech)",
+              "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+              "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Megaspeed Nvidia chips China scandal Alice Huang Jensen Huang",
+            "caption": "La relación íntima entre Jensen Huang y Alice Huang se vuelve el eje de una trama que canalizó chips de IA de Nvidia a China a través de Megaspeed.",
+            "biasLeft": "Los medios progresistas resaltan el escándalo sexual como evidencia de una cultura corporativa permisiva y señalan la vulnerabilidad del sistema de exportación de tecnología estadounidense, subrayando la necesidad de regulaciones más estrictas y de una mayor responsabilidad ética de los ejecutivos.",
+            "biasNeutral": "No se encontraron artículos de medios centristas o de agencia de noticias que cubran este tema en los textos suministrados.",
+            "biasRight": "No se encontraron artículos de medios conservadores o de derecha que aborden este tema en los textos suministrados.",
+            "reflection": "Para la gente común, el caso muestra cómo decisiones personales de altos ejecutivos pueden impactar la seguridad nacional y la competitividad tecnológica. En los próximos días, vigile los anuncios del Departamento de Comercio y cualquier medida de sanción contra Megaspeed o Nvidia, ya que indicarán el rumbo de la política de exportación de IA."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg\" alt=\"La relación íntima entre Jensen Huang y Alice Huang se vuelve el eje de una trama que canalizó chips de IA de Nvidia a China a través de Megaspeed.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La relación íntima entre Jensen Huang y Alice Huang se vuelve el eje de una trama que canalizó chips de IA de Nvidia a China a través de Megaspeed.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan el escándalo sexual como evidencia de una cultura corporativa permisiva y señalan la vulnerabilidad del sistema de exportación de tecnología estadounidense, subrayando la necesidad de regulaciones más estrictas y de una mayor responsabilidad ética de los ejecutivos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se encontraron artículos de medios centristas o de agencia de noticias que cubran este tema en los textos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se encontraron artículos de medios conservadores o de derecha que aborden este tema en los textos suministrados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el caso muestra cómo decisiones personales de altos ejecutivos pueden impactar la seguridad nacional y la competitividad tecnológica. En los próximos días, vigile los anuncios del Departamento de Comercio y cualquier medida de sanción contra Megaspeed o Nvidia, ya que indicarán el rumbo de la política de exportación de IA.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "La FTC demanda a Roblox por supuesta desinformación sobre la protección de chats de menores",
+          "summary": "El regulador estadounidense acusa a la plataforma de videojuegos de engañar a los padres al afirmar que desactivar el chat bloqueaba completamente la mensajería, cuando en realidad los niños podían seguir comunicándose en ciertos juegos. Roblox niega las acusaciones y se prepara para defenderse en la corte.",
+          "tags": [
+            "#Roblox",
+            "#ProtecciónInfantil",
+            "#FTC"
+          ],
+          "source_ids": [
+            2
+          ],
+          "sources": [
+            {
+              "source": "Right (Fox Tech)",
+              "title": "FTC sues Roblox and its CEO over child safety concerns",
+              "url": "https://www.foxnews.com/tech/ftc-sues-roblox-ceo-child-safety-concerns"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/roblox-office.jpg",
+            "imageSearchQuery": "FTC Roblox lawsuit child chat protection",
+            "caption": "La FTC lleva a Roblox a los tribunales, acusando a la plataforma de engañar a padres sobre la protección de los chats de menores.",
+            "biasLeft": "No se encontró cobertura de este tema en medios progresistas dentro de los artículos suministrados.",
+            "biasNeutral": "Los medios centristas no aparecen en los documentos proporcionados para este caso.",
+            "biasRight": "Los medios conservadores resaltan la supuesta mentira de Roblox a los padres, subrayando la vulnerabilidad de los menores y la necesidad de una regulación firme. Además, enfatizan el posible daño económico y de reputación que la empresa podría sufrir si se comprueba el engaño. El relato también sugiere que la acción de la FTC protege la autoridad del Estado frente a corporaciones que priorizan beneficios sobre la seguridad infantil.",
+            "reflection": "Este proceso es relevante porque afecta directamente la seguridad online de los niños que usan Roblox, una plataforma muy popular entre jóvenes. Los usuarios deberían estar atentos a cualquier cambio inmediato en la configuración de chat y a comunicados oficiales de Roblox. En los próximos días, vigilemos si la FTC presenta pruebas adicionales o si la compañía anuncia ajustes en sus políticas de privacidad."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/12/roblox-office.jpg\" alt=\"La FTC lleva a Roblox a los tribunales, acusando a la plataforma de engañar a padres sobre la protección de los chats de menores.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">La FTC lleva a Roblox a los tribunales, acusando a la plataforma de engañar a padres sobre la protección de los chats de menores.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No se encontró cobertura de este tema en medios progresistas dentro de los artículos suministrados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas no aparecen en los documentos proporcionados para este caso.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores resaltan la supuesta mentira de Roblox a los padres, subrayando la vulnerabilidad de los menores y la necesidad de una regulación firme. Además, enfatizan el posible daño económico y de reputación que la empresa podría sufrir si se comprueba el engaño. El relato también sugiere que la acción de la FTC protege la autoridad del Estado frente a corporaciones que priorizan beneficios sobre la seguridad infantil.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Este proceso es relevante porque afecta directamente la seguridad online de los niños que usan Roblox, una plataforma muy popular entre jóvenes. Los usuarios deberían estar atentos a cualquier cambio inmediato en la configuración de chat y a comunicados oficiales de Roblox. En los próximos días, vigilemos si la FTC presenta pruebas adicionales o si la compañía anuncia ajustes en sus políticas de privacidad.</p>"
+        },
+        {
+          "id": "topic-5",
+          "headline": "Grandes empresas tecnológicas reportan brechas: Woolworths sufre ataque que le cuesta 647 millones, Google pierde código de IA y Meta obliga a actualizar iPhones por malware",
+          "summary": "Un conjunto de incidentes muestra la vulnerabilidad creciente del sector: hackers comprometieron los sistemas de la cadena australiana Woolworths, un grupo obtuvo código avanzado de IA de Google, y Meta bloqueó cuentas para forzar la instalación de un parche contra el malware DarkSword en iPhones. Las empresas buscan reforzar sus defensas mientras los usuarios enfrentan riesgos de datos y seguridad.",
+          "tags": [
+            "#Ciberseguridad",
+            "#Hackeo",
+            "#Tecnología"
+          ],
+          "source_ids": [
+            5,
+            11,
+            12
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Right (Fox Tech)",
+              "title": "Meta urges iPhone owners to update over dangerous malware",
+              "url": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware"
+            },
+            {
+              "source": "Neutral (BBC Tech)",
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+            "imageSearchQuery": "Woolworths cyberattack $647m Google AI code theft Meta iPhone malware",
+            "caption": "Los gigantes de la tecnología y el retail enfrentan brechas: Woolworths pierde 647 millones, Google sufre robo de código IA y Meta obliga a actualizar iPhones por malware.",
+            "biasLeft": "Los medios de izquierda no están representados entre las fuentes proporcionadas, por lo que no hay cobertura de este tema desde esa perspectiva. En consecuencia, no se puede identificar qué énfasis pondrían en cuestiones como la protección de datos o la regulación de la industria tecnológica.",
+            "biasNeutral": "Los medios neutrales se centran en los datos duros: el ataque a Woolworths costó 647 millones de dólares, Google confirmó el robo de código de IA durante la temporada navideña y Meta está forzando actualizaciones de iPhone para bloquear el malware DarkSword. Informan los hechos sin atribuir culpabilidad y describen las medidas adoptadas por las compañías.",
+            "biasRight": "Los medios conservadores ponen el acento en la amenaza de seguridad y la necesidad de acciones inmediatas: Meta obliga a los usuarios de iPhone a actualizar para evitar el malware DarkSword, subrayando el riesgo de vulnerabilidades explotables por criminales. También resaltan el costo financiero del ciberataque a Woolworths como muestra del daño económico que generan estos incidentes.",
+            "reflection": "Para el consumidor, estas brechas implican que sus datos personales pueden estar expuestos y que es esencial mantener dispositivos y aplicaciones actualizados. En los próximos días, vigile las nuevas actualizaciones de seguridad de Apple y cualquier alerta de otras empresas sobre vulnerabilidades similares, así como posibles intentos de fraude vinculados a las marcas afectadas."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg\" alt=\"Los gigantes de la tecnología y el retail enfrentan brechas: Woolworths pierde 647 millones, Google sufre robo de código IA y Meta obliga a actualizar iPhones por malware.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los gigantes de la tecnología y el retail enfrentan brechas: Woolworths pierde 647 millones, Google sufre robo de código IA y Meta obliga a actualizar iPhones por malware.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda no están representados entre las fuentes proporcionadas, por lo que no hay cobertura de este tema desde esa perspectiva. En consecuencia, no se puede identificar qué énfasis pondrían en cuestiones como la protección de datos o la regulación de la industria tecnológica.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios neutrales se centran en los datos duros: el ataque a Woolworths costó 647 millones de dólares, Google confirmó el robo de código de IA durante la temporada navideña y Meta está forzando actualizaciones de iPhone para bloquear el malware DarkSword. Informan los hechos sin atribuir culpabilidad y describen las medidas adoptadas por las compañías.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores ponen el acento en la amenaza de seguridad y la necesidad de acciones inmediatas: Meta obliga a los usuarios de iPhone a actualizar para evitar el malware DarkSword, subrayando el riesgo de vulnerabilidades explotables por criminales. También resaltan el costo financiero del ciberataque a Woolworths como muestra del daño económico que generan estos incidentes.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor, estas brechas implican que sus datos personales pueden estar expuestos y que es esencial mantener dispositivos y aplicaciones actualizados. En los próximos días, vigile las nuevas actualizaciones de seguridad de Apple y cualquier alerta de otras empresas sobre vulnerabilidades similares, así como posibles intentos de fraude vinculados a las marcas afectadas.</p>"
         }
       ],
       "rawCount": 15
@@ -396,90 +387,142 @@
       "items": [
         {
           "id": "topic-1",
-          "headline": "El presidente Trump prohíbe la venta de coches chinos en EE. UU. por 15 años",
-          "summary": "Con la firma de una ley, la administración de Trump bloquea a los fabricantes chinos de automóviles de entrar al mercado norteamericano hasta 2042. Este movimiento busca proteger a la industria automotriz estadounidense, pero también puede provocar una respuesta de represalia por parte de China, alterando las cadenas de suministro globales.",
+          "headline": "Aumentan las facturas de energía en Reino Unido; millones recibirán un pago único de 100 £",
+          "summary": "El nuevo techo de precios eleva los costos en un 26 %, afectando a más de 20 millones de hogares, aunque la compensación parcial ayuda a mitigar el impacto.",
           "tags": [
-            "#China",
-            "#Autos",
-            "#EEUU",
-            "#Baneo"
+            "#energía",
+            "#costos"
           ],
           "source_ids": [
-            5,
-            9
+            0
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Energy bills rise for millions as new price cap kicks in",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg",
+            "imageSearchQuery": "UK energy price cap households bill increase 2024",
+            "caption": "Familias británicas revisan sus facturas mientras el precio de la energía sube un 26 % y el gobierno reparte un pago único de 100 £.",
+            "biasLeft": "Los medios progresistas no aparecen en los documentos suministrados, por lo que no hay énfasis específico desde la izquierda.",
+            "biasNeutral": "Los medios centristas se limitan a los hechos: el nuevo tope de precios eleva las facturas un 26 %, afecta a más de 20 millones de hogares y el gobierno otorga un pago único de 100 £ para mitigar el golpe.",
+            "biasRight": "Los medios conservadores no están presentes en los artículos proporcionados, así que no se detecta un enfoque particular desde la derecha.",
+            "reflection": "Para la gente, el aumento del 26 % encoge el presupuesto familiar, mientras que los 100 £ ofrecen solo un alivio puntual. En los próximos días habrá que seguir la evolución del mercado energético y cualquier anuncio de nuevas ayudas o ajustes al tope de precios."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg\" alt=\"Familias británicas revisan sus facturas mientras el precio de la energía sube un 26 % y el gobierno reparte un pago único de 100 £.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Familias británicas revisan sus facturas mientras el precio de la energía sube un 26 % y el gobierno reparte un pago único de 100 £.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas no aparecen en los documentos suministrados, por lo que no hay énfasis específico desde la izquierda.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los medios centristas se limitan a los hechos: el nuevo tope de precios eleva las facturas un 26 %, afecta a más de 20 millones de hogares y el gobierno otorga un pago único de 100 £ para mitigar el golpe.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no están presentes en los artículos proporcionados, así que no se detecta un enfoque particular desde la derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente, el aumento del 26 % encoge el presupuesto familiar, mientras que los 100 £ ofrecen solo un alivio puntual. En los próximos días habrá que seguir la evolución del mercado energético y cualquier anuncio de nuevas ayudas o ajustes al tope de precios.</p>"
+        },
+        {
+          "id": "topic-2",
+          "headline": "La economía australiana se encoge y las alarmas de recesión crecen",
+          "summary": "Inflación persistente, tipos de interés altos y caída de los precios inmobiliarios están poniendo en riesgo a empresas y familias en Australia.",
+          "tags": [
+            "#economía",
+            "#inflación"
+          ],
+          "source_ids": [
+            1
           ],
           "sources": [
             {
               "source": "Left (NYT Business)",
-              "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+              "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+              "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
+            "imageSearchQuery": "Australia economy recession 2027 property prices inflation",
+            "caption": "Los precios de la vivienda caen mientras la inflación y los tipos de interés mantienen a la economía australiana en jaque.",
+            "biasLeft": "Los medios progresistas subrayan cómo la inflación persistente y los altos tipos de interés golpean a los hogares y a las pequeñas empresas, poniendo en evidencia la vulnerabilidad de los sectores más desfavorecidos. Además, señalan la caída de los precios inmobiliarios como un síntoma de desequilibrios estructurales que requieren políticas de apoyo social y fiscal.",
+            "biasNeutral": "Este tema no aparece en fuentes neutrales dentro del conjunto de artículos.",
+            "biasRight": "Los medios conservadores no abordaron este tema en los artículos proporcionados.",
+            "reflection": "Para la gente común, el encarecimiento de los préstamos y la caída del valor de la vivienda pueden traducirse en menores ahorros y mayor incertidumbre laboral. En los próximos días, hay que vigilar los indicadores de confianza del consumidor y cualquier movimiento de la Reserva Federal de Australia respecto a los tipos de interés."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg\" alt=\"Los precios de la vivienda caen mientras la inflación y los tipos de interés mantienen a la economía australiana en jaque.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los precios de la vivienda caen mientras la inflación y los tipos de interés mantienen a la economía australiana en jaque.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan cómo la inflación persistente y los altos tipos de interés golpean a los hogares y a las pequeñas empresas, poniendo en evidencia la vulnerabilidad de los sectores más desfavorecidos. Además, señalan la caída de los precios inmobiliarios como un síntoma de desequilibrios estructurales que requieren políticas de apoyo social y fiscal.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Este tema no aparece en fuentes neutrales dentro del conjunto de artículos.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no abordaron este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para la gente común, el encarecimiento de los préstamos y la caída del valor de la vivienda pueden traducirse en menores ahorros y mayor incertidumbre laboral. En los próximos días, hay que vigilar los indicadores de confianza del consumidor y cualquier movimiento de la Reserva Federal de Australia respecto a los tipos de interés.</p>"
+        },
+        {
+          "id": "topic-3",
+          "headline": "Trump aumenta aranceles sobre autos canadienses, reavivando la guerra comercial",
+          "summary": "La medida del 25 % puede desestabilizar la cadena de producción automotriz de América del Norte, generando tensiones entre Washington y Ottawa.",
+          "tags": [
+            "#tarifas",
+            "#comercio"
+          ],
+          "source_ids": [
+            2,
+            3
+          ],
+          "sources": [
+            {
+              "source": "Neutral (BBC Business)",
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
             },
+            {
+              "source": "Left (NYT Business)",
+              "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+              "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+            }
+          ],
+          "deepDive": {
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+            "imageSearchQuery": "Trump Canada auto tariffs 2025",
+            "caption": "Trump anuncia nuevos aranceles a los automóviles canadienses, reavivando la guerra comercial entre ambos países.",
+            "biasLeft": "Los medios progresistas subrayan la respuesta firme de Canadá y advierten que la escalada de aranceles perjudicará a los trabajadores de ambos lados, aumentando el costo de los vehículos y amenazando empleos en la cadena de suministro. Enfatizan el riesgo de un ciclo de represalias que afectará a los consumidores y al clima de cooperación internacional.",
+            "biasNeutral": "Los informes neutrales se centran en los datos: la medida eleva los aranceles sobre autos canadienses y, según expertos, podría trastornar el sector automotriz norteamericano, que es el segundo más grande del mundo. Señalan la falta de claridad sobre el impacto exacto y plantean preguntas sobre la respuesta de Washington y Ottawa.",
+            "biasRight": "Los medios conservadores no aparecen entre las fuentes citadas para este tema.",
+            "reflection": "Para el consumidor medio, esto se traduce en precios más altos en el showroom y posibles retrasos en la disponibilidad de modelos importados. En los próximos días, hay que vigilar cualquier anuncio de represalias canadienses o negociaciones bilaterales que puedan mitigar o intensificar la disputa."
+          },
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg\" alt=\"Trump anuncia nuevos aranceles a los automóviles canadienses, reavivando la guerra comercial entre ambos países.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump anuncia nuevos aranceles a los automóviles canadienses, reavivando la guerra comercial entre ambos países.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la respuesta firme de Canadá y advierten que la escalada de aranceles perjudicará a los trabajadores de ambos lados, aumentando el costo de los vehículos y amenazando empleos en la cadena de suministro. Enfatizan el riesgo de un ciclo de represalias que afectará a los consumidores y al clima de cooperación internacional.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes neutrales se centran en los datos: la medida eleva los aranceles sobre autos canadienses y, según expertos, podría trastornar el sector automotriz norteamericano, que es el segundo más grande del mundo. Señalan la falta de claridad sobre el impacto exacto y plantean preguntas sobre la respuesta de Washington y Ottawa.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores no aparecen entre las fuentes citadas para este tema.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para el consumidor medio, esto se traduce en precios más altos en el showroom y posibles retrasos en la disponibilidad de modelos importados. En los próximos días, hay que vigilar cualquier anuncio de represalias canadienses o negociaciones bilaterales que puedan mitigar o intensificar la disputa.</p>"
+        },
+        {
+          "id": "topic-4",
+          "headline": "Estados Unidos prohíbe la venta de autos chinos por razones de seguridad nacional",
+          "summary": "El nuevo proyecto de ley, respaldado por preocupaciones de empleo y espionaje, restringirá la entrada de vehículos manufacturados en China al mercado estadounidense.",
+          "tags": [
+            "#tarifas",
+            "#seguridad"
+          ],
+          "source_ids": [
+            9,
+            7
+          ],
+          "sources": [
             {
               "source": "Neutral (BBC Business)",
               "title": "Trump signs legislation to ban Chinese cars from US market",
               "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Trump Chinese cars ban U.S. 15 years",
-            "caption": "El presidente Trump firma la ley que prohíbe las importaciones de vehículos chinos a Estados Unidos por quince años.",
-            "biasLeft": "El contenido de la cobertura progresista subraya el impacto que la prohibición tendrá sobre los consumidores y los pequeños fabricantes locales, argumentando que los altos precios de los autos chinos y la competencia desleal amenazan a los trabajadores de la industria automotriz estadounidense. También destaca la preocupación por la dependencia de China y la posible pérdida de empleos en el sector de la cadena de suministro. Se señala que la medida podría agravar la desigualdad económica y limitar la opción de los consumidores.\n\n",
-            "biasNeutral": "La cobertura neutral presenta la ley como una de las acciones más significativas que Washington ha tomado contra la industria automotriz en décadas, enfatizando las preocupaciones de seguridad nacional y el objetivo de proteger los empleos estadounidenses. Se indica que el decreto prohíbe las ventas de coches chinos en el mercado de EE. UU. hasta 2042, sin entrar en juicios de valor sobre su efectividad. También se plantea la pregunta de cómo afectará a la economía global y a la relación comercial entre ambos países.\n\n",
-            "biasRight": "No se cubre este tema en la fuente de la derecha.\n\n",
-            "reflection": "Para las personas que compran vehículos o trabajan en la industria automotriz, la prohibición significa precios potencialmente más altos y menos opciones de compra. En los próximos días, debe observarse la respuesta de los fabricantes estadounidenses, la evolución de los precios de los autos y cualquier movimiento de la comunidad de comercio que busque negociar compensaciones con China."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg\" alt=\"El presidente Trump firma la ley que prohíbe las importaciones de vehículos chinos a Estados Unidos por quince años.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El presidente Trump firma la ley que prohíbe las importaciones de vehículos chinos a Estados Unidos por quince años.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">El contenido de la cobertura progresista subraya el impacto que la prohibición tendrá sobre los consumidores y los pequeños fabricantes locales, argumentando que los altos precios de los autos chinos y la competencia desleal amenazan a los trabajadores de la industria automotriz estadounidense. También destaca la preocupación por la dependencia de China y la posible pérdida de empleos en el sector de la cadena de suministro. Se señala que la medida podría agravar la desigualdad económica y limitar la opción de los consumidores.\n\n</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">La cobertura neutral presenta la ley como una de las acciones más significativas que Washington ha tomado contra la industria automotriz en décadas, enfatizando las preocupaciones de seguridad nacional y el objetivo de proteger los empleos estadounidenses. Se indica que el decreto prohíbe las ventas de coches chinos en el mercado de EE. UU. hasta 2042, sin entrar en juicios de valor sobre su efectividad. También se plantea la pregunta de cómo afectará a la economía global y a la relación comercial entre ambos países.\n\n</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre este tema en la fuente de la derecha.\n\n</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para las personas que compran vehículos o trabajan en la industria automotriz, la prohibición significa precios potencialmente más altos y menos opciones de compra. En los próximos días, debe observarse la respuesta de los fabricantes estadounidenses, la evolución de los precios de los autos y cualquier movimiento de la comunidad de comercio que busque negociar compensaciones con China.</p>"
-        },
-        {
-          "id": "topic-2",
-          "headline": "Las restricciones al comercio de IA empujan a los mercados a la baja",
-          "summary": "Las nuevas medidas de control sobre el intercambio tecnológico con China han hecho caer el índice S&P 500, generando incertidumbre entre los inversores. El efecto se siente en todo el mundo, ya que las empresas de tecnología y las acciones de consumo dependen cada vez más de la innovación impulsada por la inteligencia artificial.",
-          "tags": [
-            "#IA",
-            "#Mercados",
-            "#Acciones",
-            "#Geopolítica"
-          ],
-          "source_ids": [
-            1,
-            10
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-              "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html"
             },
             {
-              "source": "Right (Fox Business)",
-              "title": "Stocks edge lower on renewed AI trade concerns, rising geopolitical tensions",
-              "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026"
+              "source": "Neutral (BBC Business)",
+              "title": "Why has the US banned Chinese cars?",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "deepDive": {
-            "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/03/0/0/traders-nyse-7-reuters.jpg?ve=1&tl=1",
-            "imageSearchQuery": "AI trade restrictions market slide China",
-            "caption": "El mercado de valores se desploma tras la intensificación de las restricciones de chips de IA en China",
-            "biasLeft": "Los medios progresistas subrayan la resistencia del S&P 500, pero advierten que las crecientes dudas sobre el comercio de IA ponen en riesgo la confianza del inversor. Enfatizan la importancia de revisar las premisas de que la innovación siempre genera crecimiento, y llaman a políticas que protejan a los trabajadores en sectores de alta tecnología.",
-            "biasNeutral": "No se presenta cobertura de medios neutrales sobre este tema en los artículos seleccionados.",
-            "biasRight": "Los medios conservadores se centran en los riesgos de las restricciones chinas y en la vulnerabilidad de la cadena de suministro de IA, presentando la situación como una amenaza a la soberanía tecnológica de EE. UU. Destacan la intervención del presidente Trump y la defensa nacional como respuestas a la crisis.",
-            "reflection": "Para los profesionales de la tecnología y los inversores, la volatilidad del mercado significa incertidumbre en los precios de las acciones y en la estabilidad de los ingresos. En los próximos días, observar la evolución de las decisiones de la Oficina de Regulación de Comercio de IA y los comunicados oficiales de EE. UU. sobre la situación en China será crucial para anticipar el rumbo del mercado."
+            "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+            "imageSearchQuery": "US ban Chinese cars Trump legislation 2024",
+            "caption": "Trump firma la ley que prohíbe la importación de automóviles chinos, marcando el mayor bloqueo de la industria automotriz en décadas.",
+            "biasLeft": "No hay cobertura de medios progresistas en los artículos proporcionados.",
+            "biasNeutral": "Los informes de la BBC se centran en los hechos: la legislación busca prohibir los autos chinos por motivos de seguridad nacional y posibles pérdidas de empleo. También plantean preguntas sobre la competitividad tecnológica y el efecto de los subsidios estatales chinos. No se inclinan hacia una postura ideológica, sino que describen el contexto y los argumentos oficiales.",
+            "biasRight": "No hay cobertura de medios conservadores en los artículos proporcionados.",
+            "reflection": "Esta medida afecta directamente a los consumidores que podrían ver menos opciones y precios más altos, y a los trabajadores de la industria automotriz que temen despidos o reubicaciones. En los próximos días habrá que observar las reacciones de China y cualquier medida de represalia comercial que pueda impactar otros sectores."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/03/0/0/traders-nyse-7-reuters.jpg?ve=1&amp;tl=1\" alt=\"El mercado de valores se desploma tras la intensificación de las restricciones de chips de IA en China\" class=\"hero-image\" />\n  <div class=\"hero-caption\">El mercado de valores se desploma tras la intensificación de las restricciones de chips de IA en China</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan la resistencia del S&amp;P 500, pero advierten que las crecientes dudas sobre el comercio de IA ponen en riesgo la confianza del inversor. Enfatizan la importancia de revisar las premisas de que la innovación siempre genera crecimiento, y llaman a políticas que protejan a los trabajadores en sectores de alta tecnología.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se presenta cobertura de medios neutrales sobre este tema en los artículos seleccionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">Los medios conservadores se centran en los riesgos de las restricciones chinas y en la vulnerabilidad de la cadena de suministro de IA, presentando la situación como una amenaza a la soberanía tecnológica de EE. UU. Destacan la intervención del presidente Trump y la defensa nacional como respuestas a la crisis.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para los profesionales de la tecnología y los inversores, la volatilidad del mercado significa incertidumbre en los precios de las acciones y en la estabilidad de los ingresos. En los próximos días, observar la evolución de las decisiones de la Oficina de Regulación de Comercio de IA y los comunicados oficiales de EE. UU. sobre la situación en China será crucial para anticipar el rumbo del mercado.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg\" alt=\"Trump firma la ley que prohíbe la importación de automóviles chinos, marcando el mayor bloqueo de la industria automotriz en décadas.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump firma la ley que prohíbe la importación de automóviles chinos, marcando el mayor bloqueo de la industria automotriz en décadas.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">No hay cobertura de medios progresistas en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">Los informes de la BBC se centran en los hechos: la legislación busca prohibir los autos chinos por motivos de seguridad nacional y posibles pérdidas de empleo. También plantean preguntas sobre la competitividad tecnológica y el efecto de los subsidios estatales chinos. No se inclinan hacia una postura ideológica, sino que describen el contexto y los argumentos oficiales.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No hay cobertura de medios conservadores en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Esta medida afecta directamente a los consumidores que podrían ver menos opciones y precios más altos, y a los trabajadores de la industria automotriz que temen despidos o reubicaciones. En los próximos días habrá que observar las reacciones de China y cualquier medida de represalia comercial que pueda impactar otros sectores.</p>"
         },
         {
-          "id": "topic-3",
-          "headline": "Alza de precios del petróleo tras la amenaza de ataques a Irán",
-          "summary": "Los precios del crudo se han disparado después de que se revelara que el presidente Trump consideraba reanudar ataques contra Irán. Este aumento impacta directamente en los costos de energía de consumidores y empresas, elevando la incertidumbre en los mercados energéticos mundiales.",
+          "id": "topic-5",
+          "headline": "El aumento de los precios del petróleo recuerda el costo económico de la guerra con Irán",
+          "summary": "La amenaza de ataques estadounidenses sobre Irán ha impulsado los precios del crudo, generando preocupación por la estabilidad energética y el impacto en los consumidores.",
           "tags": [
-            "#Petróleo",
-            "#Irán",
-            "#Geopolítica",
-            "#Energía"
+            "#petróleo",
+            "#Irán"
           ],
           "source_ids": [
-            2
+            6
           ],
           "sources": [
             {
@@ -490,75 +533,14 @@
           ],
           "deepDive": {
             "imageUrl": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "oil prices spike Iran attack threat",
-            "caption": "Los precios del petróleo suben tras la advertencia de ataques a Irán",
-            "biasLeft": "Los medios progresistas resaltan cómo el incremento de precios afecta a los consumidores y subraya la fragilidad de las economías de los hogares ante conflictos geopolíticos.",
-            "biasNeutral": "No se cubre este tema en los artículos proporcionados.",
-            "biasRight": "No se cubre este tema en los artículos proporcionados.",
-            "reflection": "El alza inmediata en el precio del petróleo se traduce en mayores costos de gasolina y transporte para las personas. En los próximos días, vigilar la evolución diaria del WTI y la respuesta de los gobiernos a las tensiones iraquíes será clave para anticipar ajustes en el presupuesto familiar."
+            "imageSearchQuery": "oil price surge Trump oil traders Iran conflict",
+            "caption": "Los precios del petróleo se disparan tras rumores de que el presidente Trump podría volver a atacar a Irán",
+            "biasLeft": "Los medios progresistas subrayan el costo económico de la guerra, vinculándolo con el militarismo estadounidense. Enfatizan el impacto social de los precios altos y la necesidad de estrategias de paz y energía sostenible.",
+            "biasNeutral": "El artículo no presenta un análisis equilibrado ni datos comparativos típicos de medios neutrales. Tampoco ofrece cifras históricas de precios ni comentarios de analistas independientes.",
+            "biasRight": "El contenido no incluye la perspectiva de medios de derecha, por lo que no se menciona el fortalecimiento de la seguridad nacional ni la defensa de la soberanía energética. Tampoco se discuten los efectos de una postura firme frente a Irán ni se citan voces conservadoras.",
+            "reflection": "El alza del crudo incrementa el costo de la energía en los hogares y puede presionar la inflación. Los consumidores deberían vigilar el índice de precios del petróleo y los comunicados del Departamento de Energía. En los próximos días, la decisión de Trump sobre ataques a Irán y las declaraciones de la OPEP serán señales clave."
           },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg\" alt=\"Los precios del petróleo suben tras la advertencia de ataques a Irán\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los precios del petróleo suben tras la advertencia de ataques a Irán</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas resaltan cómo el incremento de precios afecta a los consumidores y subraya la fragilidad de las economías de los hogares ante conflictos geopolíticos.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">No se cubre este tema en los artículos proporcionados.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se cubre este tema en los artículos proporcionados.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El alza inmediata en el precio del petróleo se traduce en mayores costos de gasolina y transporte para las personas. En los próximos días, vigilar la evolución diaria del WTI y la respuesta de los gobiernos a las tensiones iraquíes será clave para anticipar ajustes en el presupuesto familiar.</p>"
-        },
-        {
-          "id": "topic-4",
-          "headline": "Costco reduce precios tras recibir reembolsos de tarifas de EE. UU.",
-          "summary": "La cadena de tiendas Costco ha aprovechado los reembolsos de 489 millones de dólares de la ley de IEEPA para bajar el precio de productos populares. Este gesto beneficia a los consumidores, pero también pone en relieve cómo las políticas arancelarias pueden trasladarse directamente a los precios al detalle.",
-          "tags": [
-            "#Costco",
-            "#Tarifas",
-            "#Reembolsos",
-            "#Compras"
-          ],
-          "source_ids": [
-            11
-          ],
-          "sources": [
-            {
-              "source": "Right (Fox Business)",
-              "title": "Costco cutting prices on popular items after receiving tariff refunds",
-              "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/costco.jpg",
-            "caption": "Costco reduce precios tras recibir reembolsos de tarifas de EE. UU.",
-            "biasLeft": "",
-            "biasNeutral": "",
-            "biasRight": "",
-            "reflection": "El análisis profundo falló temporalmente para este tema."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/costco.jpg\" alt=\"Costco reduce precios tras recibir reembolsos de tarifas de EE. UU.\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Costco reduce precios tras recibir reembolsos de tarifas de EE. UU.</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\"></div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\"></div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\"></div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El análisis profundo falló temporalmente para este tema.</p>"
-        },
-        {
-          "id": "topic-5",
-          "headline": "Trump impone aranceles a los autos canadienses, provocando respuesta de Canadá",
-          "summary": "El presidente de Estados Unidos anunció aranceles sobre automóviles provenientes de Canadá, reavivando tensiones comerciales que se remiten a la guerra comercial anterior. Los fabricantes automotrices y las cadenas de suministro transfronterizas enfrentan mayores costos, lo que podría repercutir en precios y empleo en ambos países.",
-          "tags": [
-            "#Canadá",
-            "#Aranceles",
-            "#Automóviles",
-            "#EEUU"
-          ],
-          "source_ids": [
-            0
-          ],
-          "sources": [
-            {
-              "source": "Left (NYT Business)",
-              "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-              "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
-            }
-          ],
-          "deepDive": {
-            "imageUrl": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
-            "imageSearchQuery": "Trump Canadian cars tariffs",
-            "caption": "Trump impone aranceles a autos canadienses, desencadenando tensión comercial",
-            "biasLeft": "Los medios de izquierda destacan el aumento de precios para los consumidores y la injusticia de las medidas proteccionistas de Trump. Subrayan el riesgo de que la guerra comercial perjudique a los trabajadores de ambos países. El artículo sugiere que la respuesta de Canadá refleja la resistencia a la imposición unilateral.",
-            "biasNeutral": "El texto señala que Trump planea aumentar los aranceles a los autos canadienses y que Canadá ha reaccionado de manera firme. No se proporcionan cifras exactas ni análisis profundo de las consecuencias económicas. Se deja abierto el debate sobre la posibilidad de un nuevo escalón de tit-for-tat.",
-            "biasRight": "No se ofrece una perspectiva conservadora en este artículo. Por ello, no se discuten los argumentos de defensa nacional o los beneficios económicos que las tarifas podrían aportar. No hay citas de analistas de la derecha.",
-            "reflection": "Para un consumidor, los aranceles podrían traducirse en precios más altos de los vehículos importados. En las próximas semanas, observar las declaraciones oficiales de los gobiernos y los movimientos de precios en el mercado automotriz será crucial. La señal a seguir es la respuesta de Canadá y la posible aplicación de medidas de represalia."
-          },
-          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg\" alt=\"Trump impone aranceles a autos canadienses, desencadenando tensión comercial\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Trump impone aranceles a autos canadienses, desencadenando tensión comercial</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios de izquierda destacan el aumento de precios para los consumidores y la injusticia de las medidas proteccionistas de Trump. Subrayan el riesgo de que la guerra comercial perjudique a los trabajadores de ambos países. El artículo sugiere que la respuesta de Canadá refleja la resistencia a la imposición unilateral.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El texto señala que Trump planea aumentar los aranceles a los autos canadienses y que Canadá ha reaccionado de manera firme. No se proporcionan cifras exactas ni análisis profundo de las consecuencias económicas. Se deja abierto el debate sobre la posibilidad de un nuevo escalón de tit-for-tat.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">No se ofrece una perspectiva conservadora en este artículo. Por ello, no se discuten los argumentos de defensa nacional o los beneficios económicos que las tarifas podrían aportar. No hay citas de analistas de la derecha.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>Para un consumidor, los aranceles podrían traducirse en precios más altos de los vehículos importados. En las próximas semanas, observar las declaraciones oficiales de los gobiernos y los movimientos de precios en el mercado automotriz será crucial. La señal a seguir es la respuesta de Canadá y la posible aplicación de medidas de represalia.</p>"
+          "deepDiveHtml": "<div class=\"hero-container\">\n  <img src=\"https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg\" alt=\"Los precios del petróleo se disparan tras rumores de que el presidente Trump podría volver a atacar a Irán\" class=\"hero-image\" />\n  <div class=\"hero-caption\">Los precios del petróleo se disparan tras rumores de que el presidente Trump podría volver a atacar a Irán</div>\n</div>\n<h2>Cómo lo cuenta cada medio</h2>\n<div class=\"bias-container\">\n  <div class=\"bias-box bias-box-left\">\n    <div class=\"bias-label\">Enfoque Progresista</div>\n    <div class=\"bias-content\">Los medios progresistas subrayan el costo económico de la guerra, vinculándolo con el militarismo estadounidense. Enfatizan el impacto social de los precios altos y la necesidad de estrategias de paz y energía sostenible.</div>\n  </div>\n  <div class=\"bias-box bias-box-neutral\">\n    <div class=\"bias-label\">Enfoque de Centro</div>\n    <div class=\"bias-content\">El artículo no presenta un análisis equilibrado ni datos comparativos típicos de medios neutrales. Tampoco ofrece cifras históricas de precios ni comentarios de analistas independientes.</div>\n  </div>\n  <div class=\"bias-box bias-box-right\">\n    <div class=\"bias-label\">Enfoque Conservador</div>\n    <div class=\"bias-content\">El contenido no incluye la perspectiva de medios de derecha, por lo que no se menciona el fortalecimiento de la seguridad nacional ni la defensa de la soberanía energética. Tampoco se discuten los efectos de una postura firme frente a Irán ni se citan voces conservadoras.</div>\n  </div>\n</div>\n<h2>Por qué importa realmente</h2>\n<p>El alza del crudo incrementa el costo de la energía en los hogares y puede presionar la inflación. Los consumidores deberían vigilar el índice de precios del petróleo y los comunicados del Departamento de Energía. En los próximos días, la decisión de Trump sobre ataques a Irán y las declaraciones de la OPEP serán señales clave.</p>"
         }
       ],
       "rawCount": 15
